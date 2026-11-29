@@ -87,7 +87,9 @@
   ],
   "slots": [
     {
-      "generation_attempts": {},
+      "generation_attempts": {
+        "5c21b839c491d0775fe53b7ec492bb276f23f903e6bbb9285be3cd7dba6089d6": 1
+      },
       "last_assessment": {
         "accepted": false,
         "identity": true,
@@ -111,34 +113,40 @@
         "199beeddb33b225b9f37ddfff154a7f05a0e41ae8e5fcd63886454571389e934"
       ],
       "rejected_sources": [
+        "5c21b839c491d0775fe53b7ec492bb276f23f903e6bbb9285be3cd7dba6089d6",
         "ebd10189adc007cb0c6558e99be605cef1bdd17b7532c569ce8f7e22cdfa4aa3"
       ],
-      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
     },
     {},
     {}
   ],
   "created_at": 1795779436.8587232,
   "deferrals": 1,
-  "lease_owner": "9e006cf9ec50442793af4869f86e2116",
+  "lease_owner": "cc16d6e58c064585ac3d48f993247ebb",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 1795786373.0789702,
-  "source_refresh_after": 1795865839.7250822,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796038335.0240781,
   "source_version": "b8935046281f47da7d250b3d8dbc0ffe125cc04bd8b29121805f7beb586b446f",
   "effort_versions": {
     "b8935046281f47da7d250b3d8dbc0ffe125cc04bd8b29121805f7beb586b446f": [
       {
-        "materializations": 1,
+        "materializations": 2,
         "events": [
           {
             "source_sha256": "ebd10189adc007cb0c6558e99be605cef1bdd17b7532c569ce8f7e22cdfa4aa3",
             "at": 1795779440.0291138,
             "code": "pending_review",
             "image_sha256": "199beeddb33b225b9f37ddfff154a7f05a0e41ae8e5fcd63886454571389e934"
+          },
+          {
+            "source_sha256": "5c21b839c491d0775fe53b7ec492bb276f23f903e6bbb9285be3cd7dba6089d6",
+            "at": 1795951935.6566517,
+            "code": "technical_quality"
           }
         ],
-        "last_code": "materialization_interrupted"
+        "last_code": "technical_quality"
       },
       {
         "materializations": 0,
@@ -181,5 +189,23 @@
     "sha256": "ebd10189adc007cb0c6558e99be605cef1bdd17b7532c569ce8f7e22cdfa4aa3",
     "original_sha256": "662072b6695e17563e7b65cd7a457b04d744a60cd07cb8950174bd933fd8e998"
   },
-  "reason": "cf_image_daily_budget"
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "b8935046281f47da7d250b3d8dbc0ffe125cc04bd8b29121805f7beb586b446f",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "The cutout in Image 3 is visibly broken with a jagged tear across the front base panel.",
+        "The hero image contains floating seller promotional text and marketing badges."
+      ],
+      "materializations": 2
+    },
+    "at": 1795951999.1685414
+  }
 }
