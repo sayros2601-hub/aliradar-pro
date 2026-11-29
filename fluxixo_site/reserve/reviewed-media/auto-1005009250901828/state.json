@@ -88,7 +88,7 @@
   "slots": [
     {
       "generation_attempts": {
-        "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208": 1
+        "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208": 2
       },
       "last_assessment": {
         "accepted": false,
@@ -116,7 +116,30 @@
       ],
       "retry_source_sha256": "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208",
       "rejected_sources": [],
-      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding. Keep the full product with clean edges and no background artifacts."
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding. Keep the full product with clean edges and no background artifacts.",
+      "pending": {
+        "source_file": "reference-0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208.png",
+        "source_sha256": "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208",
+        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8c6615eeabd74ed48711d5042ba2a980J.jpg",
+        "original_sha256": "707c19a8b0a809d58580dca3441abfad9f7718dcb42bd947a0920686ab3b86c7",
+        "output_file": "hero-b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671.webp",
+        "image_sha256": "b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671",
+        "metrics": {
+          "fg_width": 411,
+          "fg_height": 890,
+          "fg_max_side": 890,
+          "fg_min_side": 411,
+          "upscale_ratio": 1.0,
+          "sharpness": 10.766,
+          "fg_mean_luma": 211.11,
+          "fg_luma_std": 40.86,
+          "max_border_clip": 0.0,
+          "clipped_edges": 0,
+          "halo_fringe_ratio": 0.306,
+          "reasons": []
+        },
+        "generated": true
+      }
     },
     {},
     {}
@@ -143,7 +166,8 @@
           {
             "source_sha256": "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208",
             "at": 1795952202.5957675,
-            "code": "reserved"
+            "code": "pending_review",
+            "image_sha256": "b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671"
           }
         ],
         "last_code": "materialization_interrupted"
@@ -183,6 +207,10 @@
           "Text on the lower stand is garbled AI lettering rather than the authentic logo."
         ]
       }
+    },
+    "b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671": {
+      "opportunities": 1,
+      "last_code": "assessment_interrupted"
     }
   },
   "identity_source": {
