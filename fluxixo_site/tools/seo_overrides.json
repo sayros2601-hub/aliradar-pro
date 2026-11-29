@@ -62,6 +62,20 @@
       "updated": "2026-11-28",
       "reason": "market_seo_enrichment",
       "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/he/products/auto-1005012869308314/": {
+      "title": "קערת סיבוב ידנית מעץ",
+      "description": "קערת סיבוב ידנית מעץ איכותי לארגון והטענת חרוזים, תכשיטים וחומרים ליצירה, מותאמת ליצרני תכשיטים ואמנים בישראל.",
+      "updated": "2026-11-29",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/products/auto-1005011837050347/": {
+      "title": "Магнитный гид для шитья",
+      "description": "Магнитный ограничитель для швейной машины помогает удерживать ровную строчку и предотвращает скручивание ткани во время работы.",
+      "updated": "2026-11-29",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     }
   }
 }
