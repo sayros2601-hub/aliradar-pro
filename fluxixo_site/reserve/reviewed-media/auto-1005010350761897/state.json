@@ -148,17 +148,110 @@
       "reviewed_at": 1795779987.5329542
     },
     {
-      "generation_attempts": {}
+      "generation_attempts": {
+        "af1e189f0d772af388288e58443ea3c57f199a2bc79580322f90e66da16c38ba": 2
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The application image effectively demonstrates the portable air conditioner in multiple real-world use cases such as camping, vehicle use, and indoor cooling, matching the correct product identity and variant."
+        ]
+      },
+      "rejected_images": [
+        "2544fe6f5437792423424d1a08891995eb432998b8f634cf3aefe4acd7be6a54"
+      ],
+      "retry_source_sha256": "af1e189f0d772af388288e58443ea3c57f199a2bc79580322f90e66da16c38ba",
+      "rejected_sources": [],
+      "feedback": "Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-af1e189f0d772af388288e58443ea3c57f199a2bc79580322f90e66da16c38ba.png",
+      "source_sha256": "af1e189f0d772af388288e58443ea3c57f199a2bc79580322f90e66da16c38ba",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1e349ffd1854d4dbe840755d3f4da1a2.jpg",
+      "original_sha256": "42d2f59576b90fa61823e8124369151933e13d71aff1a6d55069d4c9baff91ea",
+      "output_file": "application-0d85986f3ca19b9972ad1568edeaf41b732c3fd15362b4aad63445ac09575767.webp",
+      "image_sha256": "0d85986f3ca19b9972ad1568edeaf41b732c3fd15362b4aad63445ac09575767",
+      "metrics": {
+        "fg_width": 890,
+        "fg_height": 704,
+        "fg_max_side": 890,
+        "fg_min_side": 704,
+        "upscale_ratio": 1.0,
+        "sharpness": 4.802,
+        "fg_mean_luma": 225.29,
+        "fg_luma_std": 41.67,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.0,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The application image effectively demonstrates the portable air conditioner in multiple real-world use cases such as camping, vehicle use, and indoor cooling, matching the correct product identity and variant."
+        ]
+      },
+      "prior_image_sha256": [
+        "f142f5c9a73ef36e8539c5cc05a8c01b971b110e084c314e083638518fdc5edb"
+      ],
+      "identity_source_sha256": "20fc7e157b6fd1349a5f2c90571b14ae6223379fec665a35de38d0467c1e9123",
+      "source_title_sha256": "b8a6a2fffe66dbac767bfe841b3e6bf9bf8aa7f6fe3c9ef9f4e339f718d2a090",
+      "reviewed_at": 1795952584.0412333
     },
-    {}
+    {
+      "generation_attempts": {
+        "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with black background masking artifact on the top housing"
+        ],
+        "reasons": [
+          "The result image contains a visibly broken cutout with a jagged black masking artifact cutting into the white housing near the top handle."
+        ]
+      },
+      "rejected_images": [
+        "51ad81f67e62cc8098ec668dd1062b39de9b272640385168f9adb4b443464aa9"
+      ],
+      "retry_source_sha256": "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6",
+      "rejected_sources": [],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Keep the full product with clean edges and no background artifacts."
+    }
   ],
   "created_at": 1795779885.6010356,
-  "deferrals": 1,
-  "lease_owner": "d2a1b5fd34db4889930987a9938c511f",
+  "deferrals": 2,
+  "lease_owner": "33d6791182d64d8fb5a8de43ce7edb64",
   "lease_until": 0,
   "status": "waiting",
-  "next_attempt": 1795786373.0789702,
-  "source_refresh_after": 1795866287.4993389,
+  "next_attempt": 1796038335.6703248,
+  "source_refresh_after": 1796038940.8748512,
   "source_version": "907f7ec432a4bdb106f3a7a972a33e3690c442e7a8b5189bc55aad81902f5e10",
   "effort_versions": {
     "907f7ec432a4bdb106f3a7a972a33e3690c442e7a8b5189bc55aad81902f5e10": [
@@ -175,13 +268,34 @@
         "last_code": "materialization_interrupted"
       },
       {
-        "materializations": 0,
-        "events": [],
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "af1e189f0d772af388288e58443ea3c57f199a2bc79580322f90e66da16c38ba",
+            "at": 1795952541.4662123,
+            "code": "pending_review",
+            "image_sha256": "2544fe6f5437792423424d1a08891995eb432998b8f634cf3aefe4acd7be6a54"
+          },
+          {
+            "source_sha256": "af1e189f0d772af388288e58443ea3c57f199a2bc79580322f90e66da16c38ba",
+            "at": 1795952563.9449122,
+            "code": "pending_review",
+            "image_sha256": "0d85986f3ca19b9972ad1568edeaf41b732c3fd15362b4aad63445ac09575767"
+          }
+        ],
         "last_code": "materialization_interrupted"
       },
       {
-        "materializations": 0,
-        "events": []
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6",
+            "at": 1795952584.233318,
+            "code": "pending_review",
+            "image_sha256": "51ad81f67e62cc8098ec668dd1062b39de9b272640385168f9adb4b443464aa9"
+          }
+        ],
+        "last_code": "materialization_interrupted"
       }
     ]
   },
@@ -203,6 +317,68 @@
         "reasons": [
           "The image clearly shows the requested 12V/24V portable car air conditioner with correct shape, color, and features.",
           "The hero shot is clean, well-lit, and properly displays the product from a recognizable angle against a neutral background."
+        ]
+      }
+    },
+    "2544fe6f5437792423424d1a08891995eb432998b8f634cf3aefe4acd7be6a54": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "poor background cutout with jagged white artifacts and fringing along the top handle and rear casing"
+        ],
+        "reasons": [
+          "Image 3 exhibits severe cutout defects with jagged white artifacts and fringing along the top handle and rear edge.",
+          "The image does not fulfill the requested application role, showing a product cutout instead of a usage or setup context."
+        ]
+      }
+    },
+    "0d85986f3ca19b9972ad1568edeaf41b732c3fd15362b4aad63445ac09575767": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The application image effectively demonstrates the portable air conditioner in multiple real-world use cases such as camping, vehicle use, and indoor cooling, matching the correct product identity and variant."
+        ]
+      }
+    },
+    "51ad81f67e62cc8098ec668dd1062b39de9b272640385168f9adb4b443464aa9": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with black background masking artifact on the top housing"
+        ],
+        "reasons": [
+          "The result image contains a visibly broken cutout with a jagged black masking artifact cutting into the white housing near the top handle."
         ]
       }
     }

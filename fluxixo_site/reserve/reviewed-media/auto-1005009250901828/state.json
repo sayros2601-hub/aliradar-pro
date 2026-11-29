@@ -94,52 +94,29 @@
         "accepted": false,
         "identity": true,
         "shape": false,
-        "completeness": false,
+        "completeness": true,
         "color": true,
         "markings": false,
         "role": true,
         "quality": false,
         "distinct": true,
         "material_defects": [
-          "The top nose cone is misshapen with a large section missing on the upper-right edge.",
-          "The right handle slot contains an invented bridging artifact.",
-          "The brand logo on the base stand is garbled into illegible text."
+          "jagged cutout artifact at the top edge",
+          "corrupted and distorted branding text at the bottom"
         ],
         "reasons": [
-          "The product geometry is visibly deformed at the top nose cone, missing a significant portion of the shell.",
-          "The right handle opening is obstructed by an unintended artifact.",
-          "Text on the lower stand is garbled AI lettering rather than the authentic logo."
+          "The top of the product has a broken cutout with background residue.",
+          "The branding text at the base is distorted compared to the reference."
         ]
       },
       "rejected_images": [
-        "2af2fb4fc0bcc7df12e62f0e8139e48b1010297161ac1447d408804d597f736d"
+        "2af2fb4fc0bcc7df12e62f0e8139e48b1010297161ac1447d408804d597f736d",
+        "b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671"
       ],
-      "retry_source_sha256": "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208",
-      "rejected_sources": [],
-      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding. Keep the full product with clean edges and no background artifacts.",
-      "pending": {
-        "source_file": "reference-0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208.png",
-        "source_sha256": "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208",
-        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S8c6615eeabd74ed48711d5042ba2a980J.jpg",
-        "original_sha256": "707c19a8b0a809d58580dca3441abfad9f7718dcb42bd947a0920686ab3b86c7",
-        "output_file": "hero-b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671.webp",
-        "image_sha256": "b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671",
-        "metrics": {
-          "fg_width": 411,
-          "fg_height": 890,
-          "fg_max_side": 890,
-          "fg_min_side": 411,
-          "upscale_ratio": 1.0,
-          "sharpness": 10.766,
-          "fg_mean_luma": 211.11,
-          "fg_luma_std": 40.86,
-          "max_border_clip": 0.0,
-          "clipped_edges": 0,
-          "halo_fringe_ratio": 0.306,
-          "reasons": []
-        },
-        "generated": true
-      }
+      "rejected_sources": [
+        "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Preserve only authentic reference markings; do not add or replace branding. Keep the full product with clean edges and no background artifacts."
     },
     {},
     {}
@@ -147,8 +124,8 @@
   "created_at": 1795779767.695004,
   "deferrals": 1,
   "lease_owner": "898003a3c11a4f3cb3d4070c64eb8092",
-  "lease_until": 1795953801.5213988,
-  "status": "processing",
+  "lease_until": 0,
+  "status": "stopped",
   "next_attempt": 0,
   "source_refresh_after": 1796038402.047113,
   "source_version": "c3e57b495b7c6cb9856583a335ed9f523c892a279d9f17a08a3038d1cce85bb3",
@@ -170,7 +147,7 @@
             "image_sha256": "b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671"
           }
         ],
-        "last_code": "materialization_interrupted"
+        "last_code": "review_rejected"
       },
       {
         "materializations": 0,
@@ -210,7 +187,26 @@
     },
     "b0eae36cf160260f699d78142d3e1c55b33615453ff0e21864c9f3ea0c18a671": {
       "opportunities": 1,
-      "last_code": "assessment_interrupted"
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": true,
+        "color": true,
+        "markings": false,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "jagged cutout artifact at the top edge",
+          "corrupted and distorted branding text at the bottom"
+        ],
+        "reasons": [
+          "The top of the product has a broken cutout with background residue.",
+          "The branding text at the base is distorted compared to the reference."
+        ]
+      }
     }
   },
   "identity_source": {
@@ -219,5 +215,23 @@
     "sha256": "0a3ac33a1af2fe86a16e20a9ffc5214a09bc03fc986e1f9165d86a9fa5301208",
     "original_sha256": "707c19a8b0a809d58580dca3441abfad9f7718dcb42bd947a0920686ab3b86c7"
   },
-  "reason": "cf_image_daily_budget"
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "c3e57b495b7c6cb9856583a335ed9f523c892a279d9f17a08a3038d1cce85bb3",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "markings",
+        "quality"
+      ],
+      "reasons": [
+        "The top of the product has a broken cutout with background residue.",
+        "The branding text at the base is distorted compared to the reference."
+      ],
+      "materializations": 2
+    },
+    "at": 1795952537.271082
+  }
 }
