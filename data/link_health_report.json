@@ -1,18 +1,29 @@
 {
-  "checked_at": "2026-11-29T14:32:08+00:00",
+  "checked_at": "2026-11-30T17:16:11+00:00",
   "scope": "affiliate_destination_only",
   "stock_verified": false,
   "summary": {
-    "RESOLVED": 119
+    "RESOLVED": 120
   },
   "results": [
     {
-      "id": "auto-1005012869308314",
-      "slug": "auto-1005012869308314",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "id": "auto-1005009247638308",
+      "slug": "auto-1005009247638308",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012869308314.html?aff_fcid=87cace5a1f3640109fc5eb8e489ca839-1795962722678-05422-_c3c1GDxL&aff_fsk=_c3c1GDxL&aff_platform=api-new-link-generate&sk=_c3c1GDxL&aff_trace_key=87cace5a1f3640109fc5eb8e489ca839-1795962722678-05422-_c3c1GDxL&terminal_id=857e2ea530d74a338a5509afb6c00c45&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009247638308.html?aff_fcid=74d065e27ad4458e9352428b9fa2e4ae-1796058967740-01631-_c44RXXMp&aff_fsk=_c44RXXMp&aff_platform=api-new-link-generate&sk=_c44RXXMp&aff_trace_key=74d065e27ad4458e9352428b9fa2e4ae-1796058967740-01631-_c44RXXMp&terminal_id=7d8045c7690b4a38a64e5f717429e1d4&afSmartRedirect=y",
+      "item_id": "1005009247638308",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c44RXXMp",
+      "broken_streak": 0
+    },
+    {
+      "id": "auto-1005012869308314",
+      "slug": "auto-1005012869308314",
+      "checked_at": "2026-11-30T17:16:07+00:00",
+      "status": "RESOLVED",
+      "reason": "PRODUCT_DESTINATION_ONLY",
+      "dest": "https://www.aliexpress.com/item/1005012869308314.html?aff_fcid=e0f63449df9c47639d5190682c2ef6f4-1796058967725-06677-_c3c1GDxL&aff_fsk=_c3c1GDxL&aff_platform=api-new-link-generate&sk=_c3c1GDxL&aff_trace_key=e0f63449df9c47639d5190682c2ef6f4-1796058967725-06677-_c3c1GDxL&terminal_id=8c57998c9f8544e29f153fd6111dcaa1&afSmartRedirect=y",
       "item_id": "1005012869308314",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3c1GDxL",
       "broken_streak": 0
@@ -20,10 +31,10 @@
     {
       "id": "auto-1005011837050347",
       "slug": "auto-1005011837050347",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005011837050347.html?aff_fcid=4908ddd6eec44ee9b158605be8034ddf-1795962722676-08092-_c4rE37SZ&aff_fsk=_c4rE37SZ&aff_platform=api-new-link-generate&sk=_c4rE37SZ&aff_trace_key=4908ddd6eec44ee9b158605be8034ddf-1795962722676-08092-_c4rE37SZ&terminal_id=651cbda277c546d29ea2a59bc304e04a&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005011837050347.html?aff_fcid=7e6e726853524907896e4261b2475700-1796058967722-02754-_c4rE37SZ&aff_fsk=_c4rE37SZ&aff_platform=api-new-link-generate&sk=_c4rE37SZ&aff_trace_key=7e6e726853524907896e4261b2475700-1796058967722-02754-_c4rE37SZ&terminal_id=c121882f7f7f4afe8b906dcff2d6b2d0&afSmartRedirect=y",
       "item_id": "1005011837050347",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4rE37SZ",
       "broken_streak": 0
@@ -31,10 +42,10 @@
     {
       "id": "auto-1005004283109553",
       "slug": "auto-1005004283109553",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005004283109553.html?aff_fcid=34db52f220874436af361c5373286dc0-1795962722677-09750-_c3fpt7dT&aff_fsk=_c3fpt7dT&aff_platform=api-new-link-generate&sk=_c3fpt7dT&aff_trace_key=34db52f220874436af361c5373286dc0-1795962722677-09750-_c3fpt7dT&terminal_id=11184f02f6044222a56713bf1539b572&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005004283109553.html?aff_fcid=5fb72cd75ebf423f8b0ec968245247c5-1796058967722-03265-_c3fpt7dT&aff_fsk=_c3fpt7dT&aff_platform=api-new-link-generate&sk=_c3fpt7dT&aff_trace_key=5fb72cd75ebf423f8b0ec968245247c5-1796058967722-03265-_c3fpt7dT&terminal_id=3e66397f8c1c4d468776d806d77bc893&afSmartRedirect=y",
       "item_id": "1005004283109553",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3fpt7dT",
       "broken_streak": 0
@@ -42,10 +53,10 @@
     {
       "id": "auto-1005010092410193",
       "slug": "auto-1005010092410193",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010092410193.html?aff_fcid=252017ff102b44449e963792f61e6232-1795962722665-03184-_c3EB3KNB&aff_fsk=_c3EB3KNB&aff_platform=api-new-link-generate&sk=_c3EB3KNB&aff_trace_key=252017ff102b44449e963792f61e6232-1795962722665-03184-_c3EB3KNB&terminal_id=3a69419b215043fb9b886e37d143fc84&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010092410193.html?aff_fcid=9c74ed78282b4dbb908f7a8e838d3039-1796058967871-06260-_c3EB3KNB&aff_fsk=_c3EB3KNB&aff_platform=api-new-link-generate&sk=_c3EB3KNB&aff_trace_key=9c74ed78282b4dbb908f7a8e838d3039-1796058967871-06260-_c3EB3KNB&terminal_id=0ff32bd737ec41cf8d0c7b13402de79e&afSmartRedirect=y",
       "item_id": "1005010092410193",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3EB3KNB",
       "broken_streak": 0
@@ -53,10 +64,10 @@
     {
       "id": "auto-1005012493298577",
       "slug": "auto-1005012493298577",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012493298577.html?aff_fcid=b8efc5fb745b4a99b779b18402935429-1795962722825-08423-_c3tibHHj&aff_fsk=_c3tibHHj&aff_platform=api-new-link-generate&sk=_c3tibHHj&aff_trace_key=b8efc5fb745b4a99b779b18402935429-1795962722825-08423-_c3tibHHj&terminal_id=6e08095b9d1d449f913735c02f0d9fd7&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012493298577.html?aff_fcid=31c7ac99b4774241a77b9810da3baff9-1796058967878-06492-_c3tibHHj&aff_fsk=_c3tibHHj&aff_platform=api-new-link-generate&sk=_c3tibHHj&aff_trace_key=31c7ac99b4774241a77b9810da3baff9-1796058967878-06492-_c3tibHHj&terminal_id=a1201ebff0bf41bab90e83c1b80f7c86&afSmartRedirect=y",
       "item_id": "1005012493298577",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3tibHHj",
       "broken_streak": 0
@@ -64,10 +75,10 @@
     {
       "id": "auto-1005011808254244",
       "slug": "auto-1005011808254244",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005011808254244.html?aff_fcid=6c423a1dee974bfeb8762ff0a4c82a84-1795962722903-07330-_c40jtZu1&aff_fsk=_c40jtZu1&aff_platform=api-new-link-generate&sk=_c40jtZu1&aff_trace_key=6c423a1dee974bfeb8762ff0a4c82a84-1795962722903-07330-_c40jtZu1&terminal_id=3ceccac8bafc4dbeb24b86504b3186c2&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005011808254244.html?aff_fcid=bde5f56795364ee0873084eb3b51ec77-1796058967983-03412-_c40jtZu1&aff_fsk=_c40jtZu1&aff_platform=api-new-link-generate&sk=_c40jtZu1&aff_trace_key=bde5f56795364ee0873084eb3b51ec77-1796058967983-03412-_c40jtZu1&terminal_id=876ac79b906a4ca3a3b8f83228ac7468&afSmartRedirect=y",
       "item_id": "1005011808254244",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c40jtZu1",
       "broken_streak": 0
@@ -75,10 +86,10 @@
     {
       "id": "auto-1005006728238948",
       "slug": "auto-1005006728238948",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005006728238948.html?aff_fcid=141d0e7e329c4b439ceade28ea0d46d0-1795962722838-04747-_c4rAQMYN&aff_fsk=_c4rAQMYN&aff_platform=api-new-link-generate&sk=_c4rAQMYN&aff_trace_key=141d0e7e329c4b439ceade28ea0d46d0-1795962722838-04747-_c4rAQMYN&terminal_id=1d7e14913f944ea5adeec49d20d80717&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005006728238948.html?aff_fcid=47d64bc0d2f94d66ad8df05354db4d97-1796058967935-08778-_c4rAQMYN&aff_fsk=_c4rAQMYN&aff_platform=api-new-link-generate&sk=_c4rAQMYN&aff_trace_key=47d64bc0d2f94d66ad8df05354db4d97-1796058967935-08778-_c4rAQMYN&terminal_id=15877fb56e444d94bc84b3150ef1dbb9&afSmartRedirect=y",
       "item_id": "1005006728238948",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4rAQMYN",
       "broken_streak": 0
@@ -86,10 +97,10 @@
     {
       "id": "auto-1005008721169426",
       "slug": "auto-1005008721169426",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008721169426.html?aff_fcid=2105aa0decf14c1a86587da331f6e009-1795962722922-01097-_c4dmUQ1r&aff_fsk=_c4dmUQ1r&aff_platform=api-new-link-generate&sk=_c4dmUQ1r&aff_trace_key=2105aa0decf14c1a86587da331f6e009-1795962722922-01097-_c4dmUQ1r&terminal_id=deb4e17978324c649f9cf0db624af2f0&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008721169426.html?aff_fcid=d9990dc9e5934462bda299804020750b-1796058968220-03921-_c4dmUQ1r&aff_fsk=_c4dmUQ1r&aff_platform=api-new-link-generate&sk=_c4dmUQ1r&aff_trace_key=d9990dc9e5934462bda299804020750b-1796058968220-03921-_c4dmUQ1r&terminal_id=796ff04ef02643f1bec32eb088559bff&afSmartRedirect=y",
       "item_id": "1005008721169426",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4dmUQ1r",
       "broken_streak": 0
@@ -97,10 +108,10 @@
     {
       "id": "auto-1005003729947715",
       "slug": "auto-1005003729947715",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:07+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005003729947715.html?aff_fcid=a5b46faf9db14290bbd1538de5ddd7c1-1795962723037-06611-_c4SLnAnT&aff_fsk=_c4SLnAnT&aff_platform=api-new-link-generate&sk=_c4SLnAnT&aff_trace_key=a5b46faf9db14290bbd1538de5ddd7c1-1795962723037-06611-_c4SLnAnT&terminal_id=b41a4fe22b834ff0ba2438b1b4a1eb78&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005003729947715.html?aff_fcid=5d56d9feca1d458e97cbf86639840a48-1796058968056-00756-_c4SLnAnT&aff_fsk=_c4SLnAnT&aff_platform=api-new-link-generate&sk=_c4SLnAnT&aff_trace_key=5d56d9feca1d458e97cbf86639840a48-1796058968056-00756-_c4SLnAnT&terminal_id=696e1376d6bf47408e374e487d0ea572&afSmartRedirect=y",
       "item_id": "1005003729947715",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4SLnAnT",
       "broken_streak": 0
@@ -108,10 +119,10 @@
     {
       "id": "auto-1005013194588661",
       "slug": "auto-1005013194588661",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013194588661.html?aff_fcid=3880103417d74e3fb66d7c209745bb59-1795962723001-01131-_c2yDzHZF&aff_fsk=_c2yDzHZF&aff_platform=api-new-link-generate&sk=_c2yDzHZF&aff_trace_key=3880103417d74e3fb66d7c209745bb59-1795962723001-01131-_c2yDzHZF&terminal_id=92f6d1697ecf4a88a73f3d879a69d794&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013194588661.html?aff_fcid=d3de4202a58e496fb33235c6cfaf1178-1796058968112-09328-_c2yDzHZF&aff_fsk=_c2yDzHZF&aff_platform=api-new-link-generate&sk=_c2yDzHZF&aff_trace_key=d3de4202a58e496fb33235c6cfaf1178-1796058968112-09328-_c2yDzHZF&terminal_id=06556035ace84b0b939d5c4937e2b1fd&afSmartRedirect=y",
       "item_id": "1005013194588661",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2yDzHZF",
       "broken_streak": 0
@@ -119,10 +130,10 @@
     {
       "id": "auto-1005013567552516",
       "slug": "auto-1005013567552516",
-      "checked_at": "2026-11-29T14:32:02+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013567552516.html?aff_fcid=13ffdf0c9bbe498da396b98b13b27803-1795962723070-04137-_c4VMgzwH&aff_fsk=_c4VMgzwH&aff_platform=api-new-link-generate&sk=_c4VMgzwH&aff_trace_key=13ffdf0c9bbe498da396b98b13b27803-1795962723070-04137-_c4VMgzwH&terminal_id=1256fc016de24edf9e0e7fe045432047&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013567552516.html?aff_fcid=959bf078d7664c1cb61c1cb9ad3e19a2-1796058968118-04922-_c4VMgzwH&aff_fsk=_c4VMgzwH&aff_platform=api-new-link-generate&sk=_c4VMgzwH&aff_trace_key=959bf078d7664c1cb61c1cb9ad3e19a2-1796058968118-04922-_c4VMgzwH&terminal_id=07d0f6c92be04d3abead1d5f3519f357&afSmartRedirect=y",
       "item_id": "1005013567552516",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4VMgzwH",
       "broken_streak": 0
@@ -130,10 +141,10 @@
     {
       "id": "auto-1005013186843415",
       "slug": "auto-1005013186843415",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013186843415.html?aff_fcid=50dd23518b17449897bfebad303f6391-1795962723148-04332-_c3AaIrYd&aff_fsk=_c3AaIrYd&aff_platform=api-new-link-generate&sk=_c3AaIrYd&aff_trace_key=50dd23518b17449897bfebad303f6391-1795962723148-04332-_c3AaIrYd&terminal_id=8aba0868f2a944989509d2e169926999&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013186843415.html?aff_fcid=1cb323cd1df84bf1ba65ad0843a70e6b-1796058968282-08077-_c3AaIrYd&aff_fsk=_c3AaIrYd&aff_platform=api-new-link-generate&sk=_c3AaIrYd&aff_trace_key=1cb323cd1df84bf1ba65ad0843a70e6b-1796058968282-08077-_c3AaIrYd&terminal_id=3c7e3c725ea04692862e3067cd6a9123&afSmartRedirect=y",
       "item_id": "1005013186843415",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3AaIrYd",
       "broken_streak": 0
@@ -141,10 +152,10 @@
     {
       "id": "auto-1005005357943658",
       "slug": "auto-1005005357943658",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005005357943658.html?aff_fcid=2f929b9f7dee4482820661a9080b0e89-1795962723219-09797-_c2zCYNpf&aff_fsk=_c2zCYNpf&aff_platform=api-new-link-generate&sk=_c2zCYNpf&aff_trace_key=2f929b9f7dee4482820661a9080b0e89-1795962723219-09797-_c2zCYNpf&terminal_id=50f85c4d6e284e88866a59e707c2e90a&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005005357943658.html?aff_fcid=aa844d8441124eb985bd63b168ecd813-1796058968232-07311-_c2zCYNpf&aff_fsk=_c2zCYNpf&aff_platform=api-new-link-generate&sk=_c2zCYNpf&aff_trace_key=aa844d8441124eb985bd63b168ecd813-1796058968232-07311-_c2zCYNpf&terminal_id=6899aed7359648338802a555ed515612&afSmartRedirect=y",
       "item_id": "1005005357943658",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2zCYNpf",
       "broken_streak": 0
@@ -152,10 +163,10 @@
     {
       "id": "auto-1005004266671702",
       "slug": "auto-1005004266671702",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005004266671702.html?aff_fcid=0bbf7b671980472e95d8649e5a77f095-1795962723211-08003-_c3XcYLlf&aff_fsk=_c3XcYLlf&aff_platform=api-new-link-generate&sk=_c3XcYLlf&aff_trace_key=0bbf7b671980472e95d8649e5a77f095-1795962723211-08003-_c3XcYLlf&terminal_id=d28b11d4d65245e980143d77d944862a&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005004266671702.html?aff_fcid=73af14a5bb024e5dbdeae43c178dbb0b-1796058968302-07497-_c3XcYLlf&aff_fsk=_c3XcYLlf&aff_platform=api-new-link-generate&sk=_c3XcYLlf&aff_trace_key=73af14a5bb024e5dbdeae43c178dbb0b-1796058968302-07497-_c3XcYLlf&terminal_id=519d217a7cbd4dd599c98d7265bd1e0f&afSmartRedirect=y",
       "item_id": "1005004266671702",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3XcYLlf",
       "broken_streak": 0
@@ -163,10 +174,10 @@
     {
       "id": "auto-1005012473764350",
       "slug": "auto-1005012473764350",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012473764350.html?aff_fcid=fea1d097767d4ea59d93a391da06a1dd-1795962723241-09540-_c4PtSWCv&aff_fsk=_c4PtSWCv&aff_platform=api-new-link-generate&sk=_c4PtSWCv&aff_trace_key=fea1d097767d4ea59d93a391da06a1dd-1795962723241-09540-_c4PtSWCv&terminal_id=357a7bd99c1b4bb686c876cff75809ac&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012473764350.html?aff_fcid=da567b9c6049466caf762e530c325a0f-1796058968348-02068-_c4PtSWCv&aff_fsk=_c4PtSWCv&aff_platform=api-new-link-generate&sk=_c4PtSWCv&aff_trace_key=da567b9c6049466caf762e530c325a0f-1796058968348-02068-_c4PtSWCv&terminal_id=f4090a238fd146e2a91c66db6f1cda9d&afSmartRedirect=y",
       "item_id": "1005012473764350",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4PtSWCv",
       "broken_streak": 0
@@ -174,10 +185,10 @@
     {
       "id": "auto-1005012569530905",
       "slug": "auto-1005012569530905",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012569530905.html?aff_fcid=4b6d0a211b504fe586049b6d0db4aa9f-1795962723361-08244-_c2RpvHZX&aff_fsk=_c2RpvHZX&aff_platform=api-new-link-generate&sk=_c2RpvHZX&aff_trace_key=4b6d0a211b504fe586049b6d0db4aa9f-1795962723361-08244-_c2RpvHZX&terminal_id=c8b14ed57dfc4190972fb444c2b4d70a&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012569530905.html?aff_fcid=9d62c0a693f74053a4f63d96cba8bc26-1796058968343-06815-_c2RpvHZX&aff_fsk=_c2RpvHZX&aff_platform=api-new-link-generate&sk=_c2RpvHZX&aff_trace_key=9d62c0a693f74053a4f63d96cba8bc26-1796058968343-06815-_c2RpvHZX&terminal_id=38a43263c1154f6a9c97703abf3016bc&afSmartRedirect=y",
       "item_id": "1005012569530905",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2RpvHZX",
       "broken_streak": 0
@@ -185,10 +196,10 @@
     {
       "id": "auto-1005013037089570",
       "slug": "auto-1005013037089570",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013037089570.html?aff_fcid=6b6a706076424a8bac9d16bba0ab0fcf-1795962723368-08842-_c4bF4fCH&aff_fsk=_c4bF4fCH&aff_platform=api-new-link-generate&sk=_c4bF4fCH&aff_trace_key=6b6a706076424a8bac9d16bba0ab0fcf-1795962723368-08842-_c4bF4fCH&terminal_id=24b85cfbf65d4c2bb5d0e36db60bb706&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013037089570.html?aff_fcid=925bd2aafc3f4dd39f2c08af5e7b2e87-1796058968432-04949-_c4bF4fCH&aff_fsk=_c4bF4fCH&aff_platform=api-new-link-generate&sk=_c4bF4fCH&aff_trace_key=925bd2aafc3f4dd39f2c08af5e7b2e87-1796058968432-04949-_c4bF4fCH&terminal_id=515f33ee3fbf4b4e968d6cbcd7ac4170&afSmartRedirect=y",
       "item_id": "1005013037089570",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4bF4fCH",
       "broken_streak": 0
@@ -196,10 +207,10 @@
     {
       "id": "auto-1005013553805507",
       "slug": "auto-1005013553805507",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013553805507.html?aff_fcid=b6719fd07f934f469e7b126eecdc9892-1795962723389-09740-_c3U2Ur39&aff_fsk=_c3U2Ur39&aff_platform=api-new-link-generate&sk=_c3U2Ur39&aff_trace_key=b6719fd07f934f469e7b126eecdc9892-1795962723389-09740-_c3U2Ur39&terminal_id=265e0dd05610494e8d01a15b95267f1e&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013553805507.html?aff_fcid=8d90eff0556d409dab64565beb71f68d-1796058968474-05328-_c3U2Ur39&aff_fsk=_c3U2Ur39&aff_platform=api-new-link-generate&sk=_c3U2Ur39&aff_trace_key=8d90eff0556d409dab64565beb71f68d-1796058968474-05328-_c3U2Ur39&terminal_id=18ee978e9e9b4c928e9742acc2993dc1&afSmartRedirect=y",
       "item_id": "1005013553805507",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3U2Ur39",
       "broken_streak": 0
@@ -207,10 +218,10 @@
     {
       "id": "auto-1005013158011754",
       "slug": "auto-1005013158011754",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013158011754.html?aff_fcid=661b8cf096d04c6890eee268c7127b03-1795962723426-01902-_c3HcpxK3&aff_fsk=_c3HcpxK3&aff_platform=api-new-link-generate&sk=_c3HcpxK3&aff_trace_key=661b8cf096d04c6890eee268c7127b03-1795962723426-01902-_c3HcpxK3&terminal_id=ae45dfbdfa46490cbeb8ebe408162c43&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013158011754.html?aff_fcid=c20baf37c7004339ae595ef733e8d517-1796058968476-03611-_c3HcpxK3&aff_fsk=_c3HcpxK3&aff_platform=api-new-link-generate&sk=_c3HcpxK3&aff_trace_key=c20baf37c7004339ae595ef733e8d517-1796058968476-03611-_c3HcpxK3&terminal_id=dbcc8fd3a1264ec1bda3764b7acc0e36&afSmartRedirect=y",
       "item_id": "1005013158011754",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3HcpxK3",
       "broken_streak": 0
@@ -218,10 +229,10 @@
     {
       "id": "auto-1005012367265501",
       "slug": "auto-1005012367265501",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012367265501.html?aff_fcid=423f69bb649b4d558ea3c98287c913e6-1795962723569-06791-_c329XLkr&aff_fsk=_c329XLkr&aff_platform=api-new-link-generate&sk=_c329XLkr&aff_trace_key=423f69bb649b4d558ea3c98287c913e6-1795962723569-06791-_c329XLkr&terminal_id=44ff96fe1c4e4746a97f070ffab20242&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012367265501.html?aff_fcid=51feb23eb68a485488302b63e8e69fc0-1796058968475-00850-_c329XLkr&aff_fsk=_c329XLkr&aff_platform=api-new-link-generate&sk=_c329XLkr&aff_trace_key=51feb23eb68a485488302b63e8e69fc0-1796058968475-00850-_c329XLkr&terminal_id=4152d9aa1e894ac3a9e2fa95dfcf57ff&afSmartRedirect=y",
       "item_id": "1005012367265501",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c329XLkr",
       "broken_streak": 0
@@ -229,10 +240,10 @@
     {
       "id": "auto-1005012919201086",
       "slug": "auto-1005012919201086",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012919201086.html?aff_fcid=15ce190e7fd045f3b7332071a8b83beb-1795962723537-07255-_c3pGQIRD&aff_fsk=_c3pGQIRD&aff_platform=api-new-link-generate&sk=_c3pGQIRD&aff_trace_key=15ce190e7fd045f3b7332071a8b83beb-1795962723537-07255-_c3pGQIRD&terminal_id=06ba6e93e15f4db2aecec8bef9a6c50b&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012919201086.html?aff_fcid=814cb238b44b4608b3cfbcf486cadd11-1796058968592-01500-_c3pGQIRD&aff_fsk=_c3pGQIRD&aff_platform=api-new-link-generate&sk=_c3pGQIRD&aff_trace_key=814cb238b44b4608b3cfbcf486cadd11-1796058968592-01500-_c3pGQIRD&terminal_id=bc86a1af32d4498c8a229a47333e6c33&afSmartRedirect=y",
       "item_id": "1005012919201086",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3pGQIRD",
       "broken_streak": 0
@@ -240,10 +251,10 @@
     {
       "id": "auto-1005012687234522",
       "slug": "auto-1005012687234522",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012687234522.html?aff_fcid=6555381eb71d4c42a084faf2ede48bd3-1795962723581-01778-_c3AiHYGb&aff_fsk=_c3AiHYGb&aff_platform=api-new-link-generate&sk=_c3AiHYGb&aff_trace_key=6555381eb71d4c42a084faf2ede48bd3-1795962723581-01778-_c3AiHYGb&terminal_id=46c8f29c2a704dddb0a814e122bc4da6&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012687234522.html?aff_fcid=957a6198ef414d0586ec83e8822f8d72-1796058968591-01300-_c3AiHYGb&aff_fsk=_c3AiHYGb&aff_platform=api-new-link-generate&sk=_c3AiHYGb&aff_trace_key=957a6198ef414d0586ec83e8822f8d72-1796058968591-01300-_c3AiHYGb&terminal_id=f83cabc653e84cb5a7a04b50b023de91&afSmartRedirect=y",
       "item_id": "1005012687234522",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3AiHYGb",
       "broken_streak": 0
@@ -251,10 +262,10 @@
     {
       "id": "auto-1005009410831317",
       "slug": "auto-1005009410831317",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005009410831317.html?aff_fcid=226823e8d49242448dea510118cc36a9-1795962723581-00353-_c35CN5hD&aff_fsk=_c35CN5hD&aff_platform=api-new-link-generate&sk=_c35CN5hD&aff_trace_key=226823e8d49242448dea510118cc36a9-1795962723581-00353-_c35CN5hD&terminal_id=8e500e999e74489d9b67cafedc0eb45a&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009410831317.html?aff_fcid=b3f2677e389744c286adf82025568ab0-1796058968601-04220-_c35CN5hD&aff_fsk=_c35CN5hD&aff_platform=api-new-link-generate&sk=_c35CN5hD&aff_trace_key=b3f2677e389744c286adf82025568ab0-1796058968601-04220-_c35CN5hD&terminal_id=31df9a66487c4276b1357aff45dd52b0&afSmartRedirect=y",
       "item_id": "1005009410831317",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c35CN5hD",
       "broken_streak": 0
@@ -262,10 +273,10 @@
     {
       "id": "auto-1005010357329711",
       "slug": "auto-1005010357329711",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010357329711.html?aff_fcid=f964f518fc5b4987b63348411e64cbc3-1795962723795-09384-_c3pExu55&aff_fsk=_c3pExu55&aff_platform=api-new-link-generate&sk=_c3pExu55&aff_trace_key=f964f518fc5b4987b63348411e64cbc3-1795962723795-09384-_c3pExu55&terminal_id=3d95927b71104ea2bb0a318f352c69af&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010357329711.html?aff_fcid=cf64546a19e341ed833f6d43e003dbac-1796058968658-05099-_c3pExu55&aff_fsk=_c3pExu55&aff_platform=api-new-link-generate&sk=_c3pExu55&aff_trace_key=cf64546a19e341ed833f6d43e003dbac-1796058968658-05099-_c3pExu55&terminal_id=9fdf92bcfc1d42e1b9eaf330b480e899&afSmartRedirect=y",
       "item_id": "1005010357329711",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3pExu55",
       "broken_streak": 0
@@ -273,10 +284,10 @@
     {
       "id": "auto-1005013145693095",
       "slug": "auto-1005013145693095",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013145693095.html?aff_fcid=ec9dee29c28543f78a8e97f7bb554dd2-1795962723790-00254-_c3ZaDiCF&aff_fsk=_c3ZaDiCF&aff_platform=api-new-link-generate&sk=_c3ZaDiCF&aff_trace_key=ec9dee29c28543f78a8e97f7bb554dd2-1795962723790-00254-_c3ZaDiCF&terminal_id=8c3fbee21b2e4b628a102408f959fc2b&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013145693095.html?aff_fcid=65ddebef22f7457d8907bec6d61c9514-1796058968698-07481-_c3ZaDiCF&aff_fsk=_c3ZaDiCF&aff_platform=api-new-link-generate&sk=_c3ZaDiCF&aff_trace_key=65ddebef22f7457d8907bec6d61c9514-1796058968698-07481-_c3ZaDiCF&terminal_id=5d3a511e4f1543ef8b7d921b704cd262&afSmartRedirect=y",
       "item_id": "1005013145693095",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3ZaDiCF",
       "broken_streak": 0
@@ -284,10 +295,10 @@
     {
       "id": "auto-3256804678707896",
       "slug": "auto-3256804678707896",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/3256804678707896.html?aff_fcid=350e4d21afb141a588d6c8aa42c37c46-1795962723788-04694-_c2zTjVCR&aff_fsk=_c2zTjVCR&aff_platform=api-new-link-generate&sk=_c2zTjVCR&aff_trace_key=350e4d21afb141a588d6c8aa42c37c46-1795962723788-04694-_c2zTjVCR&terminal_id=d30b29775432464e952524d3db0f2820&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/3256804678707896.html?aff_fcid=a1431fe398f74d7bbcd55e4300bedc0d-1796058968708-03836-_c2zTjVCR&aff_fsk=_c2zTjVCR&aff_platform=api-new-link-generate&sk=_c2zTjVCR&aff_trace_key=a1431fe398f74d7bbcd55e4300bedc0d-1796058968708-03836-_c2zTjVCR&terminal_id=a786006146294fedac82a2e842bfeca6&afSmartRedirect=y",
       "item_id": "3256804678707896",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2zTjVCR",
       "broken_streak": 0
@@ -295,10 +306,10 @@
     {
       "id": "auto-1005012599444039",
       "slug": "auto-1005012599444039",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012599444039.html?aff_fcid=0214a89f44ae4961a4fefbb0830f160e-1795962723851-00208-_c4DJ6jpp&aff_fsk=_c4DJ6jpp&aff_platform=api-new-link-generate&sk=_c4DJ6jpp&aff_trace_key=0214a89f44ae4961a4fefbb0830f160e-1795962723851-00208-_c4DJ6jpp&terminal_id=8e23e05331b24f5f91427d8d3828e6db&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012599444039.html?aff_fcid=6f0936660364452f88af232b1298f8c7-1796058968713-01797-_c4DJ6jpp&aff_fsk=_c4DJ6jpp&aff_platform=api-new-link-generate&sk=_c4DJ6jpp&aff_trace_key=6f0936660364452f88af232b1298f8c7-1796058968713-01797-_c4DJ6jpp&terminal_id=86d4f7b5114348408deb0f564e41084c&afSmartRedirect=y",
       "item_id": "1005012599444039",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4DJ6jpp",
       "broken_streak": 0
@@ -306,10 +317,10 @@
     {
       "id": "auto-1005004679234788",
       "slug": "auto-1005004679234788",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005004679234788.html?aff_fcid=813d62fa5cf642e690b7ba0a55178836-1795962723945-06597-_c4draMZZ&aff_fsk=_c4draMZZ&aff_platform=api-new-link-generate&sk=_c4draMZZ&aff_trace_key=813d62fa5cf642e690b7ba0a55178836-1795962723945-06597-_c4draMZZ&terminal_id=2b57da3432864c8e925c6a8a1791c993&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005004679234788.html?aff_fcid=07fda5065fa44ec7a32c111184a81f65-1796058968807-03060-_c4draMZZ&aff_fsk=_c4draMZZ&aff_platform=api-new-link-generate&sk=_c4draMZZ&aff_trace_key=07fda5065fa44ec7a32c111184a81f65-1796058968807-03060-_c4draMZZ&terminal_id=c7dc9613297848ff92f3ec7cf087991f&afSmartRedirect=y",
       "item_id": "1005004679234788",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4draMZZ",
       "broken_streak": 0
@@ -317,10 +328,10 @@
     {
       "id": "find-064-book-light",
       "slug": "find-064-book-light",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005007202873213.html?aff_fcid=2d436d89ff4e42f6b31693b8045d6b19-1795962723986-00504-_c4m3xNQJ&aff_fsk=_c4m3xNQJ&aff_platform=api-new-link-generate&sk=_c4m3xNQJ&aff_trace_key=2d436d89ff4e42f6b31693b8045d6b19-1795962723986-00504-_c4m3xNQJ&terminal_id=1efa4830d3d24321b60c5840c83e84a5&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005007202873213.html?aff_fcid=318cc8009b674c7aa5bc65aa3e216864-1796058968816-00779-_c4m3xNQJ&aff_fsk=_c4m3xNQJ&aff_platform=api-new-link-generate&sk=_c4m3xNQJ&aff_trace_key=318cc8009b674c7aa5bc65aa3e216864-1796058968816-00779-_c4m3xNQJ&terminal_id=c261feb740c643e8af29b8cb01248b42&afSmartRedirect=y",
       "item_id": "1005007202873213",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4m3xNQJ",
       "broken_streak": 0
@@ -328,10 +339,10 @@
     {
       "id": "find-065-spice-grinder",
       "slug": "find-065-spice-grinder",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013368832628.html?aff_fcid=c09a3cdff0bb471fb9a0ce1fe14e58b6-1795962724004-07634-_c4spKHll&aff_fsk=_c4spKHll&aff_platform=api-new-link-generate&sk=_c4spKHll&aff_trace_key=c09a3cdff0bb471fb9a0ce1fe14e58b6-1795962724004-07634-_c4spKHll&terminal_id=202923cbf90243839879a5d685163c08&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013368832628.html?aff_fcid=afbf969f74ec4426ada34bbdcd56d04a-1796058968821-06633-_c4spKHll&aff_fsk=_c4spKHll&aff_platform=api-new-link-generate&sk=_c4spKHll&aff_trace_key=afbf969f74ec4426ada34bbdcd56d04a-1796058968821-06633-_c4spKHll&terminal_id=33792a9eff0342208951bc3fb1a64bf2&afSmartRedirect=y",
       "item_id": "1005013368832628",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4spKHll",
       "broken_streak": 0
@@ -339,10 +350,10 @@
     {
       "id": "find-067-pill-organizer",
       "slug": "find-067-pill-organizer",
-      "checked_at": "2026-11-29T14:32:03+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008038578506.html?aff_fcid=8c00674f635d4fb080bd44d8f56e175d-1795962724012-06444-_c2R05EJ5&aff_fsk=_c2R05EJ5&aff_platform=api-new-link-generate&sk=_c2R05EJ5&aff_trace_key=8c00674f635d4fb080bd44d8f56e175d-1795962724012-06444-_c2R05EJ5&terminal_id=f1d9d9538a714007a6e9dbbc943d680e&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008038578506.html?aff_fcid=303f88cfe5584264b45660b9d78c62cc-1796058968907-08327-_c2R05EJ5&aff_fsk=_c2R05EJ5&aff_platform=api-new-link-generate&sk=_c2R05EJ5&aff_trace_key=303f88cfe5584264b45660b9d78c62cc-1796058968907-08327-_c2R05EJ5&terminal_id=a27e53f055de46dba62282dad71f8595&afSmartRedirect=y",
       "item_id": "1005008038578506",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2R05EJ5",
       "broken_streak": 0
@@ -350,10 +361,10 @@
     {
       "id": "find-060-tire-inflator",
       "slug": "find-060-tire-inflator",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013197548476.html?aff_fcid=c1615bd9f5214504a184e6157384e445-1795962724153-07966-_c39aHeER&aff_fsk=_c39aHeER&aff_platform=api-new-link-generate&sk=_c39aHeER&aff_trace_key=c1615bd9f5214504a184e6157384e445-1795962724153-07966-_c39aHeER&terminal_id=bb560008e4ff4a4fb3a84df5529fbe80&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013197548476.html?aff_fcid=289d4e0d702c4167815a403bbbd482ff-1796058968914-02128-_c39aHeER&aff_fsk=_c39aHeER&aff_platform=api-new-link-generate&sk=_c39aHeER&aff_trace_key=289d4e0d702c4167815a403bbbd482ff-1796058968914-02128-_c39aHeER&terminal_id=2321384329b24415b987bf16713a37d1&afSmartRedirect=y",
       "item_id": "1005013197548476",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c39aHeER",
       "broken_streak": 0
@@ -361,10 +372,10 @@
     {
       "id": "find-062-coffee-scale",
       "slug": "find-062-coffee-scale",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012780690869.html?aff_fcid=f71b7121e7934f6e909c0a87e20c5adb-1795962724170-04808-_c3deVF67&aff_fsk=_c3deVF67&aff_platform=api-new-link-generate&sk=_c3deVF67&aff_trace_key=f71b7121e7934f6e909c0a87e20c5adb-1795962724170-04808-_c3deVF67&terminal_id=46033b32d9fb49d6b22da0813da0cfc1&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012780690869.html?aff_fcid=4db9459b2c1844208461853f13e1c744-1796058968957-06107-_c3deVF67&aff_fsk=_c3deVF67&aff_platform=api-new-link-generate&sk=_c3deVF67&aff_trace_key=4db9459b2c1844208461853f13e1c744-1796058968957-06107-_c3deVF67&terminal_id=eb28b80efda8465fa8d7a91024d8781b&afSmartRedirect=y",
       "item_id": "1005012780690869",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3deVF67",
       "broken_streak": 0
@@ -372,10 +383,10 @@
     {
       "id": "find-063-cable-tester",
       "slug": "find-063-cable-tester",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010192060931.html?aff_fcid=cbb96e010dca4b97946ad8036360ee45-1795962724228-01105-_c3RO8UPD&aff_fsk=_c3RO8UPD&aff_platform=api-new-link-generate&sk=_c3RO8UPD&aff_trace_key=cbb96e010dca4b97946ad8036360ee45-1795962724228-01105-_c3RO8UPD&terminal_id=19c7f65c859a4f8ba6d7a4b57f7298c9&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010192060931.html?aff_fcid=b36f5e32bbce47a0bb6018bdd745b547-1796058969147-05221-_c3RO8UPD&aff_fsk=_c3RO8UPD&aff_platform=api-new-link-generate&sk=_c3RO8UPD&aff_trace_key=b36f5e32bbce47a0bb6018bdd745b547-1796058969147-05221-_c3RO8UPD&terminal_id=9abaa6bc6be34132be4b5fe36bdf6d99&afSmartRedirect=y",
       "item_id": "1005010192060931",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3RO8UPD",
       "broken_streak": 0
@@ -383,10 +394,10 @@
     {
       "id": "find-057-uv-toothbrush",
       "slug": "find-057-uv-toothbrush",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012725447808.html?aff_fcid=fbd8013c50aa40dc950706e5657f0597-1795962724205-09554-_c44Z1h6x&aff_fsk=_c44Z1h6x&aff_platform=api-new-link-generate&sk=_c44Z1h6x&aff_trace_key=fbd8013c50aa40dc950706e5657f0597-1795962724205-09554-_c44Z1h6x&terminal_id=bcdbfe8ee00a41c09bb21f61d281ff4d&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012725447808.html?aff_fcid=e1f621fed96242639060de6308919f9a-1796058969043-05762-_c44Z1h6x&aff_fsk=_c44Z1h6x&aff_platform=api-new-link-generate&sk=_c44Z1h6x&aff_trace_key=e1f621fed96242639060de6308919f9a-1796058969043-05762-_c44Z1h6x&terminal_id=77523c8d1f5f49cb9b392c871986ca6f&afSmartRedirect=y",
       "item_id": "1005012725447808",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c44Z1h6x",
       "broken_streak": 0
@@ -394,10 +405,10 @@
     {
       "id": "find-058-key-finder",
       "slug": "find-058-key-finder",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:08+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008507001024.html?aff_fcid=8343086d0471441d95a89e2ddc1188d9-1795962724298-09871-_c2wLDGGT&aff_fsk=_c2wLDGGT&aff_platform=api-new-link-generate&sk=_c2wLDGGT&aff_trace_key=8343086d0471441d95a89e2ddc1188d9-1795962724298-09871-_c2wLDGGT&terminal_id=1673423f35194385967b56869ab38bf4&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008507001024.html?aff_fcid=9ee2c0a1eda949cc9d2226c5d18de2eb-1796058969094-01450-_c2wLDGGT&aff_fsk=_c2wLDGGT&aff_platform=api-new-link-generate&sk=_c2wLDGGT&aff_trace_key=9ee2c0a1eda949cc9d2226c5d18de2eb-1796058969094-01450-_c2wLDGGT&terminal_id=8fa24c4c010f4890ad7085f6f70bffb9&afSmartRedirect=y",
       "item_id": "1005008507001024",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2wLDGGT",
       "broken_streak": 0
@@ -405,10 +416,10 @@
     {
       "id": "find-059-label-printer",
       "slug": "find-059-label-printer",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005009253532387.html?aff_fcid=8a3031f1a3ed47bf963535866fce22d9-1795962724353-06787-_c3MdAJWb&aff_fsk=_c3MdAJWb&aff_platform=api-new-link-generate&sk=_c3MdAJWb&aff_trace_key=8a3031f1a3ed47bf963535866fce22d9-1795962724353-06787-_c3MdAJWb&terminal_id=40942f9585c44abfa6af917542350d1b&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009253532387.html?aff_fcid=14ef8818df1e4787b092d199c7250f6e-1796058969083-06368-_c3MdAJWb&aff_fsk=_c3MdAJWb&aff_platform=api-new-link-generate&sk=_c3MdAJWb&aff_trace_key=14ef8818df1e4787b092d199c7250f6e-1796058969083-06368-_c3MdAJWb&terminal_id=3fac2088e9b04a01bef2a7ac534070ff&afSmartRedirect=y",
       "item_id": "1005009253532387",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3MdAJWb",
       "broken_streak": 0
@@ -416,10 +427,10 @@
     {
       "id": "find-054-soldering-iron",
       "slug": "find-054-soldering-iron",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008380178784.html?aff_fcid=9074bdbea92d4571bdb3776b68df2e3e-1795962724369-09546-_c3WQPIKX&aff_fsk=_c3WQPIKX&aff_platform=api-new-link-generate&sk=_c3WQPIKX&aff_trace_key=9074bdbea92d4571bdb3776b68df2e3e-1795962724369-09546-_c3WQPIKX&terminal_id=2424d299b1244a63b6dd9c5bdd3e8569&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008380178784.html?aff_fcid=9121d0093bb149ae841728030993db59-1796058969169-02074-_c3WQPIKX&aff_fsk=_c3WQPIKX&aff_platform=api-new-link-generate&sk=_c3WQPIKX&aff_trace_key=9121d0093bb149ae841728030993db59-1796058969169-02074-_c3WQPIKX&terminal_id=cf02d29a2b194cf2955a37f909085faf&afSmartRedirect=y",
       "item_id": "1005008380178784",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3WQPIKX",
       "broken_streak": 0
@@ -427,10 +438,10 @@
     {
       "id": "find-055-lint-remover",
       "slug": "find-055-lint-remover",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013166128264.html?aff_fcid=28563e1e8bb543fba942103928ebc0e3-1795962724396-08418-_c4PU2gP1&aff_fsk=_c4PU2gP1&aff_platform=api-new-link-generate&sk=_c4PU2gP1&aff_trace_key=28563e1e8bb543fba942103928ebc0e3-1795962724396-08418-_c4PU2gP1&terminal_id=dd9e915005c145c2818e2085f1bb5c66&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013166128264.html?aff_fcid=17e9d08de8e742e196c9ce8695fc14c9-1796058969212-05621-_c4PU2gP1&aff_fsk=_c4PU2gP1&aff_platform=api-new-link-generate&sk=_c4PU2gP1&aff_trace_key=17e9d08de8e742e196c9ce8695fc14c9-1796058969212-05621-_c4PU2gP1&terminal_id=f9f39b26b33743c59e3d2bb58ebad91a&afSmartRedirect=y",
       "item_id": "1005013166128264",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4PU2gP1",
       "broken_streak": 0
@@ -438,10 +449,10 @@
     {
       "id": "find-056-milk-frother",
       "slug": "find-056-milk-frother",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013525988012.html?aff_fcid=034faf80523a409786db48d214779f43-1795962724449-03599-_c3yjRGbh&aff_fsk=_c3yjRGbh&aff_platform=api-new-link-generate&sk=_c3yjRGbh&aff_trace_key=034faf80523a409786db48d214779f43-1795962724449-03599-_c3yjRGbh&terminal_id=022dfdf619094c83864b4f1b22261637&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013525988012.html?aff_fcid=ccb4d786515946b89b7d955d8c175bca-1796058969225-00280-_c3yjRGbh&aff_fsk=_c3yjRGbh&aff_platform=api-new-link-generate&sk=_c3yjRGbh&aff_trace_key=ccb4d786515946b89b7d955d8c175bca-1796058969225-00280-_c3yjRGbh&terminal_id=787073a0cae74d33b1bde581608a0fae&afSmartRedirect=y",
       "item_id": "1005013525988012",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3yjRGbh",
       "broken_streak": 0
@@ -449,10 +460,10 @@
     {
       "id": "find-051-ultrasonic-cleaner",
       "slug": "find-051-ultrasonic-cleaner",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013151609503.html?aff_fcid=8435506a621d439cac628d37aeb17e3d-1795962724524-03400-_c3hvoHnl&aff_fsk=_c3hvoHnl&aff_platform=api-new-link-generate&sk=_c3hvoHnl&aff_trace_key=8435506a621d439cac628d37aeb17e3d-1795962724524-03400-_c3hvoHnl&terminal_id=72e950ac50b34bceb434ae8bfe6b4f74&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013151609503.html?aff_fcid=6d1ff83ded424de6823007fb7969dae4-1796058969269-03461-_c3hvoHnl&aff_fsk=_c3hvoHnl&aff_platform=api-new-link-generate&sk=_c3hvoHnl&aff_trace_key=6d1ff83ded424de6823007fb7969dae4-1796058969269-03461-_c3hvoHnl&terminal_id=c599c75e8e3748eca3a7e06bc39e2c2b&afSmartRedirect=y",
       "item_id": "1005013151609503",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3hvoHnl",
       "broken_streak": 0
@@ -460,10 +471,10 @@
     {
       "id": "find-052-laser-meter",
       "slug": "find-052-laser-meter",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013381565639.html?aff_fcid=a6325e9154674e0d9b324c3081261315-1795962724545-07277-_c4DAgiIr&aff_fsk=_c4DAgiIr&aff_platform=api-new-link-generate&sk=_c4DAgiIr&aff_trace_key=a6325e9154674e0d9b324c3081261315-1795962724545-07277-_c4DAgiIr&terminal_id=dac0492ff45847cf94c1941f66f63706&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013381565639.html?aff_fcid=1a9af9ecdee349519878c7e4fa7ac74c-1796058969332-09187-_c4DAgiIr&aff_fsk=_c4DAgiIr&aff_platform=api-new-link-generate&sk=_c4DAgiIr&aff_trace_key=1a9af9ecdee349519878c7e4fa7ac74c-1796058969332-09187-_c4DAgiIr&terminal_id=2f210d6efce44e6b90211d5e36be3014&afSmartRedirect=y",
       "item_id": "1005013381565639",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4DAgiIr",
       "broken_streak": 0
@@ -471,10 +482,10 @@
     {
       "id": "find-053-vacuum-sealer",
       "slug": "find-053-vacuum-sealer",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012945423332.html?aff_fcid=fad21fa0ea1f476ba2c34aa3d03e99da-1795962724543-03158-_c3B5ujZD&aff_fsk=_c3B5ujZD&aff_platform=api-new-link-generate&sk=_c3B5ujZD&aff_trace_key=fad21fa0ea1f476ba2c34aa3d03e99da-1795962724543-03158-_c3B5ujZD&terminal_id=80a295512ab24da9a542706695034fbf&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012945423332.html?aff_fcid=8a53555d714d4a5b9204fc90786deecf-1796058969352-00221-_c3B5ujZD&aff_fsk=_c3B5ujZD&aff_platform=api-new-link-generate&sk=_c3B5ujZD&aff_trace_key=8a53555d714d4a5b9204fc90786deecf-1796058969352-00221-_c3B5ujZD&terminal_id=8c55395d642d4519a712872a235d81a2&afSmartRedirect=y",
       "item_id": "1005012945423332",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3B5ujZD",
       "broken_streak": 0
@@ -482,10 +493,10 @@
     {
       "id": "import-0024",
       "slug": "import-0024",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010122561084.html?pdp_npi=6%40dis%21USD%2133.52%2114.44%21%21%21222.42%2195.78%21%402140f89017929480104304190e0ed7%2112000051219773945%21affd%21%21%21%211%210%21&aff_fcid=884d5972fa5a4935a0903705d41176a1-1795962724604-04678-_c2vkUuwb&aff_fsk=_c2vkUuwb&aff_platform=portals-billboard-sea&sk=_c2vkUuwb&aff_trace_key=884d5972fa5a4935a0903705d41176a1-1795962724604-04678-_c2vkUuwb&terminal_id=b9f949b5f69f46cc8e4b08b79e4ff3b8&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010122561084.html?pdp_npi=6%40dis%21USD%2133.52%2114.44%21%21%21222.42%2195.78%21%402140f89017929480104304190e0ed7%2112000051219773945%21affd%21%21%21%211%210%21&aff_fcid=66bc8dc183dd4e33bd9575a120204c50-1796058969370-01834-_c2vkUuwb&aff_fsk=_c2vkUuwb&aff_platform=portals-billboard-sea&sk=_c2vkUuwb&aff_trace_key=66bc8dc183dd4e33bd9575a120204c50-1796058969370-01834-_c2vkUuwb&terminal_id=ad3f1e1880174785915103e64ea584f7&afSmartRedirect=y",
       "item_id": "1005010122561084",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2vkUuwb",
       "broken_streak": 0
@@ -493,10 +504,10 @@
     {
       "id": "find-001-neck-cooler",
       "slug": "find-001-neck-cooler",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005011798288613.html?aff_fcid=7498cf603ebb4063ae76246127861b60-1795962724674-05396-_c35AJS8j&aff_fsk=_c35AJS8j&aff_platform=api-new-link-generate&sk=_c35AJS8j&aff_trace_key=7498cf603ebb4063ae76246127861b60-1795962724674-05396-_c35AJS8j&terminal_id=babac278b0194d99af37ff483378cfe1&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005011798288613.html?aff_fcid=16d96ddc39fa49b0b35142db8271a3d9-1796058969389-06078-_c35AJS8j&aff_fsk=_c35AJS8j&aff_platform=api-new-link-generate&sk=_c35AJS8j&aff_trace_key=16d96ddc39fa49b0b35142db8271a3d9-1796058969389-06078-_c35AJS8j&terminal_id=a7035ec5914f4a8895233efc4ca5863a&afSmartRedirect=y",
       "item_id": "1005011798288613",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c35AJS8j",
       "broken_streak": 0
@@ -504,10 +515,10 @@
     {
       "id": "find-002-meat-thermo",
       "slug": "find-002-meat-thermo",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005007923722752.html?aff_fcid=67b152a466b642579ebb414edd40b278-1795962724740-06379-_c2zLbjjl&aff_fsk=_c2zLbjjl&aff_platform=api-new-link-generate&sk=_c2zLbjjl&aff_trace_key=67b152a466b642579ebb414edd40b278-1795962724740-06379-_c2zLbjjl&terminal_id=e031b1b7a8a2417982d4a7f7d805fe96&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005007923722752.html?aff_fcid=e470d07a62a94ddb8f2840feb7de11df-1796058969463-04420-_c2zLbjjl&aff_fsk=_c2zLbjjl&aff_platform=api-new-link-generate&sk=_c2zLbjjl&aff_trace_key=e470d07a62a94ddb8f2840feb7de11df-1796058969463-04420-_c2zLbjjl&terminal_id=d3bb687af6724c39a7a941117b29207d&afSmartRedirect=y",
       "item_id": "1005007923722752",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2zLbjjl",
       "broken_streak": 0
@@ -515,10 +526,10 @@
     {
       "id": "find-003-mosquito-racket",
       "slug": "find-003-mosquito-racket",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005011949737989.html?aff_fcid=b304f76c48b14562ae5b30162f985043-1795962724748-01795-_c3QrzNKT&aff_fsk=_c3QrzNKT&aff_platform=api-new-link-generate&sk=_c3QrzNKT&aff_trace_key=b304f76c48b14562ae5b30162f985043-1795962724748-01795-_c3QrzNKT&terminal_id=51f14be13fc445f49a6bab9dbd6fb616&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005011949737989.html?aff_fcid=5962cbaa3ca043d0805b2295852ba262-1796058969481-09140-_c3QrzNKT&aff_fsk=_c3QrzNKT&aff_platform=api-new-link-generate&sk=_c3QrzNKT&aff_trace_key=5962cbaa3ca043d0805b2295852ba262-1796058969481-09140-_c3QrzNKT&terminal_id=e58fdca67ddd43e68b086c20e57d6fb4&afSmartRedirect=y",
       "item_id": "1005011949737989",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3QrzNKT",
       "broken_streak": 0
@@ -526,10 +537,10 @@
     {
       "id": "find-004-moto-intercom",
       "slug": "find-004-moto-intercom",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005007345049533.html?aff_fcid=75419549e09c4bd59101cde22d7097e8-1795962724852-02418-_c3rLvUiJ&aff_fsk=_c3rLvUiJ&aff_platform=api-new-link-generate&sk=_c3rLvUiJ&aff_trace_key=75419549e09c4bd59101cde22d7097e8-1795962724852-02418-_c3rLvUiJ&terminal_id=0359565576184929a2bd49e3bd2dc22f&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005007345049533.html?aff_fcid=8531c95741dc463cb837b28bfade47b6-1796058969514-02112-_c3rLvUiJ&aff_fsk=_c3rLvUiJ&aff_platform=api-new-link-generate&sk=_c3rLvUiJ&aff_trace_key=8531c95741dc463cb837b28bfade47b6-1796058969514-02112-_c3rLvUiJ&terminal_id=6e3a07f3a81b449196b235a47745c8df&afSmartRedirect=y",
       "item_id": "1005007345049533",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3rLvUiJ",
       "broken_streak": 0
@@ -537,10 +548,10 @@
     {
       "id": "find-005-moto-tpms",
       "slug": "find-005-moto-tpms",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013138934226.html?aff_fcid=d8a5c1fdc9254b85baffde70af2189e0-1795962724916-00612-_c43jdjTz&aff_fsk=_c43jdjTz&aff_platform=api-new-link-generate&sk=_c43jdjTz&aff_trace_key=d8a5c1fdc9254b85baffde70af2189e0-1795962724916-00612-_c43jdjTz&terminal_id=df2ec70fbe4e4399a84b7a733dc5d730&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013138934226.html?aff_fcid=c593015cc86b4b8fae66f33e1652d885-1796058969550-04549-_c43jdjTz&aff_fsk=_c43jdjTz&aff_platform=api-new-link-generate&sk=_c43jdjTz&aff_trace_key=c593015cc86b4b8fae66f33e1652d885-1796058969550-04549-_c43jdjTz&terminal_id=8abb60502388416d9c398e24e641a7ef&afSmartRedirect=y",
       "item_id": "1005013138934226",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c43jdjTz",
       "broken_streak": 0
@@ -548,10 +559,10 @@
     {
       "id": "find-006-phone-cooler",
       "slug": "find-006-phone-cooler",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013069561167.html?aff_fcid=8abdf11c114549bdad9338510b85342b-1795962724909-05708-_c4bYREN5&aff_fsk=_c4bYREN5&aff_platform=api-new-link-generate&sk=_c4bYREN5&aff_trace_key=8abdf11c114549bdad9338510b85342b-1795962724909-05708-_c4bYREN5&terminal_id=0e5f3869b9cc45ed9c075592cf8c33b8&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013069561167.html?aff_fcid=35347298dc464bf5a879f581c676c33a-1796058969611-01920-_c4bYREN5&aff_fsk=_c4bYREN5&aff_platform=api-new-link-generate&sk=_c4bYREN5&aff_trace_key=35347298dc464bf5a879f581c676c33a-1796058969611-01920-_c4bYREN5&terminal_id=7149161b1c4048eba647cd1b609d813c&afSmartRedirect=y",
       "item_id": "1005013069561167",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4bYREN5",
       "broken_streak": 0
@@ -559,10 +570,10 @@
     {
       "id": "find-007-phone-gamepad",
       "slug": "find-007-phone-gamepad",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012306370309.html?aff_fcid=d48e75f4e64a424098831a915a98e55d-1795962724918-06304-_c37DNSrD&aff_fsk=_c37DNSrD&aff_platform=api-new-link-generate&sk=_c37DNSrD&aff_trace_key=d48e75f4e64a424098831a915a98e55d-1795962724918-06304-_c37DNSrD&terminal_id=3230a09599314a74923a695bc760824d&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012306370309.html?aff_fcid=598427fcd5ac4de0a6af731a919d27bc-1796058969603-04592-_c37DNSrD&aff_fsk=_c37DNSrD&aff_platform=api-new-link-generate&sk=_c37DNSrD&aff_trace_key=598427fcd5ac4de0a6af731a919d27bc-1796058969603-04592-_c37DNSrD&terminal_id=42fc372272a3437f8e0edbae2a1e1b73&afSmartRedirect=y",
       "item_id": "1005012306370309",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c37DNSrD",
       "broken_streak": 0
@@ -570,10 +581,10 @@
     {
       "id": "find-008-jump-starter",
       "slug": "find-008-jump-starter",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013246153250.html?aff_fcid=6ff52aca5c9548cea8df5a8c0d848d7f-1795962725029-09254-_c3eu7vJl&aff_fsk=_c3eu7vJl&aff_platform=api-new-link-generate&sk=_c3eu7vJl&aff_trace_key=6ff52aca5c9548cea8df5a8c0d848d7f-1795962725029-09254-_c3eu7vJl&terminal_id=ed6427e594e04cdd8dc3bb2de97346d5&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013246153250.html?aff_fcid=b0f8b17fd16044599719ea785634e471-1796058969637-05228-_c3eu7vJl&aff_fsk=_c3eu7vJl&aff_platform=api-new-link-generate&sk=_c3eu7vJl&aff_trace_key=b0f8b17fd16044599719ea785634e471-1796058969637-05228-_c3eu7vJl&terminal_id=1d45ca9a04e144c48664b66b9cd9a9b2&afSmartRedirect=y",
       "item_id": "1005013246153250",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3eu7vJl",
       "broken_streak": 0
@@ -581,10 +592,10 @@
     {
       "id": "find-009-bulb-camera",
       "slug": "find-009-bulb-camera",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013147484784.html?aff_fcid=88a3c10f479c4dfe8a0f922037bce453-1795962725056-04039-_c3RHx7tt&aff_fsk=_c3RHx7tt&aff_platform=api-new-link-generate&sk=_c3RHx7tt&aff_trace_key=88a3c10f479c4dfe8a0f922037bce453-1795962725056-04039-_c3RHx7tt&terminal_id=df2b2088f5fb4a55b528e61274939d50&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013147484784.html?aff_fcid=703e4cae707244fc8ef0d53c780da8cb-1796058969693-08282-_c3RHx7tt&aff_fsk=_c3RHx7tt&aff_platform=api-new-link-generate&sk=_c3RHx7tt&aff_trace_key=703e4cae707244fc8ef0d53c780da8cb-1796058969693-08282-_c3RHx7tt&terminal_id=c5d635f809134f9ebf0e8b096ca5357b&afSmartRedirect=y",
       "item_id": "1005013147484784",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3RHx7tt",
       "broken_streak": 0
@@ -592,10 +603,10 @@
     {
       "id": "find-010-gallon-pump",
       "slug": "find-010-gallon-pump",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012329741557.html?aff_fcid=4302fa7c3b7846ecb9532f00728e31f5-1795962725100-09680-_c3YG6kzd&aff_fsk=_c3YG6kzd&aff_platform=api-new-link-generate&sk=_c3YG6kzd&aff_trace_key=4302fa7c3b7846ecb9532f00728e31f5-1795962725100-09680-_c3YG6kzd&terminal_id=da9d383a3db0455687b9c9a21c2406b4&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012329741557.html?aff_fcid=2d782f65c37f498db15f5dfc4b3344df-1796058969715-08266-_c3YG6kzd&aff_fsk=_c3YG6kzd&aff_platform=api-new-link-generate&sk=_c3YG6kzd&aff_trace_key=2d782f65c37f498db15f5dfc4b3344df-1796058969715-08266-_c3YG6kzd&terminal_id=1bb4b927881b42a9966a5cd3b58d066a&afSmartRedirect=y",
       "item_id": "1005012329741557",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3YG6kzd",
       "broken_streak": 0
@@ -603,10 +614,10 @@
     {
       "id": "find-011-nail-drill",
       "slug": "find-011-nail-drill",
-      "checked_at": "2026-11-29T14:32:04+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005006444449944.html?aff_fcid=9bf7042adce14eb69b3319368d498627-1795962725105-09552-_c3yo7Khz&aff_fsk=_c3yo7Khz&aff_platform=api-new-link-generate&sk=_c3yo7Khz&aff_trace_key=9bf7042adce14eb69b3319368d498627-1795962725105-09552-_c3yo7Khz&terminal_id=086418b260ae4caab09fb3e61ed0b469&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005006444449944.html?aff_fcid=fd16ace2c5434937b03d18b558b950bf-1796058969730-06113-_c3yo7Khz&aff_fsk=_c3yo7Khz&aff_platform=api-new-link-generate&sk=_c3yo7Khz&aff_trace_key=fd16ace2c5434937b03d18b558b950bf-1796058969730-06113-_c3yo7Khz&terminal_id=a1f1447aec8345fdbafe74548bbba1f7&afSmartRedirect=y",
       "item_id": "1005006444449944",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3yo7Khz",
       "broken_streak": 0
@@ -614,10 +625,10 @@
     {
       "id": "find-012-hair-curler",
       "slug": "find-012-hair-curler",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012406439621.html?aff_fcid=0482607777e74dd9a21e50662c7753c6-1795962725220-07316-_c4lUHGEJ&aff_fsk=_c4lUHGEJ&aff_platform=api-new-link-generate&sk=_c4lUHGEJ&aff_trace_key=0482607777e74dd9a21e50662c7753c6-1795962725220-07316-_c4lUHGEJ&terminal_id=937750b87710444cbf2c0d44628d8bc4&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012406439621.html?aff_fcid=88e7cbbcfa9449739812f0d67fc97a0a-1796058969763-02341-_c4lUHGEJ&aff_fsk=_c4lUHGEJ&aff_platform=api-new-link-generate&sk=_c4lUHGEJ&aff_trace_key=88e7cbbcfa9449739812f0d67fc97a0a-1796058969763-02341-_c4lUHGEJ&terminal_id=626325fa6f054dbab05355f935719b73&afSmartRedirect=y",
       "item_id": "1005012406439621",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4lUHGEJ",
       "broken_streak": 0
@@ -625,10 +636,10 @@
     {
       "id": "find-013-kick-trainer",
       "slug": "find-013-kick-trainer",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012345163064.html?aff_fcid=106e3dbfcd424a63a612fcc2c013557c-1795962725210-08271-_c3nU94bZ&aff_fsk=_c3nU94bZ&aff_platform=api-new-link-generate&sk=_c3nU94bZ&aff_trace_key=106e3dbfcd424a63a612fcc2c013557c-1795962725210-08271-_c3nU94bZ&terminal_id=aad3ea4b8520477ba7fb512ff27ef7ad&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012345163064.html?aff_fcid=fdf582ebc67949d9813c3a24aa326e54-1796058969817-05939-_c3nU94bZ&aff_fsk=_c3nU94bZ&aff_platform=api-new-link-generate&sk=_c3nU94bZ&aff_trace_key=fdf582ebc67949d9813c3a24aa326e54-1796058969817-05939-_c3nU94bZ&terminal_id=a618e3fa6bfa49e8b660aad7eefbce11&afSmartRedirect=y",
       "item_id": "1005012345163064",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3nU94bZ",
       "broken_streak": 0
@@ -636,10 +647,10 @@
     {
       "id": "find-014-lunch-box",
       "slug": "find-014-lunch-box",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012637951929.html?aff_fcid=2f63fbfef7d24f6eb0a1cc07dd925fea-1795962725262-02406-_c3CRzyPh&aff_fsk=_c3CRzyPh&aff_platform=api-new-link-generate&sk=_c3CRzyPh&aff_trace_key=2f63fbfef7d24f6eb0a1cc07dd925fea-1795962725262-02406-_c3CRzyPh&terminal_id=8074cd2c263d49469a67e1aafab95715&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012637951929.html?aff_fcid=9c5dd2201b3a42d5b8e833eb65f9b04b-1796058969828-00668-_c3CRzyPh&aff_fsk=_c3CRzyPh&aff_platform=api-new-link-generate&sk=_c3CRzyPh&aff_trace_key=9c5dd2201b3a42d5b8e833eb65f9b04b-1796058969828-00668-_c3CRzyPh&terminal_id=e78b5183069d49bf89e3d67be4feec88&afSmartRedirect=y",
       "item_id": "1005012637951929",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3CRzyPh",
       "broken_streak": 0
@@ -647,10 +658,10 @@
     {
       "id": "find-015-fishing-float",
       "slug": "find-015-fishing-float",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012924903231.html?pdp_npi=6%40dis%21EUR%212.55%212.55%21%21%2118.55%2118.55%21%400b8ded7b17933978159355458e0eb3%2112000059752661846%21affd%21%21%21%211%210%21&aff_fcid=ba0f6cd0f7e54469985523569e8be320-1795962725264-06834-_c4bHmyY7&aff_fsk=_c4bHmyY7&aff_platform=portals-billboard-sea&sk=_c4bHmyY7&aff_trace_key=ba0f6cd0f7e54469985523569e8be320-1795962725264-06834-_c4bHmyY7&terminal_id=555a6e9eceed46aabec4030e20c07e07&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012924903231.html?pdp_npi=6%40dis%21EUR%212.55%212.55%21%21%2118.55%2118.55%21%400b8ded7b17933978159355458e0eb3%2112000059752661846%21affd%21%21%21%211%210%21&aff_fcid=119db98ad1af431eb0879663a66b4dbf-1796058969847-07156-_c4bHmyY7&aff_fsk=_c4bHmyY7&aff_platform=portals-billboard-sea&sk=_c4bHmyY7&aff_trace_key=119db98ad1af431eb0879663a66b4dbf-1796058969847-07156-_c4bHmyY7&terminal_id=489e05cbcd9246b7a5a34b721d6ad59c&afSmartRedirect=y",
       "item_id": "1005012924903231",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4bHmyY7",
       "broken_streak": 0
@@ -658,10 +669,10 @@
     {
       "id": "find-016-mini-chainsaw",
       "slug": "find-016-mini-chainsaw",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012717717456.html?aff_fcid=a41ff2e78de04e3e899fd87d1e954a54-1795962725365-05112-_c3woGwkx&aff_fsk=_c3woGwkx&aff_platform=api-new-link-generate&sk=_c3woGwkx&aff_trace_key=a41ff2e78de04e3e899fd87d1e954a54-1795962725365-05112-_c3woGwkx&terminal_id=3cf0aff94d7d40f68b07e13e448ce68d&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012717717456.html?aff_fcid=8bef98f2438a43f89ca094d7beec2afa-1796058969883-08627-_c3woGwkx&aff_fsk=_c3woGwkx&aff_platform=api-new-link-generate&sk=_c3woGwkx&aff_trace_key=8bef98f2438a43f89ca094d7beec2afa-1796058969883-08627-_c3woGwkx&terminal_id=9af7ed975cad41068446b80962d2b94a&afSmartRedirect=y",
       "item_id": "1005012717717456",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3woGwkx",
       "broken_streak": 0
@@ -669,10 +680,10 @@
     {
       "id": "find-017-star-projector",
       "slug": "find-017-star-projector",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012889773492.html?aff_fcid=4bfd80f58dc34a42ab73b77d4307f41a-1795962725395-00714-_c3cqlC7Z&aff_fsk=_c3cqlC7Z&aff_platform=api-new-link-generate&sk=_c3cqlC7Z&aff_trace_key=4bfd80f58dc34a42ab73b77d4307f41a-1795962725395-00714-_c3cqlC7Z&terminal_id=8c43b28cb7da42e18a5a38c998439b7b&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012889773492.html?aff_fcid=9bdde118989a49b5b128d62583cd6e67-1796058969950-01535-_c3cqlC7Z&aff_fsk=_c3cqlC7Z&aff_platform=api-new-link-generate&sk=_c3cqlC7Z&aff_trace_key=9bdde118989a49b5b128d62583cd6e67-1796058969950-01535-_c3cqlC7Z&terminal_id=8d3f1edefde044f286d72bafb06d40bc&afSmartRedirect=y",
       "item_id": "1005012889773492",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3cqlC7Z",
       "broken_streak": 0
@@ -680,10 +691,10 @@
     {
       "id": "find-018-padel-pressurizer",
       "slug": "find-018-padel-pressurizer",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013375285489.html?aff_fcid=45cfe3e1a3744f97a3cb9051fda05a7a-1795962725419-03729-_c4FEf5b5&aff_fsk=_c4FEf5b5&aff_platform=api-new-link-generate&sk=_c4FEf5b5&aff_trace_key=45cfe3e1a3744f97a3cb9051fda05a7a-1795962725419-03729-_c4FEf5b5&terminal_id=5db32b2bb0fe4766a61594d6e3c87fd0&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013375285489.html?aff_fcid=095859f0c0cb42c48427b7063936f481-1796058969977-00203-_c4FEf5b5&aff_fsk=_c4FEf5b5&aff_platform=api-new-link-generate&sk=_c4FEf5b5&aff_trace_key=095859f0c0cb42c48427b7063936f481-1796058969977-00203-_c4FEf5b5&terminal_id=22e4e801c63f4fb596eb1e571b3e6a5a&afSmartRedirect=y",
       "item_id": "1005013375285489",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4FEf5b5",
       "broken_streak": 0
@@ -691,10 +702,10 @@
     {
       "id": "find-019-wine-aerator",
       "slug": "find-019-wine-aerator",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010553121484.html?aff_fcid=1c7b7e5cf58c442ba4322e374eeca8f6-1795962725525-08102-_c3Z0E2pH&aff_fsk=_c3Z0E2pH&aff_platform=api-new-link-generate&sk=_c3Z0E2pH&aff_trace_key=1c7b7e5cf58c442ba4322e374eeca8f6-1795962725525-08102-_c3Z0E2pH&terminal_id=06113ab09bf1408da3c25cde407d2213&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010553121484.html?aff_fcid=f75433eed43d47319d6131418af5e6b3-1796058969992-08462-_c3Z0E2pH&aff_fsk=_c3Z0E2pH&aff_platform=api-new-link-generate&sk=_c3Z0E2pH&aff_trace_key=f75433eed43d47319d6131418af5e6b3-1796058969992-08462-_c3Z0E2pH&terminal_id=65a4bb80113e4325b244221663d190aa&afSmartRedirect=y",
       "item_id": "1005010553121484",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3Z0E2pH",
       "broken_streak": 0
@@ -702,10 +713,10 @@
     {
       "id": "find-020-espresso-portable",
       "slug": "find-020-espresso-portable",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:09+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013062287580.html?aff_fcid=9c4d6864b6dd4deebbf2b7c990386d0d-1795962725574-07103-_c3aKShCX&aff_fsk=_c3aKShCX&aff_platform=api-new-link-generate&sk=_c3aKShCX&aff_trace_key=9c4d6864b6dd4deebbf2b7c990386d0d-1795962725574-07103-_c3aKShCX&terminal_id=54569863e0de4ee086cf895de4645159&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013062287580.html?aff_fcid=5e61b31b457d44969fc55c26ceb70849-1796058969996-04999-_c3aKShCX&aff_fsk=_c3aKShCX&aff_platform=api-new-link-generate&sk=_c3aKShCX&aff_trace_key=5e61b31b457d44969fc55c26ceb70849-1796058969996-04999-_c3aKShCX&terminal_id=baa824142976494bae7c284281c8c4e0&afSmartRedirect=y",
       "item_id": "1005013062287580",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3aKShCX",
       "broken_streak": 0
@@ -713,10 +724,10 @@
     {
       "id": "find-021-drip-irrigation",
       "slug": "find-021-drip-irrigation",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013110936784.html?aff_fcid=d2a1533364464e96ab59b3b764c7f5d3-1795962725579-07223-_c3kwldun&aff_fsk=_c3kwldun&aff_platform=api-new-link-generate&sk=_c3kwldun&aff_trace_key=d2a1533364464e96ab59b3b764c7f5d3-1795962725579-07223-_c3kwldun&terminal_id=8116f08024eb4250aaf2df8d73311aa5&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013110936784.html?aff_fcid=e6dc114e9917405792ad4d1e55d0b740-1796058970079-06646-_c3kwldun&aff_fsk=_c3kwldun&aff_platform=api-new-link-generate&sk=_c3kwldun&aff_trace_key=e6dc114e9917405792ad4d1e55d0b740-1796058970079-06646-_c3kwldun&terminal_id=058db03acd7349ddabaa35fe47fe035d&afSmartRedirect=y",
       "item_id": "1005013110936784",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3kwldun",
       "broken_streak": 0
@@ -724,10 +735,10 @@
     {
       "id": "find-022-litter-deodorizer",
       "slug": "find-022-litter-deodorizer",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005007295821197.html?aff_fcid=1276f9726e3942d383fac53f6e72ad95-1795962725591-00786-_c2RgXlFV&aff_fsk=_c2RgXlFV&aff_platform=api-new-link-generate&sk=_c2RgXlFV&aff_trace_key=1276f9726e3942d383fac53f6e72ad95-1795962725591-00786-_c2RgXlFV&terminal_id=94f87ec3d57d428dbb22786894488ed3&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005007295821197.html?aff_fcid=e726f6842461459682082ceacd3f9dbe-1796058970086-07978-_c2RgXlFV&aff_fsk=_c2RgXlFV&aff_platform=api-new-link-generate&sk=_c2RgXlFV&aff_trace_key=e726f6842461459682082ceacd3f9dbe-1796058970086-07978-_c2RgXlFV&terminal_id=6baa373884504f87b2db7aac2dad83b6&afSmartRedirect=y",
       "item_id": "1005007295821197",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2RgXlFV",
       "broken_streak": 0
@@ -735,10 +746,10 @@
     {
       "id": "find-023-cat-laser",
       "slug": "find-023-cat-laser",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005007135304891.html?aff_fcid=1eedca28fef24b66bfe1150d9e5e4a5b-1795962725698-00727-_c2wZGlnV&aff_fsk=_c2wZGlnV&aff_platform=api-new-link-generate&sk=_c2wZGlnV&aff_trace_key=1eedca28fef24b66bfe1150d9e5e4a5b-1795962725698-00727-_c2wZGlnV&terminal_id=8c00f1394986484dac0544f91588ed64&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005007135304891.html?aff_fcid=679b84fe1608489e9637912e90d48d73-1796058970112-07638-_c2wZGlnV&aff_fsk=_c2wZGlnV&aff_platform=api-new-link-generate&sk=_c2wZGlnV&aff_trace_key=679b84fe1608489e9637912e90d48d73-1796058970112-07638-_c2wZGlnV&terminal_id=4e628dc3f3e24d85ac4d228cccba32ee&afSmartRedirect=y",
       "item_id": "1005007135304891",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2wZGlnV",
       "broken_streak": 0
@@ -746,10 +757,10 @@
     {
       "id": "find-024-trekking-poles",
       "slug": "find-024-trekking-poles",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005004690293919.html?aff_fcid=0b73fc0876c8412e900d86b4a69cd29d-1795962725738-06468-_c37LcOn1&aff_fsk=_c37LcOn1&aff_platform=api-new-link-generate&sk=_c37LcOn1&aff_trace_key=0b73fc0876c8412e900d86b4a69cd29d-1795962725738-06468-_c37LcOn1&terminal_id=03f93ab1fa0049679aa65ba173b9bf9c&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005004690293919.html?aff_fcid=98e180da3d324a0db2d1c34da4862a93-1796058970195-05862-_c37LcOn1&aff_fsk=_c37LcOn1&aff_platform=api-new-link-generate&sk=_c37LcOn1&aff_trace_key=98e180da3d324a0db2d1c34da4862a93-1796058970195-05862-_c37LcOn1&terminal_id=5bc3b559cc234a16a59152a637957043&afSmartRedirect=y",
       "item_id": "1005004690293919",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c37LcOn1",
       "broken_streak": 0
@@ -757,10 +768,10 @@
     {
       "id": "find-025-period-belt",
       "slug": "find-025-period-belt",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012646322706.html?aff_fcid=b915e39503ac403cb9b8935700f79b45-1795962725786-05849-_c3PS6vd1&aff_fsk=_c3PS6vd1&aff_platform=api-new-link-generate&sk=_c3PS6vd1&aff_trace_key=b915e39503ac403cb9b8935700f79b45-1795962725786-05849-_c3PS6vd1&terminal_id=098267e9ee014dd1955c422d5ac906bf&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012646322706.html?aff_fcid=8656df2d2ad74ae3a9acc8f380feb12c-1796058970200-07413-_c3PS6vd1&aff_fsk=_c3PS6vd1&aff_platform=api-new-link-generate&sk=_c3PS6vd1&aff_trace_key=8656df2d2ad74ae3a9acc8f380feb12c-1796058970200-07413-_c3PS6vd1&terminal_id=1fe414b036c24f0fa2b7e586d78dc162&afSmartRedirect=y",
       "item_id": "1005012646322706",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3PS6vd1",
       "broken_streak": 0
@@ -768,10 +779,10 @@
     {
       "id": "find-026-veg-purifier",
       "slug": "find-026-veg-purifier",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012983612508.html?aff_fcid=7e1f5496d0e2469286d24d9ddeca4f0c-1795962725824-04732-_c4pGopEL&aff_fsk=_c4pGopEL&aff_platform=api-new-link-generate&sk=_c4pGopEL&aff_trace_key=7e1f5496d0e2469286d24d9ddeca4f0c-1795962725824-04732-_c4pGopEL&terminal_id=5d19c72ff168413b851d10258038b956&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012983612508.html?aff_fcid=e339c56e41b24ae2a5f9a6f95d0bf0f8-1796058970273-02530-_c4pGopEL&aff_fsk=_c4pGopEL&aff_platform=api-new-link-generate&sk=_c4pGopEL&aff_trace_key=e339c56e41b24ae2a5f9a6f95d0bf0f8-1796058970273-02530-_c4pGopEL&terminal_id=a6fa3beb031b4df2b0d9f59566703170&afSmartRedirect=y",
       "item_id": "1005012983612508",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4pGopEL",
       "broken_streak": 0
@@ -779,10 +790,10 @@
     {
       "id": "find-027-heated-insoles",
       "slug": "find-027-heated-insoles",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013277975332.html?aff_fcid=4907007c8df440c7be121b2163d684ad-1795962725880-04849-_c4Vvqttv&aff_fsk=_c4Vvqttv&aff_platform=api-new-link-generate&sk=_c4Vvqttv&aff_trace_key=4907007c8df440c7be121b2163d684ad-1795962725880-04849-_c4Vvqttv&terminal_id=ab1dd38b32cb4fe6a096aafb207a0932&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013277975332.html?aff_fcid=346f91c0f3ef4e7bb9a5f29a0cef3867-1796058970294-06996-_c4Vvqttv&aff_fsk=_c4Vvqttv&aff_platform=api-new-link-generate&sk=_c4Vvqttv&aff_trace_key=346f91c0f3ef4e7bb9a5f29a0cef3867-1796058970294-06996-_c4Vvqttv&terminal_id=6d388f2e89e247e29fc8d144d9b25889&afSmartRedirect=y",
       "item_id": "1005013277975332",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4Vvqttv",
       "broken_streak": 0
@@ -790,10 +801,10 @@
     {
       "id": "find-028-bike-taillight",
       "slug": "find-028-bike-taillight",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013261575699.html?aff_fcid=a44952affa714c88b8d191b93ecf69cf-1795962725902-07059-_c4nSiG6R&aff_fsk=_c4nSiG6R&aff_platform=api-new-link-generate&sk=_c4nSiG6R&aff_trace_key=a44952affa714c88b8d191b93ecf69cf-1795962725902-07059-_c4nSiG6R&terminal_id=fd78b5c6631e40608edce6a589ebf154&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013261575699.html?aff_fcid=91103fe5f5c84de9903a5ea61dcb7c65-1796058970314-02194-_c4nSiG6R&aff_fsk=_c4nSiG6R&aff_platform=api-new-link-generate&sk=_c4nSiG6R&aff_trace_key=91103fe5f5c84de9903a5ea61dcb7c65-1796058970314-02194-_c4nSiG6R&terminal_id=9d10e03e757c47789311f7c3ec419896&afSmartRedirect=y",
       "item_id": "1005013261575699",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4nSiG6R",
       "broken_streak": 0
@@ -801,10 +812,10 @@
     {
       "id": "find-029-window-cleaner",
       "slug": "find-029-window-cleaner",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005009806712673.html?aff_fcid=0d156526e126433aa22aaebeac2fb087-1795962725957-02921-_c4SgMlGR&aff_fsk=_c4SgMlGR&aff_platform=api-new-link-generate&sk=_c4SgMlGR&aff_trace_key=0d156526e126433aa22aaebeac2fb087-1795962725957-02921-_c4SgMlGR&terminal_id=448dec9effc64c2386e0ead3c9030b0f&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009806712673.html?aff_fcid=7d7a2129f65c4f74b641ba0cc9987f6a-1796058970354-01273-_c4SgMlGR&aff_fsk=_c4SgMlGR&aff_platform=api-new-link-generate&sk=_c4SgMlGR&aff_trace_key=7d7a2129f65c4f74b641ba0cc9987f6a-1796058970354-01273-_c4SgMlGR&terminal_id=da4a4f69baa84425b049ce79fdbf0145&afSmartRedirect=y",
       "item_id": "1005009806712673",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4SgMlGR",
       "broken_streak": 0
@@ -812,10 +823,10 @@
     {
       "id": "find-030-ai-recorder",
       "slug": "find-030-ai-recorder",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010328225887.html?aff_fcid=fec7c1aac2154a09bb846b688c0d7ae6-1795962725992-02755-_c4bT9Jej&aff_fsk=_c4bT9Jej&aff_platform=api-new-link-generate&sk=_c4bT9Jej&aff_trace_key=fec7c1aac2154a09bb846b688c0d7ae6-1795962725992-02755-_c4bT9Jej&terminal_id=9a58b27e1c114e5c96c5a0edb33ae8f2&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010328225887.html?aff_fcid=c7fc5a0775bd4269ae1b412ad52153be-1796058970409-06783-_c4bT9Jej&aff_fsk=_c4bT9Jej&aff_platform=api-new-link-generate&sk=_c4bT9Jej&aff_trace_key=c7fc5a0775bd4269ae1b412ad52153be-1796058970409-06783-_c4bT9Jej&terminal_id=c45abd2287e3413fb25f208d176d92f9&afSmartRedirect=y",
       "item_id": "1005010328225887",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4bT9Jej",
       "broken_streak": 0
@@ -823,10 +834,10 @@
     {
       "id": "find-031-kids-print-camera",
       "slug": "find-031-kids-print-camera",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013482610686.html?aff_fcid=69e57799ffb14edb9eae1b0ad12d46a0-1795962726040-01459-_c4rnny2B&aff_fsk=_c4rnny2B&aff_platform=api-new-link-generate&sk=_c4rnny2B&aff_trace_key=69e57799ffb14edb9eae1b0ad12d46a0-1795962726040-01459-_c4rnny2B&terminal_id=8c42f048aca0469a9c10ae99e29de89e&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013482610686.html?aff_fcid=c42e76aa21a24aa3821340d50faa5e29-1796058970408-05180-_c4rnny2B&aff_fsk=_c4rnny2B&aff_platform=api-new-link-generate&sk=_c4rnny2B&aff_trace_key=c42e76aa21a24aa3821340d50faa5e29-1796058970408-05180-_c4rnny2B&terminal_id=84da20ae26f64504aee64d519c34aec3&afSmartRedirect=y",
       "item_id": "1005013482610686",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4rnny2B",
       "broken_streak": 0
@@ -834,10 +845,10 @@
     {
       "id": "find-032-sous-vide",
       "slug": "find-032-sous-vide",
-      "checked_at": "2026-11-29T14:32:05+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005009849788088.html?aff_fcid=fd29dc15b09541e8b593dbd5c810b83d-1795962726072-00375-_c3HJ1UEX&aff_fsk=_c3HJ1UEX&aff_platform=api-new-link-generate&sk=_c3HJ1UEX&aff_trace_key=fd29dc15b09541e8b593dbd5c810b83d-1795962726072-00375-_c3HJ1UEX&terminal_id=42bccf0501ba4d72bf86c26a57177a4a&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009849788088.html?aff_fcid=cb3a16fc68f84bb7ad2b7f37e132bfc0-1796058970433-05049-_c3HJ1UEX&aff_fsk=_c3HJ1UEX&aff_platform=api-new-link-generate&sk=_c3HJ1UEX&aff_trace_key=cb3a16fc68f84bb7ad2b7f37e132bfc0-1796058970433-05049-_c3HJ1UEX&terminal_id=ccb9e2044c544d78ae19ad1a7efbe1a0&afSmartRedirect=y",
       "item_id": "1005009849788088",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3HJ1UEX",
       "broken_streak": 0
@@ -845,10 +856,10 @@
     {
       "id": "find-033-callus-remover",
       "slug": "find-033-callus-remover",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010650833589.html?aff_fcid=b95f2005f148495e9136d917b87f69ab-1795962726135-03311-_c3030NJH&aff_fsk=_c3030NJH&aff_platform=api-new-link-generate&sk=_c3030NJH&aff_trace_key=b95f2005f148495e9136d917b87f69ab-1795962726135-03311-_c3030NJH&terminal_id=91aab70bb2e54f88988dfec7ae5e813d&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010650833589.html?aff_fcid=df4c3bfe4a434f13b2ef04a1cb8a1cd3-1796058970469-06584-_c3030NJH&aff_fsk=_c3030NJH&aff_platform=api-new-link-generate&sk=_c3030NJH&aff_trace_key=df4c3bfe4a434f13b2ef04a1cb8a1cd3-1796058970469-06584-_c3030NJH&terminal_id=159df3b54bb341d394a35072e295ef66&afSmartRedirect=y",
       "item_id": "1005010650833589",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3030NJH",
       "broken_streak": 0
@@ -856,10 +867,10 @@
     {
       "id": "find-034-smart-rope",
       "slug": "find-034-smart-rope",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005011858997518.html?aff_fcid=ed2e58fd8c5b4b1b8930cd6a6b223507-1795962726151-05871-_c2wS7T1v&aff_fsk=_c2wS7T1v&aff_platform=api-new-link-generate&sk=_c2wS7T1v&aff_trace_key=ed2e58fd8c5b4b1b8930cd6a6b223507-1795962726151-05871-_c2wS7T1v&terminal_id=4c83225585e841ea8a2e2b2c27d135a6&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005011858997518.html?aff_fcid=cef11f5edfcf4c1cbcdb45ec945fe3f9-1796058970536-03842-_c2wS7T1v&aff_fsk=_c2wS7T1v&aff_platform=api-new-link-generate&sk=_c2wS7T1v&aff_trace_key=cef11f5edfcf4c1cbcdb45ec945fe3f9-1796058970536-03842-_c2wS7T1v&terminal_id=1c2d88f308bb4bf29a08985356756336&afSmartRedirect=y",
       "item_id": "1005011858997518",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2wS7T1v",
       "broken_streak": 0
@@ -867,10 +878,10 @@
     {
       "id": "find-035-cordless-scissors",
       "slug": "find-035-cordless-scissors",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012982717298.html?aff_fcid=f8a2646edf0c434dae37a0c67922dc71-1795962726215-05798-_c35TUGsL&aff_fsk=_c35TUGsL&aff_platform=api-new-link-generate&sk=_c35TUGsL&aff_trace_key=f8a2646edf0c434dae37a0c67922dc71-1795962726215-05798-_c35TUGsL&terminal_id=8f8cf1f7a6134b5a9a98b6dcce9faab3&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012982717298.html?aff_fcid=9c56193864254a1ba7fbeb5e2f8b52c5-1796058970534-02063-_c35TUGsL&aff_fsk=_c35TUGsL&aff_platform=api-new-link-generate&sk=_c35TUGsL&aff_trace_key=9c56193864254a1ba7fbeb5e2f8b52c5-1796058970534-02063-_c35TUGsL&terminal_id=bf4b1e5657124268813daa0f6abc3f20&afSmartRedirect=y",
       "item_id": "1005012982717298",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c35TUGsL",
       "broken_streak": 0
@@ -878,10 +889,10 @@
     {
       "id": "find-036-stud-finder",
       "slug": "find-036-stud-finder",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013100283561.html?aff_fcid=ec9fd41305624dd194c28a02b2181a5a-1795962726254-00854-_c4kafZ3d&aff_fsk=_c4kafZ3d&aff_platform=api-new-link-generate&sk=_c4kafZ3d&aff_trace_key=ec9fd41305624dd194c28a02b2181a5a-1795962726254-00854-_c4kafZ3d&terminal_id=9e28b9881a0d4800bc99da09fa7b7892&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013100283561.html?aff_fcid=4caeb24c150941cfb5d8087b83ec0e41-1796058970659-00616-_c4kafZ3d&aff_fsk=_c4kafZ3d&aff_platform=api-new-link-generate&sk=_c4kafZ3d&aff_trace_key=4caeb24c150941cfb5d8087b83ec0e41-1796058970659-00616-_c4kafZ3d&terminal_id=60dd0d42ccb34db887acc9d2a6907ee9&afSmartRedirect=y",
       "item_id": "1005013100283561",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4kafZ3d",
       "broken_streak": 0
@@ -889,10 +900,10 @@
     {
       "id": "find-037-banneton",
       "slug": "find-037-banneton",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012742966390.html?aff_fcid=7c84300cdcad4a06b9f0ab9eb629ff59-1795962726299-07773-_c3veP0NN&aff_fsk=_c3veP0NN&aff_platform=api-new-link-generate&sk=_c3veP0NN&aff_trace_key=7c84300cdcad4a06b9f0ab9eb629ff59-1795962726299-07773-_c3veP0NN&terminal_id=1551d8de6dfe4dbeaaf4e630841b1408&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012742966390.html?aff_fcid=ebd535d1aace43faa54d4d268ab362fe-1796058970586-01764-_c3veP0NN&aff_fsk=_c3veP0NN&aff_platform=api-new-link-generate&sk=_c3veP0NN&aff_trace_key=ebd535d1aace43faa54d4d268ab362fe-1796058970586-01764-_c3veP0NN&terminal_id=afbe7fea86c24af3b4387101fee6714b&afSmartRedirect=y",
       "item_id": "1005012742966390",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3veP0NN",
       "broken_streak": 0
@@ -900,10 +911,10 @@
     {
       "id": "find-038-bike-gps",
       "slug": "find-038-bike-gps",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005006327951638.html?aff_fcid=7825110615cf4e1385d12fc26109686e-1795962726327-08256-_c4ckHB3N&aff_fsk=_c4ckHB3N&aff_platform=api-new-link-generate&sk=_c4ckHB3N&aff_trace_key=7825110615cf4e1385d12fc26109686e-1795962726327-08256-_c4ckHB3N&terminal_id=3da0f47d9279436db333cdc1f13ca1ac&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005006327951638.html?aff_fcid=15c0ba7fa0c04d98b050f791928f712b-1796058970659-04030-_c4ckHB3N&aff_fsk=_c4ckHB3N&aff_platform=api-new-link-generate&sk=_c4ckHB3N&aff_trace_key=15c0ba7fa0c04d98b050f791928f712b-1796058970659-04030-_c4ckHB3N&terminal_id=842da6239be045b481aa8072f47c6044&afSmartRedirect=y",
       "item_id": "1005006327951638",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4ckHB3N",
       "broken_streak": 0
@@ -911,10 +922,10 @@
     {
       "id": "find-039-pixel-display",
       "slug": "find-039-pixel-display",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010242168022.html?aff_fcid=acb49e15b2cc42a0b16a216cc9962b88-1795962726361-02962-_c3iyerVD&aff_fsk=_c3iyerVD&aff_platform=api-new-link-generate&sk=_c3iyerVD&aff_trace_key=acb49e15b2cc42a0b16a216cc9962b88-1795962726361-02962-_c3iyerVD&terminal_id=719e2bfbe9e64961b3435d764e420027&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010242168022.html?aff_fcid=65d9261332bf4842bd7f98ecf461d8d7-1796058970706-04125-_c3iyerVD&aff_fsk=_c3iyerVD&aff_platform=api-new-link-generate&sk=_c3iyerVD&aff_trace_key=65d9261332bf4842bd7f98ecf461d8d7-1796058970706-04125-_c3iyerVD&terminal_id=7d2306ad711848b2a093aaadd1d90405&afSmartRedirect=y",
       "item_id": "1005010242168022",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3iyerVD",
       "broken_streak": 0
@@ -922,10 +933,10 @@
     {
       "id": "find-040-microscope",
       "slug": "find-040-microscope",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005007223760516.html?aff_fcid=6ec3201a9276409abcccaa5f1c45817d-1795962726405-00143-_c2z88xGX&aff_fsk=_c2z88xGX&aff_platform=api-new-link-generate&sk=_c2z88xGX&aff_trace_key=6ec3201a9276409abcccaa5f1c45817d-1795962726405-00143-_c2z88xGX&terminal_id=ac88e7f7c3374b37b83e1e85316c1bc8&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005007223760516.html?aff_fcid=0e6ea8ec7ae1428796836f37a8392d21-1796058970741-03758-_c2z88xGX&aff_fsk=_c2z88xGX&aff_platform=api-new-link-generate&sk=_c2z88xGX&aff_trace_key=0e6ea8ec7ae1428796836f37a8392d21-1796058970741-03758-_c2z88xGX&terminal_id=f61ab8312c1d482fb590082b4ba2a117&afSmartRedirect=y",
       "item_id": "1005007223760516",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2z88xGX",
       "broken_streak": 0
@@ -933,10 +944,10 @@
     {
       "id": "find-041-heated-gloves",
       "slug": "find-041-heated-gloves",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013424643680.html?aff_fcid=49b2a41f8d9a4666b2a503d684086197-1795962726476-08807-_c3S5oCVn&aff_fsk=_c3S5oCVn&aff_platform=api-new-link-generate&sk=_c3S5oCVn&aff_trace_key=49b2a41f8d9a4666b2a503d684086197-1795962726476-08807-_c3S5oCVn&terminal_id=2f3b8ab28f9f4f388a6546f057389c77&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013424643680.html?aff_fcid=ba8c8c9e0db743d2b4c85150ff27cfea-1796058970795-07254-_c3S5oCVn&aff_fsk=_c3S5oCVn&aff_platform=api-new-link-generate&sk=_c3S5oCVn&aff_trace_key=ba8c8c9e0db743d2b4c85150ff27cfea-1796058970795-07254-_c3S5oCVn&terminal_id=089e66aca63149f4a74f3b18b335d1e3&afSmartRedirect=y",
       "item_id": "1005013424643680",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3S5oCVn",
       "broken_streak": 0
@@ -944,10 +955,10 @@
     {
       "id": "find-042-car-hud",
       "slug": "find-042-car-hud",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013465665510.html?aff_fcid=ab50c756efa74ac3aa366a84750583d9-1795962726521-06417-_c4Di8aBp&aff_fsk=_c4Di8aBp&aff_platform=api-new-link-generate&sk=_c4Di8aBp&aff_trace_key=ab50c756efa74ac3aa366a84750583d9-1795962726521-06417-_c4Di8aBp&terminal_id=dc038191783c4eefbe317669f7677ab5&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013465665510.html?aff_fcid=d79c4701949d40149a57dad48df82786-1796058970788-08059-_c4Di8aBp&aff_fsk=_c4Di8aBp&aff_platform=api-new-link-generate&sk=_c4Di8aBp&aff_trace_key=d79c4701949d40149a57dad48df82786-1796058970788-08059-_c4Di8aBp&terminal_id=e8209397eff346919c425ba351e941e8&afSmartRedirect=y",
       "item_id": "1005013465665510",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4Di8aBp",
       "broken_streak": 0
@@ -955,10 +966,10 @@
     {
       "id": "find-043-weather-station",
       "slug": "find-043-weather-station",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013378194490.html?aff_fcid=57952b05930e4c868f6dccf81ed1288e-1795962726556-02808-_c4OtCHi7&aff_fsk=_c4OtCHi7&aff_platform=api-new-link-generate&sk=_c4OtCHi7&aff_trace_key=57952b05930e4c868f6dccf81ed1288e-1795962726556-02808-_c4OtCHi7&terminal_id=89da2c8f855b4848bc52fdb4a0f47193&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013378194490.html?aff_fcid=8f34a73903f44d7ab056eb9584fc8739-1796058970824-03622-_c4OtCHi7&aff_fsk=_c4OtCHi7&aff_platform=api-new-link-generate&sk=_c4OtCHi7&aff_trace_key=8f34a73903f44d7ab056eb9584fc8739-1796058970824-03622-_c4OtCHi7&terminal_id=62a02ca5d7504b5eb6082e3417c79bce&afSmartRedirect=y",
       "item_id": "1005013378194490",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4OtCHi7",
       "broken_streak": 0
@@ -966,10 +977,10 @@
     {
       "id": "find-044-crepe-maker",
       "slug": "find-044-crepe-maker",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012787495948.html?pdp_npi=6%40dis%21EUR%2140.69%2134.59%21%21%21295.93%21251.57%21%400b8ded7b17933980289698844e0eb3%2112000059340411747%21affd%21%21%21%211%210%21&aff_fcid=32ee026248734d20b6a2ca04cd0715ca-1795962726549-04220-_c4FZQkEf&aff_fsk=_c4FZQkEf&aff_platform=portals-billboard-sea&sk=_c4FZQkEf&aff_trace_key=32ee026248734d20b6a2ca04cd0715ca-1795962726549-04220-_c4FZQkEf&terminal_id=d03a0d7335c2460f9a3d67c05e04bf26&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012787495948.html?pdp_npi=6%40dis%21EUR%2140.69%2134.59%21%21%21295.93%21251.57%21%400b8ded7b17933980289698844e0eb3%2112000059340411747%21affd%21%21%21%211%210%21&aff_fcid=32de13e1cd544b2286a4316e9041c551-1796058970916-07608-_c4FZQkEf&aff_fsk=_c4FZQkEf&aff_platform=portals-billboard-sea&sk=_c4FZQkEf&aff_trace_key=32de13e1cd544b2286a4316e9041c551-1796058970916-07608-_c4FZQkEf&terminal_id=3644b103c7694538a40cf0e37438bd1b&afSmartRedirect=y",
       "item_id": "1005012787495948",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4FZQkEf",
       "broken_streak": 0
@@ -977,10 +988,10 @@
     {
       "id": "find-045-white-noise",
       "slug": "find-045-white-noise",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010455609574.html?aff_fcid=1c2dd0c9489f438985628f02b7c29e00-1795962726637-07070-_c2vdmgzV&aff_fsk=_c2vdmgzV&aff_platform=api-new-link-generate&sk=_c2vdmgzV&aff_trace_key=1c2dd0c9489f438985628f02b7c29e00-1795962726637-07070-_c2vdmgzV&terminal_id=902014b690594e9d9bb59eb84497308b&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010455609574.html?aff_fcid=c31042d655ca48cd881d3d79c31a3acc-1796058970910-08262-_c2vdmgzV&aff_fsk=_c2vdmgzV&aff_platform=api-new-link-generate&sk=_c2vdmgzV&aff_trace_key=c31042d655ca48cd881d3d79c31a3acc-1796058970910-08262-_c2vdmgzV&terminal_id=3d8d28aa5ba64ba9b1eb2518cc7f5c74&afSmartRedirect=y",
       "item_id": "1005010455609574",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2vdmgzV",
       "broken_streak": 0
@@ -988,10 +999,10 @@
     {
       "id": "find-046-eye-massager",
       "slug": "find-046-eye-massager",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013227823025.html?aff_fcid=c8d1b2e1aff6485184933c4bee516607-1795962726687-03404-_c3JgcvaF&aff_fsk=_c3JgcvaF&aff_platform=api-new-link-generate&sk=_c3JgcvaF&aff_trace_key=c8d1b2e1aff6485184933c4bee516607-1795962726687-03404-_c3JgcvaF&terminal_id=129f0ba44e2d444aa0a746cf87b0314a&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013227823025.html?aff_fcid=a0e51125c28a44d09961a0e72779dab4-1796058970922-07943-_c3JgcvaF&aff_fsk=_c3JgcvaF&aff_platform=api-new-link-generate&sk=_c3JgcvaF&aff_trace_key=a0e51125c28a44d09961a0e72779dab4-1796058970922-07943-_c3JgcvaF&terminal_id=b1e6a113d7ef43eb8b33e068b550c202&afSmartRedirect=y",
       "item_id": "1005013227823025",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3JgcvaF",
       "broken_streak": 0
@@ -999,10 +1010,10 @@
     {
       "id": "find-047-scanner-pen",
       "slug": "find-047-scanner-pen",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005009393558411.html?aff_fcid=e088dc87dba7457a83eadf351b24ec7b-1795962726747-08884-_c3zvXssb&aff_fsk=_c3zvXssb&aff_platform=api-new-link-generate&sk=_c3zvXssb&aff_trace_key=e088dc87dba7457a83eadf351b24ec7b-1795962726747-08884-_c3zvXssb&terminal_id=e3b29c09f7cb4ebdb1b4503b49f5d22e&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009393558411.html?aff_fcid=3e2579bc3c864747818d55bac7ba01c5-1796058970987-03497-_c3zvXssb&aff_fsk=_c3zvXssb&aff_platform=api-new-link-generate&sk=_c3zvXssb&aff_trace_key=3e2579bc3c864747818d55bac7ba01c5-1796058970987-03497-_c3zvXssb&terminal_id=dc10963a39c74728828aeb22dea54211&afSmartRedirect=y",
       "item_id": "1005009393558411",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3zvXssb",
       "broken_streak": 0
@@ -1010,10 +1021,10 @@
     {
       "id": "find-048-hydroponic",
       "slug": "find-048-hydroponic",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:10+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005009692583631.html?aff_fcid=0f47b772c46b4de39ea66dcd7cdfb917-1795962726737-01607-_c4cd1xTz&aff_fsk=_c4cd1xTz&aff_platform=api-new-link-generate&sk=_c4cd1xTz&aff_trace_key=0f47b772c46b4de39ea66dcd7cdfb917-1795962726737-01607-_c4cd1xTz&terminal_id=9d383b26b52643bf89de2bed392baece&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009692583631.html?aff_fcid=575ebbbdb4954fb6ba6bec57a5287c83-1796058971049-07414-_c4cd1xTz&aff_fsk=_c4cd1xTz&aff_platform=api-new-link-generate&sk=_c4cd1xTz&aff_trace_key=575ebbbdb4954fb6ba6bec57a5287c83-1796058971049-07414-_c4cd1xTz&terminal_id=faf01a6c817449f9b5f50a4dcff9cb97&afSmartRedirect=y",
       "item_id": "1005009692583631",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4cd1xTz",
       "broken_streak": 0
@@ -1021,10 +1032,10 @@
     {
       "id": "find-049-electric-scrubber",
       "slug": "find-049-electric-scrubber",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012696773525.html?aff_fcid=bc764d0864594c2dbc5182579c45ac83-1795962726776-00633-_c3DTuBOx&aff_fsk=_c3DTuBOx&aff_platform=api-new-link-generate&sk=_c3DTuBOx&aff_trace_key=bc764d0864594c2dbc5182579c45ac83-1795962726776-00633-_c3DTuBOx&terminal_id=5408e2c49283468195e84946692897dd&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012696773525.html?aff_fcid=56f00757f3294d6b93661051e1b1884f-1796058971106-09843-_c3DTuBOx&aff_fsk=_c3DTuBOx&aff_platform=api-new-link-generate&sk=_c3DTuBOx&aff_trace_key=56f00757f3294d6b93661051e1b1884f-1796058971106-09843-_c3DTuBOx&terminal_id=c4c3aed525a842e1bd5937a88beec54e&afSmartRedirect=y",
       "item_id": "1005012696773525",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3DTuBOx",
       "broken_streak": 0
@@ -1032,10 +1043,10 @@
     {
       "id": "find-050-wine-opener",
       "slug": "find-050-wine-opener",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005009885733856.html?aff_fcid=e193c3ed8b5548b9b73ba2a8777dda18-1795962726833-01346-_c3zivzxH&aff_fsk=_c3zivzxH&aff_platform=api-new-link-generate&sk=_c3zivzxH&aff_trace_key=e193c3ed8b5548b9b73ba2a8777dda18-1795962726833-01346-_c3zivzxH&terminal_id=7a9708641f554100b3c6a47799664155&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009885733856.html?aff_fcid=8106dd2b1b7149a88742957be68116e3-1796058971105-06380-_c3zivzxH&aff_fsk=_c3zivzxH&aff_platform=api-new-link-generate&sk=_c3zivzxH&aff_trace_key=8106dd2b1b7149a88742957be68116e3-1796058971105-06380-_c3zivzxH&terminal_id=9eedc51b2c9f496094d98a61e3270dba&afSmartRedirect=y",
       "item_id": "1005009885733856",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3zivzxH",
       "broken_streak": 0
@@ -1043,10 +1054,10 @@
     {
       "id": "import-0032",
       "slug": "import-0032",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012931376534.html?aff_fcid=158eff47123a45539a4c53c4516a9add-1795962726898-01506-_c3uJg7dt&aff_fsk=_c3uJg7dt&aff_platform=api-new-link-generate&sk=_c3uJg7dt&aff_trace_key=158eff47123a45539a4c53c4516a9add-1795962726898-01506-_c3uJg7dt&terminal_id=8f6cbeebebf241ba9b918fe09fca70d9&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012931376534.html?aff_fcid=73dd1c4a55124ddb86b5717c067e8cc9-1796058971129-00584-_c3uJg7dt&aff_fsk=_c3uJg7dt&aff_platform=api-new-link-generate&sk=_c3uJg7dt&aff_trace_key=73dd1c4a55124ddb86b5717c067e8cc9-1796058971129-00584-_c3uJg7dt&terminal_id=9af9f96540074161991132a119d1d84d&afSmartRedirect=y",
       "item_id": "1005012931376534",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3uJg7dt",
       "broken_streak": 0
@@ -1054,10 +1065,10 @@
     {
       "id": "import-0042",
       "slug": "import-0042",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008032142642.html?aff_fcid=7e44829479814580a4040a0126198977-1795962726924-02807-_c41TNELp&aff_fsk=_c41TNELp&aff_platform=api-new-link-generate&sk=_c41TNELp&aff_trace_key=7e44829479814580a4040a0126198977-1795962726924-02807-_c41TNELp&terminal_id=eeda94bbf0594805a9bbfa3826171780&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008032142642.html?aff_fcid=599d3424c5e24f3e893a293cec911e2c-1796058971173-02103-_c41TNELp&aff_fsk=_c41TNELp&aff_platform=api-new-link-generate&sk=_c41TNELp&aff_trace_key=599d3424c5e24f3e893a293cec911e2c-1796058971173-02103-_c41TNELp&terminal_id=d5fb98926b254063a6d106e0233dd295&afSmartRedirect=y",
       "item_id": "1005008032142642",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c41TNELp",
       "broken_streak": 0
@@ -1065,10 +1076,10 @@
     {
       "id": "import-0001",
       "slug": "import-0001",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010274525972.html?aff_fcid=06be38b8fa1f4c52928389bb8b900654-1795962726949-07601-_c3KmGBa3&aff_fsk=_c3KmGBa3&aff_platform=api-new-link-generate&sk=_c3KmGBa3&aff_trace_key=06be38b8fa1f4c52928389bb8b900654-1795962726949-07601-_c3KmGBa3&terminal_id=5ac0dcd7d878478c9e9979d2e0607dcf&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010274525972.html?aff_fcid=88955ddd17784e4c90e3e8b84a344010-1796058971238-06692-_c3KmGBa3&aff_fsk=_c3KmGBa3&aff_platform=api-new-link-generate&sk=_c3KmGBa3&aff_trace_key=88955ddd17784e4c90e3e8b84a344010-1796058971238-06692-_c3KmGBa3&terminal_id=5a2841927e49474aa7e40717a8b83f91&afSmartRedirect=y",
       "item_id": "1005010274525972",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3KmGBa3",
       "broken_streak": 0
@@ -1076,10 +1087,10 @@
     {
       "id": "import-0010",
       "slug": "import-0010",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008453098012.html?aff_fcid=8cc24e86186245749830c73a203b181b-1795962727032-05910-_c3IO7CD5&aff_fsk=_c3IO7CD5&aff_platform=api-new-link-generate&sk=_c3IO7CD5&aff_trace_key=8cc24e86186245749830c73a203b181b-1795962727032-05910-_c3IO7CD5&terminal_id=7be19178ea5e446892affc2aedb33b63&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008453098012.html?aff_fcid=7b54459879f9448591bea22611259076-1796058971260-09078-_c3IO7CD5&aff_fsk=_c3IO7CD5&aff_platform=api-new-link-generate&sk=_c3IO7CD5&aff_trace_key=7b54459879f9448591bea22611259076-1796058971260-09078-_c3IO7CD5&terminal_id=6f662079d07e46a796de0652e17c6b12&afSmartRedirect=y",
       "item_id": "1005008453098012",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3IO7CD5",
       "broken_streak": 0
@@ -1087,10 +1098,10 @@
     {
       "id": "import-0070",
       "slug": "import-0070",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012809624235.html?aff_fcid=b76b8b3b1149492f9d8c83c35c2a95dc-1795962727050-00935-_c2wwRynh&aff_fsk=_c2wwRynh&aff_platform=api-new-link-generate&sk=_c2wwRynh&aff_trace_key=b76b8b3b1149492f9d8c83c35c2a95dc-1795962727050-00935-_c2wwRynh&terminal_id=adec489b92b04b9da8da31d6270f57f5&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012809624235.html?aff_fcid=990be55890244b05b93345dac761d3fa-1796058971289-07267-_c2wwRynh&aff_fsk=_c2wwRynh&aff_platform=api-new-link-generate&sk=_c2wwRynh&aff_trace_key=990be55890244b05b93345dac761d3fa-1796058971289-07267-_c2wwRynh&terminal_id=7738cd9e2119432586aa101b1b752862&afSmartRedirect=y",
       "item_id": "1005012809624235",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2wwRynh",
       "broken_streak": 0
@@ -1098,10 +1109,10 @@
     {
       "id": "import-0451",
       "slug": "import-0451",
-      "checked_at": "2026-11-29T14:32:06+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005010528801315.html?aff_fcid=c8259a16c4314b45aece0dfe45191164-1795962727085-04851-_c3OalL8P&aff_fsk=_c3OalL8P&aff_platform=api-new-link-generate&sk=_c3OalL8P&aff_trace_key=c8259a16c4314b45aece0dfe45191164-1795962727085-04851-_c3OalL8P&terminal_id=528897fc65c343a6a86eb4f43ec416cb&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005010528801315.html?aff_fcid=1bc63aeb3b094d438144f50d75cbd257-1796058971296-07499-_c3OalL8P&aff_fsk=_c3OalL8P&aff_platform=api-new-link-generate&sk=_c3OalL8P&aff_trace_key=1bc63aeb3b094d438144f50d75cbd257-1796058971296-07499-_c3OalL8P&terminal_id=0e6121b3107b4da4b9233f99d7d271f8&afSmartRedirect=y",
       "item_id": "1005010528801315",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3OalL8P",
       "broken_streak": 0
@@ -1109,10 +1120,10 @@
     {
       "id": "import-0041",
       "slug": "import-0041",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008603585460.html?aff_fcid=e3db72029d0940d484768abe6636d250-1795962727143-03918-_c3dePC59&aff_fsk=_c3dePC59&aff_platform=api-new-link-generate&sk=_c3dePC59&aff_trace_key=e3db72029d0940d484768abe6636d250-1795962727143-03918-_c3dePC59&terminal_id=748a11461e7141cb85029a77f85cd642&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008603585460.html?aff_fcid=99d7070692f54b9f94ae2b221156716b-1796058971372-02750-_c3dePC59&aff_fsk=_c3dePC59&aff_platform=api-new-link-generate&sk=_c3dePC59&aff_trace_key=99d7070692f54b9f94ae2b221156716b-1796058971372-02750-_c3dePC59&terminal_id=13a707d654354e15b94beeca518c7855&afSmartRedirect=y",
       "item_id": "1005008603585460",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3dePC59",
       "broken_streak": 0
@@ -1120,10 +1131,10 @@
     {
       "id": "import-0026",
       "slug": "import-0026",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013049109862.html?aff_fcid=b6b497f0f4d74a35b374a18b5e96eef7-1795962727222-00127-_c4UU4aZ5&aff_fsk=_c4UU4aZ5&aff_platform=api-new-link-generate&sk=_c4UU4aZ5&aff_trace_key=b6b497f0f4d74a35b374a18b5e96eef7-1795962727222-00127-_c4UU4aZ5&terminal_id=6250685d5ce34d92a2305cab157d6db1&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013049109862.html?aff_fcid=c623bff51daf44359cfcbdd5b1770dc8-1796058971385-02908-_c4UU4aZ5&aff_fsk=_c4UU4aZ5&aff_platform=api-new-link-generate&sk=_c4UU4aZ5&aff_trace_key=c623bff51daf44359cfcbdd5b1770dc8-1796058971385-02908-_c4UU4aZ5&terminal_id=49bd5ebf949c4bc29cc4dc74d94ea880&afSmartRedirect=y",
       "item_id": "1005013049109862",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4UU4aZ5",
       "broken_streak": 0
@@ -1131,10 +1142,10 @@
     {
       "id": "import-0051",
       "slug": "import-0051",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013083552611.html?aff_fcid=f60f0cac92c94f7a8d5ee0fc48453998-1795962727246-08812-_c3f9uuZ9&aff_fsk=_c3f9uuZ9&aff_platform=api-new-link-generate&sk=_c3f9uuZ9&aff_trace_key=f60f0cac92c94f7a8d5ee0fc48453998-1795962727246-08812-_c3f9uuZ9&terminal_id=9cb8679ace5849cbb3a71af77b4846c5&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013083552611.html?aff_fcid=959e85c77f8b4c27ae95bba4295577ff-1796058971409-05216-_c3f9uuZ9&aff_fsk=_c3f9uuZ9&aff_platform=api-new-link-generate&sk=_c3f9uuZ9&aff_trace_key=959e85c77f8b4c27ae95bba4295577ff-1796058971409-05216-_c3f9uuZ9&terminal_id=958134b850cb4a118d13806fe5d054b8&afSmartRedirect=y",
       "item_id": "1005013083552611",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3f9uuZ9",
       "broken_streak": 0
@@ -1142,10 +1153,10 @@
     {
       "id": "import-0057",
       "slug": "import-0057",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012278726601.html?aff_fcid=b78bcb3d141d489d98646b6548109025-1795962727261-01624-_c3eomgfv&aff_fsk=_c3eomgfv&aff_platform=api-new-link-generate&sk=_c3eomgfv&aff_trace_key=b78bcb3d141d489d98646b6548109025-1795962727261-01624-_c3eomgfv&terminal_id=d0111684374f4b9bb45f909472c36118&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012278726601.html?aff_fcid=b50d45362a584e3c97dcd11825be83a8-1796058971416-03257-_c3eomgfv&aff_fsk=_c3eomgfv&aff_platform=api-new-link-generate&sk=_c3eomgfv&aff_trace_key=b50d45362a584e3c97dcd11825be83a8-1796058971416-03257-_c3eomgfv&terminal_id=39c20889a9d54ec09396a3cf1b309a9e&afSmartRedirect=y",
       "item_id": "1005012278726601",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3eomgfv",
       "broken_streak": 0
@@ -1153,10 +1164,10 @@
     {
       "id": "import-0074",
       "slug": "import-0074",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008707184695.html?aff_fcid=fefbce7bac344868a4fe82d2f698a473-1795962727532-01769-_c4qtl4o3&aff_fsk=_c4qtl4o3&aff_platform=api-new-link-generate&sk=_c4qtl4o3&aff_trace_key=fefbce7bac344868a4fe82d2f698a473-1795962727532-01769-_c4qtl4o3&terminal_id=b51fe77d7c7b4af39f5963d18ec77423&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008707184695.html?aff_fcid=416246877d38404c9638a36f9dd1f587-1796058971520-03360-_c4qtl4o3&aff_fsk=_c4qtl4o3&aff_platform=api-new-link-generate&sk=_c4qtl4o3&aff_trace_key=416246877d38404c9638a36f9dd1f587-1796058971520-03360-_c4qtl4o3&terminal_id=090a4bce773b47e1845b82bf4d448643&afSmartRedirect=y",
       "item_id": "1005008707184695",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4qtl4o3",
       "broken_streak": 0
@@ -1164,10 +1175,10 @@
     {
       "id": "import-0093",
       "slug": "import-0093",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005006165666836.html?aff_fcid=169b7850e8344359bcf7bb22173cc6d5-1795962727412-09990-_c3yFS191&aff_fsk=_c3yFS191&aff_platform=api-new-link-generate&sk=_c3yFS191&aff_trace_key=169b7850e8344359bcf7bb22173cc6d5-1795962727412-09990-_c3yFS191&terminal_id=f3dc241d1aa74c7c9424eb69d5818867&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005006165666836.html?aff_fcid=ce30c18b29814c5ba53d5821c4ed5ed6-1796058971523-02982-_c3yFS191&aff_fsk=_c3yFS191&aff_platform=api-new-link-generate&sk=_c3yFS191&aff_trace_key=ce30c18b29814c5ba53d5821c4ed5ed6-1796058971523-02982-_c3yFS191&terminal_id=24e55798053143cca3cd747ae0dcccf2&afSmartRedirect=y",
       "item_id": "1005006165666836",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3yFS191",
       "broken_streak": 0
@@ -1175,10 +1186,10 @@
     {
       "id": "import-0117",
       "slug": "import-0117",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012289023528.html?aff_fcid=bc39587957374813a359dffa080b7027-1795962727427-06926-_c3drRIdd&aff_fsk=_c3drRIdd&aff_platform=api-new-link-generate&sk=_c3drRIdd&aff_trace_key=bc39587957374813a359dffa080b7027-1795962727427-06926-_c3drRIdd&terminal_id=51b5f98f724e45e69f0de6df4a5601c3&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012289023528.html?aff_fcid=c55d629e2ccc4fd89a5b1a6299e2601a-1796058971528-05610-_c3drRIdd&aff_fsk=_c3drRIdd&aff_platform=api-new-link-generate&sk=_c3drRIdd&aff_trace_key=c55d629e2ccc4fd89a5b1a6299e2601a-1796058971528-05610-_c3drRIdd&terminal_id=d3b7b3296b5b4e3c9a835827ba190d3b&afSmartRedirect=y",
       "item_id": "1005012289023528",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3drRIdd",
       "broken_streak": 0
@@ -1186,10 +1197,10 @@
     {
       "id": "import-0119",
       "slug": "import-0119",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005011692496508.html?aff_fcid=1c563ab0bfb04c8eb8844388536af9c2-1795962727444-02243-_c3cO9jb9&aff_fsk=_c3cO9jb9&aff_platform=api-new-link-generate&sk=_c3cO9jb9&aff_trace_key=1c563ab0bfb04c8eb8844388536af9c2-1795962727444-02243-_c3cO9jb9&terminal_id=221f92ca2b1e462eaa55d925d38f468e&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005011692496508.html?aff_fcid=e6da37fb9848497aa19d929fcb2e322f-1796058971528-05697-_c3cO9jb9&aff_fsk=_c3cO9jb9&aff_platform=api-new-link-generate&sk=_c3cO9jb9&aff_trace_key=e6da37fb9848497aa19d929fcb2e322f-1796058971528-05697-_c3cO9jb9&terminal_id=f2e8e82373154f40a3d283c2d3b1ff24&afSmartRedirect=y",
       "item_id": "1005011692496508",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3cO9jb9",
       "broken_streak": 0
@@ -1197,10 +1208,10 @@
     {
       "id": "import-0104",
       "slug": "import-0104",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005009637190232.html?aff_fcid=c2b9a451c84d41b48e7c2288553b021e-1795962727586-09499-_c4lQa8qJ&aff_fsk=_c4lQa8qJ&aff_platform=api-new-link-generate&sk=_c4lQa8qJ&aff_trace_key=c2b9a451c84d41b48e7c2288553b021e-1795962727586-09499-_c4lQa8qJ&terminal_id=b4e62c1ee89f48268180c491d0508d10&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005009637190232.html?aff_fcid=66a3658001b94187ba865a464d4e5fab-1796058971646-08955-_c4lQa8qJ&aff_fsk=_c4lQa8qJ&aff_platform=api-new-link-generate&sk=_c4lQa8qJ&aff_trace_key=66a3658001b94187ba865a464d4e5fab-1796058971646-08955-_c4lQa8qJ&terminal_id=ac576da590474391bbb735f0b8c24ced&afSmartRedirect=y",
       "item_id": "1005009637190232",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4lQa8qJ",
       "broken_streak": 0
@@ -1208,10 +1219,10 @@
     {
       "id": "import-0488",
       "slug": "import-0488",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012595701916.html?aff_fcid=4ca2d814031541a88606880c32c697fc-1795962727575-01772-_c4pVywKX&aff_fsk=_c4pVywKX&aff_platform=api-new-link-generate&sk=_c4pVywKX&aff_trace_key=4ca2d814031541a88606880c32c697fc-1795962727575-01772-_c4pVywKX&terminal_id=a39c999b4b9c47939ed1126d5ac4b071&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012595701916.html?aff_fcid=88a679412c094107b8920b5150e7a625-1796058971681-00791-_c4pVywKX&aff_fsk=_c4pVywKX&aff_platform=api-new-link-generate&sk=_c4pVywKX&aff_trace_key=88a679412c094107b8920b5150e7a625-1796058971681-00791-_c4pVywKX&terminal_id=904cbbfa9af14dbaadb2b93046cfc2fb&afSmartRedirect=y",
       "item_id": "1005012595701916",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4pVywKX",
       "broken_streak": 0
@@ -1219,10 +1230,10 @@
     {
       "id": "import-0499",
       "slug": "import-0499",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013466553225.html?aff_fcid=75edcb1bf19e430c980a5947d3b7940e-1795962727669-00106-_c3vJPfx9&aff_fsk=_c3vJPfx9&aff_platform=api-new-link-generate&sk=_c3vJPfx9&aff_trace_key=75edcb1bf19e430c980a5947d3b7940e-1795962727669-00106-_c3vJPfx9&terminal_id=3189f3ff26264b61bbeb1118bde71d1d&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013466553225.html?aff_fcid=3ae489bec746454ebf7752947a9a167e-1796058971652-01261-_c3vJPfx9&aff_fsk=_c3vJPfx9&aff_platform=api-new-link-generate&sk=_c3vJPfx9&aff_trace_key=3ae489bec746454ebf7752947a9a167e-1796058971652-01261-_c3vJPfx9&terminal_id=4370e45a8e9048b3ba254d2917d26ec9&afSmartRedirect=y",
       "item_id": "1005013466553225",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3vJPfx9",
       "broken_streak": 0
@@ -1230,10 +1241,10 @@
     {
       "id": "import-0129",
       "slug": "import-0129",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013363359765.html?aff_fcid=57712510d8b740dab263bc7e1034333d-1795962727710-00943-_c3GTHC47&aff_fsk=_c3GTHC47&aff_platform=api-new-link-generate&sk=_c3GTHC47&aff_trace_key=57712510d8b740dab263bc7e1034333d-1795962727710-00943-_c3GTHC47&terminal_id=d6057d439133491e91e1efd290364e29&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013363359765.html?aff_fcid=c9741742543f422d94508f8b89d01ca9-1796058971680-02679-_c3GTHC47&aff_fsk=_c3GTHC47&aff_platform=api-new-link-generate&sk=_c3GTHC47&aff_trace_key=c9741742543f422d94508f8b89d01ca9-1796058971680-02679-_c3GTHC47&terminal_id=6d497ebb1b2e4aaa8ca60c261cdbaccc&afSmartRedirect=y",
       "item_id": "1005013363359765",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3GTHC47",
       "broken_streak": 0
@@ -1241,10 +1252,10 @@
     {
       "id": "import-0211",
       "slug": "import-0211",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013169167872.html?aff_fcid=5935ad939e6d4bfeb18d3fb801862f62-1795962727732-00340-_c4dBm2Z5&aff_fsk=_c4dBm2Z5&aff_platform=api-new-link-generate&sk=_c4dBm2Z5&aff_trace_key=5935ad939e6d4bfeb18d3fb801862f62-1795962727732-00340-_c4dBm2Z5&terminal_id=ecf4c94829514f9e86904ed70833ee65&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013169167872.html?aff_fcid=27f3234e59ad4fa796b0ded5a318a4f7-1796058971760-08871-_c4dBm2Z5&aff_fsk=_c4dBm2Z5&aff_platform=api-new-link-generate&sk=_c4dBm2Z5&aff_trace_key=27f3234e59ad4fa796b0ded5a318a4f7-1796058971760-08871-_c4dBm2Z5&terminal_id=91db143f5f164f7ca2361e7138ae9d17&afSmartRedirect=y",
       "item_id": "1005013169167872",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4dBm2Z5",
       "broken_streak": 0
@@ -1252,10 +1263,10 @@
     {
       "id": "import-0216",
       "slug": "import-0216",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013008804363.html?aff_fcid=901dc78274494ef7ab0984b3504bee78-1795962727807-01529-_c3V4KLEb&aff_fsk=_c3V4KLEb&aff_platform=api-new-link-generate&sk=_c3V4KLEb&aff_trace_key=901dc78274494ef7ab0984b3504bee78-1795962727807-01529-_c3V4KLEb&terminal_id=2dbd5a5bc3114d839728767fd93af5a4&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013008804363.html?aff_fcid=e6cf2dc1a98e447e8db8fc9b89e09078-1796058971780-04147-_c3V4KLEb&aff_fsk=_c3V4KLEb&aff_platform=api-new-link-generate&sk=_c3V4KLEb&aff_trace_key=e6cf2dc1a98e447e8db8fc9b89e09078-1796058971780-04147-_c3V4KLEb&terminal_id=af97c7b6d7f448b9b327497e479187a2&afSmartRedirect=y",
       "item_id": "1005013008804363",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3V4KLEb",
       "broken_streak": 0
@@ -1263,10 +1274,10 @@
     {
       "id": "import-0231",
       "slug": "import-0231",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013323272142.html?aff_fcid=360152dc5c2442db90d474ddcf5def00-1795962727838-08254-_c2w6YSzz&aff_fsk=_c2w6YSzz&aff_platform=api-new-link-generate&sk=_c2w6YSzz&aff_trace_key=360152dc5c2442db90d474ddcf5def00-1795962727838-08254-_c2w6YSzz&terminal_id=a0bd7853e1e140f0943cf1bff5188800&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013323272142.html?aff_fcid=dee8485b2803447694e3fdf96f8511af-1796058971799-03009-_c2w6YSzz&aff_fsk=_c2w6YSzz&aff_platform=api-new-link-generate&sk=_c2w6YSzz&aff_trace_key=dee8485b2803447694e3fdf96f8511af-1796058971799-03009-_c2w6YSzz&terminal_id=278c7d9c8eee41f38ea1e0a808de2cc4&afSmartRedirect=y",
       "item_id": "1005013323272142",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2w6YSzz",
       "broken_streak": 0
@@ -1274,10 +1285,10 @@
     {
       "id": "import-0530",
       "slug": "import-0530",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005013088900668.html?aff_fcid=da9d8d47f3d14844bc8fa368c0c0f3b9-1795962727856-07079-_c3R1zuKJ&aff_fsk=_c3R1zuKJ&aff_platform=api-new-link-generate&sk=_c3R1zuKJ&aff_trace_key=da9d8d47f3d14844bc8fa368c0c0f3b9-1795962727856-07079-_c3R1zuKJ&terminal_id=485f7e5b33b14e2fa141e3daf7bb4ab9&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005013088900668.html?aff_fcid=1395553604644c71aca3221e28b9127a-1796058971806-03419-_c3R1zuKJ&aff_fsk=_c3R1zuKJ&aff_platform=api-new-link-generate&sk=_c3R1zuKJ&aff_trace_key=1395553604644c71aca3221e28b9127a-1796058971806-03419-_c3R1zuKJ&terminal_id=b109fec1f07a49bca819993def00114e&afSmartRedirect=y",
       "item_id": "1005013088900668",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3R1zuKJ",
       "broken_streak": 0
@@ -1285,10 +1296,10 @@
     {
       "id": "import-0545",
       "slug": "import-0545",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005012904650795.html?aff_fcid=a2e4abd1bcff45d0bb35a3320aaf8d57-1795962727889-04924-_c2REswJp&aff_fsk=_c2REswJp&aff_platform=api-new-link-generate&sk=_c2REswJp&aff_trace_key=a2e4abd1bcff45d0bb35a3320aaf8d57-1795962727889-04924-_c2REswJp&terminal_id=e8f16d97c2664ec3bf1beca86799b9b3&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005012904650795.html?aff_fcid=89d4df3851314d2eb986e9ed6d067c9f-1796058971880-04523-_c2REswJp&aff_fsk=_c2REswJp&aff_platform=api-new-link-generate&sk=_c2REswJp&aff_trace_key=89d4df3851314d2eb986e9ed6d067c9f-1796058971880-04523-_c2REswJp&terminal_id=9b96a5b53f8e4452bd91dfd69c31611b&afSmartRedirect=y",
       "item_id": "1005012904650795",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2REswJp",
       "broken_streak": 0
@@ -1296,10 +1307,10 @@
     {
       "id": "import-0064",
       "slug": "import-0064",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005008888378454.html?aff_fcid=a0a66ebd91f04c638204d79cbd7b588d-1795962728024-01250-_c3oRU14R&aff_fsk=_c3oRU14R&aff_platform=api-new-link-generate&sk=_c3oRU14R&aff_trace_key=a0a66ebd91f04c638204d79cbd7b588d-1795962728024-01250-_c3oRU14R&terminal_id=bfe6e284c36d49bbaf2c2a44fdd143c3&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005008888378454.html?aff_fcid=14ad5bb93be64fb19f1d3e8db53e5de7-1796058971894-09856-_c3oRU14R&aff_fsk=_c3oRU14R&aff_platform=api-new-link-generate&sk=_c3oRU14R&aff_trace_key=14ad5bb93be64fb19f1d3e8db53e5de7-1796058971894-09856-_c3oRU14R&terminal_id=b3d4fcf3f06449ce9b2a27fbe450e031&afSmartRedirect=y",
       "item_id": "1005008888378454",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3oRU14R",
       "broken_streak": 0
@@ -1307,10 +1318,10 @@
     {
       "id": "katord-wifi-repeater",
       "slug": "katord-wifi-repeater",
-      "checked_at": "2026-11-29T14:32:07+00:00",
+      "checked_at": "2026-11-30T17:16:11+00:00",
       "status": "RESOLVED",
       "reason": "PRODUCT_DESTINATION_ONLY",
-      "dest": "https://www.aliexpress.com/item/1005011800659333.html?aff_fcid=a6436322f3364918a7d46fec3b8519d9-1795962728041-09352-_c3fpWRgn&aff_fsk=_c3fpWRgn&aff_platform=api-new-link-generate&sk=_c3fpWRgn&aff_trace_key=a6436322f3364918a7d46fec3b8519d9-1795962728041-09352-_c3fpWRgn&terminal_id=f320a3a74d4a4e169974630681ed49d3&afSmartRedirect=y",
+      "dest": "https://www.aliexpress.com/item/1005011800659333.html?aff_fcid=22833a751a674fbdae8d25d693b642d2-1796058971936-07782-_c3fpWRgn&aff_fsk=_c3fpWRgn&aff_platform=api-new-link-generate&sk=_c3fpWRgn&aff_trace_key=22833a751a674fbdae8d25d693b642d2-1796058971936-07782-_c3fpWRgn&terminal_id=595b85c32fe64f1692841393ce8c0108&afSmartRedirect=y",
       "item_id": "1005011800659333",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3fpWRgn",
       "broken_streak": 0

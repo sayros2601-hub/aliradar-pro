@@ -76,6 +76,20 @@
       "updated": "2026-11-29",
       "reason": "market_seo_enrichment",
       "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/products/auto-1005009247638308/": {
+      "title": "Мини-токарный станок",
+      "description": "Настольный мини-токарный станок для точной обработки металлических моделей и изготовления деталей с регулируемой скоростью вращения.",
+      "updated": "2026-11-30",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/pt/products/auto-1005009247638308/": {
+      "title": "mini torno de bancada",
+      "description": "Equipamento compacto para fabricação e modelagem com controle de velocidade variável, ideal para você trabalhar com metal e criar peças artesanais.",
+      "updated": "2026-11-30",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     }
   }
 }
