@@ -117,6 +117,21 @@
       "content_type": "image/webp",
       "sha256": "7a144b9a976772fd76d59e0f7144870427e2239d324be7ccbbcfa02f4fcda803"
     },
+    "assets/images/auto-1005009247638308-v2.webp": {
+      "bytes": 294982,
+      "content_type": "image/webp",
+      "sha256": "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9"
+    },
+    "assets/images/auto-1005009247638308-v3.webp": {
+      "bytes": 428018,
+      "content_type": "image/webp",
+      "sha256": "c78e9457d56ec845aa63990de4389119fcf262b17800ff495dcb6194b42a157d"
+    },
+    "assets/images/auto-1005009247638308.webp": {
+      "bytes": 362286,
+      "content_type": "image/webp",
+      "sha256": "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3"
+    },
     "assets/images/auto-1005009410831317-chatgpt-20261115.webp": {
       "bytes": 141222,
       "content_type": "image/webp",
@@ -2736,6 +2751,51 @@
       "bytes": 33030,
       "content_type": "image/webp",
       "sha256": "1d7c5938a79df6433ee54ced42d98aa6b89d9215787c125a820efba7dd00a96e"
+    },
+    "assets/thumbs/auto-1005009247638308-320.webp": {
+      "bytes": 11736,
+      "content_type": "image/webp",
+      "sha256": "b4ec63e87cd41222c7544aeeff0b68f2bbd0726562a05670e0ec01d495205c7f"
+    },
+    "assets/thumbs/auto-1005009247638308-480.webp": {
+      "bytes": 20760,
+      "content_type": "image/webp",
+      "sha256": "8e739d70745c07c1e33d4f499b7179d70fd1ca21e107859cfb4b12eff278603d"
+    },
+    "assets/thumbs/auto-1005009247638308-800.webp": {
+      "bytes": 42594,
+      "content_type": "image/webp",
+      "sha256": "85f501057a179ab0bbfec693ce7a33efcba4a995c28f5609b2fb1debef02ad45"
+    },
+    "assets/thumbs/auto-1005009247638308-v2-320.webp": {
+      "bytes": 10510,
+      "content_type": "image/webp",
+      "sha256": "1dcabc67edd94b4ee5fcb86e331a10bdab744171ee6a2dc0c493499c8d8b570b"
+    },
+    "assets/thumbs/auto-1005009247638308-v2-480.webp": {
+      "bytes": 17532,
+      "content_type": "image/webp",
+      "sha256": "a80ac58a2ae6dcc293f5a05e7b64c938d1ae62f3237bd5dda0da08677fbb9c94"
+    },
+    "assets/thumbs/auto-1005009247638308-v2-800.webp": {
+      "bytes": 34588,
+      "content_type": "image/webp",
+      "sha256": "d1174721f61ff83aa8e1e3626ef440b349fd452f8b454f2167493e8da16f9b01"
+    },
+    "assets/thumbs/auto-1005009247638308-v3-320.webp": {
+      "bytes": 11710,
+      "content_type": "image/webp",
+      "sha256": "747a503723b07e02fc619ade6d0a0ed63ec0527eea67593020f1ef66a6bb6aac"
+    },
+    "assets/thumbs/auto-1005009247638308-v3-480.webp": {
+      "bytes": 18938,
+      "content_type": "image/webp",
+      "sha256": "a87b254709d5a1cef8f74dc6c4ad5f7e45b12654f68d675b342889eaac564b91"
+    },
+    "assets/thumbs/auto-1005009247638308-v3-800.webp": {
+      "bytes": 35406,
+      "content_type": "image/webp",
+      "sha256": "0bcd6b0891166722d14a2385305a48ea24feb52e4b53033105eb332b8119fd39"
     },
     "assets/thumbs/auto-1005009410831317-chatgpt-20261115-320.webp": {
       "bytes": 15928,
