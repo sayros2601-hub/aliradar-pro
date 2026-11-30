@@ -215,16 +215,77 @@
       "reviewed_at": 1796038685.0065243
     },
     {
-      "generation_attempts": {}
+      "generation_attempts": {
+        "2b3fd2a90d15367333f59904293fa5b5e2fbdf76d94789c35adffd11e85a7324": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The image correctly shows the mini metal lathe machine in a realistic working/result environment setup with wooden beads, calipers, and carving tools, perfectly aligning with the product title and requested role."
+        ]
+      },
+      "source_file": "reference-2b3fd2a90d15367333f59904293fa5b5e2fbdf76d94789c35adffd11e85a7324.png",
+      "source_sha256": "2b3fd2a90d15367333f59904293fa5b5e2fbdf76d94789c35adffd11e85a7324",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S319046877a0e44d4bbb38104aecc16feh.jpg",
+      "original_sha256": "abac3c81d1e15acb90e9663f31d8eadfd117664d231c9093f9a306e7a1ed339a",
+      "output_file": "result-c78e9457d56ec845aa63990de4389119fcf262b17800ff495dcb6194b42a157d.webp",
+      "image_sha256": "c78e9457d56ec845aa63990de4389119fcf262b17800ff495dcb6194b42a157d",
+      "metrics": {
+        "fg_width": 890,
+        "fg_height": 762,
+        "fg_max_side": 890,
+        "fg_min_side": 762,
+        "upscale_ratio": 1.0,
+        "sharpness": 25.252,
+        "fg_mean_luma": 127.05,
+        "fg_luma_std": 68.65,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.027,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The image correctly shows the mini metal lathe machine in a realistic working/result environment setup with wooden beads, calipers, and carving tools, perfectly aligning with the product title and requested role."
+        ]
+      },
+      "prior_image_sha256": [
+        "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3",
+        "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9"
+      ],
+      "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+      "source_title_sha256": "95e98c74382acf985410cd36bf0d9fa3b05d3a0c195d41e47c130144e2e95395",
+      "reviewed_at": 1796045640.597274
     }
   ],
   "created_at": 1795952737.6187544,
   "deferrals": 2,
-  "lease_owner": "57c95ec0cd16414abaad7c4c40c08442",
+  "lease_owner": "e862cb7e8c4c45d9beef20ecbdf98856",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 1796038941.501631,
-  "source_refresh_after": 1796039140.4387336,
+  "status": "ready",
+  "next_attempt": 0,
+  "source_refresh_after": 1796131936.9622557,
   "source_version": "80324e8b7474a1adc89380fbb74d7f9afda5ef5e14e4798997e040edf8ce2459",
   "effort_versions": {
     "80324e8b7474a1adc89380fbb74d7f9afda5ef5e14e4798997e040edf8ce2459": [
@@ -253,8 +314,15 @@
         "last_code": "materialization_interrupted"
       },
       {
-        "materializations": 0,
-        "events": [],
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "2b3fd2a90d15367333f59904293fa5b5e2fbdf76d94789c35adffd11e85a7324",
+            "at": 1796045537.5342348,
+            "code": "pending_review",
+            "image_sha256": "c78e9457d56ec845aa63990de4389119fcf262b17800ff495dcb6194b42a157d"
+          }
+        ],
         "last_code": "materialization_interrupted"
       }
     ]
@@ -299,6 +367,25 @@
           "The application shot clearly shows the mini metal lathe being handled and supported, accurately depicting its features and maintaining full consistency with the hero product image."
         ]
       }
+    },
+    "c78e9457d56ec845aa63990de4389119fcf262b17800ff495dcb6194b42a157d": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The image correctly shows the mini metal lathe machine in a realistic working/result environment setup with wooden beads, calipers, and carving tools, perfectly aligning with the product title and requested role."
+        ]
+      }
     }
   },
   "identity_source": {
@@ -307,5 +394,5 @@
     "sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
     "original_sha256": "93c9f4d3b44e78eeb3e3c68dfa6e189748f46d596e6cf699a590b088ba0aa081"
   },
-  "reason": "cf_image_daily_budget"
+  "reason": ""
 }
