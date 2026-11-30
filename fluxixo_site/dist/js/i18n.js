@@ -7199,6 +7199,48 @@
       ],
       "description": "מכשיר ידני זה עשוי עץ איכותי וכולל קערת סיבוב ייעודית להטענת חרוזים ושרשראות קטנות במהלך הכנת תכשיטי אופנה ודברי יצירה שונים. בטרם השלמת ההזמנה, ודאו כי מידות קערת העץ ומנגנון ההפעלה הידני תואמים בדיוק את דרישות העבודה שלכם."
     }
+  },
+  "auto-1005009247638308": {
+    "en": {
+      "name": "Compact Benchtop Metal Lathe for DIY Modeling",
+      "headline": [
+        "Precision desktop lathe",
+        "Variable speed for crafts"
+      ],
+      "description": "This miniature benchtop machine is designed for detailed model processing and bead making with adjustable speed control for various tasks. Before placing your order, verify your workspace dimensions and ensure the device specifications match your specific project requirements."
+    },
+    "pt": {
+      "name": "mini torno de bancada para metal e modelagem",
+      "headline": [
+        "Torno de precisão compacto",
+        "Velocidade ajustável caseira"
+      ],
+      "description": "Este equipamento compacto de bancada foi desenvolvido para fabricação de contas e processamento artesanal de modelos com controle variável de velocidade. Antes de finalizar a compra, verifique as dimensões do espaço de trabalho e confirme se as especificações atendem às suas necessidades."
+    },
+    "es": {
+      "name": "Mini torno de banco para metal y modelismo",
+      "headline": [
+        "Torno compacto de precisión",
+        "Velocidad ajustable casera"
+      ],
+      "description": "Este equipo de banco en miniatura está diseñado para la creación de cuentas y el procesamiento de modelos artesanales con control variable de velocidad. Antes de confirmar tu pedido, verifica las medidas de tu espacio de trabajo y asegúrate de que las especificaciones coincidan con tus proyectos."
+    },
+    "fr": {
+      "name": "Mini tour de établi pour métal et modélisme",
+      "headline": [
+        "Tour compact de précision",
+        "Vitesse variable pour loisirs"
+      ],
+      "description": "Cet appareil de table compact est conçu pour la fabrication de perles et le façonnage de modèles réduits grâce à une commande de vitesse variable. Avant de passer commande, vérifiez les dimensions de votre espace de travail et assurez-vous que les caractéristiques techniques correspondent à vos projets."
+    },
+    "he": {
+      "name": "מחרטת מתכת שולחנית מיניאטורית ליצירת דגמים וחרוזים",
+      "headline": [
+        "מחרטת דיוק שולחנית קומפקטית",
+        "מהירות משתנה לעבודות DIY"
+      ],
+      "description": "מכשיר שולחני קומפקטי זה מיועד לעיבוד דגמים מדויק ולהכנת חרוזים עם שליטה משתנה במהירות העבודה. בטרם ביצוע ההזמנה, בדקו את מידות סביבת העבודה שלכם וודאו שהמאפיינים הטכניים מתאימים לפרויקטים המתוכננים."
+    }
   }
 };
 
