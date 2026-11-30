@@ -110,13 +110,12 @@
       "next_attempt": "2026-11-29T21:07:04.199673+00:00"
     },
     "2026-11-30": {
-      "status": "waiting",
+      "status": "preparing",
       "reserved_count": 1,
       "baseline_count": 0,
       "utc_day": "2026-11-30",
-      "reserved_at": "2026-11-30T11:31:49.901924+00:00",
-      "retries": 0,
-      "next_attempt": "2026-11-30T13:10:06.895578+00:00"
+      "reserved_at": "2026-11-30T13:31:45.330526+00:00",
+      "retries": 0
     }
   }
 }
