@@ -87,37 +87,220 @@
   ],
   "slots": [
     {
-      "generation_attempts": {}
+      "generation_attempts": {
+        "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the title and requested variant.",
+          "The hero image effectively showcases the mini metal lathe in a contextual desktop setting with relevant accessories like beads and precision tools.",
+          "All physical features, proportions, colors, and markings are consistent across the reference images and free of defects."
+        ]
+      },
+      "source_file": "reference-d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78.png",
+      "source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6a6a1e2820174b98a1705d1e8aafdca0Y.jpg",
+      "original_sha256": "93c9f4d3b44e78eeb3e3c68dfa6e189748f46d596e6cf699a590b088ba0aa081",
+      "output_file": "hero-0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3.webp",
+      "image_sha256": "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3",
+      "metrics": {
+        "fg_width": 890,
+        "fg_height": 544,
+        "fg_max_side": 890,
+        "fg_min_side": 544,
+        "upscale_ratio": 1.0,
+        "sharpness": 36.691,
+        "fg_mean_luma": 134.54,
+        "fg_luma_std": 67.41,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.03,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the title and requested variant.",
+          "The hero image effectively showcases the mini metal lathe in a contextual desktop setting with relevant accessories like beads and precision tools.",
+          "All physical features, proportions, colors, and markings are consistent across the reference images and free of defects."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+      "source_title_sha256": "95e98c74382acf985410cd36bf0d9fa3b05d3a0c195d41e47c130144e2e95395",
+      "reviewed_at": 1796038656.9468977
     },
-    {},
-    {}
+    {
+      "generation_attempts": {
+        "9e38d1479d14a999b3fa76a1fb5e237c65e6e93834f401efdd91ae8db352390d": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The application shot clearly shows the mini metal lathe being handled and supported, accurately depicting its features and maintaining full consistency with the hero product image."
+        ]
+      },
+      "source_file": "reference-9e38d1479d14a999b3fa76a1fb5e237c65e6e93834f401efdd91ae8db352390d.png",
+      "source_sha256": "9e38d1479d14a999b3fa76a1fb5e237c65e6e93834f401efdd91ae8db352390d",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S65bbe15fe0e748df88f54931054866e3g.jpg",
+      "original_sha256": "85f417e8fc688623b883ebd34881b9d3eddc17794643947f5a1a9ab9dd865451",
+      "output_file": "application-043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9.webp",
+      "image_sha256": "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9",
+      "metrics": {
+        "fg_width": 636,
+        "fg_height": 890,
+        "fg_max_side": 890,
+        "fg_min_side": 636,
+        "upscale_ratio": 1.0,
+        "sharpness": 32.21,
+        "fg_mean_luma": 142.52,
+        "fg_luma_std": 59.25,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.056,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The application shot clearly shows the mini metal lathe being handled and supported, accurately depicting its features and maintaining full consistency with the hero product image."
+        ]
+      },
+      "prior_image_sha256": [
+        "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3"
+      ],
+      "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+      "source_title_sha256": "95e98c74382acf985410cd36bf0d9fa3b05d3a0c195d41e47c130144e2e95395",
+      "reviewed_at": 1796038685.0065243
+    },
+    {
+      "generation_attempts": {}
+    }
   ],
   "created_at": 1795952737.6187544,
-  "deferrals": 1,
-  "lease_owner": "a89716b42ea8477eb3a0b04087624ee7",
+  "deferrals": 2,
+  "lease_owner": "57c95ec0cd16414abaad7c4c40c08442",
   "lease_until": 0,
   "status": "waiting",
-  "next_attempt": 1796038335.6703248,
+  "next_attempt": 1796038941.501631,
   "source_refresh_after": 1796039140.4387336,
   "source_version": "80324e8b7474a1adc89380fbb74d7f9afda5ef5e14e4798997e040edf8ce2459",
   "effort_versions": {
     "80324e8b7474a1adc89380fbb74d7f9afda5ef5e14e4798997e040edf8ce2459": [
       {
-        "materializations": 0,
-        "events": [],
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+            "at": 1796038627.605888,
+            "code": "pending_review",
+            "image_sha256": "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "9e38d1479d14a999b3fa76a1fb5e237c65e6e93834f401efdd91ae8db352390d",
+            "at": 1796038657.1193373,
+            "code": "pending_review",
+            "image_sha256": "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9"
+          }
+        ],
         "last_code": "materialization_interrupted"
       },
       {
         "materializations": 0,
-        "events": []
-      },
-      {
-        "materializations": 0,
-        "events": []
+        "events": [],
+        "last_code": "materialization_interrupted"
       }
     ]
   },
-  "review_attempts": {},
+  "review_attempts": {
+    "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the title and requested variant.",
+          "The hero image effectively showcases the mini metal lathe in a contextual desktop setting with relevant accessories like beads and precision tools.",
+          "All physical features, proportions, colors, and markings are consistent across the reference images and free of defects."
+        ]
+      }
+    },
+    "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The application shot clearly shows the mini metal lathe being handled and supported, accurately depicting its features and maintaining full consistency with the hero product image."
+        ]
+      }
+    }
+  },
   "identity_source": {
     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6a6a1e2820174b98a1705d1e8aafdca0Y.jpg",
     "file": "reference-d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78.png",

@@ -104,11 +104,11 @@
     {}
   ],
   "created_at": 1795959221.0365589,
-  "deferrals": 1,
-  "lease_owner": "a1f969310cc04e6081fe6f20165f6df5",
+  "deferrals": 2,
+  "lease_owner": "20ba957ccd3041f8b820237002bf5162",
   "lease_until": 0,
   "status": "waiting",
-  "next_attempt": 1796038335.6703248,
+  "next_attempt": 1796038941.501631,
   "source_refresh_after": 1796045622.6871843,
   "source_version": "f4be1d4537c9e95545a2bad0d540a871372ae12f6bf1e50c82c786d0e1a23fd9",
   "effort_versions": {
