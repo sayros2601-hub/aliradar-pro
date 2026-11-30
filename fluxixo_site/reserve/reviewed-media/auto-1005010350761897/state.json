@@ -218,7 +218,7 @@
     },
     {
       "generation_attempts": {
-        "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6": 1
+        "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6": 2
       },
       "last_assessment": {
         "accepted": false,
@@ -242,15 +242,38 @@
       ],
       "retry_source_sha256": "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6",
       "rejected_sources": [],
-      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Keep the full product with clean edges and no background artifacts."
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Keep the full product with clean edges and no background artifacts.",
+      "pending": {
+        "source_file": "reference-737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6.png",
+        "source_sha256": "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6",
+        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S836ca2c3097349cbabe108f28ec96593K.jpg",
+        "original_sha256": "bae9b727fb309b78079e8858183bccb4f523e33dcf6c9517a21c81f1c181c5cf",
+        "output_file": "result-ab911fdeb8b44ee32e97f82272db7409aaaed1b2e3ed5656186e35ce146a7942.webp",
+        "image_sha256": "ab911fdeb8b44ee32e97f82272db7409aaaed1b2e3ed5656186e35ce146a7942",
+        "metrics": {
+          "fg_width": 890,
+          "fg_height": 682,
+          "fg_max_side": 890,
+          "fg_min_side": 682,
+          "upscale_ratio": 1.0,
+          "sharpness": 36.726,
+          "fg_mean_luma": 64.34,
+          "fg_luma_std": 69.95,
+          "max_border_clip": 0.0,
+          "clipped_edges": 0,
+          "halo_fringe_ratio": 0.288,
+          "reasons": []
+        },
+        "generated": true
+      }
     }
   ],
   "created_at": 1795779885.6010356,
   "deferrals": 2,
-  "lease_owner": "33d6791182d64d8fb5a8de43ce7edb64",
-  "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 1796038335.6703248,
+  "lease_owner": "aee2af831cbe4b699a10f3fc003be7ca",
+  "lease_until": 1796040142.462848,
+  "status": "processing",
+  "next_attempt": 0,
   "source_refresh_after": 1796038940.8748512,
   "source_version": "907f7ec432a4bdb106f3a7a972a33e3690c442e7a8b5189bc55aad81902f5e10",
   "effort_versions": {
@@ -286,13 +309,19 @@
         "last_code": "materialization_interrupted"
       },
       {
-        "materializations": 1,
+        "materializations": 2,
         "events": [
           {
             "source_sha256": "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6",
             "at": 1795952584.233318,
             "code": "pending_review",
             "image_sha256": "51ad81f67e62cc8098ec668dd1062b39de9b272640385168f9adb4b443464aa9"
+          },
+          {
+            "source_sha256": "737ec0f9bfed2786abfaed83d298cd23fa2ee1872c8fcbd5a29908136c9652e6",
+            "at": 1796038342.9324167,
+            "code": "pending_review",
+            "image_sha256": "ab911fdeb8b44ee32e97f82272db7409aaaed1b2e3ed5656186e35ce146a7942"
           }
         ],
         "last_code": "materialization_interrupted"
@@ -381,6 +410,10 @@
           "The result image contains a visibly broken cutout with a jagged black masking artifact cutting into the white housing near the top handle."
         ]
       }
+    },
+    "ab911fdeb8b44ee32e97f82272db7409aaaed1b2e3ed5656186e35ce146a7942": {
+      "opportunities": 1,
+      "last_code": "assessment_interrupted"
     }
   },
   "identity_source": {
