@@ -5,6 +5,188 @@ window.MIRA_CATALOG = {
   "tagline": "Находки с другой стороны",
   "products": [
     {
+      "id": "auto-1005009247638308",
+      "name": "Настольный мини-токарный станок по металлу",
+      "headline": [
+        "Токарный станок для хобби",
+        "Обработка деталей и бусин"
+      ],
+      "description": "Компактный настольный токарный аппарат предназначен для точной обработки моделей и изготовления бусин своими руками с возможностью изменения скорости вращения. Перед оформлением заказа проверьте габариты оборудования и соответствие технических характеристик вашим рабочим задачам.",
+      "category": "Инструменты",
+      "image": "assets/images/auto-1005009247638308.webp",
+      "original": "assets/originals/auto-1005009247638308.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c44RXXMp",
+      "sourceUrl": "https://www.aliexpress.com/item/1005009247638308.html",
+      "sourceProductId": "1005009247638308",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005009247638308.html",
+      "sourceTitle": "Mini Metal Lathe Machine, Benchtop Precision Lathe for Bead Making, DIY Model Processing, Variable Speed",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S6a6a1e2820174b98a1705d1e8aafdca0Y.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "RU",
+      "sourceTask": "rare_mini_metal_lathe",
+      "demo": false,
+      "theme": "coral",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Компактный настольный токарный аппарат предназначен для точной обработки моделей и изготовления бусин своими руками с возможностью изменения скорости вращения. Перед оформлением заказа проверьте габариты оборудования и соответствие технических характеристик вашим рабочим задачам.",
+      "facts": [],
+      "availableMarkets": [
+        "RU",
+        "US",
+        "MX",
+        "IL"
+      ],
+      "sourceShopId": "1104744158",
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "d71b5bc755b022dcab152fb58972c00773ec67b3fe0a92fd0dc9f1ba764afdd6",
+            "checked_at": 1795952710.7789052
+          },
+          "en": {
+            "sha256": "268a1ca32bd893588485bab164ae000b3c2d92a6a28e27c72e5cb9657776ee4f",
+            "checked_at": 1795952713.140697
+          },
+          "pt": {
+            "sha256": "b3a0a51bf9845beb41643283914842e75b9d5f20a23de8bf55f7aa7f553f1b6e",
+            "checked_at": 1795952714.8308566
+          },
+          "es": {
+            "sha256": "3a5ea995da19b03123844a012f9771ede8a55ef6fe0514e657e309afe2fef977",
+            "checked_at": 1795952716.0548034
+          },
+          "fr": {
+            "sha256": "9110cb29e726a3d26e4ef993a14e8bcce18b96ddf7a614b9430ee1afaddd7b30",
+            "checked_at": 1795952717.8587117
+          },
+          "he": {
+            "sha256": "e6eb1f343769f3b3511f05478b8e0f2c8d8817f98b566f0102819889e640ce6b",
+            "checked_at": 1795952720.1198545
+          }
+        }
+      },
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005009247638308",
+        "source_title_sha256": "95e98c74382acf985410cd36bf0d9fa3b05d3a0c195d41e47c130144e2e95395",
+        "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+        "identity_source_asset": "assets/originals/auto-1005009247638308-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+            "image_sha256": "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6a6a1e2820174b98a1705d1e8aafdca0Y.jpg",
+            "source_asset": "assets/originals/auto-1005009247638308-review-1.png",
+            "output_asset": "assets/images/auto-1005009247638308.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "The product accurately matches the title and requested variant.",
+                "The hero image effectively showcases the mini metal lathe in a contextual desktop setting with relevant accessories like beads and precision tools.",
+                "All physical features, proportions, colors, and markings are consistent across the reference images and free of defects."
+              ]
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "9e38d1479d14a999b3fa76a1fb5e237c65e6e93834f401efdd91ae8db352390d",
+            "image_sha256": "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9",
+            "prior_image_sha256": [
+              "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3"
+            ],
+            "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S65bbe15fe0e748df88f54931054866e3g.jpg",
+            "source_asset": "assets/originals/auto-1005009247638308-review-2.png",
+            "output_asset": "assets/images/auto-1005009247638308-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "The application shot clearly shows the mini metal lathe being handled and supported, accurately depicting its features and maintaining full consistency with the hero product image."
+              ]
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "2b3fd2a90d15367333f59904293fa5b5e2fbdf76d94789c35adffd11e85a7324",
+            "image_sha256": "c78e9457d56ec845aa63990de4389119fcf262b17800ff495dcb6194b42a157d",
+            "prior_image_sha256": [
+              "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3",
+              "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9"
+            ],
+            "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S319046877a0e44d4bbb38104aecc16feh.jpg",
+            "source_asset": "assets/originals/auto-1005009247638308-review-3.png",
+            "output_asset": "assets/images/auto-1005009247638308-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "The image correctly shows the mini metal lathe machine in a realistic working/result environment setup with wooden beads, calipers, and carving tools, perfectly aligning with the product title and requested role."
+              ]
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005009247638308-v2.webp",
+        "assets/images/auto-1005009247638308-v3.webp"
+      ],
+      "sourceImageSha256": "93c9f4d3b44e78eeb3e3c68dfa6e189748f46d596e6cf699a590b088ba0aa081",
+      "sourcePixelSha256": "704f59580d29ac333f318949dd64266dc8fc65fbf6ac4fa1d2b728a696c384b9",
+      "imageDhash": "6c603c5a6b330353",
+      "imageAhash": "3f3f8f808899f9ff",
+      "imageAspect": "1.64",
+      "sourceImageDhash": "a0703f9eb3fe2d1d",
+      "sourceImageAhash": "78fe8fc3fb1f0000",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 890,
+        "fg_height": 544,
+        "fg_max_side": 890,
+        "fg_min_side": 544,
+        "upscale_ratio": 1.0,
+        "sharpness": 36.691,
+        "fg_mean_luma": 134.54,
+        "fg_luma_std": 67.41,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.03,
+        "reasons": []
+      }
+    },
+    {
       "id": "auto-1005012869308314",
       "name": "Ручная деревянная чаша-спиннер для бисера",
       "headline": [
