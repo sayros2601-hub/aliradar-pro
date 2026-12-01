@@ -74,56 +74,68 @@
   ],
   "slots": [
     {
-      "generation_attempts": {},
+      "generation_attempts": {
+        "ccfca7caaf3098b5ac3e8a6bdaf706c49440020f82f267adfcca5ab3a03d3faf": 1
+      },
       "last_assessment": {
         "accepted": false,
         "identity": true,
         "shape": true,
         "completeness": true,
         "color": true,
-        "markings": true,
-        "role": true,
+        "markings": false,
+        "role": false,
         "quality": false,
         "distinct": true,
         "material_defects": [
-          "visible supplier watermark ('下载后无水印') embedded across the LCD screen"
+          "garbled text and AI-generated label artifacts on the device body",
+          "composite image showing multiple views instead of a clean single hero shot"
         ],
         "reasons": [
-          "The product image contains a visible stock/supplier watermark ('下载后无水印') on the display screen, which violates the rule against seller watermarks or promo text."
+          "The product labels and text on the device are garbled and illegible due to AI generation artifacts.",
+          "The image presents a multi-angle composite rather than a proper single hero product shot."
         ]
       },
       "rejected_images": [
-        "76a71e2cb427ae2d0a138ef77273b17032fac7506d82d3a411fe84e6c243a71f"
+        "76a71e2cb427ae2d0a138ef77273b17032fac7506d82d3a411fe84e6c243a71f",
+        "e20542ce1d6e03d825e3982ea5e9fc9ae501e5cece55044f6be7dc539fea032f"
       ],
       "rejected_sources": [
-        "9adeab68b2e0a0bed7c9285a9ef4bc2e0c7c497fea692db9b531d2e34095a4b8"
+        "9adeab68b2e0a0bed7c9285a9ef4bc2e0c7c497fea692db9b531d2e34095a4b8",
+        "ccfca7caaf3098b5ac3e8a6bdaf706c49440020f82f267adfcca5ab3a03d3faf"
       ],
-      "feedback": "Keep the full product with clean edges and no background artifacts."
+      "feedback": "Preserve only authentic reference markings; do not add or replace branding. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
     },
     {},
     {}
   ],
   "created_at": 1795959221.0365589,
   "deferrals": 2,
-  "lease_owner": "20ba957ccd3041f8b820237002bf5162",
+  "lease_owner": "332e2d45531c48989c162bde639bf4ec",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 1796038941.501631,
-  "source_refresh_after": 1796045622.6871843,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796218333.1253726,
   "source_version": "f4be1d4537c9e95545a2bad0d540a871372ae12f6bf1e50c82c786d0e1a23fd9",
   "effort_versions": {
     "f4be1d4537c9e95545a2bad0d540a871372ae12f6bf1e50c82c786d0e1a23fd9": [
       {
-        "materializations": 1,
+        "materializations": 2,
         "events": [
           {
             "source_sha256": "9adeab68b2e0a0bed7c9285a9ef4bc2e0c7c497fea692db9b531d2e34095a4b8",
             "at": 1795959222.7889566,
             "code": "pending_review",
             "image_sha256": "76a71e2cb427ae2d0a138ef77273b17032fac7506d82d3a411fe84e6c243a71f"
+          },
+          {
+            "source_sha256": "ccfca7caaf3098b5ac3e8a6bdaf706c49440020f82f267adfcca5ab3a03d3faf",
+            "at": 1796131933.4330623,
+            "code": "pending_review",
+            "image_sha256": "e20542ce1d6e03d825e3982ea5e9fc9ae501e5cece55044f6be7dc539fea032f"
           }
         ],
-        "last_code": "materialization_interrupted"
+        "last_code": "review_rejected"
       },
       {
         "materializations": 0,
@@ -156,6 +168,29 @@
           "The product image contains a visible stock/supplier watermark ('下载后无水印') on the display screen, which violates the rule against seller watermarks or promo text."
         ]
       }
+    },
+    "e20542ce1d6e03d825e3982ea5e9fc9ae501e5cece55044f6be7dc539fea032f": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "garbled text and AI-generated label artifacts on the device body",
+          "composite image showing multiple views instead of a clean single hero shot"
+        ],
+        "reasons": [
+          "The product labels and text on the device are garbled and illegible due to AI generation artifacts.",
+          "The image presents a multi-angle composite rather than a proper single hero product shot."
+        ]
+      }
     }
   },
   "identity_source": {
@@ -164,5 +199,23 @@
     "sha256": "9adeab68b2e0a0bed7c9285a9ef4bc2e0c7c497fea692db9b531d2e34095a4b8",
     "original_sha256": "abf66065582b48e5a82f2db0ed54c883641e44ba19ec0b54ac8de349468ed7ed"
   },
-  "reason": "cf_image_daily_budget"
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "f4be1d4537c9e95545a2bad0d540a871372ae12f6bf1e50c82c786d0e1a23fd9",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "markings",
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "The product labels and text on the device are garbled and illegible due to AI generation artifacts.",
+        "The image presents a multi-angle composite rather than a proper single hero product shot."
+      ],
+      "materializations": 2
+    },
+    "at": 1796132017.0474107
+  }
 }
