@@ -1,11 +1,11 @@
 {
   "/": {
-    "sha256": "d93c54baa59c2fc1054315f97f0b21e1a14c956ae334627b9b550aa020d96a17",
-    "lastmod": "2026-11-30T13:34:43+00:00"
+    "sha256": "08c236a1e1d41d6bf1b4a40fc00fc8449995542553378f5ce944f8c96f1c9285",
+    "lastmod": "2026-12-02T00:07:44+00:00"
   },
   "/catalog/": {
-    "sha256": "03d8d0bb4f38425f1a6539b729fefd6ff68cbcce51865b1805cbe31fcb91abfb",
-    "lastmod": "2026-11-30T13:34:43+00:00"
+    "sha256": "cf030f9980a41ae951c51892c11bd69bd3f5a72d71e3b25b40080d86549269eb",
+    "lastmod": "2026-12-02T00:07:44+00:00"
   },
   "/en/products/auto-1005009247638308/": {
     "sha256": "da3d1bb429a91c4050c3e3726fa32a3da63e11667b0dd37ff7ebb3d6b02b8b4a",
@@ -1044,8 +1044,8 @@
     "lastmod": "2026-11-27T14:06:58+00:00"
   },
   "/pt/": {
-    "sha256": "48b5e7f9b57aa1fd0304380b395ef864315c97c419f925f472040144d2fb58d9",
-    "lastmod": "2026-11-30T13:34:43+00:00"
+    "sha256": "d25e94b34a04ac2b133be2e491424ce1ee3e340acb9c0fb6cbaa3d3636ad25a1",
+    "lastmod": "2026-12-02T00:07:44+00:00"
   },
   "/es/products/auto-1005009247638308/": {
     "sha256": "18c0cee33845c7b4a40339f16c725df3e859702fa628cf67dcd287b0388c5aa9",
@@ -1564,8 +1564,8 @@
     "lastmod": "2026-11-30T13:34:43+00:00"
   },
   "/es/": {
-    "sha256": "0fa5c670b314c30ac2074ac5935f22ce91d47da7efa08e565783e6ccfc1d6123",
-    "lastmod": "2026-11-30T13:34:43+00:00"
+    "sha256": "a26ae9400a0a643d7b2ee04fc1fcfd50bb4f06fecfb96e4ffa783249f154449d",
+    "lastmod": "2026-12-02T00:07:44+00:00"
   },
   "/fr/products/auto-1005009247638308/": {
     "sha256": "c13715140c500fa6d75be43ebc061f8a8470a0445075f62d21bbc1e5b749a73b",
@@ -2084,8 +2084,8 @@
     "lastmod": "2026-11-27T14:06:58+00:00"
   },
   "/fr/": {
-    "sha256": "aa7c14a1462a8a4cafabc83ee400777b31d5ed8a9ffec6d7259d8dcba9c3d418",
-    "lastmod": "2026-11-30T13:34:43+00:00"
+    "sha256": "4daeb82c10534453e8c7de5c9ebe90a2e43dc98e21d6a1bf1c0e9d09aabe7601",
+    "lastmod": "2026-12-02T00:07:44+00:00"
   },
   "/he/products/auto-1005009247638308/": {
     "sha256": "f59d66e9b5d1a7bf1c0701d1fe90d34b923bc09d443dd2c4099514f94a3c8bc3",
@@ -2604,8 +2604,8 @@
     "lastmod": "2026-11-30T13:34:43+00:00"
   },
   "/he/": {
-    "sha256": "1490b4aa8fffeffb8f14fa3e6adfca4182dddd09f8bf91fdade8f3049b021c75",
-    "lastmod": "2026-11-30T13:34:43+00:00"
+    "sha256": "2fc67a7266c6eb50519686c08420b5370dfeda3e3576bf0b15e99c668d5ae2c8",
+    "lastmod": "2026-12-02T00:07:44+00:00"
   },
   "/about/": {
     "sha256": "84c669de0c921bd1b39b1f3587a2ff777499f80846a0fd1e6cd3043b73ca2b94",

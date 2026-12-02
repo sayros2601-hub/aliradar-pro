@@ -90,6 +90,20 @@
       "updated": "2026-11-30",
       "reason": "market_seo_enrichment",
       "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/es/products/auto-1005009247638308/": {
+      "title": "Mini torno de banco para metal y modelismo | FLUXIXO",
+      "description": "Este equipo de banco en miniatura está diseñado para la creación de cuentas y el procesamiento de modelos artesanales con control variable de velocidad.",
+      "updated": "2026-12-02",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
+    },
+    "/fr/products/auto-1005009247638308/": {
+      "title": "Mini tour de établi pour métal et modélisme | FLUXIXO",
+      "description": "Cet appareil de table compact est conçu pour la fabrication de perles et le façonnage de modèles réduits grâce à une commande de vitesse variable.",
+      "updated": "2026-12-02",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
     }
   }
 }
