@@ -104,6 +104,20 @@
       "updated": "2026-12-02",
       "reason": "market_seo_enrichment",
       "provider": "deterministic"
+    },
+    "/he/products/auto-1005009247638308/": {
+      "title": "מחרטת מתכת שולחנית מיניאטורית ליצירת דגמים וחרוזים | FLUXIXO",
+      "description": "מכשיר שולחני קומפקטי זה מיועד לעיבוד דגמים מדויק ולהכנת חרוזים עם שליטה משתנה במהירות העבודה. ראו תמונות מקור, מחיר ותנאי משלוח ב־AliExpress.",
+      "updated": "2026-12-03",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
+    },
+    "/pt/products/auto-1005011837050347/": {
+      "title": "Acessório de costura",
+      "description": "Guia magnético ajustável para máquina de costura, mantém o tecido alinhado e evita que ele crole durante o trabalho, facilitando a costura com precisão.",
+      "updated": "2026-12-03",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     }
   }
 }
