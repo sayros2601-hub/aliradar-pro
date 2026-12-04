@@ -118,6 +118,27 @@
       "updated": "2026-12-03",
       "reason": "market_seo_enrichment",
       "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/he/products/find-024-trekking-poles/": {
+      "title": "FIND-024 מקל הליכה מתקפל",
+      "description": "מקל טרקים מתקפל לחוליות עם רצועת יד לאחיזה נוחה, מתאים לטיולים ומספק יציבות בשטח.",
+      "updated": "2026-12-04",
+      "reason": "weak_ctr",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/es/products/auto-1005011837050347/": {
+      "title": "Fácil costura con guía magnética",
+      "description": "Efectúa costuras rectas con nuestra guía magnética ajustable, evita dobleces en la tela y facilita el proceso de confección en tu máquina de coser.",
+      "updated": "2026-12-04",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/fr/products/auto-1005011837050347/": {
+      "title": "L'assistant de couture",
+      "description": "Ce guide de couture magnétique réglable se fixe sur la machine pour maintenir le tissu aligné et éviter l'enroulement pendant le travail.",
+      "updated": "2026-12-04",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     }
   }
 }
