@@ -64,6 +64,16 @@ def main():
                 fixed = publication_description('he', he.get(field, ''))
                 if fixed != he.get(field, ''):
                     he[field], changed = fixed, changed + 1
+        for lang in ('en', 'pt', 'es', 'fr'):
+            loc = entry.get(lang)
+            if isinstance(loc, dict) and isinstance(loc.get('name'), str) and loc['name']:
+                orig_name = loc['name']
+                fixed_name = orig_name[:1].upper() + orig_name[1:]
+                if lang == 'fr':
+                    fixed_name = re.sub(r"\bde ([aeiouéèêàâîôûhAEIOUÉÈÊÀÂÎÔÛ])", r"d'\1", fixed_name)
+                    fixed_name = re.sub(r"\bDe ([aeiouéèêàâîôûhAEIOUÉÈÊÀÂÎÔÛ])", r"D'\1", fixed_name)
+                if fixed_name != orig_name:
+                    loc['name'], changed = fixed_name, changed + 1
     indent = 2 if raw.startswith('{\n  "') else (1 if raw.startswith('{\n "') else None)
     I18N.write_text(json.dumps(data, ensure_ascii=False, indent=indent) + ('\n' if raw.endswith('\n') else ''), encoding='utf-8', newline='\n')
 

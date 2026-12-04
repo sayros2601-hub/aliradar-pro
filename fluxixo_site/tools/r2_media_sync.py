@@ -26,7 +26,14 @@ DEFAULT_MEDIA_ORIGIN = 'https://media.fluxixo.shop'
 DEFAULT_SITE_ORIGIN = 'https://www.fluxixo.shop'
 DEFAULT_AUTOPILOT_URL = 'https://fluxixo-autopilot.sayros2601.workers.dev'
 DEFAULT_MANIFEST = Path(__file__).resolve().parents[2] / 'data' / 'r2_media_manifest.json'
-OFFLOAD_PREFIXES = ('assets/images/', 'assets/thumbs/', 'assets/featured/', 'assets/video/')
+OFFLOAD_PREFIXES = (
+    'assets/images/',
+    'assets/thumbs/',
+    'assets/featured/',
+    'assets/video/',
+    'assets/pinterest/',
+)
+REWRITE_TEXT_EXTENSIONS = ('.html', '.xml', '.json', '.js', '.css', '.csv', '.txt')
 MIME_BY_EXT = {
     '.webp': 'image/webp',
     '.jpg': 'image/jpeg',
@@ -214,19 +221,42 @@ def sync_media_to_r2(
 
 
 _REWRITE_ABS_RE = re.compile(
-    r'https://www\.fluxixo\.shop/(assets/(?:images|thumbs|featured|video)/[^"\'\s<>)]+)'
+    r'https://www\.fluxixo\.shop/(assets/(?:images|thumbs|featured|video|pinterest|originals)/[^"\'\s<>,)]+)'
 )
 _REWRITE_REL_RE = re.compile(
-    r'(["\'\s,(=])/(assets/(?:images|thumbs|featured|video)/[^"\'\s<>)]+)'
+    r'(["\'\s,(=])/(assets/(?:images|thumbs|featured|video|pinterest|originals)/[^"\'\s<>,)]+)'
+)
+_REWRITE_BARE_ASSET_RE = re.compile(
+    r'(["\'])(assets/(?:images|thumbs|featured|video|pinterest)/[^"\'\s<>,)]+)(["\'])'
 )
 
 
 def rewrite_media_urls(text: str, media_origin: str = DEFAULT_MEDIA_ORIGIN) -> str:
-    """Rewrite site media URLs (`assets/images|thumbs|featured|video`) to `media_origin`."""
+    """Rewrite site media URLs (`assets/images|thumbs|featured|video|pinterest`) to `media_origin`."""
     origin = media_origin.rstrip('/')
     out = _REWRITE_ABS_RE.sub(rf'{origin}/\1', text)
     out = _REWRITE_REL_RE.sub(rf'\1{origin}/\2', out)
+    out = _REWRITE_BARE_ASSET_RE.sub(rf'\1{origin}/\2\3', out)
     return out
+
+
+def _inject_r2_asset_redirects(redirects_text: str, media_origin: str = DEFAULT_MEDIA_ORIGIN) -> str:
+    """Ensure legacy /assets/* requests on www.fluxixo.shop 301-redirect to Cloudflare R2 media CDN."""
+    origin = media_origin.rstrip('/')
+    rules = [
+        f'/assets/images/* {origin}/assets/images/:splat 301',
+        f'/assets/thumbs/* {origin}/assets/thumbs/:splat 301',
+        f'/assets/featured/* {origin}/assets/featured/:splat 301',
+        f'/assets/video/* {origin}/assets/video/:splat 301',
+        f'/assets/pinterest/* {origin}/assets/pinterest/:splat 301',
+        f'/assets/originals/* {origin}/assets/originals/:splat 301',
+    ]
+    existing = set(line.strip() for line in redirects_text.splitlines() if line.strip())
+    missing = [r for r in rules if r not in existing]
+    if not missing:
+        return redirects_text
+    header = '# Offloaded Cloudflare R2 media CDN redirects.\n' + '\n'.join(missing) + '\n\n'
+    return header + redirects_text
 
 
 def pack_pages_bundle(
@@ -254,7 +284,13 @@ def pack_pages_bundle(
             continue
         dest = pages_dir / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        if file.suffix.lower() in ('.html', '.xml', '.json'):
+        if rel == '_redirects':
+            raw_text = file.read_text(encoding='utf-8')
+            updated = _inject_r2_asset_redirects(raw_text, media_origin)
+            if updated != raw_text:
+                rewritten_files += 1
+            dest.write_text(updated, encoding='utf-8', newline='\n')
+        elif file.suffix.lower() in REWRITE_TEXT_EXTENSIONS:
             raw_text = file.read_text(encoding='utf-8')
             updated = rewrite_media_urls(raw_text, media_origin)
             if updated != raw_text:
@@ -266,9 +302,60 @@ def pack_pages_bundle(
     return {'pages_files': kept_files, 'rewritten_files': rewritten_files}
 
 
+def sync_originals_to_r2(
+    originals_dir: Path,
+    manifest_path: Path = DEFAULT_MANIFEST,
+    *,
+    bucket: str = DEFAULT_BUCKET,
+    media_origin: str = DEFAULT_MEDIA_ORIGIN,
+    workers: int = 8,
+) -> dict:
+    """Archive private/supplier reference originals (`assets/originals/*`) into R2 bucket `fluxixo`."""
+    originals_dir = Path(originals_dir).resolve()
+    if not originals_dir.is_dir():
+        return {'total_originals': 0, 'uploaded': 0, 'cached': 0}
+    autopilot_url = (os.environ.get('CLOUDFLARE_AUTOPILOT_URL') or DEFAULT_AUTOPILOT_URL).strip().rstrip('/')
+    sync_token = (os.environ.get('AUTOPILOT_SYNC_TOKEN') or _load_dpapi_secret('autopilot-sync-token.dpapi')).strip()
+    cf_token = (os.environ.get('CLOUDFLARE_API_TOKEN') or _load_dpapi_secret('cloudflare-token.dpapi')).strip()
+    account_id = (os.environ.get('CLOUDFLARE_ACCOUNT_ID') or DEFAULT_ACCOUNT_ID).strip()
+    if not ((autopilot_url and sync_token) or cf_token):
+        return {'total_originals': 0, 'uploaded': 0, 'cached': 0}
+
+    manifest = load_manifest(manifest_path)
+    objects: dict = manifest.setdefault('objects', {})
+    files = sorted(f for f in originals_dir.rglob('*') if f.is_file())
+    to_upload = []
+    for path in files:
+        rel = 'assets/originals/' + path.relative_to(originals_dir).as_posix()
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        if (objects.get(rel) or {}).get('sha256') == digest:
+            continue
+        to_upload.append((rel, path, digest, _content_type_for(rel)))
+    uploaded = 0
+    if to_upload:
+        with ThreadPoolExecutor(max_workers=max(1, int(workers))) as pool:
+            futs = {
+                pool.submit(
+                    _upload_one, rel, path.read_bytes(), ctype,
+                    autopilot_url=autopilot_url, sync_token=sync_token,
+                    account_id=account_id, bucket=bucket, cf_token=cf_token,
+                ): (rel, path.stat().st_size, digest, ctype)
+                for rel, path, digest, ctype in to_upload
+            }
+            for fut in as_completed(futs):
+                rel, nbytes, digest, ctype = futs[fut]
+                fut.result()
+                objects[rel] = {'sha256': digest, 'bytes': nbytes, 'content_type': ctype}
+                uploaded += 1
+        manifest_path.parent.mkdir(parents=True, exist_ok=True)
+        manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
+    return {'total_originals': len(files), 'uploaded': uploaded, 'cached': len(files) - uploaded}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', default='fluxixo_site/release', help='Verified release directory')
+    parser.add_argument('--originals', default='', help='Optional originals directory to archive to R2')
     parser.add_argument('--manifest', default=str(DEFAULT_MANIFEST), help='R2 media manifest JSON path')
     parser.add_argument('--bucket', default=DEFAULT_BUCKET, help='Cloudflare R2 bucket name')
     parser.add_argument('--media-origin', default=DEFAULT_MEDIA_ORIGIN, help='Public R2 custom origin')
@@ -289,6 +376,14 @@ def main() -> int:
             workers=args.workers,
             verify_live=not args.no_verify_live,
         )
+        if args.originals:
+            summary['originals'] = sync_originals_to_r2(
+                Path(args.originals),
+                Path(args.manifest),
+                bucket=args.bucket,
+                media_origin=args.media_origin,
+                workers=args.workers,
+            )
     if args.pack_pages:
         summary['pack'] = pack_pages_bundle(src, Path(args.pack_pages), media_origin=args.media_origin)
     print(json.dumps(summary, ensure_ascii=False))

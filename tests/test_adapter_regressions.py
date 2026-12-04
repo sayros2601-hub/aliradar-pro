@@ -1,9 +1,17 @@
 """Offline regressions found when accepting the returned adapter."""
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+LEGACY = ROOT / 'legacy'
+for _p in (ROOT, LEGACY):
+    if str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
+
 from dealvault_adapter import DealVaultAdapter, parse_observation_record
 from inbox_store import queue_lock
 

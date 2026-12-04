@@ -1,10 +1,18 @@
 import copy
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+LEGACY = ROOT / 'legacy'
+for _p in (ROOT, LEGACY):
+    if str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
+
 from dealvault_core import DATA_DIR, read_json, write_json, validate_catalog
 from build_google_merchant_feeds import build_google_feed
 from build_modern_hub import SiteBuilder

@@ -7902,5 +7902,191 @@
         "השוו את פעולת כלי המיקום ומדריך התפרים הכולל תכונה נגד סלסול בעבודה."
       ]
     }
+  },
+  "auto-1005009247638308": {
+    "ru": {
+      "who": "Домашним моделистам, мастерам по изготовлению деревянных бусин и любителям точной мелкой обработки, которым нужен компактный настольный токарный станок по металлу и плотным заготовкам с регулировкой оборотов прямо на верстаке или балконе.",
+      "skip": "Тем, кто планирует проточку тяжёлых промышленных валов, длинных стальных деталей большого диаметра или ожидает полноразмерный цеховой станок с массивной чугунной станиной — мини-формат рассчитан именно на небольшие хобби-заготовки.",
+      "compare": "Ручные мини-бормашины и дрели не дают жёсткой соосности между бабками при обточке цилиндров, тогда как настольный станок удерживает заготовку в патроне с направляющими и позволяет плавно менять скорость вращения.",
+      "check": [
+        "Проверьте рабочее напряжение питания и тип сетевой вилки в выбранной опции на AliExpress перед заказом.",
+        "Сопоставьте габариты станины и межцентровое расстояние с длиной ваших типичных заготовок и моделей.",
+        "Изучите комплектацию выбранного набора: наличие патрона, резцов, ключей и защитных аксессуаров."
+      ]
+    },
+    "en": {
+      "who": "Hobby model makers, bead turners, and DIY benchtop tinkerers who want a compact metal lathe with variable speed control to shape small cylindrical parts, pins, and craft beads right from a workbench.",
+      "skip": "Machinists turning heavy structural steel shafts, oversized industrial billets, or expecting cast-iron production shop rigidity will find a compact hobby benchtop chassis too light for deep heavy cuts.",
+      "compare": "Freehand rotary tools lack axial alignment between headstock and tailstock when turning round workpieces, whereas a benchtop lathe keeps parts centered along fixed bed rails with adjustable spindle speed.",
+      "check": [
+        "Confirm input voltage and wall plug standard on the AliExpress listing before selecting your kit.",
+        "Verify benchtop bed length and chuck capacity against the size of your DIY model or bead stock.",
+        "Check exactly which chucks, tool bits, and wrenches are bundled in the selected package tier."
+      ]
+    },
+    "pt": {
+      "who": "Modelistas, artesãos de contas torneadas e entusiastas de oficina doméstica que precisam de um mini torno de bancada compacto com controle de velocidade variável para usinar pequenas peças e protótipos metálicos.",
+      "skip": "Quem pretende tornear eixos industriais pesados, barras longas de aço espesso ou exige rigidez de torno mecânico profissional de chão não encontrará capacidade suficiente em um chassi compacto de hobby.",
+      "compare": "Retíficas manuais não mantêm alinhamento rígido entre placa e contraponto ao arredondar peças, enquanto o mini torno de bancada fixa o material nos barramentos com ajuste progressivo de rotação.",
+      "check": [
+        "Confirme na página do AliExpress a voltagem e o padrão de tomada incluído no pacote escolhido.",
+        "Verifique as medidas úteis entre pontas e o espaço disponível na sua bancada de trabalho.",
+        "Confira na lista de itens da variação selecionada se placa, ferramentas de corte e chaves acompanham."
+      ]
+    },
+    "es": {
+      "who": "Aficionados al modelismo, artesanos de cuentas y entusiastas de taller en casa que buscan un mini torno de banco compacto con velocidad variable para trabajar metal blando, pasadores y piezas pequeñas.",
+      "skip": "Quienes necesiten mecanizar ejes industriales pesados, barras largas de acero de gran diámetro o requieran la rigidez de una máquina de taller industrial deberán optar por un equipo estacionario de mayor porte.",
+      "compare": "Las herramientas rotativas sujetadas a mano carecen de alineación axial entre cabezal y contrapunto al tornear cilindros, mientras un mini torno sobre rieles sostiene la pieza centrada con giro regulable.",
+      "check": [
+        "Confirma el voltaje de entrada y el tipo de enchufe en la publicación de AliExpress antes de pedir.",
+        "Revisa las medidas de la bancada y la capacidad del mandril frente al tamaño real de tus piezas.",
+        "Comprueba qué accesorios, buriles y llaves de ajuste incluye exactamente la opción elegida."
+      ]
+    },
+    "fr": {
+      "who": "Modélistes, tourneurs de perles et bricoleurs minutieux recherchant un mini tour d'établi compact à vitesse variable pour usiner proprement de petites pièces métalliques, axes et maquettes sur un plan de travail.",
+      "skip": "Les utilisateurs devant chariotter de gros arbres en acier industriel, de longues barres ou exigeant la masse d'un tour d'atelier professionnel trouveront ce format de loisir trop léger pour les fortes passes.",
+      "compare": "Une mini-perceuse tenue à la main n'offre pas d'alignement entre poupée fixe et contre-pointe, alors qu'un tour d'établi guide l'axe sur rails avec réglage continu de la vitesse.",
+      "check": [
+        "Vérifiez la tension secteur et le type de prise fournis sur la fiche AliExpress avant validation.",
+        "Contrôlez les dimensions utiles du banc et l'ouverture du mandrin par rapport à vos ébauches.",
+        "Consultez le contenu exact du coffret choisi pour connaître les outils et clés inclus."
+      ]
+    },
+    "he": {
+      "who": "בוני דגמים, יוצרי חרוזים וחובבי עיבוד שבבי זעיר המחפשים מחרטת מתכת שולחנית קומפקטית עם בקרת מהירות משתנה לעיבוד צירים, מחברים ודגמים מדויקים על שולחן העבודה.",
+      "skip": "מי שמתכנן חריטה כבדה של צירי פלדה תעשייתיים ארוכים או זקוק ליציבות של מכונת ייצור יצוקה וגדולה ימצא שמבנה מיני ביתי מיועד לעבודות תחביב עדינות בלבד.",
+      "compare": "כלי כרסום ידניים אינם שומרים על ציר מרכזי קבוע בין ראש המנוע לעוקץ, בעוד שמחרטה שולחנית מקבעת את החומר על מסילה ומאפשרת וויסות מהירות רציף.",
+      "check": [
+        "ודאו בדף המוצר ב-AliExpress שהמתח והתקע מתאימים לרשת החשמל הביתית לפני ההזמנה.",
+        "בדקו את אורך המיטה וקיבולת הפוטר מול מידות החלקים והחרוזים שברצונכם לעבד.",
+        "בדקו מה בדיוק כלול בערכה שנבחרה מבחינת סכיני חריטה, מפתחות והגנות."
+      ]
+    }
+  },
+  "auto-1005012869308314": {
+    "ru": {
+      "who": "Рукодельницам, мастерам бисероплетения и создателям украшений своими руками, которым нужно быстро набирать мелкий бисер и бусины на леску или нить без утомительного нанизывания по одной бусине вручную.",
+      "skip": "Тем, кто работает с крупными тяжёлыми камнями, массивной фурнитурой или не плетёт длинные нити и жгуты из мелкого бисера — вращающаяся чаша раскрывает пользу именно на массовом наборе сид-бисера.",
+      "compare": "Обычное нанизывание иглой из плоского лотка требует много времени и нагружает глаза, а вращающаяся деревянная чаша сама подводит бисерины под кончик изогнутой иглы за счёт центробежного движения.",
+      "check": [
+        "Уточните на AliExpress диаметр деревянной чаши и наличие изогнутой иглы в выбранном комплекте.",
+        "Проверьте фото материала и стыка крышки с центральной осью, чтобы вращение было плавным без биений.",
+        "Оцените минимальный размер отверстий вашего бисера в сравнении с толщиной комплектной иглы."
+      ]
+    },
+    "en": {
+      "who": "Beadwork crafters, jewelry makers, and chain stringers who want to load fine seed beads onto thread or wire smoothly without picking up individual beads one by one.",
+      "skip": "Crafters working exclusively with bulky stones, heavy clasps, or short accents that do not need long strands of tiny seed beads will get less value from a rotary bowl loader.",
+      "compare": "Picking seed beads manually from a flat tray takes long repetitive hand strokes, while spinning the wooden bowl channels aligned beads naturally onto a curved beading needle.",
+      "check": [
+        "Check the AliExpress option photos to verify whether a curved beading needle is bundled with the bowl.",
+        "Review wood finish and central spindle alignment details so the manual bowl spins smoothly without wobble.",
+        "Confirm your seed bead hole size suits the diameter of the supplied stringing needle."
+      ]
+    },
+    "pt": {
+      "who": "Artesãos de bijuterias, colares e pulseiras que desejam enfiar miçangas finas e contas pequenas no fio com rapidez, evitando catar peça por peça manualmente em projetos longos.",
+      "skip": "Quem trabalha apenas com pedras grandes, pingentes pesados ou peças soltas fora do padrão de miçangas pequenas aproveita pouco a dinâmica giratória deste tipo de tigela.",
+      "compare": "Pescar miçangas em bandejas planas cansa os dedos e atrasa colares extensos, enquanto o giro manual da tigela de madeira empurra as contas alinhadas direto para a ponta da agulha.",
+      "check": [
+        "Confira nas fotos do AliExpress se a variação escolhida inclui a agulha curva adequada para miçangas.",
+        "Verifique o acabamento interno da madeira e a firmeza do pino central para garantir giro suave.",
+        "Compare a espessura da agulha fornecida com o furo das contas que você costuma usar."
+      ]
+    },
+    "es": {
+      "who": "Artesanos de bisutería, collares y pulseras que necesitan ensartar chaquira y cuentas diminutas en hilo o alambre con agilidad, evitando recoger cada cuenta una por una.",
+      "skip": "Quienes trabajan únicamente con piedras grandes, dijes pesados o armados cortos que no requieren tiras largas de mostacilla sacarán poco partido al giro continuo del tazón.",
+      "compare": "Recoger mostacillas desde una charola plana toma mucho tiempo y cansa la vista, mientras el movimiento giratorio del cuenco de madera acomoda las cuentas hacia la aguja curva.",
+      "check": [
+        "Revisa en la ficha de AliExpress qué incluye exactamente el paquete y si trae aguja curva incluida.",
+        "Observa el acabado interior de la madera y el eje central para confirmar un giro estable sin roces.",
+        "Verifica que el diámetro de la aguja suministrada pase libremente por tus cuentas más finas."
+      ]
+    },
+    "fr": {
+      "who": "Créateurs de bijoux fantaisie et passionnés de tissage de perles souhaitant enfiler rapidement des perles de rocaille sur fil ou câble souple sans saisir chaque perle manuellement.",
+      "skip": "Les créateurs manipulant uniquement de grosses pierres, des apprêts massifs ou de très courts assemblages trouveront peu d'intérêt au mouvement rotatif conçu pour la petite rocaille.",
+      "compare": "Piquer les rocailles à plat sur un tapis demande une patience longue sur les colliers fournis, alors que la rotation du bol en bois dirige les perles directement vers l'aiguille courbe.",
+      "check": [
+        "Vérifiez sur l'annonce AliExpress si l'aiguille courbée d'enfilage accompagne bien le bol choisi.",
+        "Examinez la finition du bois et l'axe central sur les photos afin d'assurer une rotation fluide.",
+        "Contrôlez la finesse de l'aiguille fournie par rapport au trou de vos perles de rocaille."
+      ]
+    },
+    "he": {
+      "who": "יוצרי תכשיטים, חובבי חריזה ומכיני שרשראות הזקוקים לדרך מהירה להשחלת חרוזי זרע קטנים על חוט בלי לאסוף כל חרוז בנפרד בידיים.",
+      "skip": "מי שעובד בעיקר עם אבנים גדולות, סוגרים כבדים או עבודות קצרות שאינן דורשות רצף ארוך של חרוזים זעירים לא ינצל את מלוא היתרון של קערה מסתובבת.",
+      "compare": "ליקוט חרוזים זעירים מתוך מגש שטוח מאט את העבודה ומאמץ את העיניים, בעוד סיבוב ידני של קערת העץ מכוון את החרוזים בקלות ישירות אל קצה המחט המעוקלת.",
+      "check": [
+        "בדקו בעמוד המוצר ב-AliExpress שהחבילה שנבחרה כוללת מחט השחלה מעוקלת מתאימה.",
+        "בחני בתמונות את ליטוש העץ וחיבור הציר המרכזי כדי להבטיח סיבוב חלק וללא רעידות.",
+        "ודאו שעובי המחט המצורפת מתאים לקוטר החור של החרוזים שבהם אתם משתמשים."
+      ]
+    }
+  },
+  "auto-1005012530867091": {
+    "ru": {
+      "who": "Часовщикам, коллекционерам механики и энтузиастам обслуживания наручных часов, которым нужен настольный таймграфер с выносным микрофонным зажимом для проверки точности хода, амплитуды и выкачки калибра прямо на рабочем столе.",
+      "skip": "Владельцам исключительно кварцевых или электронных смарт-часов без механического анкерного спуска такой акустический анализатор тиков не пригодится, поскольку кварцевый резонатор проверяется другим оборудованием.",
+      "compare": "Обычные приложения на телефоне сильно зависят от фонового шума комнаты и положения микрофона, тогда как специализированный блок жёстко фиксирует корпус в зажиме и сразу строит стабильную осциллограмму хода на экране.",
+      "check": [
+        "Проверьте на странице товара в AliExpress тип сетевой вилки питания и рабочее напряжение комплектного адаптера.",
+        "Уточните максимальное раскрытие пружинного зажима под диаметр крупных корпусов и толщину ушек ваших часов.",
+        "Просмотрите комплектацию набора на фото продавца: наличие кабеля микрофона, блока питания и инструкции на нужном языке."
+      ]
+    },
+    "en": {
+      "who": "Watchmakers, mechanical timepiece collectors, and benchtop hobbyists who want a dedicated multifunction timegrapher with an external microphone clamp to check movement timing stability after regulation or servicing.",
+      "skip": "Owners wearing only battery-powered quartz watches or smartwatches without a mechanical escapement will not benefit from an acoustic tick analyzer designed for wind-up and automatic movements.",
+      "compare": "Smartphone microphone timing apps struggle whenever room acoustics or background fan noise shift, whereas a weighted tabletop holder keeps the watch case seated snugly on the sensor for steady trace readouts.",
+      "check": [
+        "Verify the AC power adapter plug option and voltage compatibility on the AliExpress listing before ordering.",
+        "Confirm microphone clamp jaw travel against your largest mechanical watch case diameter and lug shape.",
+        "Inspect the listing bundle details to make sure the sensor clamp cord and power brick are included."
+      ]
+    },
+    "pt": {
+      "who": "Relojoeiros, colecionadores de relógios mecânicos e entusiastas de manutenção fina que precisam de um cronocomparador de bancada com pinça microfônica externa para acompanhar precisão de marcha e batimentos sem ruído de fundo.",
+      "skip": "Quem utiliza exclusivamente relógios a quartzo ou modelos digitais inteligentes sem escapamento mecânico não aproveitará um analisador acústico projetado especificamente para calibres automáticos e manuais.",
+      "compare": "Aplicativos comuns no celular sofrem interferência direta de sons ambientes e mudam de leitura ao mover a mão, enquanto a base dedicada firma a caixa no sensor e mantém a curva estável na tela.",
+      "check": [
+        "Confira na página do AliExpress qual padrão de tomada elétrica e faixa de voltagem acompanha a fonte.",
+        "Verifique a abertura da garra do microfone para acomodar caixas mecânicas maiores com conforto.",
+        "Confirme nas fotos da variação escolhida se o suporte articulado com cabo e a fonte de alimentação estão completos."
+      ]
+    },
+    "es": {
+      "who": "Relojeros de mesa, coleccionistas de calibres automáticos y aficionados a la calibración fina que buscan un cronocomparador dedicado con soporte de micrófono externo para revisar marcha, estabilidad y latido sin abrir el reloj.",
+      "skip": "Quienes solo usan relojes de cuarzo a pila o relojes inteligentes sin escape mecánico no aprovecharán este equipo acústico pensado exclusivamente para calibres manuales y automáticos.",
+      "compare": "Las aplicaciones de celular captan ruidos de la habitación y varían según el ángulo de apoyo, mientras la mordaza de mesa sujeta la caja firme contra el sensor acústico y traza la curva limpia en pantalla.",
+      "check": [
+        "Revisa en la ficha de AliExpress el tipo de clavija de corriente y compatibilidad de voltaje del eliminador.",
+        "Verifica el rango de apertura del sujetador para asegurarte de que admite el tamaño máximo de tus cajas.",
+        "Confirma en la publicación que la variante seleccionada incluya consola, base acústica con cable y adaptador."
+      ]
+    },
+    "fr": {
+      "who": "Horlogers amateurs, collectionneurs de calibres mécaniques et techniciens d'établi recherchant un chronocomparateur multifonction à pince acoustique externe pour contrôler la dérive et l'isochronisme après révision.",
+      "skip": "Les utilisateurs équipés uniquement de montres à quartz électroniques ou connectées sans échappement mécanique n'auront aucun usage d'un banc d'écoute acoustique conçu pour les mouvements à balancier.",
+      "compare": "Les applications sur téléphone restent très sensibles aux bruits ambiants et à la tenue en main, alors qu'un support dédié maintient fermement la boîte contre le capteur pour afficher un tracé stable.",
+      "check": [
+        "Vérifiez sur l'annonce AliExpress la fiche secteur fournie et la tension d'alimentation du bloc adapté à votre prise.",
+        "Contrôlez l'écartement maximal de la pince porte-montre par rapport au diamètre de vos boîtiers épais.",
+        "Confirmez dans le détail de l'offre la présence de la base microphonique câblée et du bloc d'alimentation."
+      ]
+    },
+    "he": {
+      "who": "שענים, אספני שעונים מכניים וחובבי כיוונון עדין הזקוקים לטיימגרפר שולחני עם מהדק מיקרופון חיצוני למעקב אחר דיוק יומי, אמפליטודה ואיזון של מנגנונים מכניים ואוטומטיים.",
+      "skip": "בעלי שעוני קוורץ אלקטרוניים או שעונים חכמים בלבד ללא מנגנון בריחה מכני לא יפיקו תועלת ממנתח פעימות אקוסטי המיועד לשעוני מתיחה אוטומטיים או ידניים.",
+      "compare": "יישומונים בטלפון רגישים מאוד לרעשי רקע ולזווית ההנחה, בעוד שהמעמד הייעודי מהדק את גוף השעון ליחידת החישה ומציג גרף יציב ונקי על המסך.",
+      "check": [
+        "ודאו בעמוד המוצר ב-AliExpress את סוג תקע החשמל ומתח הספק המתאים לשקע המקומי.",
+        "בדקו את מפתח המהדק מול קוטר גוף השעונים הגדולים ביותר שברשותכם.",
+        "אשרו בתמונות החבילה שהכבל, עריסת המיקרופון וספק הכוח כלולים בדגם שנבחר."
+      ]
+    }
   }
 }

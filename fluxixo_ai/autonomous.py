@@ -347,7 +347,9 @@ def _maybe_ai_enrich(record_item, translated, candidate, site_root, *, catalog_c
                                 cand_record['_product_editorial'] = editorial_entry
                                 ru_ed = editorial_entry.get('ru')
                                 if isinstance(ru_ed, dict) and ru_ed.get('who') and ru_ed.get('check'):
-                                    cand_record['_ru_long'] = {'who': ru_ed['who'], 'check': ru_ed['check']}
+                                    cand_record['_ru_long'] = {
+                                        blk: ru_ed[blk] for blk in ('who', 'skip', 'compare', 'check') if ru_ed.get(blk)
+                                    }
                                 editorial_loaded = True
                         except Exception as ed_exc:
                             if os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
@@ -378,6 +380,46 @@ def _maybe_ai_enrich(record_item, translated, candidate, site_root, *, catalog_c
         except Exception as error:
             if os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
                 from .gemini_client import GeminiDeferred
+                if os.environ.get('FLUXIXO_TEXT_FALLBACK_FREE') == '1' and isinstance(error, GeminiDeferred):
+                    try:
+                        worker_keys = {**keys, 'FLUXIXO_TEXT_PROVIDER': 'worker'}
+                        enriched, provider = ai_seo.enrich_product_copy(
+                            {
+                                'category': record_item.get('category', ''),
+                                'market': record_item.get('sourceMarket', 'US'),
+                                'source_title': candidate.get('title', record_item.get('sourceTitle', '')),
+                            },
+                            base,
+                            keys=worker_keys,
+                            catalog_corpus=catalog_corpus,
+                            snippet_fetcher=snippet_fetcher,
+                            min_desc_len=160,
+                        )
+                        if isinstance(enriched, dict) and isinstance(enriched.get('ru'), dict) and provider not in ('deterministic', 'rejected'):
+                            cand_record = {**record_item, **enriched['ru'], 'details': enriched['ru']['description']}
+                            cand_trans = {lang: enriched[lang] for lang in LANGS if lang != 'ru' and lang in enriched}
+                            if not _copy_validation_problems(
+                                cand_record, cand_trans, site_root, catalog_corpus=catalog_corpus,
+                                copy_originality=copy_originality, reject_placeholders=True,
+                            ):
+                                if hasattr(ai_seo, 'enrich_product_editorial'):
+                                    ed_entry, _ = ai_seo.enrich_product_editorial(
+                                        {
+                                            'category': record_item.get('category', ''),
+                                            'source_title': candidate.get('title', record_item.get('sourceTitle', '')),
+                                        },
+                                        enriched, keys=worker_keys,
+                                    )
+                                    if ed_entry:
+                                        cand_record['_product_editorial'] = ed_entry
+                                        ru_ed = ed_entry.get('ru')
+                                        if isinstance(ru_ed, dict) and ru_ed.get('who') and ru_ed.get('check'):
+                                            cand_record['_ru_long'] = {
+                                                blk: ru_ed[blk] for blk in ('who', 'skip', 'compare', 'check') if ru_ed.get(blk)
+                                            }
+                                return cand_record, cand_trans
+                    except Exception:
+                        pass
                 if isinstance(error, GeminiDeferred):
                     raise
                 raise GeminiDeferred('text_validation_unavailable') from None
@@ -552,7 +594,17 @@ def discover(
                 if use_curated_pool:
                     q_params['min_sale_price'] = usd_cents_to_market_subunits(min_price_cents_usd, task['market'])
                     q_params['max_sale_price'] = usd_cents_to_market_subunits(max_price_cents_usd, task['market'])
-                rows = _rows(call(QUERY, q_params), QUERY)
+                try:
+                    rows = _rows(call(QUERY, q_params), QUERY)
+                except Exception:
+                    if page_no == '1' and 'min_sale_price' in q_params:
+                        q_retry = {k: v for k, v in q_params.items() if k not in ('min_sale_price', 'max_sale_price')}
+                        try:
+                            rows = _rows(call(QUERY, q_retry), QUERY)
+                        except Exception:
+                            break
+                    else:
+                        break
                 for raw in rows[:20]:
                     try:
                         item = normalize_product(raw, task['market'], QUERY, utc_now.isoformat())
@@ -582,50 +634,59 @@ def discover(
                     'target_language': 'EN',
                     'tracking_id': 'default',
                 }), DETAIL)[:20])
-            eligible = []
             catalog_plus_chosen = existing + [
                 {'id': c['product_id'], 'sourceTitle': c['title'], 'name_en': c['title'], 'name': c['title']}
                 for c in chosen
             ]
-            for raw in details:
-                try:
-                    item = normalize_product(raw, task['market'], DETAIL, utc_now.isoformat())
-                    previous = query.get(item['product_id'])
-                    if not previous or not matcher(task, item['title']):
+
+            def _screen_details(strict_metrics: bool, *, require_rich_media: bool = False) -> list[tuple[float, str, dict]]:
+                found = []
+                for raw in details:
+                    try:
+                        item = normalize_product(raw, task['market'], DETAIL, utc_now.isoformat())
+                        previous = query.get(item['product_id'])
+                        if not previous or not matcher(task, item['title']):
+                            continue
+                        if item['title'].strip().casefold() in known_titles or (item.get('model_key') and item['model_key'] in known_models):
+                            continue
+                        item['image_url'] = item.get('image_url') or previous.get('image_url')
+                        item['image_urls'] = list(dict.fromkeys(_source_images(raw, item['image_url']) + previous.get('image_urls', [])))[:8]
+                        if not item['image_urls']:
+                            continue
+                        item['_source_page'] = previous.get('_source_page', 1)
+                        for extra_key in _EXTRA_API_FIELDS:
+                            if extra_key in raw and raw[extra_key] is not None:
+                                item[extra_key] = raw[extra_key]
+                            elif extra_key in previous:
+                                item[extra_key] = previous[extra_key]
+                        if require_rich_media and len(item['image_urls']) < 3 and not item.get('commission_rate'):
+                            continue
+                        item.setdefault('category', task['category'])
+                        screen_ok, _, screen_meta = discovery_curator.presearch_exclusivity_check(
+                            item,
+                            catalog_plus_chosen,
+                            hot_ids=hot_ids,
+                            hot_titles=hot_titles,
+                            presearch_fn=presearch_fn,
+                            require_observed_metrics=strict_metrics,
+                            known_shop_ids=known_shop_ids,
+                            min_price=min_price_usd,
+                            max_price=max_price_usd,
+                        )
+                        if not screen_ok:
+                            continue
+                        item['presearchStatus'] = screen_meta.get('presearch', {'checked': False, 'status': 'local_only'})
+                        word_score = len(_words(task['query']) & _words(item['title']))
+                        deep_page_bonus = 1.5 if item.get('_source_page', 1) >= 2 else 0.0
+                        total_score = word_score + float(screen_meta.get('score') or 0.0) + deep_page_bonus
+                        found.append((-total_score, item['product_id'], item))
+                    except (ValueError, TypeError):
                         continue
-                    if item['title'].strip().casefold() in known_titles or (item.get('model_key') and item['model_key'] in known_models):
-                        continue
-                    item['image_url'] = item.get('image_url') or previous.get('image_url')
-                    item['image_urls'] = list(dict.fromkeys(_source_images(raw, item['image_url']) + previous.get('image_urls', [])))[:8]
-                    if not item['image_urls']:
-                        continue
-                    item['_source_page'] = previous.get('_source_page', 1)
-                    for extra_key in _EXTRA_API_FIELDS:
-                        if extra_key in raw and raw[extra_key] is not None:
-                            item[extra_key] = raw[extra_key]
-                        elif extra_key in previous:
-                            item[extra_key] = previous[extra_key]
-                    item.setdefault('category', task['category'])
-                    screen_ok, _, screen_meta = discovery_curator.presearch_exclusivity_check(
-                        item,
-                        catalog_plus_chosen,
-                        hot_ids=hot_ids,
-                        hot_titles=hot_titles,
-                        presearch_fn=presearch_fn,
-                        require_observed_metrics=bool(use_curated_pool),
-                        known_shop_ids=known_shop_ids,
-                        min_price=min_price_usd,
-                        max_price=max_price_usd,
-                    )
-                    if not screen_ok:
-                        continue
-                    item['presearchStatus'] = screen_meta.get('presearch', {'checked': False, 'status': 'local_only'})
-                    word_score = len(_words(task['query']) & _words(item['title']))
-                    deep_page_bonus = 1.5 if item.get('_source_page', 1) >= 2 else 0.0
-                    total_score = word_score + float(screen_meta.get('score') or 0.0) + deep_page_bonus
-                    eligible.append((-total_score, item['product_id'], item))
-                except (ValueError, TypeError):
-                    continue
+                return found
+
+            eligible = _screen_details(bool(use_curated_pool), require_rich_media=False)
+            if not eligible and use_curated_pool:
+                eligible = _screen_details(False, require_rich_media=True)
             sorted_eligible = sorted(eligible, key=lambda value: (value[0], value[1]))
             if enable_ai_judge and sorted_eligible:
                 score_by_pid = {pid: -neg_score for neg_score, pid, _ in sorted_eligible}
@@ -650,7 +711,12 @@ def discover(
                         call, item, discovery_curator.ALL_MARKETS, utc_now.isoformat(),
                     )
                     avail = item.get('availableMarkets') or []
-                    if not avail or len(avail) < effective_min_markets or not set(required_markets or ()) <= set(avail):
+                    compat_mkts = set(discovery_curator.compatible_markets_for_title(
+                        item['title'], discovery_curator.ALL_MARKETS,
+                    ))
+                    req_min = min(effective_min_markets, len(compat_mkts))
+                    req_must = set(required_markets or ()) & compat_mkts
+                    if not avail or len(avail) < req_min or not (req_must <= set(avail)):
                         continue
                     overlap = len(set(avail) & pref_set) if pref_set else 0
                     extra_markets = max(0, len(avail) - max(1, effective_min_markets))
@@ -1890,7 +1956,12 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
                 if pending:
                     pending.hold(candidate['product_id'], now=now_ts())
                 avail_now = set(candidate.get('availableMarkets') or ())
-                if (must_sell_in and not set(must_sell_in) <= avail_now) or (min_mkts and len(avail_now) < min_mkts):
+                compat_now = set(discovery_curator.compatible_markets_for_title(
+                    candidate.get('title', ''), discovery_curator.ALL_MARKETS,
+                ))
+                req_min_now = min(min_mkts, len(compat_now)) if min_mkts else 0
+                req_must_now = set(must_sell_in) & compat_now if must_sell_in else set()
+                if (req_must_now and not req_must_now <= avail_now) or (req_min_now and len(avail_now) < req_min_now):
                     # A queued candidate was found before this rule: check every country now, before any image work.
                     try:
                         discovery_curator.verify_markets_for_candidate(
@@ -1898,7 +1969,7 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
                     except Exception:
                         pass
                     avail_now = set(candidate.get('availableMarkets') or ())
-                    if (must_sell_in and not set(must_sell_in) <= avail_now) or (min_mkts and len(avail_now) < min_mkts):
+                    if (req_must_now and not req_must_now <= avail_now) or (req_min_now and len(avail_now) < req_min_now):
                         if queue_claim:
                             queue_store.fail(queue_claim['claim_id'], owner, 'markets_incomplete', now=instant)
                         if pending:
@@ -1941,7 +2012,11 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
                         if pending:
                             pending.save_text(candidate['product_id'], {
                                 'policy': COPY_POLICY,
-                                'record': {k: record_item[k] for k in ('name', 'headline', 'description', 'details', '_ru_long') if k in record_item},
+                                'record': {
+                                    k: record_item[k]
+                                    for k in ('name', 'headline', 'description', 'details', '_ru_long', '_product_editorial')
+                                    if k in record_item
+                                },
                                 'translated': translated,
                             })
                         if review_required:

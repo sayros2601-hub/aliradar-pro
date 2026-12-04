@@ -1,28 +1,194 @@
-"""Push only internal retry/quota state before external AI calls.
+"""Persist and restore internal retry/quota/review state in Cloudflare R2 (or git fallback).
 
-Requires the existing GitHub Actions shared concurrency lock. No site/catalog
-files are included. Failure closes the outgoing AI path; no raw git errors or
-environment variables are logged. A lost response still consumes its reservation.
+When FLUXIXO_DURABLE_CHECKPOINT=r2, state files (`data/fluxixo_*.sqlite3`,
+`data/r2_media_manifest.json`, `data/seo/*.enc`, and `fluxixo_site/reserve/reviewed-media/**`)
+are stored directly in Cloudflare R2 bucket `fluxixo` (`state/...`) via the Autopilot Worker
+or Cloudflare R2 REST API — eliminating binary git push storms and size limits.
+Legacy FLUXIXO_DURABLE_CHECKPOINT=git remains supported for unit tests.
 """
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
 import os
 from pathlib import Path
 import subprocess
 import time
+import urllib.error
+import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_AUTOPILOT_URL = 'https://fluxixo-autopilot.sayros2601.workers.dev'
+DEFAULT_ACCOUNT_ID = 'a4be28e05f73ad2b3939d364ea8b2817'
+DEFAULT_BUCKET = 'fluxixo'
 _LAST_CHECKPOINT_AT = 0.0
+_UPLOADED_DIGESTS: dict[str, str] = {}
+
+STATE_FILE_ALLOWLIST = (
+    'data/fluxixo_pending.sqlite3',
+    'data/fluxixo_gemini_usage.sqlite3',
+    'data/fluxixo_free_search.sqlite3',
+    'data/fluxixo_cf_image_usage.sqlite3',
+    'data/fluxixo_ai.sqlite3',
+    'data/r2_media_manifest.json',
+    'data/seo/state.enc',
+    'data/seo/report.enc',
+)
 
 
 class CheckpointUnavailable(RuntimeError):
     pass
 
 
+def _collect_state_paths(root: Path, *, git_compat: bool = False) -> list[str]:
+    paths: list[str] = []
+    allowlist = STATE_FILE_ALLOWLIST[:4] if git_compat else STATE_FILE_ALLOWLIST
+    for relative in allowlist:
+        file = root / relative
+        if file.is_file() and not file.is_symlink():
+            paths.append(relative)
+    folder = root / 'fluxixo_site/reserve/reviewed-media'
+    if folder.is_dir() and not folder.is_symlink():
+        for file in folder.rglob('*'):
+            if (
+                file.is_file()
+                and not file.is_symlink()
+                and file.resolve().is_relative_to(folder.resolve())
+                and (file.name == 'state.json' or file.suffix in ('.png', '.webp'))
+            ):
+                paths.append(file.relative_to(root).as_posix())
+    return sorted(paths)
+
+
+def _r2_put(relative: str, raw: bytes, *, autopilot_url: str, sync_token: str, account_id: str, cf_token: str) -> None:
+    last_err = None
+    for attempt in range(3):
+        if attempt:
+            time.sleep(0.5 * attempt)
+        if autopilot_url and sync_token:
+            req = urllib.request.Request(
+                f'{autopilot_url}/api/r2-state/{relative}',
+                data=raw,
+                headers={
+                    'Authorization': f'Bearer {sync_token}',
+                    'Content-Type': 'application/octet-stream',
+                    'User-Agent': 'FLUXIXO-R2-Checkpoint/1.0',
+                },
+                method='PUT',
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=40) as resp:
+                    if 200 <= resp.status < 300:
+                        return
+            except Exception as exc:
+                last_err = exc
+        if cf_token and account_id:
+            req = urllib.request.Request(
+                f'https://api.cloudflare.com/client/v4/accounts/{account_id}/r2/buckets/{DEFAULT_BUCKET}/objects/state/{relative}',
+                data=raw,
+                headers={
+                    'Authorization': f'Bearer {cf_token}',
+                    'Content-Type': 'application/octet-stream',
+                    'User-Agent': 'FLUXIXO-R2-Checkpoint/1.0',
+                },
+                method='PUT',
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=40) as resp:
+                    if 200 <= resp.status < 300:
+                        return
+            except Exception as exc:
+                last_err = exc
+    raise CheckpointUnavailable('r2_checkpoint_unavailable') from last_err
+
+
+def sync_state_to_r2(*, root=ROOT, force: bool = False) -> dict:
+    """Upload changed pipeline state files directly to Cloudflare R2 `fluxixo` bucket (`state/...`)."""
+    root = Path(root).resolve()
+    autopilot_url = (os.environ.get('CLOUDFLARE_AUTOPILOT_URL') or DEFAULT_AUTOPILOT_URL).strip().rstrip('/')
+    sync_token = os.environ.get('AUTOPILOT_SYNC_TOKEN', '').strip()
+    cf_token = os.environ.get('CLOUDFLARE_API_TOKEN', '').strip()
+    account_id = (os.environ.get('CLOUDFLARE_ACCOUNT_ID') or DEFAULT_ACCOUNT_ID).strip()
+    if not ((autopilot_url and sync_token) or (cf_token and account_id)):
+        raise CheckpointUnavailable('r2_credentials_missing')
+
+    paths = _collect_state_paths(root, git_compat=False)
+    uploaded = 0
+    for rel in paths:
+        raw = (root / rel).read_bytes()
+        digest = hashlib.sha256(raw).hexdigest()
+        if not force and _UPLOADED_DIGESTS.get(rel) == digest:
+            continue
+        _r2_put(rel, raw, autopilot_url=autopilot_url, sync_token=sync_token, account_id=account_id, cf_token=cf_token)
+        _UPLOADED_DIGESTS[rel] = digest
+        uploaded += 1
+    return {'checked': len(paths), 'uploaded': uploaded}
+
+
+def restore_state_from_r2(*, root=ROOT, overwrite: bool = True) -> dict:
+    """Restore durable SQLite, reviewed-media, and SEO state files from Cloudflare R2 `fluxixo` (`state/...`)."""
+    root = Path(root).resolve()
+    autopilot_url = (os.environ.get('CLOUDFLARE_AUTOPILOT_URL') or DEFAULT_AUTOPILOT_URL).strip().rstrip('/')
+    sync_token = os.environ.get('AUTOPILOT_SYNC_TOKEN', '').strip()
+    if not (autopilot_url and sync_token):
+        return {'restored': 0, 'skipped': True}
+
+    list_req = urllib.request.Request(
+        f'{autopilot_url}/api/r2-state',
+        headers={'Authorization': f'Bearer {sync_token}', 'User-Agent': 'FLUXIXO-R2-Checkpoint/1.0'},
+        method='GET',
+    )
+    try:
+        with urllib.request.urlopen(list_req, timeout=30) as resp:
+            listing = json.loads(resp.read(5_000_000).decode('utf-8'))
+    except Exception:
+        return {'restored': 0, 'skipped': True}
+
+    allowed_exact = set(STATE_FILE_ALLOWLIST)
+    restored = 0
+    for obj in listing.get('objects') or ():
+        rel = str(obj.get('key') or '').strip().lstrip('/')
+        if not rel or '..' in rel:
+            continue
+        is_reviewed = rel.startswith('fluxixo_site/reserve/reviewed-media/') and (
+            rel.endswith('/state.json') or rel.endswith('.png') or rel.endswith('.webp')
+        )
+        if rel not in allowed_exact and not is_reviewed:
+            continue
+        target = (root / rel).resolve()
+        if not target.is_relative_to(root):
+            continue
+        if target.exists() and not overwrite:
+            continue
+        get_req = urllib.request.Request(
+            f'{autopilot_url}/api/r2-state/{rel}',
+            headers={'Authorization': f'Bearer {sync_token}', 'User-Agent': 'FLUXIXO-R2-Checkpoint/1.0'},
+            method='GET',
+        )
+        try:
+            with urllib.request.urlopen(get_req, timeout=40) as resp:
+                if resp.status != 200:
+                    continue
+                body = resp.read()
+            if not body:
+                continue
+            target.parent.mkdir(parents=True, exist_ok=True)
+            tmp = target.with_name(target.name + '.r2tmp')
+            tmp.write_bytes(body)
+            os.replace(tmp, target)
+            _UPLOADED_DIGESTS[rel] = hashlib.sha256(body).hexdigest()
+            restored += 1
+        except Exception:
+            continue
+    return {'restored': restored, 'skipped': False}
+
+
 def checkpoint(*, root=ROOT, force=False):
     global _LAST_CHECKPOINT_AT
-    if os.environ.get('FLUXIXO_DURABLE_CHECKPOINT') != 'git':
+    mode = os.environ.get('FLUXIXO_DURABLE_CHECKPOINT', '').strip().lower()
+    if mode not in ('git', 'r2'):
         return
-    if os.environ.get('GITHUB_ACTIONS') != 'true' or os.environ.get('GITHUB_REF') != 'refs/heads/main':
-        raise CheckpointUnavailable('checkpoint_requires_trusted_main_job')
     try:
         min_interval = float(os.environ.get('FLUXIXO_CHECKPOINT_MIN_INTERVAL', '0') or '0')
     except ValueError:
@@ -30,41 +196,47 @@ def checkpoint(*, root=ROOT, force=False):
     now_mono = time.monotonic()
     if not force and min_interval > 0 and _LAST_CHECKPOINT_AT and (now_mono - _LAST_CHECKPOINT_AT) < min_interval:
         return
+
+    if mode == 'r2':
+        sync_state_to_r2(root=root, force=force)
+        _LAST_CHECKPOINT_AT = time.monotonic()
+        return
+
+    if os.environ.get('GITHUB_ACTIONS') != 'true' or os.environ.get('GITHUB_REF') != 'refs/heads/main':
+        raise CheckpointUnavailable('checkpoint_requires_trusted_main_job')
     root = Path(root).resolve()
-    paths = []
-    for relative in ('data/fluxixo_pending.sqlite3', 'data/fluxixo_gemini_usage.sqlite3',
-                     'data/fluxixo_free_search.sqlite3', 'data/fluxixo_cf_image_usage.sqlite3'):
-        file = root / relative
-        if file.is_file() and not file.is_symlink():
-            paths.append(relative)
-    folder = root / 'fluxixo_site/reserve/reviewed-media'
-    if folder.is_dir() and not folder.is_symlink():
-        for file in folder.rglob('*'):
-            if (file.is_file() and not file.is_symlink() and file.resolve().is_relative_to(folder.resolve())
-                    and (file.name == 'state.json' or file.suffix in ('.png', '.webp'))):
-                paths.append(file.relative_to(root).as_posix())
+    paths = _collect_state_paths(root, git_compat=True)
     if not paths:
         return
-    payload = b'\0'.join(p.encode('utf-8') for p in sorted(paths)) + b'\0'
+    payload = b'\0'.join(p.encode('utf-8') for p in paths) + b'\0'
+
     def git(*args, data=None, allowed=(0,)):
         try:
-            result = subprocess.run(['git', *args], cwd=root, input=data,
-                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120)
+            result = subprocess.run(
+                ['git', *args], cwd=root, input=data,
+                stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120,
+            )
         except (OSError, subprocess.SubprocessError):
             raise CheckpointUnavailable('checkpoint_unavailable') from None
         if result.returncode not in allowed:
             raise CheckpointUnavailable('checkpoint_unavailable')
         return result.returncode
+
     git('add', '-f', '--pathspec-from-file=-', '--pathspec-file-nul', data=payload)
-    # Inspect only the allowlist, then commit only that list (never caller's staged catalog).
-    changed = git('diff', '--cached', '--quiet', '--', 'data/fluxixo_pending.sqlite3',
-                  'data/fluxixo_gemini_usage.sqlite3', 'data/fluxixo_free_search.sqlite3',
-                  'data/fluxixo_cf_image_usage.sqlite3',
-                  'fluxixo_site/reserve/reviewed-media', allowed=(0, 1))
+    changed = git(
+        'diff', '--cached', '--quiet', '--',
+        'data/fluxixo_pending.sqlite3',
+        'data/fluxixo_gemini_usage.sqlite3',
+        'data/fluxixo_free_search.sqlite3',
+        'data/fluxixo_cf_image_usage.sqlite3',
+        'fluxixo_site/reserve/reviewed-media',
+        allowed=(0, 1),
+    )
     if changed:
-        git('commit', '--only', '-m', 'chore(fluxixo): checkpoint AI retry state [skip ci]',
-            '--pathspec-from-file=-', '--pathspec-file-nul', data=payload)
-    # Retry transient git push errors cleanly (still closes the path if remote truly fails).
+        git(
+            'commit', '--only', '-m', 'chore(fluxixo): checkpoint AI retry state [skip ci]',
+            '--pathspec-from-file=-', '--pathspec-file-nul', data=payload,
+        )
     for attempt in range(3):
         try:
             git('push', 'origin', 'HEAD:main')
@@ -76,5 +248,20 @@ def checkpoint(*, root=ROOT, force=False):
             time.sleep(1.5 * (attempt + 1))
 
 
-if __name__ == '__main__':
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--restore-r2', action='store_true', help='Restore durable state files from Cloudflare R2')
+    parser.add_argument('--sync-r2', action='store_true', help='Upload durable state files to Cloudflare R2')
+    args = parser.parse_args()
+    if args.restore_r2:
+        print(json.dumps(restore_state_from_r2(overwrite=True)))
+        return 0
+    if args.sync_r2:
+        print(json.dumps(sync_state_to_r2(force=True)))
+        return 0
     checkpoint(force=True)
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

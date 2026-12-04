@@ -29,6 +29,15 @@ DEFAULT_VISION_MODEL = "@cf/meta/llama-4-scout-17b-16e-instruct"
 
 [observability]
 enabled = true
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 1
 
 [triggers]
 # Israel time (Asia/Jerusalem, UTC+2 winter / UTC+3 summer):

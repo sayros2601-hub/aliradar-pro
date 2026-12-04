@@ -512,3 +512,101 @@ test('flux-1-schnell fallback, review-media and R2 upload handlers behave safely
   assert.equal(storedR2[0].key, 'assets/images/sample.webp');
   assert.equal(storedR2[0].opts.httpMetadata.contentType, 'image/webp');
 });
+
+test('r2-state endpoint requires auth and supports PUT, GET, LIST and DELETE in MEDIA_BUCKET', async () => {
+  const deniedList = await worker.fetch(request('/api/r2-state'), forbidBindings(syncToken));
+  assert.equal(deniedList.status, 401);
+
+  const deniedPut = await worker.fetch(
+    new Request('https://worker.invalid/api/r2-state/data/state.json', {
+      method: 'PUT',
+      body: '{}',
+    }),
+    forbidBindings(syncToken)
+  );
+  assert.equal(deniedPut.status, 401);
+
+  const store = new Map();
+  const env = {
+    AUTOPILOT_SYNC_TOKEN: syncToken,
+    MEDIA_BUCKET: {
+      async put(key, bytes, opts) {
+        const copy = new Uint8Array(bytes);
+        store.set(key, {
+          key,
+          body: copy,
+          size: copy.byteLength,
+          httpMetadata: opts?.httpMetadata || {},
+          uploaded: new Date('2026-12-04T00:00:00Z'),
+        });
+      },
+      async get(key) {
+        return store.get(key) || null;
+      },
+      async list({ prefix = '' } = {}) {
+        const objects = [];
+        for (const [k, v] of store.entries()) {
+          if (k.startsWith(prefix)) {
+            objects.push({ key: k, size: v.size, etag: 'e1', uploaded: v.uploaded });
+          }
+        }
+        return { objects };
+      },
+      async delete(key) {
+        store.delete(key);
+      },
+    },
+  };
+
+  const putRes = await worker.fetch(
+    new Request('https://worker.invalid/api/r2-state/data/fluxixo_publish_state.json', {
+      method: 'PUT',
+      headers: { Authorization: `Bearer ${syncToken}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ days: { '2026-12-04': { status: 'published' } } }),
+    }),
+    env
+  );
+  assert.equal(putRes.status, 200);
+  const putJson = await putRes.json();
+  assert.equal(putJson.ok, true);
+  assert.equal(putJson.r2_key, 'state/data/fluxixo_publish_state.json');
+
+  const listRes = await worker.fetch(
+    new Request('https://worker.invalid/api/r2-state?prefix=data/', {
+      headers: { Authorization: `Bearer ${syncToken}` },
+    }),
+    env
+  );
+  assert.equal(listRes.status, 200);
+  const listJson = await listRes.json();
+  assert.equal(listJson.bucket, 'fluxixo');
+  assert.equal(listJson.count, 1);
+  assert.equal(listJson.objects[0].key, 'data/fluxixo_publish_state.json');
+
+  const getRes = await worker.fetch(
+    new Request('https://worker.invalid/api/r2-state/data/fluxixo_publish_state.json', {
+      headers: { Authorization: `Bearer ${syncToken}` },
+    }),
+    env
+  );
+  assert.equal(getRes.status, 200);
+  assert.equal((await getRes.json()).days['2026-12-04'].status, 'published');
+
+  const badKey = await worker.fetch(
+    new Request('https://worker.invalid/api/r2-state/data%2F..%2Fsecret.json', {
+      headers: { Authorization: `Bearer ${syncToken}` },
+    }),
+    env
+  );
+  assert.equal(badKey.status, 400);
+
+  const delRes = await worker.fetch(
+    new Request('https://worker.invalid/api/r2-state/data/fluxixo_publish_state.json', {
+      method: 'DELETE',
+      headers: { Authorization: `Bearer ${syncToken}` },
+    }),
+    env
+  );
+  assert.equal(delRes.status, 200);
+  assert.equal((await delRes.json()).deleted, true);
+});

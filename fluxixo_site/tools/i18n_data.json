@@ -7040,7 +7040,7 @@
         "description": "This manual wooden bead spinner bowl tool is designed for efficiently loading seed beads onto strings and chains during jewelry making projects. Before ordering, verify that the bowl dimensions and operational mechanism match your specific crafting requirements."
       },
       "pt": {
-        "name": "tigela giratória de madeira manual para miçangas",
+        "name": "Tigela giratória de madeira manual para miçangas",
         "headline": [
           "Ferramenta manual de madeira",
           "Para criar bijuterias"
@@ -7056,7 +7056,7 @@
         "description": "Este tazón giratorio de madera manual está diseñado para facilitar la carga de cuentas y abalorios en hilos y cadenas durante la elaboración de joyería artesanal. Antes de confirmar tu compra, verifica que las dimensiones del recipiente y el mecanismo de giro correspondan a tus proyectos."
       },
       "fr": {
-        "name": "bol tournant en bois manuel pour perles",
+        "name": "Bol tournant en bois manuel pour perles",
         "headline": [
           "Bol tournant en bois",
           "Pour création de bijoux"
@@ -7082,7 +7082,7 @@
         "description": "This miniature benchtop machine is designed for detailed model processing and bead making with adjustable speed control for various tasks. Before placing your order, verify your workspace dimensions and ensure the device specifications match your specific project requirements."
       },
       "pt": {
-        "name": "mini torno de bancada para metal e modelagem",
+        "name": "Mini torno de bancada para metal e modelagem",
         "headline": [
           "Torno de precisão compacto",
           "Velocidade ajustável caseira"
@@ -7098,7 +7098,7 @@
         "description": "Este equipo de banco en miniatura está diseñado para la creación de cuentas y el procesamiento de modelos artesanales con control variable de velocidad. Antes de confirmar tu pedido, verifica las medidas de tu espacio de trabajo y asegúrate de que las especificaciones coincidan con tus proyectos."
       },
       "fr": {
-        "name": "Mini tour de établi pour métal et modélisme",
+        "name": "Mini tour d'établi pour métal et modélisme",
         "headline": [
           "Tour compact de précision",
           "Vitesse variable pour loisirs"
@@ -7112,6 +7112,48 @@
           "מהירות משתנה לעבודות DIY"
         ],
         "description": "מכשיר שולחני קומפקטי זה מיועד לעיבוד דגמים מדויק ולהכנת חרוזים עם שליטה משתנה במהירות העבודה. בטרם ביצוע ההזמנה, בדקו את מידות סביבת העבודה שלכם וודאו שהמאפיינים הטכניים מתאימים לפרויקטים המתוכננים."
+      }
+    },
+    "auto-1005012530867091": {
+      "en": {
+        "name": "Mechanical Watch Acoustic Timing Analyzer",
+        "headline": [
+          "Reads watch ticks,",
+          "live timing screen."
+        ],
+        "description": "Benchtop horology instrument pairs a dedicated microphone clamp with an informative console readout to track mechanical movement performance after servicing or adjustment. Designed for tabletop timing checks without opening every case. Before ordering, confirm the power plug standard and clamp package on the listing."
+      },
+      "pt": {
+        "name": "Cronocomparador de Precisão para Relógios",
+        "headline": [
+          "Capta cada batida,",
+          "leitura na bancada."
+        ],
+        "description": "Aparelho de bancada equipado com microfone de pinça que registra os batimentos acústicos de calibres mecânicos e exibe curvas de marcha em tempo real. Ideal para conferir revisões de relojoaria sem abrir o fundo da caixa. Antes da compra, verifique o padrão do cabo elétrico e o conteúdo completo do pacote."
+      },
+      "es": {
+        "name": "Cronocomparador Digital de Relojes Mecánicos",
+        "headline": [
+          "Lee cada tic-tac,",
+          "curva en pantalla."
+        ],
+        "description": "Instrumento de banco con soporte de micrófono integrado que capta las oscilaciones de calibres mecánicos y muestra su estabilidad de marcha sobre la pantalla frontal. Pensado para revisar ajustes de relojería de mesa de forma clara. Antes de confirmar el pedido, revisa el tipo de clavija y los cables incluidos."
+      },
+      "fr": {
+        "name": "Chronocomparateur d'Établi pour Montres",
+        "headline": [
+          "Capte chaque battement,",
+          "courbe nette à l'écran."
+        ],
+        "description": "Appareil d'atelier combinant une pince acoustique dédiée et un écran lisible pour suivre la régularité de marche des mouvements mécaniques après réglage ou révision. Conçu pour diagnostiquer vos garde-temps sans démontage complet. Avant d'acheter, vérifiez la prise secteur et les accessoires livrés dans le coffret."
+      },
+      "he": {
+        "name": "טיימגרפר שולחני לבדיקת דיוק שעונים מכניים",
+        "headline": [
+          "מאזין לכל פעימה,",
+          "גרף דיוק במסך."
+        ],
+        "description": "מכשיר שולחני ייעודי הכולל מהדק מיקרופון אקוסטי ותצוגה קדמית ברורה למעקב אחר סדירות הפעימות של מנגנונים מכניים לאחר טיפול או כיוונון. מתאים לבדיקת שעוני יד על שולחן העבודה בלי לפרק את הגב. לפני ההזמנה בדקו את תקע החשמל ותכולת הערכה המדויקת."
       }
     }
   }

@@ -49,7 +49,8 @@ COMMODITY_PHRASE_RE = re.compile(
     r'calibration\s+ring|ring\s+gauge|plug\s+gauge|'
     r'lathe\s+chuck|milling\s+cutter|'
     r'tapping\s+collet|wimshurst|elderly\s+dressing|'
-    r'orthopedic\s+brace|dental\s+impression|surgical\s+forceps|lab\s+centrifuge'
+    r'orthopedic\s+brace|dental\s+impression|surgical\s+forceps|lab\s+centrifuge|'
+    r'lint\s+roller|soap\s+dish|dish\s+rack'
     r')\b',
     re.IGNORECASE,
 )
@@ -170,6 +171,25 @@ CURATED_RARE_QUERIES: list[dict[str, Any]] = [
     {'key': 'rare_portable_car_fridge', 'query': 'portable car refrigerator compressor 12v freezer', 'groups': (('car', 'portable'), ('refrigerator', 'fridge', 'freezer')), 'category': 'В дороге', 'market': 'MX', 'theme': 'coral'},
     {'key': 'rare_led_light_therapy_mask', 'query': 'red light therapy led facial mask wireless', 'groups': (('light', 'led'), ('therapy', 'mask')), 'category': 'Уход', 'market': 'IL', 'theme': 'rose'},
     {'key': 'rare_home_cold_brew_roaster', 'query': 'electric coffee bean roaster home machine', 'groups': (('coffee',), ('roaster',)), 'category': 'Кухня', 'market': 'RU', 'theme': 'sand'},
+    # Specialized diagnostics, precision benchtop instrumentation, and unusual single-purpose equipment
+    {'key': 'rare_ultrasonic_thickness_gauge', 'query': 'digital ultrasonic wall thickness meter metal', 'groups': (('ultrasonic',), ('thickness',), ('meter',)), 'category': 'Техника', 'market': 'US', 'theme': 'blue'},
+    {'key': 'rare_optical_brix_refractometer', 'query': 'digital optical brix refractometer sugar coffee fruit', 'groups': (('brix', 'refractometer'), ('digital', 'optical')), 'category': 'Кухня', 'market': 'BR', 'theme': 'sand'},
+    {'key': 'rare_hot_air_rework_station', 'query': 'digital hot air rework soldering station bga smd', 'groups': (('rework', 'hot air'), ('station', 'soldering')), 'category': 'Инструменты', 'market': 'IL', 'theme': 'coral'},
+    {'key': 'rare_stirling_engine_model', 'query': 'stirling engine metal mechanical physics generator model', 'groups': (('stirling',), ('engine', 'motor')), 'category': 'Дом', 'market': 'FR', 'theme': 'lavender'},
+    {'key': 'rare_digital_anemometer_wind', 'query': 'digital anemometer wind speed air flow temperature meter', 'groups': (('anemometer',), ('wind', 'airflow', 'air')), 'category': 'На природе', 'market': 'RU', 'theme': 'blue'},
+    {'key': 'rare_wood_moisture_meter', 'query': 'pinless digital wood wall moisture meter detector', 'groups': (('moisture',), ('wood', 'wall', 'pinless')), 'category': 'Инструменты', 'market': 'MX', 'theme': 'sand'},
+    {'key': 'rare_battery_spot_welder_18650', 'query': 'portable digital 18650 lithium battery spot welder machine', 'groups': (('spot',), ('welder',), ('battery', '18650', 'lithium')), 'category': 'Инструменты', 'market': 'US', 'theme': 'coral'},
+    {'key': 'rare_watch_timegrapher_tester', 'query': 'mechanical watch timegrapher timing tester machine', 'groups': (('timegrapher',), ('watch', 'timing')), 'category': 'Техника', 'market': 'FR', 'theme': 'blue'},
+    {'key': 'rare_digital_sound_decibel_meter', 'query': 'digital sound level decibel spl noise meter lcd', 'groups': (('decibel', 'sound level', 'spl'), ('meter',)), 'category': 'Дом', 'market': 'IL', 'theme': 'rose'},
+    {'key': 'rare_soil_npk_ph_tester', 'query': 'digital soil npk ph ec moisture fertility tester probe', 'groups': (('soil',), ('ph', 'npk', 'ec', 'fertility')), 'category': 'На природе', 'market': 'BR', 'theme': 'sand'},
+    {'key': 'rare_fiber_visual_fault_locator', 'query': 'fiber optic power meter visual fault locator tester', 'groups': (('fiber',), ('fault', 'power', 'optic')), 'category': 'Техника', 'market': 'RU', 'theme': 'blue'},
+    {'key': 'rare_piezo_turntable_stabilizer', 'query': 'vinyl record weight clamp turntable disc stabilizer', 'groups': (('turntable', 'vinyl', 'record'), ('stabilizer', 'clamp', 'weight')), 'category': 'Дом', 'market': 'US', 'theme': 'lavender'},
+    {'key': 'rare_manual_lever_espresso_press', 'query': 'manual lever espresso coffee press maker brew', 'groups': (('lever',), ('espresso',)), 'category': 'Кухня', 'market': 'FR', 'theme': 'coral'},
+    {'key': 'rare_vacuum_coffee_canister', 'query': 'electric vacuum sealed coffee bean storage canister', 'groups': (('vacuum',), ('coffee',), ('canister', 'jar')), 'category': 'Кухня', 'market': 'IL', 'theme': 'sand'},
+    {'key': 'rare_underwater_fishing_camera', 'query': 'underwater fishing camera ice monitor infrared ips', 'groups': (('underwater',), ('fishing',), ('camera',)), 'category': 'На природе', 'market': 'MX', 'theme': 'blue'},
+    {'key': 'rare_bone_conduction_swim_mp3', 'query': 'ipx8 waterproof bone conduction swimming headphones mp3', 'groups': (('bone', 'conduction'), ('swimming', 'ipx8', 'waterproof')), 'category': 'Спорт', 'market': 'BR', 'theme': 'blue'},
+    {'key': 'rare_automotive_battery_analyzer', 'query': 'digital 12v 24v car battery conductance load analyzer', 'groups': (('battery',), ('analyzer', 'tester'), ('12v', 'car', 'automotive')), 'category': 'В дороге', 'market': 'RU', 'theme': 'coral'},
+    {'key': 'rare_aquarium_auto_top_off', 'query': 'optical aquarium automatic water top off ato controller', 'groups': (('aquarium',), ('top off', 'ato', 'water')), 'category': 'Питомцы', 'market': 'MX', 'theme': 'lavender'},
 ]
 
 
@@ -224,9 +244,20 @@ RETIRED_TYPES = frozenset({
     'rare_rapid_defrost_tray',
     'rare_survival_filter_straw',
     'rare_plasma_arc_lighter',
+    # Retired ordinary personal care / pet trinkets & light household helpers:
+    'rare_cordless_water_flosser',
+    'rare_heated_eyelash_curler',
+    'rare_electric_nasal_rinse',
+    'rare_flame_mist_diffuser',
+    'rare_auto_pet_paw_washer',
+    'rare_cordless_precision_driver',
+    'rare_dog_puzzle_feeder',
 })
 # Fallback seed types that must never run: cable junk and narrow orthopedic/machining tools.
-EXCLUDED_SEED_TYPES = frozenset({'cable_fish_tape', 'button_hook', 'bearing_puller', 'screw_extractor', 'reed_trimmer'})
+EXCLUDED_SEED_TYPES = frozenset({
+    'cable_fish_tape', 'button_hook', 'bearing_puller', 'screw_extractor', 'reed_trimmer',
+    'sewing_seam_guide', 'bead_spinner', 'irrigation_punch', 'magnetic_pickup',
+})
 _STEM_SUFFIXES = ('ings', 'ing', 'ers', 'er', 'ies', 'es', 's', 'ed')
 
 

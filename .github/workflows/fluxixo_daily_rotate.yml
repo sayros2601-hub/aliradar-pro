@@ -46,6 +46,14 @@ jobs:
       FLUXIXO_REVIEW_STATE_DIR: fluxixo_site/reserve/reviewed-media
       FLUXIXO_GEMINI_BUDGET_PATH: data/fluxixo_gemini_usage.sqlite3
       FLUXIXO_DURABLE_CHECKPOINT: git
+      FLUXIXO_REST_WEEKDAY: 'none'
+      FLUXIXO_WAITING_RETRY_MINUTES: '25'
+      FLUXIXO_REVIEW_FALLBACK_FREE: '1'
+      FLUXIXO_TEXT_FALLBACK_FREE: '1'
+      FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '1000'
+      FLUXIXO_GEMINI_REVIEW_LIMIT: '250'
+      FLUXIXO_GEMINI_TEXT_LIMIT: '250'
+      AUTOPILOT_SYNC_TOKEN: ${{ secrets.AUTOPILOT_SYNC_TOKEN }}
       FLUXIXO_IMAGE_MODE: generate
       FLUXIXO_IMAGE_PROVIDER: cloudflare
       FLUXIXO_DIRECT_STUDIO_BG: '0'
@@ -114,6 +122,11 @@ jobs:
           fi
           npm ci --ignore-scripts
 
+      - name: Restore durable R2 checkpoint state
+        if: steps.today.outputs.skip != 'true'
+        continue-on-error: true
+        run: python -B -m fluxixo_ai.state_checkpoint --restore-r2 || true
+
       - name: Configure catalog writer
         id: writer
         if: steps.today.outputs.skip != 'true'
@@ -149,7 +162,8 @@ jobs:
           # Free-tier Tavily API key (1,000 free searches/month, strictly capped in SQLite).
           FLUXIXO_WEB_CHECK: '1'
           FLUXIXO_WEB_CHECK_PROVIDER: tavily_free
-          FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '30'
+          FLUXIXO_DURABLE_CHECKPOINT: r2
+          FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '1000'
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           # Batch frequent mid-run checkpoints to avoid git push storms; the always() step flushes final state.
           FLUXIXO_CHECKPOINT_MIN_INTERVAL: '120'
@@ -166,7 +180,9 @@ jobs:
 
       - name: Checkpoint internal retry state even if preparation failed
         if: always() && steps.today.outputs.action == 'prepare' && steps.writer.outcome == 'success'
-        run: python -B -m fluxixo_ai.state_checkpoint
+        run: |
+          python -B -m fluxixo_ai.state_checkpoint --sync-r2 || true
+          python -B -m fluxixo_ai.state_checkpoint
 
       - name: Persist prepared products and their images before building pages
         if: success() && steps.prepare.outcome == 'success'

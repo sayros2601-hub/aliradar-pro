@@ -32,6 +32,31 @@ WAITING_RETRY_MINUTES = 90
 REST_WEEKDAY = 5  # Saturday in Asia/Jerusalem (6 days/week Sun-Fri schedule, Saturday rest day)
 
 
+def _effective_rest_weekday():
+    raw = os.environ.get('FLUXIXO_REST_WEEKDAY')
+    if raw is None:
+        return REST_WEEKDAY
+    norm = raw.strip().lower()
+    if norm in ('', 'none', 'off', '-1', 'false', '0x'):
+        return None
+    try:
+        val = int(norm)
+        return val if 0 <= val <= 6 else REST_WEEKDAY
+    except ValueError:
+        return REST_WEEKDAY
+
+
+def _effective_waiting_retry_minutes():
+    raw = os.environ.get('FLUXIXO_WAITING_RETRY_MINUTES')
+    if not raw or not raw.strip():
+        return WAITING_RETRY_MINUTES
+    try:
+        val = int(raw.strip())
+        return val if 5 <= val <= 360 else WAITING_RETRY_MINUTES
+    except ValueError:
+        return WAITING_RETRY_MINUTES
+
+
 class ScheduleError(Exception):
     pass
 
@@ -177,7 +202,8 @@ def plan(ledger, state, *, now=None, manual_count=None):
         if not publication_due:
             return answer('skip', 'waiting_publication')
         return answer('recover', 'prepared_catalog', track=True)
-    if manual_count is None and local.weekday() == REST_WEEKDAY:
+    rest_day = _effective_rest_weekday()
+    if manual_count is None and rest_day is not None and local.weekday() == rest_day:
         return answer('skip', 'weekly_rest_day')
     if ((manual_count is None and local_minutes < PREPARE_START_MINUTES)
             or local.hour >= WINDOW_CLOSE_HOUR):
@@ -293,7 +319,10 @@ def mark_prepared(ledger, state, day, *, now=None, allow_partial=False):
             entry.update(status='prepared', reserved_count=accepted)
             entry.pop('next_attempt', None)
         else:
-            entry.update(status='waiting', next_attempt=(_instant(now) + timedelta(minutes=WAITING_RETRY_MINUTES)).isoformat())
+            entry.update(
+                status='waiting',
+                next_attempt=(_instant(now) + timedelta(minutes=_effective_waiting_retry_minutes())).isoformat(),
+            )
     elif not _covered(ledger, entry):
         raise ScheduleError('prepared_catalog_incomplete')
     elif entry['status'] != 'published':

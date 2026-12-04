@@ -327,9 +327,16 @@ def deploy_release() -> None:
                 os.environ["AUTOPILOT_SYNC_TOKEN"] = sync_token
             try:
                 sync_res = r2_media_sync.sync_media_to_r2(RELEASE)
+                orig_res = r2_media_sync.sync_originals_to_r2(DIST / "assets" / "originals")
                 pack_res = r2_media_sync.pack_pages_bundle(RELEASE, RELEASE_PAGES)
                 deploy_dir = RELEASE_PAGES
-                print(f"[R2 offload] sync={sync_res} pack={pack_res}")
+                print(f"[R2 offload] sync={sync_res} originals={orig_res} pack={pack_res}")
+                try:
+                    from fluxixo_ai import state_checkpoint
+                    r2_state_res = state_checkpoint.sync_state_to_r2(root=REPO_ROOT)
+                    print(f"[R2 state sync] {r2_state_res}")
+                except Exception as st_exc:
+                    print(f"[R2 state sync] warning: {st_exc}", file=sys.stderr)
             finally:
                 if prev_token is None:
                     os.environ.pop("CLOUDFLARE_API_TOKEN", None)

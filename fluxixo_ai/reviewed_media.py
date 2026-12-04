@@ -719,8 +719,9 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
         'A little more margin, modest cropping of empty space, or an incidental edge visible only on zoom '
         'is acceptable. Transparent cutouts should read clearly on the existing shop background. '
         'Fail only for an actual material defect or uncertainty about an essential feature: wrong variant, '
-        'missing or invented part, accessory, control or function, misleading color or size, wrong meaningful '
-        'label, unit or number, visibly broken cutout, floating or clipped seller promo text or watermarks, '
+        'missing or invented part, accessory, control or function, disembodied or severed hands, '
+        'invented straps or cords, missing integral stands, needles or bases, mixed color variants in one frame, '
+        'misleading color or size, wrong meaningful label, unit or number, visibly broken cutout, floating or clipped seller promo text or watermarks, '
         'detached collage inset people or callout circles beside the product, leftover background glass/scenery '
         'debris attached to the cutout, or a crop that conceals a relevant feature. '
         'The hero identifies the item. An application can show a recognizable setup step, such as opening '
@@ -732,6 +733,7 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
     )
     payload = json.dumps({'product_title': title, 'requested_role': role, 'previous_issues': feedback}, ensure_ascii=False)
     images = (identity_source, source, output, *prior_outputs)
+    free_allowed = os.environ.get('FLUXIXO_REVIEW_FALLBACK_FREE') == '1'
     try:
         return call_json(system, payload, model=REVIEW_MODEL, images=images)
     except GeminiDeferred as exc:
@@ -740,11 +742,15 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
                 # Same dedicated Free Tier Gemini key & HIGH reasoning; avoids stalling on overloaded review model.
                 return call_json(system, payload, model=TEXT_MODEL, images=images)
             except GeminiDeferred as inner_exc:
-                if os.environ.get('FLUXIXO_REVIEW_FALLBACK_FREE') == '1' and inner_exc.code in _TRANSIENT_REVIEW_CODES:
+                if free_allowed and inner_exc.code in (_TRANSIENT_REVIEW_CODES | _REVIEW_FALLBACK_CODES):
                     fallback = _call_free_vision_reviewer(system, payload, images)
                     if isinstance(fallback, dict):
                         return fallback
                 raise
+        if free_allowed and exc.code in _TRANSIENT_REVIEW_CODES:
+            fallback = _call_free_vision_reviewer(system, payload, images)
+            if isinstance(fallback, dict):
+                return fallback
         raise
 
 

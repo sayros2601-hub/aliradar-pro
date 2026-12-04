@@ -1738,8 +1738,9 @@ def build_studio_prompt(
 
     return (
         f'Ultra-clean commercial industrial design studio product photograph of the exact {item_clause} from the reference photo, '
-        f'{angle_directive}, {bg_clause}, faithfully keeping its true real silhouette, carry strap/handle, knobs, and proportions without distortion, '
-        'zero floor plane, zero tabletop, zero floor shadow, zero drop shadow, zero ground reflection, zero surface, zero pedestal, zero vignette, no frame borders, no edge lines, '
+        f'{angle_directive}, {bg_clause}, faithfully keeping its true real silhouette, existing handles, knobs, integral bases and stands, and proportions without distortion, '
+        'never add disembodied or severed hands, extra straps, cords or spool stands not present in the reference; never remove an integral base, needle or stand; '
+        'zero floor plane, zero tabletop, zero floor shadow, zero drop shadow, zero ground reflection, zero surface, zero vignette, no frame borders, no edge lines, '
         f'{neutral_cast_clause}, full uncropped product, crisp edge separation, '
         'preserve real product colors and authentic brand/model markings exactly; do not invent text or accessories. '
         'Remove only external promotional overlays, collage borders, seller badges and watermarks. '

@@ -319,6 +319,22 @@ class DailyScheduleCliTests(unittest.TestCase):
         self.state.write_text('{"version":1,"version":1,"days":{}}', encoding='utf-8')
         self.assertNotEqual(0, self.cli('plan', '--now', NOW.isoformat()).returncode)
 
+    def test_7day_rest_weekday_none_and_waiting_retry_minutes_env_overrides(self):
+        import os
+        from unittest.mock import patch
+        sat = datetime(2026, 11, 14, 13, 30, tzinfo=timezone.utc)  # Saturday 15:30 IST
+        sat_day = '2026-11-14'
+        ledger = seed_ledger()
+        state = {'version': 1, 'days': {}}
+        with patch.dict(os.environ, {'FLUXIXO_REST_WEEKDAY': 'none', 'FLUXIXO_WAITING_RETRY_MINUTES': '25'}, clear=False):
+            plan_sat = schedule.plan(ledger, state, now=sat)
+            self.assertEqual('prepare', plan_sat['action'])
+            reserved = schedule.reserve(ledger, state, sat_day, 1, now=sat)
+            waiting = schedule.mark_prepared(ledger, reserved, sat_day, now=sat, allow_partial=True)
+            self.assertEqual('waiting', waiting['days'][sat_day]['status'])
+            self.assertEqual('skip', schedule.plan(ledger, waiting, now=sat + timedelta(minutes=24))['action'])
+            self.assertEqual('prepare', schedule.plan(ledger, waiting, now=sat + timedelta(minutes=25))['action'])
+
 
 if __name__ == '__main__':
     unittest.main()

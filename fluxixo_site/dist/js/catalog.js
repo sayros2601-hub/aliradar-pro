@@ -5,6 +5,189 @@ window.MIRA_CATALOG = {
   "tagline": "Находки с другой стороны",
   "products": [
     {
+      "id": "auto-1005012530867091",
+      "name": "Таймграфер для проверки механических часов",
+      "headline": [
+        "Слушает каждый тик,",
+        "график хода на экране."
+      ],
+      "description": "Настольный измерительный прибор с выносным микрофонным зажимом считывает акустический импульс механических калибров и выводит график точности хода на экран. Подходит для проверки наручных часов после обслуживания или регулировки. Перед заказом уточните тип вилки питания и комплектацию зажима.",
+      "category": "Техника",
+      "image": "assets/images/auto-1005012530867091.webp",
+      "original": "assets/originals/auto-1005012530867091.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c3wP64Kl",
+      "sourceUrl": "https://www.aliexpress.com/item/1005012530867091.html",
+      "sourceProductId": "1005012530867091",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005012530867091.html",
+      "sourceTitle": "YAO No.1000 Mechanical Watch Timing Machine Multifunction Timegrapher for Watch Tester",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S7500c55581ed4bd48912e15b524e7886v.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "FR",
+      "sourceTask": "rare_watch_timegrapher_tester",
+      "demo": false,
+      "theme": "blue",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Настольный измерительный прибор с выносным микрофонным зажимом считывает акустический импульс механических калибров и выводит график точности хода на экран. Подходит для проверки наручных часов после обслуживания или регулировки. Перед заказом уточните тип вилки питания и комплектацию зажима.",
+      "facts": [],
+      "sourceShopId": "1105601109",
+      "availableMarkets": [
+        "RU",
+        "US",
+        "BR",
+        "MX",
+        "IL",
+        "FR"
+      ],
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "6fa2f2e5dd8d279572644d97f734b836218890d25de4569101c871a2ae0859be",
+            "checked_at": 1796411423.8018851
+          },
+          "en": {
+            "sha256": "30bb051a2ec9b47d3d5825036a930046ca9ce426027c9572d34a26130fa11558",
+            "checked_at": 1796411423.8018851
+          },
+          "pt": {
+            "sha256": "e36058cc7d7821608f5139d002b0db79b5cdf749ece689de58ccacff0b435e83",
+            "checked_at": 1796411423.8018851
+          },
+          "es": {
+            "sha256": "b808bd32c96c845a551b629f847427f2316656ac514df090cdb851f6310872f9",
+            "checked_at": 1796411423.8018851
+          },
+          "fr": {
+            "sha256": "da3efd0f40bf741aee34e578cfeaeac1d092d5d65380bd1bca10c08b2c0f42b0",
+            "checked_at": 1796411423.8018851
+          },
+          "he": {
+            "sha256": "8448f164f12c15d90dc3e10e8258981113eae319bb5f4325653c4470b489fa1d",
+            "checked_at": 1796411423.8018851
+          }
+        }
+      },
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005012530867091",
+        "source_title_sha256": "f5a6b308aecbbdff3a04721c36ef1a3788c0c54084082b2c357ac6ec35cab011",
+        "identity_source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
+        "identity_source_asset": "assets/originals/auto-1005012530867091-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
+            "image_sha256": "22da36e7e511aac216738bfca3fe65ca5aa06195c6cbc1977fffb28ac60c7f88",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7500c55581ed4bd48912e15b524e7886v.jpg",
+            "source_asset": "assets/originals/auto-1005012530867091-review-1.png",
+            "output_asset": "assets/images/auto-1005012530867091.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "Clean studio hero of the Weishi No.1000 multifunction timegrapher console paired with its wired watch microphone clamp."
+              ]
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "33613835868fc0359ae244c62fd1b0f932bb8c815fc866ca6dbf57cf47c1f0d1",
+            "image_sha256": "79af17d66b46986edcb2cf45cbe4abdb1e5180324b1a926a567fb3ae12a311c1",
+            "prior_image_sha256": [
+              "22da36e7e511aac216738bfca3fe65ca5aa06195c6cbc1977fffb28ac60c7f88"
+            ],
+            "identity_source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1f9a588243e74c288691bc307bce2989u.jpg",
+            "source_asset": "assets/originals/auto-1005012530867091-review-2.png",
+            "output_asset": "assets/images/auto-1005012530867091-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "Straight front console view showing rate, amplitude, beat error labels, LCD readout panel, and control buttons cleanly isolated."
+              ]
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "55739c04de102e7e046db809c98ef31f4a29e393fbaea99e09c6a214568afd4a",
+            "image_sha256": "7bf440a11d86310ffd43b194b28676c816319cd1f618682e9ef679ce0ef6283f",
+            "prior_image_sha256": [
+              "22da36e7e511aac216738bfca3fe65ca5aa06195c6cbc1977fffb28ac60c7f88",
+              "79af17d66b46986edcb2cf45cbe4abdb1e5180324b1a926a567fb3ae12a311c1"
+            ],
+            "identity_source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd15bf183de414fd2873f4ccf61926a4ei.jpg",
+            "source_asset": "assets/originals/auto-1005012530867091-review-3.png",
+            "output_asset": "assets/images/auto-1005012530867091-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "Powered active view displaying live LCD timing figures alongside a watch mounted in the acoustic sensor clamp."
+              ]
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005012530867091-v2.webp",
+        "assets/images/auto-1005012530867091-v3.webp"
+      ],
+      "sourceImageSha256": "85203cf4719d4485b600c2e3bd9b4379d3bf61117e61cbcf0b44dba9244e0406",
+      "sourcePixelSha256": "85203cf4719d4485b600c2e3bd9b4379d3bf61117e61cbcf0b44dba9244e0406",
+      "imageDhash": "24447143673a190d",
+      "imageAhash": "fef6b080938f8dff",
+      "imageAspect": "1.37",
+      "sourceImageDhash": "00247553373b0904",
+      "sourceImageAhash": "fff6b0808387cfff",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 889,
+        "fg_height": 649,
+        "fg_max_side": 889,
+        "fg_min_side": 649,
+        "upscale_ratio": 1.001,
+        "sharpness": 20.039,
+        "fg_mean_luma": 145.69,
+        "fg_luma_std": 83.99,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.435,
+        "reasons": []
+      },
+      "pixelSha256": "22da36e7e511aac216738bfca3fe65ca5aa06195c6cbc1977fffb28ac60c7f88"
+    },
+    {
       "id": "auto-1005009247638308",
       "name": "Настольный мини-токарный станок по металлу",
       "headline": [
@@ -77,7 +260,7 @@ window.MIRA_CATALOG = {
           {
             "role": "hero",
             "source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
-            "image_sha256": "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3",
+            "image_sha256": "ae1038aa868d577c20dfba617a5bbf1581e6b5c6dcf01075de3742bdeb8bde91",
             "prior_image_sha256": [],
             "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6a6a1e2820174b98a1705d1e8aafdca0Y.jpg",
@@ -104,9 +287,9 @@ window.MIRA_CATALOG = {
           {
             "role": "application",
             "source_sha256": "9e38d1479d14a999b3fa76a1fb5e237c65e6e93834f401efdd91ae8db352390d",
-            "image_sha256": "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9",
+            "image_sha256": "7377236f220a5a38b463e6f40a14e477e81813848b199d058ba5a242c92c8e5b",
             "prior_image_sha256": [
-              "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3"
+              "ae1038aa868d577c20dfba617a5bbf1581e6b5c6dcf01075de3742bdeb8bde91"
             ],
             "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S65bbe15fe0e748df88f54931054866e3g.jpg",
@@ -131,10 +314,10 @@ window.MIRA_CATALOG = {
           {
             "role": "result",
             "source_sha256": "2b3fd2a90d15367333f59904293fa5b5e2fbdf76d94789c35adffd11e85a7324",
-            "image_sha256": "c78e9457d56ec845aa63990de4389119fcf262b17800ff495dcb6194b42a157d",
+            "image_sha256": "1e5745d43fd0a56444563b8fa489ec3eb5701163242649fe3d15b5765490a79c",
             "prior_image_sha256": [
-              "0634e1871228a626f19764232722ec6346b23b9d80ddeaf75a61c54b2936c7f3",
-              "043a08547a30e36c2fccb23828c8c26cdd89f9429eac28ae6760ba6798e3a2a9"
+              "ae1038aa868d577c20dfba617a5bbf1581e6b5c6dcf01075de3742bdeb8bde91",
+              "7377236f220a5a38b463e6f40a14e477e81813848b199d058ba5a242c92c8e5b"
             ],
             "identity_source_sha256": "d207df346838882e2dc169e4dfe2e38de8a6a901bf766727b95b3138edc63c78",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S319046877a0e44d4bbb38104aecc16feh.jpg",
@@ -165,8 +348,8 @@ window.MIRA_CATALOG = {
       ],
       "sourceImageSha256": "93c9f4d3b44e78eeb3e3c68dfa6e189748f46d596e6cf699a590b088ba0aa081",
       "sourcePixelSha256": "704f59580d29ac333f318949dd64266dc8fc65fbf6ac4fa1d2b728a696c384b9",
-      "imageDhash": "6c603c5a6b330353",
-      "imageAhash": "3f3f8f808899f9ff",
+      "imageDhash": "43787e1373632203",
+      "imageAhash": "ff3f0601a919f0ff",
       "imageAspect": "1.64",
       "sourceImageDhash": "a0703f9eb3fe2d1d",
       "sourceImageAhash": "78fe8fc3fb1f0000",
@@ -184,7 +367,8 @@ window.MIRA_CATALOG = {
         "clipped_edges": 0,
         "halo_fringe_ratio": 0.03,
         "reasons": []
-      }
+      },
+      "pixelSha256": "ae1038aa868d577c20dfba617a5bbf1581e6b5c6dcf01075de3742bdeb8bde91"
     },
     {
       "id": "auto-1005012869308314",
@@ -261,7 +445,7 @@ window.MIRA_CATALOG = {
           {
             "role": "hero",
             "source_sha256": "0e67ec2e8fa3d8b96ad5b666c55a5735aca1b2f33442b12ff09a7df08b44864d",
-            "image_sha256": "24132c914cc73f5f99da6be440491346399dbcc444abdf9c782889783cf9909b",
+            "image_sha256": "b7f5e30e81fc11b40cd2750688489929665940f62e157f32652bb0f7564c9381",
             "prior_image_sha256": [],
             "identity_source_sha256": "0e67ec2e8fa3d8b96ad5b666c55a5735aca1b2f33442b12ff09a7df08b44864d",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se65fed5917214373b890f4fe069fe872k.jpg",
@@ -287,9 +471,9 @@ window.MIRA_CATALOG = {
           {
             "role": "application",
             "source_sha256": "a1fdc52ca30e1e8c5d4ae6471b8848d1afa138020a8404db6c46a0d3ab22e4b7",
-            "image_sha256": "ff9056909d7ee717fa1d0616caad765cbd5c2ad77f523e57c382959ef303dc3e",
+            "image_sha256": "905749cf3e82c5b27bb2c5852bec8968e95de52a62b90fbe53956b0dae229988",
             "prior_image_sha256": [
-              "24132c914cc73f5f99da6be440491346399dbcc444abdf9c782889783cf9909b"
+              "b7f5e30e81fc11b40cd2750688489929665940f62e157f32652bb0f7564c9381"
             ],
             "identity_source_sha256": "0e67ec2e8fa3d8b96ad5b666c55a5735aca1b2f33442b12ff09a7df08b44864d",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S84825ed625234724868c100121d9c1beu.jpg",
@@ -316,10 +500,10 @@ window.MIRA_CATALOG = {
           {
             "role": "result",
             "source_sha256": "477bef6bfe518f1fa5b39025e3bdba97fdc2ad905006bc3723db46e5f7448a79",
-            "image_sha256": "68f7f2c988918d3a45194643850fb22d20e53e43c62987ad7bf5ffff82b94f85",
+            "image_sha256": "0f054bc95b0fa92c99d13fe3d32abc5f72980d7268f334dec9c5d97baeccddbe",
             "prior_image_sha256": [
-              "24132c914cc73f5f99da6be440491346399dbcc444abdf9c782889783cf9909b",
-              "ff9056909d7ee717fa1d0616caad765cbd5c2ad77f523e57c382959ef303dc3e"
+              "b7f5e30e81fc11b40cd2750688489929665940f62e157f32652bb0f7564c9381",
+              "905749cf3e82c5b27bb2c5852bec8968e95de52a62b90fbe53956b0dae229988"
             ],
             "identity_source_sha256": "0e67ec2e8fa3d8b96ad5b666c55a5735aca1b2f33442b12ff09a7df08b44864d",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7f1d35a7e0a4438b8d8fbb90e203f48aG.jpg",
@@ -350,8 +534,8 @@ window.MIRA_CATALOG = {
       ],
       "sourceImageSha256": "1807493e220b910a4786ade2c38ae9b961ebb0fdcaa35710cd2f5d11125cb965",
       "sourcePixelSha256": "91cd2a8e39cc2baeaea888299b774a9dec8ce09f44bdd21c38495b5c987637d8",
-      "imageDhash": "339133332b292928",
-      "imageAhash": "99001090bfffffff",
+      "imageDhash": "8795061d8f062505",
+      "imageAhash": "e1c0c0c0c1ffffff",
       "imageAspect": "1.54",
       "sourceImageDhash": "c4323327232a2381",
       "sourceImageAhash": "ffff0000919fffff",
@@ -369,7 +553,8 @@ window.MIRA_CATALOG = {
         "clipped_edges": 0,
         "halo_fringe_ratio": 0.054,
         "reasons": []
-      }
+      },
+      "pixelSha256": "b7f5e30e81fc11b40cd2750688489929665940f62e157f32652bb0f7564c9381"
     },
     {
       "id": "auto-1005011837050347",
@@ -446,7 +631,7 @@ window.MIRA_CATALOG = {
           {
             "role": "hero",
             "source_sha256": "3f7653763e49308c572b57dc25e381c45414a46d1814b71b5ddc8df8e216f2bc",
-            "image_sha256": "b43d1fbe0ec4ca827dfb2fb9976d029c0f503b67af2e09f06b1afdf83c165a62",
+            "image_sha256": "f455c4bcbc83c75bb0c683eae2e9ce4fd92dd0cfa7d349ecaef3654140856357",
             "prior_image_sha256": [],
             "identity_source_sha256": "3f7653763e49308c572b57dc25e381c45414a46d1814b71b5ddc8df8e216f2bc",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S576e26574c10476f86d7a1630ad141acR.jpg",
@@ -472,9 +657,9 @@ window.MIRA_CATALOG = {
           {
             "role": "application",
             "source_sha256": "05c57028e3a62ce607299cc9592509186aab19c65f1e9e5c5b204f791d3bb812",
-            "image_sha256": "03389f2907e92767e198aacd7484a3784337a7ed3b49f69146c47fd5310354fd",
+            "image_sha256": "2f351709d7db02b98f95ce25ea070b7de1d7347543c498db9cd4c51e13406602",
             "prior_image_sha256": [
-              "b43d1fbe0ec4ca827dfb2fb9976d029c0f503b67af2e09f06b1afdf83c165a62"
+              "f455c4bcbc83c75bb0c683eae2e9ce4fd92dd0cfa7d349ecaef3654140856357"
             ],
             "identity_source_sha256": "3f7653763e49308c572b57dc25e381c45414a46d1814b71b5ddc8df8e216f2bc",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S96c0a263a28c40549306126ab83b4a665.jpg",
@@ -500,10 +685,10 @@ window.MIRA_CATALOG = {
           {
             "role": "result",
             "source_sha256": "c690200574d797c1e77a2de9aeda95256aca406d989dcea7dee28e68cb3af0a1",
-            "image_sha256": "45a112aea3be68f6a16e1504aa9d0c32fb2f5a1ee745618ddfc3fd2abe283742",
+            "image_sha256": "d941e2e69e46cafd1f89d682a5e73c7139262e71d43c24e77676421f4c11ccb8",
             "prior_image_sha256": [
-              "b43d1fbe0ec4ca827dfb2fb9976d029c0f503b67af2e09f06b1afdf83c165a62",
-              "03389f2907e92767e198aacd7484a3784337a7ed3b49f69146c47fd5310354fd"
+              "f455c4bcbc83c75bb0c683eae2e9ce4fd92dd0cfa7d349ecaef3654140856357",
+              "2f351709d7db02b98f95ce25ea070b7de1d7347543c498db9cd4c51e13406602"
             ],
             "identity_source_sha256": "3f7653763e49308c572b57dc25e381c45414a46d1814b71b5ddc8df8e216f2bc",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S77fa1afcabbc44ba953956854e4625f2j.jpg",
@@ -536,8 +721,8 @@ window.MIRA_CATALOG = {
       ],
       "sourceImageSha256": "f322946ec17584d8b60df06ba7563eea784fce324a1835385206ca1f91469c27",
       "sourcePixelSha256": "667bd932bafb1ca0fd8b02eeb1ee9ec8fc9743db25260a3f873538e6207b0acc",
-      "imageDhash": "232c47f340170f47",
-      "imageAhash": "9f97030100c0e1f3",
+      "imageDhash": "310e47b1cc150947",
+      "imageAhash": "df87030800c0e1f3",
       "imageAspect": "1.68",
       "sourceImageDhash": "5b276178d88bc8ca",
       "sourceImageAhash": "00003c3e6ee0e060",
@@ -555,7 +740,8 @@ window.MIRA_CATALOG = {
         "clipped_edges": 0,
         "halo_fringe_ratio": 0.01,
         "reasons": []
-      }
+      },
+      "pixelSha256": "f455c4bcbc83c75bb0c683eae2e9ce4fd92dd0cfa7d349ecaef3654140856357"
     },
     {
       "id": "auto-1005004283109553",

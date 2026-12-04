@@ -77,6 +77,16 @@ jobs:
           npx --yes wrangler@4 pages deploy fluxixo_site/release_pages --project-name=dealvault --branch=main --commit-dirty=true
           python -B -c "import fluxixo_daily_rotate as r; r.submit_indexnow()"
 
+      - name: Sync media, originals & R2 state checkpoints
+        continue-on-error: true
+        env:
+          AUTOPILOT_SYNC_TOKEN: ${{ secrets.AUTOPILOT_SYNC_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: a4be28e05f73ad2b3939d364ea8b2817
+        run: |
+          python -B fluxixo_site/tools/r2_media_sync.py --source fluxixo_site/release --manifest data/r2_media_manifest.json --originals fluxixo_site/dist/assets/originals || true
+          python -B -m fluxixo_ai.state_checkpoint --sync-r2 || true
+
       - name: Audit AliExpress affiliate links across catalog
         continue-on-error: true
         run: python -B link_health_guard.py --catalog fluxixo_site/dist/js/catalog.js --report data/link_health_report.json --summary "$GITHUB_STEP_SUMMARY"
@@ -92,6 +102,7 @@ jobs:
           if [ -f fluxixo_site/tools/indexnow-submitted.json ]; then git add -f fluxixo_site/tools/indexnow-submitted.json; fi
           if [ -d fluxixo_site/dist ]; then git add -f fluxixo_site/dist; fi
           if [ -f data/link_health_report.json ]; then git add -f -- data/link_health_report.json; fi
+          if [ -f data/r2_media_manifest.json ]; then git add -f -- data/r2_media_manifest.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "chore(seo): daily Google/Bing/AI Stage-2 telemetry & sync [skip ci]"
             git pull --rebase --autostash --quiet origin main && git push origin HEAD:main

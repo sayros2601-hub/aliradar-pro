@@ -188,6 +188,13 @@
         "product_id": "1005009247638308",
         "source": "api"
       }
+    ],
+    "2026-12-04": [
+      {
+        "catalog_id": "auto-1005012530867091",
+        "product_id": "1005012530867091",
+        "source": "api"
+      }
     ]
   },
   "validation_runs": {

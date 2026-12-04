@@ -728,6 +728,12 @@ def validate_route_override(candidate, lang, *, existing_titles=(), existing_des
     desc = ' '.join(str(candidate.get('description') or '').split())
     if title:
         problems.extend(validate_text_field(title, lang, f'{lang}.title', max_len=60, min_len=20, allow_numbers_from=grounding_text or None))
+        if re.search(r'\b(?:FIND|IMPORT|AUTO)-\d+\b', title, re.IGNORECASE):
+            problems.append(f'{lang}.title: internal catalog id forbidden in public title')
+        if lang in ('en', 'pt', 'es', 'fr') and title[0].isalpha() and title[0].islower():
+            problems.append(f'{lang}.title: title must start with an uppercase letter')
+        if lang == 'fr' and re.search(r'\bde [aeiouéèêàâîôû]\w+', title, re.IGNORECASE):
+            problems.append(f'{lang}.title: missing French elision after de before vowel')
         norm_title = copy_originality.normalize_copy_text(title)
         core_title = copy_originality.normalize_copy_text(_strip_title_suffix(title, lang))
         for prev_title in existing_titles or ():

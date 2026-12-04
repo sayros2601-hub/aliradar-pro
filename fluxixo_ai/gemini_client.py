@@ -51,9 +51,18 @@ def _connect(path):
         db.close()
 
 
+def _model_limit_and_interval(model):
+    default_limit, interval = LIMITS[model]
+    env_name = 'FLUXIXO_GEMINI_REVIEW_LIMIT' if model == REVIEW_MODEL else 'FLUXIXO_GEMINI_TEXT_LIMIT'
+    raw = os.environ.get(env_name, '').strip()
+    if raw.isdigit() and int(raw) > 0:
+        return int(raw), interval
+    return default_limit, interval
+
+
 def _reserve(path, model, now):
     """Reserve before network I/O, including failures; competing processes serialize."""
-    limit, interval = LIMITS[model]
+    limit, interval = _model_limit_and_interval(model)
     with _connect(path) as db:
         db.execute('BEGIN IMMEDIATE')
         blocked = db.execute('SELECT until, reason FROM backoff WHERE model=?', (model,)).fetchone()

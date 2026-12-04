@@ -1704,9 +1704,14 @@ async function runScheduledAction(controller, env) {
     const seoOk = Boolean(seoReport?.ok);
     const status = seoError ? "error" : seoOk ? "ok" : "partial_error";
 
+    let seoDispatch = { skipped: true, reason: "GITHUB_DISPATCH_TOKEN not configured" };
+    if (String(env.GITHUB_DISPATCH_TOKEN || "").trim()) {
+      seoDispatch = await dispatchGitHubWorkflow(env, "fluxixo_seo_daily.yml", {});
+    }
+
     const details = {
       ...(seoReport || { ok: false, error: seoError }),
-      github_dispatch: { skipped: true, reason: "scheduled natively at 25 5 * * *" },
+      github_dispatch: seoDispatch,
     };
 
     await env.DB.prepare(
@@ -1944,7 +1949,8 @@ async function handleReviewMedia(request, env) {
   }, 502);
 }
 
-const R2_SAFE_KEY_RE = /^assets\/(?:images|thumbs|featured|video|pinterest)\/[a-zA-Z0-9._/-]+$/;
+const R2_SAFE_KEY_RE = /^assets\/(?:images|thumbs|featured|video|pinterest|originals)\/[a-zA-Z0-9._/-]+$/;
+const R2_STATE_KEY_RE = /^state\/[a-zA-Z0-9._/-]+$/;
 
 function contentTypeForR2Key(key, fallback) {
   const low = key.toLowerCase();
@@ -1954,6 +1960,8 @@ function contentTypeForR2Key(key, fallback) {
   if (low.endsWith(".svg")) return "image/svg+xml";
   if (low.endsWith(".mp4")) return "video/mp4";
   if (low.endsWith(".json")) return "application/json; charset=utf-8";
+  if (low.endsWith(".sqlite3") || low.endsWith(".db")) return "application/vnd.sqlite3";
+  if (low.endsWith(".enc")) return "application/octet-stream";
   return fallback || "application/octet-stream";
 }
 
@@ -1966,7 +1974,7 @@ async function handleR2MediaUpload(request, env, key) {
     return jsonResponse({ ok: false, error: "Invalid R2 media key" }, 400);
   }
   const bytes = await request.arrayBuffer();
-  if (!bytes || !bytes.byteLength || bytes.byteLength > 25_000_000) {
+  if (!bytes || !bytes.byteLength || bytes.byteLength > 100_000_000) {
     return jsonResponse({ ok: false, error: "Invalid object byte size" }, 400);
   }
   const contentType = contentTypeForR2Key(cleanKey, request.headers.get("Content-Type"));
@@ -1983,6 +1991,84 @@ async function handleR2MediaUpload(request, env, key) {
     content_type: contentType,
     url: `${env.MEDIA_ORIGIN || "https://media.fluxixo.shop"}/${cleanKey}`,
   });
+}
+
+async function handleR2State(request, env, rawSubkey, url) {
+  if (!env.MEDIA_BUCKET) {
+    return jsonResponse({ ok: false, error: "R2 binding MEDIA_BUCKET not configured" }, 503, NO_STORE);
+  }
+  const trimmed = String(rawSubkey || "").replace(/^\/+/, "");
+  if (request.method === "GET" && !trimmed) {
+    const prefixParam = String(url.searchParams.get("prefix") || "").replace(/^\/+/, "");
+    const fullPrefix = prefixParam ? `state/${prefixParam}` : "state/";
+    if (fullPrefix.includes("..")) {
+      return jsonResponse({ ok: false, error: "Invalid state prefix" }, 400, NO_STORE);
+    }
+    const listed = await env.MEDIA_BUCKET.list({ prefix: fullPrefix, limit: 1000 });
+    const objects = (listed?.objects || []).map((obj) => ({
+      key: String(obj.key || "").replace(/^state\//, ""),
+      r2_key: obj.key,
+      bytes: obj.size,
+      etag: obj.etag || null,
+      uploaded: obj.uploaded ? new Date(obj.uploaded).toISOString() : null,
+    }));
+    return jsonResponse({ ok: true, bucket: "fluxixo", count: objects.length, objects }, 200, NO_STORE);
+  }
+
+  const cleanKey = `state/${trimmed}`;
+  if (!trimmed || !R2_STATE_KEY_RE.test(cleanKey) || cleanKey.includes("..")) {
+    return jsonResponse({ ok: false, error: "Invalid R2 state key" }, 400, NO_STORE);
+  }
+
+  if (request.method === "GET") {
+    const obj = await env.MEDIA_BUCKET.get(cleanKey);
+    if (!obj) {
+      return jsonResponse({ ok: false, error: "State object not found", key: trimmed }, 404, NO_STORE);
+    }
+    const contentType = obj.httpMetadata?.contentType || contentTypeForR2Key(cleanKey);
+    return new Response(obj.body, {
+      status: 200,
+      headers: corsHeaders({
+        ...NO_STORE,
+        "Content-Type": contentType,
+        "X-Fluxixo-R2-Key": cleanKey,
+        "X-Fluxixo-Bytes": String(obj.size ?? ""),
+      }),
+    });
+  }
+
+  if (request.method === "PUT") {
+    const bytes = await request.arrayBuffer();
+    if (!bytes || !bytes.byteLength || bytes.byteLength > 100_000_000) {
+      return jsonResponse({ ok: false, error: "Invalid state byte size" }, 400, NO_STORE);
+    }
+    const contentType = contentTypeForR2Key(cleanKey, request.headers.get("Content-Type"));
+    await env.MEDIA_BUCKET.put(cleanKey, bytes, {
+      httpMetadata: {
+        contentType,
+        cacheControl: "private, no-store",
+      },
+    });
+    return jsonResponse(
+      {
+        ok: true,
+        bucket: "fluxixo",
+        key: trimmed,
+        r2_key: cleanKey,
+        bytes: bytes.byteLength,
+        content_type: contentType,
+      },
+      200,
+      NO_STORE
+    );
+  }
+
+  if (request.method === "DELETE") {
+    await env.MEDIA_BUCKET.delete(cleanKey);
+    return jsonResponse({ ok: true, deleted: true, key: trimmed, r2_key: cleanKey }, 200, NO_STORE);
+  }
+
+  return jsonResponse({ ok: false, error: "Method Not Allowed" }, 405, NO_STORE);
 }
 
 const PROTECTED_POST_HANDLERS = new Map([
@@ -2060,6 +2146,20 @@ export default {
         });
       }
       return handleR2MediaUpload(request, env, path.slice("/api/r2-media/".length));
+    }
+
+    if (
+      (path === "/api/r2-state" || path.startsWith("/api/r2-state/")) &&
+      (request.method === "GET" || request.method === "PUT" || request.method === "DELETE")
+    ) {
+      if (!hasValidSyncAuth(request, syncToken)) {
+        return jsonResponse({ ok: false, error: "Unauthorized" }, 401, {
+          ...NO_STORE,
+          "WWW-Authenticate": "Bearer",
+        });
+      }
+      const subkey = path === "/api/r2-state" ? "" : path.slice("/api/r2-state/".length);
+      return handleR2State(request, env, subkey, url);
     }
 
     const handler = request.method === "POST" && PROTECTED_POST_HANDLERS.get(path);

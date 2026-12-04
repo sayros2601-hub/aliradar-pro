@@ -98,6 +98,33 @@ class R2MediaAndLinkHealthTests(unittest.TestCase):
                 r3 = link_health_guard.audit_catalog(prods, report_path=rep, write=True, workers=1)
             self.assertEqual(0, r3['results'][0]['broken_streak'])
 
+    def test_pack_pages_bundle_injects_r2_asset_redirects_and_rewrites_js_and_csv(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            rel = root / 'release'
+            pages = root / 'release_pages'
+            (rel / 'assets/pinterest').mkdir(parents=True)
+            (rel / 'js').mkdir(parents=True)
+            (rel / 'assets/pinterest/pin1.jpg').write_bytes(b'JPG')
+            (rel / '_redirects').write_text('/old /new 301\n', encoding='utf-8')
+            (rel / 'js/catalog.js').write_text('const p="assets/images/hero.webp";const v="/assets/video/demo.mp4";', encoding='utf-8')
+            (rel / 'pinterest.csv').write_text('Title,Media\nItem,https://www.fluxixo.shop/assets/pinterest/pin1.jpg\n', encoding='utf-8')
+
+            stats = r2_media_sync.pack_pages_bundle(rel, pages)
+            self.assertEqual(3, stats['pages_files'])
+            self.assertEqual(3, stats['rewritten_files'])
+            self.assertFalse((pages / 'assets/pinterest/pin1.jpg').exists())
+
+            redirects = (pages / '_redirects').read_text(encoding='utf-8')
+            self.assertIn('/assets/images/* https://media.fluxixo.shop/assets/images/:splat 301', redirects)
+            self.assertIn('/assets/originals/* https://media.fluxixo.shop/assets/originals/:splat 301', redirects)
+            self.assertEqual(redirects, r2_media_sync._inject_r2_asset_redirects(redirects))
+
+            js_out = (pages / 'js/catalog.js').read_text(encoding='utf-8')
+            self.assertIn('"https://media.fluxixo.shop/assets/images/hero.webp"', js_out)
+            self.assertIn('"https://media.fluxixo.shop/assets/video/demo.mp4"', js_out)
+            self.assertIn('https://media.fluxixo.shop/assets/pinterest/pin1.jpg', (pages / 'pinterest.csv').read_text(encoding='utf-8'))
+
 
 if __name__ == '__main__':
     unittest.main()
