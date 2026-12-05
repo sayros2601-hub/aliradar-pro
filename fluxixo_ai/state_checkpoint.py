@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
 import hashlib
 import json
 import os
@@ -133,9 +134,41 @@ def _fetch_r2_listing(autopilot_url: str, sync_token: str) -> dict[str, dict] | 
         key = str(obj.get('key') or '').strip().lstrip('/')
         if key:
             out[key] = obj
-            if isinstance(obj.get('size'), int):
-                _REMOTE_R2_SIZES[key] = int(obj['size'])
+            sz = obj.get('size') if isinstance(obj.get('size'), int) else obj.get('bytes')
+            if isinstance(sz, int):
+                _REMOTE_R2_SIZES[key] = sz
     return out
+
+
+def _parse_iso_epoch(raw_ts: object) -> float | None:
+    if not isinstance(raw_ts, str) or not raw_ts.strip():
+        return None
+    try:
+        parsed = datetime.fromisoformat(raw_ts.strip().replace('Z', '+00:00'))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.timestamp()
+    except ValueError:
+        return None
+
+
+def _git_last_commit_epoch(root: Path, rel: str) -> float | None:
+    if not (root / '.git').exists():
+        return None
+    try:
+        proc = subprocess.run(
+            ['git', '-C', str(root), 'log', '-1', '--format=%ct', '--', rel],
+            capture_output=True,
+            text=True,
+            check=False,
+            timeout=5,
+        )
+        out = (proc.stdout or '').strip()
+        if proc.returncode == 0 and out.isdigit():
+            return float(out)
+    except Exception:
+        pass
+    return None
 
 
 def sync_state_to_r2(*, root=ROOT, force: bool = False) -> dict:
@@ -158,7 +191,11 @@ def sync_state_to_r2(*, root=ROOT, force: bool = False) -> dict:
             continue
         imm_digest = _immutable_digest_from_key(rel)
         if imm_digest and imm_digest == digest:
-            remote_size = (remote_index.get(rel) or {}).get('size') if remote_index else _REMOTE_R2_SIZES.get(rel)
+            remote_entry = remote_index.get(rel) or {} if remote_index else {}
+            raw_size = remote_entry.get('size')
+            remote_size = raw_size if isinstance(raw_size, int) else remote_entry.get('bytes')
+            if remote_size is None:
+                remote_size = _REMOTE_R2_SIZES.get(rel)
             if remote_size is not None and int(remote_size) == len(raw):
                 _UPLOADED_DIGESTS[rel] = digest
                 continue
@@ -225,6 +262,13 @@ def restore_state_from_r2(*, root=ROOT, overwrite: bool = True) -> dict:
                     continue
             except OSError:
                 pass
+        if target.is_file():
+            r2_uploaded = _parse_iso_epoch((remote_index.get(rel) or {}).get('uploaded'))
+            if r2_uploaded is not None:
+                git_epoch = _git_last_commit_epoch(root, rel)
+                if git_epoch is not None and git_epoch > r2_uploaded + 2.0:
+                    # Preserve newer commits (e.g. manual state resets pushed to git) over older R2 snapshots.
+                    continue
         to_download.append((rel, target, imm_digest))
 
     def _download_one(item: tuple[str, Path, str | None]) -> bool:

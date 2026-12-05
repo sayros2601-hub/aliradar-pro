@@ -20,7 +20,7 @@ if str(TOOLS) not in sys.path:
 
 import ai_seo  # noqa: E402
 import check_texts  # noqa: E402
-from fluxixo_ai import cf_image_budget, image_studio, reviewed_media, state_checkpoint  # noqa: E402
+from fluxixo_ai import autonomous, cf_image_budget, discovery_curator, image_studio, pending_products, reviewed_media, state_checkpoint  # noqa: E402
 
 
 def _png_bytes(img: Image.Image) -> bytes:
@@ -289,6 +289,115 @@ class SeoAndStateHardeningTests(unittest.TestCase):
             self.assertEqual(2, res['checked'])
             self.assertEqual(1, res['uploaded'])
             self.assertTrue(puts[0].endswith(rel_db))
+
+    def test_restore_r2_preserves_newer_git_commits(self):
+        rel_db = 'data/fluxixo_pending.sqlite3'
+        rel_newer_r2 = 'data/fluxixo_gemini_usage.sqlite3'
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / '.git').mkdir()
+            (root / 'data').mkdir()
+            (root / rel_db).write_bytes(b'newer-git-state')
+            (root / rel_newer_r2).write_bytes(b'older-git-state')
+
+            class FakeResp:
+                def __init__(self, status=200, body=b'{}'):
+                    self.status = status
+                    self._body = body
+
+                def read(self, *_a):
+                    return self._body
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *_a):
+                    return None
+
+            def fake_urlopen(req, timeout=30):
+                if req.get_method() == 'GET' and req.full_url.endswith('/api/r2-state'):
+                    listing = {
+                        'objects': [
+                            {'key': rel_db, 'bytes': 99, 'uploaded': '2026-12-05T14:00:00Z'},
+                            {'key': rel_newer_r2, 'bytes': 99, 'uploaded': '2026-12-05T14:30:00Z'},
+                        ]
+                    }
+                    return FakeResp(200, json.dumps(listing).encode('utf-8'))
+                if req.get_method() == 'GET' and req.full_url.endswith(f'/api/r2-state/{rel_newer_r2}'):
+                    return FakeResp(200, b'fresh-r2-state')
+                raise AssertionError(f'unexpected request: {req.get_method()} {req.full_url}')
+
+            git_epochs = {
+                rel_db: 1796480400.0,       # 2026-12-05T14:20:00Z -> strictly newer than R2 14:00
+                rel_newer_r2: 1796479200.0, # 2026-12-05T14:00:00Z -> older than R2 14:30
+            }
+            with patch.dict(os.environ, {'AUTOPILOT_SYNC_TOKEN': 'tok'}, clear=False), \
+                 patch('urllib.request.urlopen', side_effect=fake_urlopen), \
+                 patch.object(state_checkpoint, '_git_last_commit_epoch', side_effect=lambda _r, p: git_epochs.get(p)):
+                res = state_checkpoint.restore_state_from_r2(root=root)
+
+            self.assertFalse(res['skipped'])
+            self.assertEqual(1, res['restored'])
+            self.assertEqual(b'newer-git-state', (root / rel_db).read_bytes())
+            self.assertEqual(b'fresh-r2-state', (root / rel_newer_r2).read_bytes())
+
+    def test_pending_release_budget_deferrals_unlocks_cf_items(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / 'pending.sqlite3'
+            q = pending_products.PendingProducts(db_path)
+            q.put({'product_id': '999001', 'title': 'Device A', 'image_urls': ['https://ae01.alicdn.com/kf/a.jpg']}, now=100)
+            q.defer('999001', 'cf_image_daily_budget', retry_at=999999, now=100)
+            self.assertIsNone(q.claim(now=200))
+            released = q.release_budget_deferrals(('cf_image_daily_budget', 'cf_image_unavailable'))
+            self.assertEqual(1, released)
+            claimed = q.claim(now=200)
+            self.assertIsNotNone(claimed)
+            self.assertEqual('999001', claimed['product_id'])
+
+    def test_discover_curated_uses_relaxed_judge_threshold(self):
+        seen_thresholds = []
+
+        def spy_judge(cands, existing, *, min_score=7.5):
+            seen_thresholds.append(min_score)
+            return cands
+
+        seed = discovery_curator.CURATED_RARE_QUERIES[0]
+        raw = {
+            'product_id': '88800999',
+            'product_title': f"Precision {' '.join(g[0] for g in seed['groups'])} Studio Kit",
+            'product_detail_url': 'https://www.aliexpress.com/item/88800999.html',
+            'product_main_image_url': 'https://ae-pic-a1.aliexpress-media.com/kf/Sabc.jpg',
+            'product_small_image_urls': {'string': [
+                'https://ae-pic-a1.aliexpress-media.com/kf/Sabc.jpg',
+                'https://ae-pic-a1.aliexpress-media.com/kf/Sabd.jpg',
+                'https://ae-pic-a1.aliexpress-media.com/kf/Sabe.jpg',
+            ]},
+            'target_sale_price': '85.00',
+            'target_sale_price_currency': 'USD',
+            'evaluate_rate': '98.0%',
+            'lastest_volume': 50,
+            'commission_rate': '7.0%',
+        }
+
+        def fake_call(method, params):
+            key = method.replace('.', '_') + '_response'
+            if method == autonomous.DETAIL or method == autonomous.QUERY:
+                return {key: {'resp_result': {'resp_code': '200', 'result': {'products': {'product': [raw]}}}}}
+            if method == 'aliexpress.affiliate.link.generate':
+                return {key: {'resp_result': {'resp_code': '200', 'result': {'promotion_links': {'promotion_link': [
+                    {'source_value': params['source_values'], 'promotion_link': 'https://s.click.aliexpress.com/e/_ok99'}
+                ]}}}}}
+            return {}
+
+        from datetime import datetime, timezone
+        with patch.object(discovery_curator, 'judge_candidates_uniqueness', side_effect=spy_judge), \
+             patch.object(discovery_curator, 'presearch_exclusivity_check', return_value=(True, 'ok', {'score': 10.0, 'presearch': {'checked': False, 'status': 'local_only'}})):
+            picks = autonomous.discover(
+                fake_call, [], 1, datetime(2026, 12, 5, 15, 0, tzinfo=timezone.utc),
+                seeds=[seed], use_curated_pool=False, check_all_markets=False, use_ai_judge=True,
+            )
+        self.assertEqual(1, len(picks))
+        self.assertEqual([6.5], seen_thresholds)
 
 
 if __name__ == '__main__':

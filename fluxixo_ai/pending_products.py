@@ -217,6 +217,22 @@ class PendingProducts:
             db.executemany('DELETE FROM pending WHERE product_id=?',
                            [(str(p['sourceProductId']),) for p in catalog if p.get('sourceProductId')])
 
+    def release_budget_deferrals(self, reasons=('cf_image_daily_budget', 'cf_image_unavailable')):
+        """Immediately make deferred items due again when local/fallback capacity unlocks them."""
+        safe_reasons = [re.sub(r'[^a-z0-9_-]', '_', str(r).lower())[:100] for r in reasons if r]
+        if not safe_reasons:
+            return 0
+        marks = ','.join('?' for _ in safe_reasons)
+        with self._db() as db:
+            db.execute('BEGIN IMMEDIATE')
+            db.execute(f'DELETE FROM pending_terminals WHERE reason IN ({marks})', tuple(safe_reasons))
+            cur = db.execute(
+                f"UPDATE pending SET next_attempt=0, lease_until=0, reason='requeued_local_cutout' "
+                f'WHERE reason IN ({marks})',
+                tuple(safe_reasons),
+            )
+            return int(cur.rowcount or 0)
+
     def exclusions(self):
         """Discovery must not bypass a persisted lease, backoff or terminal stop."""
         with self._db() as db:

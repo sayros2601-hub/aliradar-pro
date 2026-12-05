@@ -542,7 +542,7 @@ def discover(
             ai_queries = list(ai_queries_cache[0])
         else:
             ai_queries = discovery_curator.generate_ai_discovery_queries(
-                existing, target_markets=pref_tuple or discovery_curator.ALL_MARKETS, limit=6,
+                existing, target_markets=pref_tuple or discovery_curator.ALL_MARKETS, limit=12,
             )
             if ai_queries_cache is not None:
                 ai_queries_cache[0] = list(ai_queries)
@@ -577,6 +577,7 @@ def discover(
     min_price_usd = min_price_cents_usd / 100.0
     max_price_usd = max_price_cents_usd / 100.0
     chosen = []
+    diag = {'seeds': len(task_seeds), 'query_hits': 0, 'detail_hits': 0, 'eligible': 0, 'judged': 0, 'market_ok': 0}
     for task in task_seeds:
         is_curated = str(task.get('key') or '').startswith(('rare_', 'ai_rare_'))
         matcher = discovery_curator.matches_rare_query if is_curated else _matches
@@ -629,6 +630,7 @@ def discover(
                     break
             if not query:
                 continue
+            diag['query_hits'] += len(query)
             details = []
             all_pids = sorted(query)
             for start in range(0, len(all_pids), 20):
@@ -690,15 +692,29 @@ def discover(
                         continue
                 return found
 
+            if details:
+                diag['detail_hits'] += len(details)
             eligible = _screen_details(bool(use_curated_pool), require_rich_media=False)
             if not eligible and use_curated_pool:
                 eligible = _screen_details(False, require_rich_media=True)
             sorted_eligible = sorted(eligible, key=lambda value: (value[0], value[1]))
+            diag['eligible'] += len(sorted_eligible)
             if enable_ai_judge and sorted_eligible:
                 score_by_pid = {pid: -neg_score for neg_score, pid, _ in sorted_eligible}
-                judged = discovery_curator.judge_candidates_uniqueness(
+                judge_fn = discovery_curator.judge_candidates_uniqueness
+                judge_kwargs = {}
+                try:
+                    sig_params = inspect.signature(judge_fn).parameters
+                    if 'min_score' in sig_params or any(
+                        p.kind is inspect.Parameter.VAR_KEYWORD for p in sig_params.values()
+                    ):
+                        judge_kwargs['min_score'] = 6.5 if is_curated else 7.5
+                except (TypeError, ValueError):
+                    pass
+                judged = judge_fn(
                     [item for _, _, item in sorted_eligible[:10]],
                     catalog_plus_chosen,
+                    **judge_kwargs,
                 )
                 sorted_eligible = sorted(
                     [
@@ -707,6 +723,7 @@ def discover(
                     ],
                     key=lambda value: (value[0], value[1]),
                 )
+            diag['judged'] += len(sorted_eligible)
             pref_set = set(pref_tuple)
             verified_pool = []
             full_overlap_count = 0
@@ -736,6 +753,7 @@ def discover(
                 else:
                     verified_pool.append((0, base_neg_score, 0, pid, item))
             for _, _, _, _, item in sorted(verified_pool, key=lambda v: v[:4]):
+                diag['market_ok'] += 1
                 try:
                     affiliate = generate_affiliate(call, item)
                 except (ApiError, ValueError, TypeError, KeyError):
@@ -754,6 +772,13 @@ def discover(
             continue
         if len(chosen) >= count:
             break
+    if not chosen:
+        print(
+            f"[discover] seeds={diag['seeds']} query_hits={diag['query_hits']} "
+            f"detail_hits={diag['detail_hits']} eligible={diag['eligible']} "
+            f"judged={diag['judged']} market_ok={diag['market_ok']} chosen=0",
+            flush=True,
+        )
     return chosen
 
 
@@ -1302,6 +1327,14 @@ def _generate_cf_slot_view(
     return None
 
 
+def _use_local_first_cutouts():
+    return (
+        os.environ.get('FLUXIXO_REVIEW_REQUIRED') == '1'
+        and os.environ.get('FLUXIXO_CF_IMAGE_HYBRID') == '1'
+        and bool(_resolve_cloudflare_media_ready()[2])
+    )
+
+
 def _default_media_preparer():
     if os.environ.get('FLUXIXO_REVIEW_REQUIRED') == '1':
         from .reviewed_media import ReviewedMediaPreparer, _strip_detached_text
@@ -1820,7 +1853,7 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
         discover_fn = lambda existing, amount, when: discover(
             get_api(),
             existing,
-            min(3, max(amount, 3 if review_required else amount)),
+            amount,
             when,
             use_curated_pool=True,
             check_all_markets=True,
@@ -1857,6 +1890,8 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
         from .copy_revisions import GeminiCopyStopped
         pending = PendingProducts(ledger_path.parent / 'fluxixo_pending.sqlite3')
         pending.reconcile(old)
+        if _use_local_first_cutouts():
+            pending.release_budget_deferrals(('cf_image_daily_budget', 'cf_image_unavailable'))
     def enrich_candidate(record_item, translated, candidate):
         revisions = {}
         if pending and os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':

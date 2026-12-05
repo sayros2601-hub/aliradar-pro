@@ -97,7 +97,7 @@
   "lease_owner": "7ead464b36a24b40b07c6543aef7a790",
   "lease_until": 0,
   "status": "waiting",
-  "next_attempt": 1796558221.4331486,
+  "next_attempt": 0.0,
   "source_refresh_after": 1796566249.9362576,
   "source_version": "69d15e88a9a184e653c71953302784c28a34d895c340f71d31e5a61e3d42885b",
   "effort_versions": {

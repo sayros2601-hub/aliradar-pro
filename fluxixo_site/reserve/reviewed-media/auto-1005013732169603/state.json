@@ -238,7 +238,7 @@
   "deferrals": 0,
   "lease_owner": "d4e8a0572e1a4b2eaffd89f46d5e79ca",
   "lease_until": 0,
-  "status": "stopped",
+  "status": "waiting",
   "next_attempt": 0,
   "source_refresh_after": 1796558221.2683558,
   "source_version": "82cb1500bee94502d8b6f72ee67a6ef1f643cac3855554c1e5513e1c1e79526f",
