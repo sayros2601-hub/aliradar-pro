@@ -397,7 +397,104 @@ class SeoAndStateHardeningTests(unittest.TestCase):
                 seeds=[seed], use_curated_pool=False, check_all_markets=False, use_ai_judge=True,
             )
         self.assertEqual(1, len(picks))
-        self.assertEqual([6.5], seen_thresholds)
+        self.assertEqual([6.0], seen_thresholds)
+
+    def test_hybrid_partial_gallery_synthesizes_secondary_angles_from_clean_hero_ref(self):
+        clean_hero = _solid_studio_photo(31)
+        promo1 = _solid_studio_photo(32, dirty_bg=True)
+        promo2 = _solid_studio_photo(33, dirty_bg=True)
+        assets = {
+            'https://ae01.alicdn.com/kf/hero.png': clean_hero,
+            'https://ae01.alicdn.com/kf/promo1.png': promo1,
+            'https://ae01.alicdn.com/kf/promo2.png': promo2,
+        }
+        cand = {
+            'product_id': '999004',
+            'title': 'Electric vacuum coffee canister',
+            'image_url': 'https://ae01.alicdn.com/kf/hero.png',
+            'image_urls': list(assets),
+        }
+
+        def partial_plan(_title, _photos):
+            return {
+                'has_white_or_light_body': False,
+                'usable_count': 1,
+                'photos': [
+                    {'index': 0, 'score': 8.8, 'background_type': 'white_studio', 'same_variant': True, 'best_role': 'hero'},
+                    {'index': 1, 'score': 2.0, 'background_type': 'collage_or_promo', 'same_variant': True, 'best_role': 'reject'},
+                    {'index': 2, 'score': 2.5, 'background_type': 'collage_or_promo', 'same_variant': True, 'best_role': 'reject'},
+                ],
+            }
+
+        gen_sources = []
+        n = {'i': 0}
+
+        def fake_gen(*, source, title, role, feedback='', model='9b'):
+            gen_sources.append((role, source))
+            n['i'] += 1
+            return _good_cutout(n['i'] + 40)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            prep = reviewed_media.ReviewedMediaPreparer(
+                root / 'cache',
+                source_loader=assets.__getitem__,
+                reviewer=lambda *_a, **_k: _approved_review(),
+                planner=partial_plan,
+                compositor=lambda _raw, **_k: _good_cutout(50),
+                generator=fake_gen,
+                generation_budget=lambda *_a: True,
+                hybrid_mode=True,
+                local_first=True,
+            )
+            stage = root / 'stage'
+            stage.mkdir()
+            media = prep.prepare(cand, 'auto-999004', stage)
+            self.assertEqual(3, len(media['media_review']['frames']))
+            self.assertEqual(['application', 'result'], [r for r, _s in gen_sources])
+            # Both secondary generations must use the clean hero bytes, never the promo collages!
+            self.assertTrue(all(len(s) > 0 for _r, s in gen_sources))
+            saved_state = json.loads((root / 'cache' / 'auto-999004' / 'state.json').read_text(encoding='utf-8'))
+            hero_ref_bytes = (root / 'cache' / 'auto-999004' / saved_state['slots'][0]['source_file']).read_bytes()
+            self.assertTrue(all(s == hero_ref_bytes for _r, s in gen_sources))
+
+    def test_discover_falls_back_to_eligible_when_ai_judge_filters_all(self):
+        seed = discovery_curator.CURATED_RARE_QUERIES[0]
+        raw = {
+            'product_id': '88801001',
+            'product_title': f"Precision {' '.join(g[0] for g in seed['groups'])} Studio Kit",
+            'product_detail_url': 'https://www.aliexpress.com/item/88801001.html',
+            'product_main_image_url': 'https://ae-pic-a1.aliexpress-media.com/kf/Sabc.jpg',
+            'product_small_image_urls': {'string': [
+                'https://ae-pic-a1.aliexpress-media.com/kf/Sabc.jpg',
+                'https://ae-pic-a1.aliexpress-media.com/kf/Sabd.jpg',
+                'https://ae-pic-a1.aliexpress-media.com/kf/Sabe.jpg',
+            ]},
+            'target_sale_price': '85.00',
+            'target_sale_price_currency': 'USD',
+            'evaluate_rate': '98.0%',
+            'lastest_volume': 50,
+            'commission_rate': '7.0%',
+        }
+
+        def fake_call(method, params):
+            key = method.replace('.', '_') + '_response'
+            if method == autonomous.DETAIL or method == autonomous.QUERY:
+                return {key: {'resp_result': {'resp_code': '200', 'result': {'products': {'product': [raw]}}}}}
+            if method == 'aliexpress.affiliate.link.generate':
+                return {key: {'resp_result': {'resp_code': '200', 'result': {'promotion_links': {'promotion_link': [
+                    {'source_value': params['source_values'], 'promotion_link': 'https://s.click.aliexpress.com/e/_ok1001'}
+                ]}}}}}
+            return {}
+
+        from datetime import datetime, timezone
+        with patch.object(discovery_curator, 'judge_candidates_uniqueness', return_value=[]), \
+             patch.object(discovery_curator, 'presearch_exclusivity_check', return_value=(True, 'ok', {'score': 10.0, 'presearch': {'checked': False, 'status': 'local_only'}})):
+            picks = autonomous.discover(
+                fake_call, [], 1, datetime(2026, 12, 5, 15, 0, tzinfo=timezone.utc),
+                seeds=[seed], use_curated_pool=False, check_all_markets=False, use_ai_judge=True,
+            )
+        self.assertEqual(['88801001'], [p['product_id'] for p in picks])
 
 
 if __name__ == '__main__':

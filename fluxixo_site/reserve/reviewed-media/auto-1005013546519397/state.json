@@ -92,9 +92,9 @@
   ],
   "created_at": 1796485582.3965755,
   "deferrals": 0,
-  "lease_owner": "8f0eeebd473c4740a012e8ec3406e7c4",
+  "lease_owner": null,
   "lease_until": 0,
-  "status": "stopped",
+  "status": "waiting",
   "next_attempt": 0,
   "source_refresh_after": 1796571984.0748208,
   "source_version": "8e0e76d22d69400f16b4514c2f43f2bae9e417f8c9781262fb4f4522c8d8650e",
@@ -196,5 +196,6 @@
       ]
     },
     "at": 1796485592.3882585
-  }
+  },
+  "error": null
 }

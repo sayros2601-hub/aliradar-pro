@@ -236,7 +236,7 @@
   ],
   "created_at": 1796471819.9819655,
   "deferrals": 0,
-  "lease_owner": "d4e8a0572e1a4b2eaffd89f46d5e79ca",
+  "lease_owner": null,
   "lease_until": 0,
   "status": "waiting",
   "next_attempt": 0,
@@ -428,5 +428,6 @@
       "materializations": 2
     },
     "at": 1796472079.5696638
-  }
+  },
+  "error": null
 }

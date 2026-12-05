@@ -111,18 +111,18 @@
       "rejected_images": [
         "2a3734eb3fd06ce02c812a5f19cfc3e1721b2a1bb1ec5396032d05bd1cfaeb8d"
       ],
-      "retry_source_sha256": "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1",
-      "rejected_sources": [],
-      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
+      "rejected_sources": [
+        "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1"
+      ]
     },
     {},
     {}
   ],
   "created_at": 1796472218.5386405,
   "deferrals": 1,
-  "lease_owner": "d1c14dfc1a444137891efa133545471b",
+  "lease_owner": null,
   "lease_until": 0,
-  "status": "stopped",
+  "status": "waiting",
   "next_attempt": 0,
   "source_refresh_after": 1796558621.022212,
   "source_version": "e4a922e17f7315e11d7664578ddc0f77edfe03ecb1c3532ad25c54386c454e12",
@@ -255,5 +255,6 @@
       ]
     },
     "at": 1796484031.861694
-  }
+  },
+  "error": null
 }

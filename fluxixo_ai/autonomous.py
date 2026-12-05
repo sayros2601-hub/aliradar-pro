@@ -508,6 +508,7 @@ def discover(
     min_markets=None,
     use_ai_judge=None,
     ai_queries_cache=None,
+    deadline=None,
 ):
     """Compare API results, screen rarity/price/media, AI-judge uniqueness, verify markets, and request links.
 
@@ -697,10 +698,11 @@ def discover(
             eligible = _screen_details(bool(use_curated_pool), require_rich_media=False)
             if not eligible and use_curated_pool:
                 eligible = _screen_details(False, require_rich_media=True)
-            sorted_eligible = sorted(eligible, key=lambda value: (value[0], value[1]))
-            diag['eligible'] += len(sorted_eligible)
-            if enable_ai_judge and sorted_eligible:
-                score_by_pid = {pid: -neg_score for neg_score, pid, _ in sorted_eligible}
+            raw_sorted_eligible = sorted(eligible, key=lambda value: (value[0], value[1]))
+            diag['eligible'] += len(raw_sorted_eligible)
+            judged_pids = set()
+            if enable_ai_judge and raw_sorted_eligible:
+                score_by_pid = {pid: -neg_score for neg_score, pid, _ in raw_sorted_eligible}
                 judge_fn = discovery_curator.judge_candidates_uniqueness
                 judge_kwargs = {}
                 try:
@@ -708,50 +710,64 @@ def discover(
                     if 'min_score' in sig_params or any(
                         p.kind is inspect.Parameter.VAR_KEYWORD for p in sig_params.values()
                     ):
-                        judge_kwargs['min_score'] = 6.5 if is_curated else 7.5
+                        judge_kwargs['min_score'] = 6.0 if is_curated else 7.5
                 except (TypeError, ValueError):
                     pass
                 judged = judge_fn(
-                    [item for _, _, item in sorted_eligible[:10]],
+                    [item for _, _, item in raw_sorted_eligible[:10]],
                     catalog_plus_chosen,
                     **judge_kwargs,
                 )
-                sorted_eligible = sorted(
+                judged_sorted = sorted(
                     [
                         (-(score_by_pid[it['product_id']] + float(it.get('_curator_judge_bonus', 0.0))), it['product_id'], it)
                         for it in judged
                     ],
                     key=lambda value: (value[0], value[1]),
                 )
-            diag['judged'] += len(sorted_eligible)
+                judged_pids = {pid for _, pid, _ in judged_sorted}
+                diag['judged'] += len(judged_sorted)
+            else:
+                judged_sorted = list(raw_sorted_eligible)
+                diag['judged'] += len(judged_sorted)
+
             pref_set = set(pref_tuple)
             verified_pool = []
             full_overlap_count = 0
-            iter_candidates = sorted_eligible[:5] if check_all_markets else sorted_eligible
-            for base_neg_score, pid, item in iter_candidates:
-                compat_mkts = set(discovery_curator.compatible_markets_for_title(
-                    item['title'], discovery_curator.ALL_MARKETS,
-                ))
-                req_min = min(effective_min_markets, len(compat_mkts))
-                req_must = set(required_markets or ()) & compat_mkts
-                if check_all_markets:
-                    discovery_curator.verify_markets_for_candidate(
-                        call, item, discovery_curator.ALL_MARKETS, utc_now.isoformat(),
-                        min_markets=req_min, required_markets=req_must,
-                    )
-                    avail = item.get('availableMarkets') or []
-                    if not avail or len(avail) < req_min or not (req_must <= set(avail)):
-                        continue
-                    overlap = len(set(avail) & pref_set) if pref_set else 0
-                    extra_markets = max(0, len(avail) - max(1, effective_min_markets))
-                    market_bonus = extra_markets * 1.0 + overlap * 0.5
-                    verified_pool.append((0 if (not pref_set or overlap > 0) else 1, base_neg_score - market_bonus, -len(avail), pid, item))
-                    if not pref_set or overlap == len(pref_set):
-                        full_overlap_count += 1
-                        if full_overlap_count >= 2:
-                            break
-                else:
-                    verified_pool.append((0, base_neg_score, 0, pid, item))
+            fallback_eligible = [t for t in raw_sorted_eligible if t[1] not in judged_pids] if enable_ai_judge else []
+            iter_batches = [judged_sorted[:5]] if judged_sorted else []
+            if fallback_eligible:
+                iter_batches.append(fallback_eligible[:5])
+            for cand_batch in iter_batches:
+                if verified_pool:
+                    break
+                iter_candidates = cand_batch if check_all_markets else (judged_sorted or raw_sorted_eligible)
+                for base_neg_score, pid, item in iter_candidates:
+                    compat_mkts = set(discovery_curator.compatible_markets_for_title(
+                        item['title'], discovery_curator.ALL_MARKETS,
+                    ))
+                    req_min = min(effective_min_markets, len(compat_mkts))
+                    req_must = set(required_markets or ()) & compat_mkts
+                    if check_all_markets:
+                        discovery_curator.verify_markets_for_candidate(
+                            call, item, discovery_curator.ALL_MARKETS, utc_now.isoformat(),
+                            min_markets=req_min, required_markets=req_must,
+                        )
+                        avail = item.get('availableMarkets') or []
+                        if not avail or len(avail) < req_min or not (req_must <= set(avail)):
+                            continue
+                        overlap = len(set(avail) & pref_set) if pref_set else 0
+                        extra_markets = max(0, len(avail) - max(1, effective_min_markets))
+                        market_bonus = extra_markets * 1.0 + overlap * 0.5
+                        verified_pool.append((0 if (not pref_set or overlap > 0) else 1, base_neg_score - market_bonus, -len(avail), pid, item))
+                        if not pref_set or overlap == len(pref_set):
+                            full_overlap_count += 1
+                            if full_overlap_count >= 2:
+                                break
+                    else:
+                        verified_pool.append((0, base_neg_score, 0, pid, item))
+                if not check_all_markets:
+                    break
             for _, _, _, _, item in sorted(verified_pool, key=lambda v: v[:4]):
                 diag['market_ok'] += 1
                 try:
@@ -771,6 +787,8 @@ def discover(
         except (ApiError, ValueError, KeyError, TypeError):
             continue
         if len(chosen) >= count:
+            break
+        if deadline is not None and time.monotonic() >= deadline:
             break
     if not chosen:
         print(
@@ -1848,6 +1866,7 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
     must_sell_in = required_markets() if using_default_discover else ()
     min_mkts = min_confirmed_markets() if using_default_discover else 0
     review_required = os.environ.get('FLUXIXO_REVIEW_REQUIRED') == '1'
+    discover_deadline_holder = [None]
     if discover_fn is None:
         cached_ai_queries = [None]
         discover_fn = lambda existing, amount, when: discover(
@@ -1863,6 +1882,7 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
             required_markets=must_sell_in,
             min_markets=min_mkts,
             ai_queries_cache=cached_ai_queries,
+            deadline=discover_deadline_holder[0],
         )
     if refresh_fn is None:
         refresh_fn = lambda entry, when: refresh_queued(get_api(), entry, when)
@@ -1932,6 +1952,7 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
         if not stage.is_relative_to(reserve_dir.resolve()):
             raise DailyError('staging_invalid')
         deadline = time.monotonic() + SEARCH_BUDGET_SECONDS
+        discover_deadline_holder[0] = deadline - 90.0 if using_default_discover else None
         now_ts = (lambda: time.time()) if now is None else (lambda: instant.timestamp())
         while len(prepared) < needed and attempts < MAX_ATTEMPTS and media_attempts < media_budget and time.monotonic() < deadline:
             resumed = pending.claim(now=now_ts()) if pending else None

@@ -1197,7 +1197,11 @@ class ReviewedMediaPreparer:
                             'by_sha': by_sha,
                         }
                         state['gallery_plan'] = gplan_state
-                        if len(state['sources']) >= 3 and len(by_sha) >= len(plan_srcs) and usable_count < 3:
+                        has_hybrid_gen = bool(
+                            self.hybrid_mode and self.local_first and self.generator and self.generation_budget
+                        )
+                        min_usable = 1 if has_hybrid_gen else 3
+                        if len(state['sources']) >= 3 and len(by_sha) >= len(plan_srcs) and usable_count < min_usable:
                             self._save(path, state)
                             raise MediaStopped('insufficient_clean_gallery', state['source_version'],
                                                {'usable_count': usable_count, 'reasons': reject_reasons[:5]})
@@ -1280,7 +1284,18 @@ class ReviewedMediaPreparer:
                             return (is_old, -min_dist)
 
                         eligible.sort(key=_source_rank)
-                        source = next((s for s in eligible if s['sha256'] == preferred_retry), None) or next(iter(eligible), None)
+                        retry_meta = gallery_meta_by_sha.get(preferred_retry or '', {})
+                        retry_is_rejected = bool(
+                            retry_meta and (
+                                retry_meta.get('best_role') == 'reject'
+                                or retry_meta.get('background_type') == 'collage_or_promo'
+                                or retry_meta.get('same_variant') is False
+                            )
+                        )
+                        source = (
+                            None if retry_is_rejected
+                            else next((s for s in eligible if s['sha256'] == preferred_retry), None)
+                        ) or next(iter(eligible), None)
                         if source is None:
                             raise MediaDeferred('awaiting_distinct_source', self.clock() + 86400)
                         raw = (folder / source['file']).read_bytes()
@@ -1303,6 +1318,37 @@ class ReviewedMediaPreparer:
                             model_tag = '9b' if index == 0 else '4b'
                             src_meta = gallery_meta_by_sha.get(source['sha256'], {})
                             src_bg_type = str(src_meta.get('background_type') or 'auto')
+                            src_is_promo_or_reject = bool(
+                                src_meta and (
+                                    src_meta.get('best_role') == 'reject'
+                                    or src_meta.get('background_type') == 'collage_or_promo'
+                                    or src_meta.get('same_variant') is False
+                                )
+                            )
+
+                            def _best_clean_ref_bytes() -> bytes:
+                                best_src = None
+                                best_rank = (-1, -1.0)
+                                for cand_s in state['sources']:
+                                    cm = gallery_meta_by_sha.get(cand_s['sha256']) or {}
+                                    clean_flag = 1 if (
+                                        cm.get('best_role') != 'reject'
+                                        and cm.get('background_type') != 'collage_or_promo'
+                                        and cm.get('same_variant', True) is not False
+                                    ) else 0
+                                    try:
+                                        sc = float(cm.get('score', 0.0))
+                                    except (TypeError, ValueError):
+                                        sc = 0.0
+                                    rk = (clean_flag, sc)
+                                    if rk > best_rank:
+                                        best_rank = rk
+                                        best_src = cand_s
+                                if best_src is not None:
+                                    p_ref = folder / best_src['file']
+                                    if p_ref.is_file():
+                                        return p_ref.read_bytes()
+                                return raw
 
                             def _run_local_compositor(raw_bytes, *, m_name='isnet-general-use'):
                                 try:
@@ -1316,33 +1362,44 @@ class ReviewedMediaPreparer:
                                     return self.compositor(raw_bytes)
 
                             if self.hybrid_mode and self.local_first:
-                                # GitHub-first local neural cutout priority: always attempt local segmentation
-                                # first (with BiRefNet escalation on retry), and never deadlock the day on Cloudflare FLUX.2 quota.
-                                primary_model = 'birefnet-general-lite' if effort['materializations'] >= 2 else 'isnet-general-use'
-                                canvas = _run_local_compositor(raw, m_name=primary_model)
-                                if _cutout_needs_regeneration(raw, canvas, is_white_body=gallery_white_body):
-                                    if primary_model == 'isnet-general-use':
-                                        try:
-                                            esc_canvas = _run_local_compositor(raw, m_name='birefnet-general-lite')
-                                            if not _cutout_needs_regeneration(raw, esc_canvas, is_white_body=gallery_white_body):
-                                                canvas = esc_canvas
-                                        except Exception:
-                                            pass
+                                # GitHub-first local neural cutout priority: cut clean photos locally first,
+                                # and when only promo/collage photos remain for secondary angles, synthesize
+                                # clean studio angles from the highest-scoring clean product photo via FLUX.2.
+                                canvas = None
+                                need_gen = False
+                                if src_is_promo_or_reject:
+                                    need_gen = True
+                                else:
+                                    primary_model = 'birefnet-general-lite' if effort['materializations'] >= 2 else 'isnet-general-use'
+                                    canvas = _run_local_compositor(raw, m_name=primary_model)
                                     if _cutout_needs_regeneration(raw, canvas, is_white_body=gallery_white_body):
-                                        try:
-                                            authorized = self._budget_allows(candidate, role, model_tag)
-                                        except Exception:
-                                            authorized = False
-                                        if authorized:
-                                            generations[source['sha256']] = generations.get(source['sha256'], 0) + 1
-                                            self._save(path, state)
+                                        if primary_model == 'isnet-general-use':
                                             try:
-                                                gen_canvas = self.generator(source=raw, title=candidate.get('title', ''), role=role,
-                                                                            feedback=slot.get('feedback', ''), model=model_tag)
-                                                canvas = gen_canvas
-                                                generated = True
+                                                esc_canvas = _run_local_compositor(raw, m_name='birefnet-general-lite')
+                                                if not _cutout_needs_regeneration(raw, esc_canvas, is_white_body=gallery_white_body):
+                                                    canvas = esc_canvas
                                             except Exception:
                                                 pass
+                                        if _cutout_needs_regeneration(raw, canvas, is_white_body=gallery_white_body):
+                                            need_gen = True
+                                if need_gen:
+                                    try:
+                                        authorized = self._budget_allows(candidate, role, model_tag)
+                                    except Exception:
+                                        authorized = False
+                                    if authorized:
+                                        generations[source['sha256']] = generations.get(source['sha256'], 0) + 1
+                                        self._save(path, state)
+                                        try:
+                                            gen_ref_raw = _best_clean_ref_bytes() if src_is_promo_or_reject else raw
+                                            gen_canvas = self.generator(source=gen_ref_raw, title=candidate.get('title', ''), role=role,
+                                                                        feedback=slot.get('feedback', ''), model=model_tag)
+                                            canvas = gen_canvas
+                                            generated = True
+                                        except Exception:
+                                            pass
+                                if canvas is None:
+                                    raise ValueError('technical_quality')
                             elif self.hybrid_mode:
                                 canvas = None
                                 if not slot.get('feedback') and _source_is_clean_studio(raw):
