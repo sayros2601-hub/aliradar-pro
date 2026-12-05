@@ -1,0 +1,200 @@
+{
+  "input_key": "647a1c07dc5c180f27efc8e5796e495baaa0949c0a644e98558e5997f66f1784",
+  "product_id": "1005013546519397",
+  "id": "auto-1005013546519397",
+  "source_title_sha256": "07d28bc0081a4debb7da695347bbc9b17f4e5d530536b1093bc8d472099755b4",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6332401740544f09b8ae29f6eec61711i.jpg",
+      "file": "reference-d6d57a46a029ac806e4856e7b4e30687014fee58af2bc77d39d9eef21b676347.png",
+      "sha256": "d6d57a46a029ac806e4856e7b4e30687014fee58af2bc77d39d9eef21b676347",
+      "original_sha256": "d4ae68605dd28ee095463d38d3e29f297f2a2d033770f7cf0c822fa2877d025b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S969754abfadf47d4a47fe04354a517656.jpg",
+      "file": "reference-7fdbccdcbde13efab96e7d8e1df7d9d09c5fd23bf91a145066da0b56a557ebe6.png",
+      "sha256": "7fdbccdcbde13efab96e7d8e1df7d9d09c5fd23bf91a145066da0b56a557ebe6",
+      "original_sha256": "5c6a17ac42e10f10140a34825d10dabeb0ec5d637c31fb299f52703fde541a58"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdfc221e88ced4618ab07c045c44f18f8g.jpg",
+      "file": "reference-460332646e6b384cfab6aa4fe7174b65a41716b20313ecf46d974412287e6bc8.png",
+      "sha256": "460332646e6b384cfab6aa4fe7174b65a41716b20313ecf46d974412287e6bc8",
+      "original_sha256": "9e99d85b9d920a9420f4b65b06f44db21355faf982bc4f481dc75f617528c9de"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc0a29cfc0bec4aa8861f6a029219aa68t.jpg",
+      "file": "reference-d1ad6db631dfaa41893330d03dd7696a3c8aa9764ea20cc8c5e3c4a32e893928.png",
+      "sha256": "d1ad6db631dfaa41893330d03dd7696a3c8aa9764ea20cc8c5e3c4a32e893928",
+      "original_sha256": "2aa3ed3d3970b38582b255c51ccf925e1a09b981e92d0b4b244c63eeaca160f3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfdec05066df04462868cb88b4b1afdbcC.jpg",
+      "file": "reference-72c4c0c76f17ef24412f04ba9d98a520868f3a42f4dd533d1530584f61f47ca4.png",
+      "sha256": "72c4c0c76f17ef24412f04ba9d98a520868f3a42f4dd533d1530584f61f47ca4",
+      "original_sha256": "5ae7f3440469de6ac9f7095a1feb6528e6630433821f2948141308e97bb57402"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S179c6b24dea3486f8df1917caf05d487q.jpg",
+      "file": "reference-c8aa4941745972748a1ae44a029fe050d370f5838fa4f5562c58ee8a2af903d9.png",
+      "sha256": "c8aa4941745972748a1ae44a029fe050d370f5838fa4f5562c58ee8a2af903d9",
+      "original_sha256": "41ee595d78d822111f55856949d5f8ace7645a04e83b8ddc42c176dba9fe79ee"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6332401740544f09b8ae29f6eec61711i.jpg",
+      "file": "reference-d6d57a46a029ac806e4856e7b4e30687014fee58af2bc77d39d9eef21b676347.png",
+      "sha256": "d6d57a46a029ac806e4856e7b4e30687014fee58af2bc77d39d9eef21b676347",
+      "original_sha256": "d4ae68605dd28ee095463d38d3e29f297f2a2d033770f7cf0c822fa2877d025b",
+      "material_sha256": "3393a4038401e5a76904e012cc45868e287605a88e68959475ea01f3d4c0fb0f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S969754abfadf47d4a47fe04354a517656.jpg",
+      "file": "reference-7fdbccdcbde13efab96e7d8e1df7d9d09c5fd23bf91a145066da0b56a557ebe6.png",
+      "sha256": "7fdbccdcbde13efab96e7d8e1df7d9d09c5fd23bf91a145066da0b56a557ebe6",
+      "original_sha256": "5c6a17ac42e10f10140a34825d10dabeb0ec5d637c31fb299f52703fde541a58",
+      "material_sha256": "64a111c20d766e28033b64f36b701280e81a2bb8ac067fe07a186bee8f54178d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdfc221e88ced4618ab07c045c44f18f8g.jpg",
+      "file": "reference-460332646e6b384cfab6aa4fe7174b65a41716b20313ecf46d974412287e6bc8.png",
+      "sha256": "460332646e6b384cfab6aa4fe7174b65a41716b20313ecf46d974412287e6bc8",
+      "original_sha256": "9e99d85b9d920a9420f4b65b06f44db21355faf982bc4f481dc75f617528c9de",
+      "material_sha256": "8d5e5aff5a0032153bb2711624b9c66fa4c93e68fa4d192303836be9fcca789c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc0a29cfc0bec4aa8861f6a029219aa68t.jpg",
+      "file": "reference-d1ad6db631dfaa41893330d03dd7696a3c8aa9764ea20cc8c5e3c4a32e893928.png",
+      "sha256": "d1ad6db631dfaa41893330d03dd7696a3c8aa9764ea20cc8c5e3c4a32e893928",
+      "original_sha256": "2aa3ed3d3970b38582b255c51ccf925e1a09b981e92d0b4b244c63eeaca160f3",
+      "material_sha256": "23c9ee29cbfa71281a8a0803935966f87e067876dd4741324d2e820a5b18ca20"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfdec05066df04462868cb88b4b1afdbcC.jpg",
+      "file": "reference-72c4c0c76f17ef24412f04ba9d98a520868f3a42f4dd533d1530584f61f47ca4.png",
+      "sha256": "72c4c0c76f17ef24412f04ba9d98a520868f3a42f4dd533d1530584f61f47ca4",
+      "original_sha256": "5ae7f3440469de6ac9f7095a1feb6528e6630433821f2948141308e97bb57402",
+      "material_sha256": "a8ee436463e57bd158b5ce6ad60c165d6d38c2eee0b8225eca04837fa55dcafd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S179c6b24dea3486f8df1917caf05d487q.jpg",
+      "file": "reference-c8aa4941745972748a1ae44a029fe050d370f5838fa4f5562c58ee8a2af903d9.png",
+      "sha256": "c8aa4941745972748a1ae44a029fe050d370f5838fa4f5562c58ee8a2af903d9",
+      "original_sha256": "41ee595d78d822111f55856949d5f8ace7645a04e83b8ddc42c176dba9fe79ee",
+      "material_sha256": "c174eb90281bb02d26888635b7c45015ac4582cb1273dde4dab061a253ea1c25"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1796485582.3965755,
+  "deferrals": 0,
+  "lease_owner": "8f0eeebd473c4740a012e8ec3406e7c4",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796571984.0748208,
+  "source_version": "8e0e76d22d69400f16b4514c2f43f2bae9e417f8c9781262fb4f4522c8d8650e",
+  "effort_versions": {
+    "8e0e76d22d69400f16b4514c2f43f2bae9e417f8c9781262fb4f4522c8d8650e": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6332401740544f09b8ae29f6eec61711i.jpg",
+    "file": "reference-d6d57a46a029ac806e4856e7b4e30687014fee58af2bc77d39d9eef21b676347.png",
+    "sha256": "d6d57a46a029ac806e4856e7b4e30687014fee58af2bc77d39d9eef21b676347",
+    "original_sha256": "d4ae68605dd28ee095463d38d3e29f297f2a2d033770f7cf0c822fa2877d025b"
+  },
+  "gallery_plan": {
+    "source_version": "8e0e76d22d69400f16b4514c2f43f2bae9e417f8c9781262fb4f4522c8d8650e",
+    "has_white_or_light_body": false,
+    "by_sha": {
+      "d6d57a46a029ac806e4856e7b4e30687014fee58af2bc77d39d9eef21b676347": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel promo graphic with text overlays and valve diagram."
+      },
+      "7fdbccdcbde13efab96e7d8e1df7d9d09c5fd23bf91a145066da0b56a557ebe6": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional image with specification text banner at the bottom."
+      },
+      "460332646e6b384cfab6aa4fe7174b65a41716b20313ecf46d974412287e6bc8": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Comparison collage with text overlay."
+      },
+      "d1ad6db631dfaa41893330d03dd7696a3c8aa9764ea20cc8c5e3c4a32e893928": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up promo graphic of the digital display with text overlay."
+      },
+      "72c4c0c76f17ef24412f04ba9d98a520868f3a42f4dd533d1530584f61f47ca4": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel specification poster with text callouts."
+      },
+      "c8aa4941745972748a1ae44a029fe050d370f5838fa4f5562c58ee8a2af903d9": {
+        "score": 7.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean three-quarter product hero shot against a stylized studio background."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "8e0e76d22d69400f16b4514c2f43f2bae9e417f8c9781262fb4f4522c8d8650e",
+    "details": {
+      "usable_count": 1,
+      "reasons": [
+        "Multi-panel promo graphic with text overlays and valve diagram.",
+        "Promotional image with specification text banner at the bottom.",
+        "Comparison collage with text overlay.",
+        "Close-up promo graphic of the digital display with text overlay.",
+        "Multi-panel specification poster with text callouts."
+      ]
+    },
+    "at": 1796485592.3882585
+  }
+}

@@ -143,37 +143,42 @@
     },
     {
       "generation_attempts": {},
-      "pending": {
-        "source_file": "reference-72f36dc39c6502f01084398c651fd26b0d9243663442e602738da75756a1e9b7.png",
-        "source_sha256": "72f36dc39c6502f01084398c651fd26b0d9243663442e602738da75756a1e9b7",
-        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf8011a5046eb43238919cb3ec3b757201.jpg",
-        "original_sha256": "95763c24fb302b1ef5a01b5e0e39b975ffd50a957a8e94356370ebf45c966486",
-        "output_file": "application-e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e.webp",
-        "image_sha256": "e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e",
-        "metrics": {
-          "fg_width": 1040,
-          "fg_height": 836,
-          "fg_max_side": 1040,
-          "fg_min_side": 836,
-          "upscale_ratio": 0.856,
-          "sharpness": 24.778,
-          "fg_mean_luma": 128.55,
-          "fg_luma_std": 78.99,
-          "max_border_clip": 0.0,
-          "clipped_edges": 0,
-          "halo_fringe_ratio": 0.111,
-          "reasons": []
-        },
-        "generated": false
-      }
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "detached collage inset callout circle beside the product"
+        ],
+        "reasons": [
+          "A detached collage callout circle is present beside the product, which is an extraneous collage artifact.",
+          "The circular inset has a clipped flat edge on its left side.",
+          "The primary product remains stationary in a static display pose rather than demonstrating application directly."
+        ]
+      },
+      "rejected_images": [
+        "e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e",
+        "9668ebd6ef886cba1d79dff80c2c8b7ea79e2d345c342ba33da881c0247a0515"
+      ],
+      "rejected_sources": [
+        "72f36dc39c6502f01084398c651fd26b0d9243663442e602738da75756a1e9b7",
+        "b0794fcce2e78791030e3668b6419ec4a6a9693ee750a47c57379d4bcf67dcc9"
+      ],
+      "feedback": "Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
     },
     {}
   ],
   "created_at": 1796479848.3546553,
   "deferrals": 1,
-  "lease_owner": null,
+  "lease_owner": "74ed0410a49d481381d92e2c9c9c4fcb",
   "lease_until": 0,
-  "status": "waiting",
+  "status": "stopped",
   "next_attempt": 0,
   "source_refresh_after": 1796566249.9362576,
   "source_version": "69d15e88a9a184e653c71953302784c28a34d895c340f71d31e5a61e3d42885b",
@@ -192,16 +197,22 @@
         "last_code": "materialization_interrupted"
       },
       {
-        "materializations": 1,
+        "materializations": 2,
         "events": [
           {
             "source_sha256": "72f36dc39c6502f01084398c651fd26b0d9243663442e602738da75756a1e9b7",
             "at": 1796484596.5112264,
             "code": "pending_review",
             "image_sha256": "e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e"
+          },
+          {
+            "source_sha256": "b0794fcce2e78791030e3668b6419ec4a6a9693ee750a47c57379d4bcf67dcc9",
+            "at": 1796485141.7858832,
+            "code": "pending_review",
+            "image_sha256": "9668ebd6ef886cba1d79dff80c2c8b7ea79e2d345c342ba33da881c0247a0515"
           }
         ],
-        "last_code": "materialization_interrupted"
+        "last_code": "review_rejected"
       },
       {
         "materializations": 0,
@@ -228,8 +239,52 @@
       }
     },
     "e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e": {
+      "opportunities": 2,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "detached floating product cutout artifact at bottom right",
+          "missing acrylic stand plate",
+          "does not show the product in application or use"
+        ],
+        "reasons": [
+          "The requested role is 'application', but the image displays disassembled package components rather than the machine being used or demonstrated.",
+          "The cutout is visibly broken: the clear acrylic mounting bracket has been removed, and the user manual was cropped away leaving only a detached, miniature duplicate image of the machine floating at the bottom right.",
+          "Essential accessories included in the set (the acrylic holder plate) are missing from the composition."
+        ]
+      }
+    },
+    "9668ebd6ef886cba1d79dff80c2c8b7ea79e2d345c342ba33da881c0247a0515": {
       "opportunities": 1,
-      "last_code": "assessment_interrupted"
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "detached collage inset callout circle beside the product"
+        ],
+        "reasons": [
+          "A detached collage callout circle is present beside the product, which is an extraneous collage artifact.",
+          "The circular inset has a clipped flat edge on its left side.",
+          "The primary product remains stationary in a static display pose rather than demonstrating application directly."
+        ]
+      }
     }
   },
   "identity_source": {
@@ -238,7 +293,7 @@
     "sha256": "d56bf9e4c9c584d011215cc402b20a763fc6cabecc433d7c0ce77d6337dac326",
     "original_sha256": "ca50873cf5e2a04795186069aa389433a670f51a564f3ee2fd93d84f508c6223"
   },
-  "reason": "cf_image_daily_budget",
+  "reason": "review_rejected",
   "gallery_plan": {
     "source_version": "69d15e88a9a184e653c71953302784c28a34d895c340f71d31e5a61e3d42885b",
     "has_white_or_light_body": true,
@@ -298,5 +353,23 @@
         "reason": "Clear overhead lay of complete package contents, including all probes, rack, power brick, and manual."
       }
     }
+  },
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "69d15e88a9a184e653c71953302784c28a34d895c340f71d31e5a61e3d42885b",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "A detached collage callout circle is present beside the product, which is an extraneous collage artifact.",
+        "The circular inset has a clipped flat edge on its left side.",
+        "The primary product remains stationary in a static display pose rather than demonstrating application directly."
+      ],
+      "materializations": 2
+    },
+    "at": 1796485264.2418096
   }
 }
