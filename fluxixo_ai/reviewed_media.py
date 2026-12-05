@@ -888,6 +888,7 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
         'the drinking bowl; the result can show a dog drinking. Require neither a full demonstration in a '
         'single shot nor a specific hand pose. A result shows the supported outcome or an informative '
         'functional detail if the effect cannot be pictured truthfully. A repeated pose alone is insufficient. '
+        'Set distinct=false and add to material_defects if Image 3 repeats the same camera angle, silhouette or pose as any earlier accepted frame even with slightly altered lighting, color tone, contrast or display digits. '
         'Reject invented effects or unsupported health claims. Accept when all checks pass and material_defects '
         'is empty. Keep harmless photographic differences out of material_defects.'
     )
@@ -939,6 +940,30 @@ def _invoke_generator(gen_fn, *, source, title, role, feedback='', model='9b', v
     except (TypeError, ValueError):
         pass
     return gen_fn(**kwargs)
+
+
+def _is_same_angle_frame(candidate_hashes: dict, prior_hashes_list: list[dict]) -> bool:
+    """Detect re-colored or lightly edited copies of the same camera angle within one product."""
+    c_a = candidate_hashes.get('ahash')
+    c_d = candidate_hashes.get('dhash')
+    if not c_a or not c_d:
+        return False
+    c_am = candidate_hashes.get('ahash_mirror')
+    c_dm = candidate_hashes.get('dhash_mirror')
+    pairs = [(c_a, c_d)]
+    if c_am and c_dm:
+        pairs.append((c_am, c_dm))
+    for ph in prior_hashes_list:
+        p_a = ph.get('ahash')
+        p_d = ph.get('dhash')
+        if not p_a or not p_d or len(p_a) != len(c_a) or len(p_d) != len(c_d):
+            continue
+        for a_cmp, d_cmp in pairs:
+            a_dist = image_studio.hamming_distance(a_cmp, p_a)
+            d_dist = image_studio.hamming_distance(d_cmp, p_d)
+            if (a_dist <= 5 and d_dist <= 18) or (a_dist <= 3 and d_dist <= 22):
+                return True
+    return False
 
 
 class ReviewedMediaPreparer:
@@ -1555,6 +1580,13 @@ class ReviewedMediaPreparer:
                                 raise ValueError('technical_quality')
                             if any(_sha(p.read_bytes()) == _sha(output) for p in prior):
                                 raise ValueError('duplicate_frame')
+                            if prior:
+                                prior_perceptual_hashes = []
+                                for p in prior:
+                                    with Image.open(p) as pim:
+                                        prior_perceptual_hashes.append(image_studio.compute_perceptual_hashes(pim.convert('RGBA')))
+                                if _is_same_angle_frame(hashes, prior_perceptual_hashes):
+                                    raise ValueError('duplicate_frame')
                             if _sha(output) in slot.get('rejected_images', []):
                                 raise ValueError('unchanged_rejected_frame')
                         except MediaDeferred:

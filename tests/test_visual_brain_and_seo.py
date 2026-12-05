@@ -662,6 +662,39 @@ class SeoAndStateHardeningTests(unittest.TestCase):
             )
         self.assertIn('floating detached handles', captured['system'])
 
+    def test_same_angle_recolored_duplicate_rejected(self):
+        from PIL import ImageEnhance
+        from fluxixo_ai import image_studio
+
+        base = _good_cutout(1)
+        rgb = base.convert('RGB')
+        # Recolor / slightly brighten same pose so sha256 and RGB hash diverge while silhouette stays identical
+        toned_rgb = ImageEnhance.Brightness(ImageEnhance.Color(rgb).enhance(0.55)).enhance(1.12)
+        recolored = toned_rgb.convert('RGBA')
+        recolored.putalpha(base.getchannel('A'))
+        distinct = _good_cutout(2)
+
+        h_base = image_studio.compute_perceptual_hashes(base)
+        h_recolored = image_studio.compute_perceptual_hashes(recolored)
+        h_distinct = image_studio.compute_perceptual_hashes(distinct)
+
+        self.assertTrue(reviewed_media._is_same_angle_frame(h_recolored, [h_base]))
+        self.assertFalse(reviewed_media._is_same_angle_frame(h_distinct, [h_base]))
+
+        captured = {}
+
+        def spy_call(system_prompt, user_prompt, **_kw):
+            captured['system'] = system_prompt
+            return _approved_review()
+
+        from fluxixo_ai import gemini_client
+        sample_png = _solid_studio_photo(80)
+        with patch.object(gemini_client, 'call_json', side_effect=spy_call):
+            reviewed_media._default_reviewer(
+                sample_png, sample_png, title='8L Car Fridge', role='result', identity_source=sample_png,
+            )
+        self.assertIn('slightly altered lighting, color tone, contrast or display digits', captured['system'])
+
 
 if __name__ == '__main__':
     unittest.main()
