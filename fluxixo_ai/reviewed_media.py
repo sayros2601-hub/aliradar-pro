@@ -842,11 +842,11 @@ def _default_gallery_planner(title, source_bytes_list):
     )
     payload = json.dumps({'product_title': str(title or '')[:160], 'image_count': len(thumbs)}, ensure_ascii=False)
     try:
-        return call_json(system, payload, model=REVIEW_MODEL, images=tuple(thumbs))
+        return call_json(system, payload, model=TEXT_MODEL, images=tuple(thumbs))
     except GeminiDeferred as exc:
         if exc.code in _REVIEW_FALLBACK_CODES:
             try:
-                return call_json(system, payload, model=TEXT_MODEL, images=tuple(thumbs))
+                return call_json(system, payload, model=REVIEW_MODEL, images=tuple(thumbs))
             except Exception:
                 pass
         if os.environ.get('FLUXIXO_REVIEW_FALLBACK_FREE') == '1':
