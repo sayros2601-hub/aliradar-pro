@@ -9,14 +9,17 @@ Legacy FLUXIXO_DURABLE_CHECKPOINT=git remains supported for unit tests.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import time
 import urllib.error
 import urllib.request
+import uuid
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_AUTOPILOT_URL = 'https://fluxixo-autopilot.sayros2601.workers.dev'
@@ -24,6 +27,10 @@ DEFAULT_ACCOUNT_ID = 'a4be28e05f73ad2b3939d364ea8b2817'
 DEFAULT_BUCKET = 'fluxixo'
 _LAST_CHECKPOINT_AT = 0.0
 _UPLOADED_DIGESTS: dict[str, str] = {}
+_REMOTE_R2_SIZES: dict[str, int] = {}
+_IMMUTABLE_KEY_RE = re.compile(
+    r'^fluxixo_site/reserve/reviewed-media/[^/]+/(?:reference|(?:hero|application|result))-([0-9a-f]{64})\.(?:png|webp)$'
+)
 
 STATE_FILE_ALLOWLIST = (
     'data/fluxixo_pending.sqlite3',
@@ -103,6 +110,34 @@ def _r2_put(relative: str, raw: bytes, *, autopilot_url: str, sync_token: str, a
     raise CheckpointUnavailable('r2_checkpoint_unavailable') from last_err
 
 
+def _immutable_digest_from_key(relative: str) -> str | None:
+    match = _IMMUTABLE_KEY_RE.match(relative)
+    return match.group(1) if match else None
+
+
+def _fetch_r2_listing(autopilot_url: str, sync_token: str) -> dict[str, dict] | None:
+    if not (autopilot_url and sync_token):
+        return None
+    list_req = urllib.request.Request(
+        f'{autopilot_url}/api/r2-state',
+        headers={'Authorization': f'Bearer {sync_token}', 'User-Agent': 'FLUXIXO-R2-Checkpoint/1.0'},
+        method='GET',
+    )
+    try:
+        with urllib.request.urlopen(list_req, timeout=30) as resp:
+            listing = json.loads(resp.read(5_000_000).decode('utf-8'))
+    except Exception:
+        return None
+    out: dict[str, dict] = {}
+    for obj in listing.get('objects') or ():
+        key = str(obj.get('key') or '').strip().lstrip('/')
+        if key:
+            out[key] = obj
+            if isinstance(obj.get('size'), int):
+                _REMOTE_R2_SIZES[key] = int(obj['size'])
+    return out
+
+
 def sync_state_to_r2(*, root=ROOT, force: bool = False) -> dict:
     """Upload changed pipeline state files directly to Cloudflare R2 `fluxixo` bucket (`state/...`)."""
     root = Path(root).resolve()
@@ -114,15 +149,43 @@ def sync_state_to_r2(*, root=ROOT, force: bool = False) -> dict:
         raise CheckpointUnavailable('r2_credentials_missing')
 
     paths = _collect_state_paths(root, git_compat=False)
-    uploaded = 0
+    remote_index = _fetch_r2_listing(autopilot_url, sync_token) if (force and autopilot_url and sync_token) else None
+    pending_uploads: list[tuple[str, bytes, str]] = []
     for rel in paths:
         raw = (root / rel).read_bytes()
         digest = hashlib.sha256(raw).hexdigest()
         if not force and _UPLOADED_DIGESTS.get(rel) == digest:
             continue
-        _r2_put(rel, raw, autopilot_url=autopilot_url, sync_token=sync_token, account_id=account_id, cf_token=cf_token)
-        _UPLOADED_DIGESTS[rel] = digest
-        uploaded += 1
+        imm_digest = _immutable_digest_from_key(rel)
+        if imm_digest and imm_digest == digest:
+            remote_size = (remote_index.get(rel) or {}).get('size') if remote_index else _REMOTE_R2_SIZES.get(rel)
+            if remote_size is not None and int(remote_size) == len(raw):
+                _UPLOADED_DIGESTS[rel] = digest
+                continue
+        pending_uploads.append((rel, raw, digest))
+
+    uploaded = 0
+    if pending_uploads:
+        workers = min(8, len(pending_uploads))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futs = {
+                pool.submit(
+                    _r2_put,
+                    rel,
+                    raw,
+                    autopilot_url=autopilot_url,
+                    sync_token=sync_token,
+                    account_id=account_id,
+                    cf_token=cf_token,
+                ): (rel, len(raw), digest)
+                for rel, raw, digest in pending_uploads
+            }
+            for fut in as_completed(futs):
+                rel, size_val, digest = futs[fut]
+                fut.result()
+                _UPLOADED_DIGESTS[rel] = digest
+                _REMOTE_R2_SIZES[rel] = size_val
+                uploaded += 1
     return {'checked': len(paths), 'uploaded': uploaded}
 
 
@@ -134,21 +197,13 @@ def restore_state_from_r2(*, root=ROOT, overwrite: bool = True) -> dict:
     if not (autopilot_url and sync_token):
         return {'restored': 0, 'skipped': True}
 
-    list_req = urllib.request.Request(
-        f'{autopilot_url}/api/r2-state',
-        headers={'Authorization': f'Bearer {sync_token}', 'User-Agent': 'FLUXIXO-R2-Checkpoint/1.0'},
-        method='GET',
-    )
-    try:
-        with urllib.request.urlopen(list_req, timeout=30) as resp:
-            listing = json.loads(resp.read(5_000_000).decode('utf-8'))
-    except Exception:
+    remote_index = _fetch_r2_listing(autopilot_url, sync_token)
+    if remote_index is None:
         return {'restored': 0, 'skipped': True}
 
     allowed_exact = set(STATE_FILE_ALLOWLIST)
-    restored = 0
-    for obj in listing.get('objects') or ():
-        rel = str(obj.get('key') or '').strip().lstrip('/')
+    to_download: list[tuple[str, Path, str | None]] = []
+    for rel in remote_index:
         if not rel or '..' in rel:
             continue
         is_reviewed = rel.startswith('fluxixo_site/reserve/reviewed-media/') and (
@@ -161,6 +216,19 @@ def restore_state_from_r2(*, root=ROOT, overwrite: bool = True) -> dict:
             continue
         if target.exists() and not overwrite:
             continue
+        imm_digest = _immutable_digest_from_key(rel)
+        if imm_digest and target.is_file():
+            try:
+                local_digest = hashlib.sha256(target.read_bytes()).hexdigest()
+                if local_digest == imm_digest:
+                    _UPLOADED_DIGESTS[rel] = imm_digest
+                    continue
+            except OSError:
+                pass
+        to_download.append((rel, target, imm_digest))
+
+    def _download_one(item: tuple[str, Path, str | None]) -> bool:
+        rel, target, _imm = item
         get_req = urllib.request.Request(
             f'{autopilot_url}/api/r2-state/{rel}',
             headers={'Authorization': f'Bearer {sync_token}', 'User-Agent': 'FLUXIXO-R2-Checkpoint/1.0'},
@@ -169,18 +237,26 @@ def restore_state_from_r2(*, root=ROOT, overwrite: bool = True) -> dict:
         try:
             with urllib.request.urlopen(get_req, timeout=40) as resp:
                 if resp.status != 200:
-                    continue
+                    return False
                 body = resp.read()
             if not body:
-                continue
+                return False
             target.parent.mkdir(parents=True, exist_ok=True)
-            tmp = target.with_name(target.name + '.r2tmp')
+            tmp = target.with_name(f'{target.name}.{uuid.uuid4().hex[:8]}.r2tmp')
             tmp.write_bytes(body)
             os.replace(tmp, target)
             _UPLOADED_DIGESTS[rel] = hashlib.sha256(body).hexdigest()
-            restored += 1
+            _REMOTE_R2_SIZES[rel] = len(body)
+            return True
         except Exception:
-            continue
+            return False
+
+    restored = 0
+    if to_download:
+        with ThreadPoolExecutor(max_workers=min(8, len(to_download))) as pool:
+            for ok in pool.map(_download_one, to_download):
+                if ok:
+                    restored += 1
     return {'restored': restored, 'skipped': False}
 
 

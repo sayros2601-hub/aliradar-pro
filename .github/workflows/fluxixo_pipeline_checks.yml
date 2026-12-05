@@ -34,6 +34,7 @@ on:
       - 'tests/test_state_checkpoint.py'
       - 'tests/test_text_smoke.py'
       - 'tests/test_release_media_baseline.py'
+      - 'tests/test_visual_brain_and_seo.py'
       - 'tests/test_fluxixo_daily_autonomous_integration.py'
       - 'tests/test_fluxixo_daily_schedule.py'
       - 'tests/test_google_aistudio_cloudflare_transport.py'
@@ -97,6 +98,7 @@ jobs:
               'test_pending_products.py', 'test_reviewed_media.py',
               'test_state_checkpoint.py', 'test_text_smoke.py',
               'test_release_media_baseline.py',
+              'test_visual_brain_and_seo.py',
               'test_fluxixo_daily_autonomous_integration.py',
               'test_fluxixo_daily_schedule.py',
               'test_google_aistudio_cloudflare_transport.py',

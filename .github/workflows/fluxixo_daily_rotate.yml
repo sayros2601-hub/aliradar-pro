@@ -1,14 +1,17 @@
-name: FLUXIXO daily update (15:30 Israel, 1 product/day, Sun-Fri)
+name: FLUXIXO daily update (15:30 Israel, 1 product/day, 7 days/week)
 
 on:
   schedule:
     # Israel schedule (Asia/Jerusalem, UTC+2 winter / UTC+3 summer): prepare from 13:30, publish at 15:30.
-    # These UTC crons are fallbacks; primary triggers run on the Cloudflare Worker (fluxixo-autopilot).
-    - cron: '35 10 * * *'
-    - cron: '35 11 * * *'
-    - cron: '35 12 * * *'
+    # GitHub Actions runs primary daily schedule; Cloudflare Worker triggers provide redundant retries.
+    - cron: '30 10 * * *'
+    - cron: '0 11 * * *'
+    - cron: '30 11 * * *'
+    - cron: '0 12 * * *'
+    - cron: '30 12 * * *'
+    - cron: '0 13 * * *'
     - cron: '35 13 * * *'
-    - cron: '5 14-20 * * *'
+    - cron: '5 14-19 * * *'
   workflow_dispatch:
     inputs:
       add_count:
@@ -47,7 +50,7 @@ jobs:
       FLUXIXO_GEMINI_BUDGET_PATH: data/fluxixo_gemini_usage.sqlite3
       FLUXIXO_DURABLE_CHECKPOINT: git
       FLUXIXO_REST_WEEKDAY: 'none'
-      FLUXIXO_WAITING_RETRY_MINUTES: '25'
+      FLUXIXO_WAITING_RETRY_MINUTES: '10'
       FLUXIXO_REVIEW_FALLBACK_FREE: '1'
       FLUXIXO_TEXT_FALLBACK_FREE: '1'
       FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '1000'
@@ -110,6 +113,18 @@ jobs:
         timeout-minutes: 15
         run: bash .github/scripts/install_ocr.sh
 
+      - name: Cache rembg neural models and pip packages
+        if: steps.today.outputs.skip != 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.u2net
+            ~/.rembg
+            ~/.cache/pip
+          key: fluxixo-models-v1-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+          restore-keys: |
+            fluxixo-models-v1-${{ runner.os }}-
+
       - name: Install build dependencies
         if: steps.today.outputs.skip != 'true'
         timeout-minutes: 10
@@ -171,7 +186,7 @@ jobs:
           FLUXIXO_REVIEW_FALLBACK_FREE: '1'
           FLUXIXO_CF_IMAGE_HYBRID: '1'
           FLUXIXO_CF_IMAGE_DAILY_NEURONS: '8000'
-          FLUXIXO_CF_IMAGE_DAILY_CALLS: '6'
+          FLUXIXO_CF_IMAGE_DAILY_CALLS: '24'
         run: |
           # Text: Gemini 3.5 Flash-Lite HIGH. Review: Gemini 3.8 Flash HIGH.
           # Both use only the dedicated Free Tier secret; no alternate paid provider.
@@ -241,7 +256,7 @@ jobs:
         if: steps.publication.outputs.action == 'recover'
         env:
           DAY: ${{ steps.publication.outputs.publication_day }}
-          RECORD_PUBLICATION: ${{ steps.today.outputs.record_publication }}
+          RECORD_PUBLICATION: ${{ steps.publication.outputs.record_publication || steps.today.outputs.record_publication }}
           ALI_APP_KEY: ${{ secrets.ALI_APP_KEY }}
           ALI_APP_SECRET: ${{ secrets.ALI_APP_SECRET }}
           AUTOPILOT_SYNC_TOKEN: ${{ secrets.AUTOPILOT_SYNC_TOKEN }}
@@ -282,8 +297,8 @@ jobs:
       - name: Record success only after deployment completes
         if: steps.publication.outputs.action == 'recover' && steps.publication.outputs.publish == 'true'
         env:
-          DAY: ${{ steps.today.outputs.day }}
-          RECORD_PUBLICATION: ${{ steps.today.outputs.record_publication }}
+          DAY: ${{ steps.publication.outputs.publication_day || steps.today.outputs.day }}
+          RECORD_PUBLICATION: ${{ steps.publication.outputs.record_publication || steps.today.outputs.record_publication }}
           AUTOPILOT_SYNC_TOKEN: ${{ secrets.AUTOPILOT_SYNC_TOKEN }}
         run: |
           if [ "$RECORD_PUBLICATION" = "true" ]; then

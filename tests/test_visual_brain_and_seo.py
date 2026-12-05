@@ -1,0 +1,295 @@
+"""Unit tests for the 4-stage AI visual cutout brain, SEO pipeline hardening, and parallel R2 state sync."""
+from __future__ import annotations
+
+from io import BytesIO
+import json
+import os
+from pathlib import Path
+import random
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from PIL import Image, ImageDraw
+
+ROOT = Path(__file__).resolve().parents[1]
+TOOLS = ROOT / 'fluxixo_site' / 'tools'
+if str(TOOLS) not in sys.path:
+    sys.path.insert(0, str(TOOLS))
+
+import ai_seo  # noqa: E402
+import check_texts  # noqa: E402
+from fluxixo_ai import cf_image_budget, image_studio, reviewed_media, state_checkpoint  # noqa: E402
+
+
+def _png_bytes(img: Image.Image) -> bytes:
+    buf = BytesIO()
+    img.save(buf, format='PNG')
+    return buf.getvalue()
+
+
+def _solid_studio_photo(seed_idx: int, *, dirty_bg: bool = False) -> bytes:
+    bg = (70, 120, 165, 255) if dirty_bg else (255, 255, 255, 255)
+    im = Image.new('RGBA', (720, 720), bg)
+    d = ImageDraw.Draw(im)
+    if dirty_bg:
+        for x in range(0, 720, 80):
+            d.line((x, 0, x + 40, 720), fill=(95, 148, 195, 255), width=6)
+    rng = random.Random(200 + seed_idx * 19)
+    d.rounded_rectangle((140, 140, 580, 580), radius=36, fill=(35 + seed_idx * 35, 65, 130, 255), outline=(25, 28, 34, 255), width=14)
+    for _ in range(320):
+        px = rng.randrange(160, 540)
+        py = rng.randrange(160, 540)
+        d.rectangle((px, py, px + 26, py + 26), fill=(rng.randrange(60, 235), rng.randrange(50, 220), rng.randrange(40, 210), 255))
+    return _png_bytes(im)
+
+
+def _good_cutout(seed_idx: int) -> Image.Image:
+    im = Image.new('RGBA', (1254, 1254), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    rng = random.Random(700 + seed_idx * 23)
+    d.rounded_rectangle((220, 220, 1034, 1034), radius=48, fill=(45 + seed_idx * 40, 80, 150, 255))
+    for _ in range(750):
+        x = rng.randrange(240, 990)
+        y = rng.randrange(240, 990)
+        d.rectangle((x, y, x + 38, y + 38), fill=(rng.randrange(50, 230), rng.randrange(45, 215), rng.randrange(40, 220), 255))
+    return im
+
+
+def _approved_review() -> dict:
+    return {
+        'accepted': True, 'identity': True, 'shape': True, 'completeness': True,
+        'color': True, 'markings': True, 'role': True, 'quality': True, 'distinct': True,
+        'material_defects': [], 'reasons': [],
+    }
+
+
+class VisualBrainAndCutoutTests(unittest.TestCase):
+    def test_clear_white_studio_holes_clears_dark_cable_pocket_and_preserves_white_body(self):
+        # Dark frame with an enclosed white pocket inside -> pocket must become transparent.
+        dark_loop = Image.new('RGBA', (240, 240), (0, 0, 0, 0))
+        d = ImageDraw.Draw(dark_loop)
+        d.rectangle((40, 40, 200, 200), fill=(25, 25, 28, 255))
+        d.rectangle((80, 80, 160, 160), fill=(254, 254, 254, 255))
+        cleaned_dark = image_studio.clean_white_holes_and_shadows(dark_loop, has_white_body=False)
+        self.assertEqual(0, cleaned_dark.getpixel((120, 120))[3])
+        self.assertEqual(255, cleaned_dark.getpixel((55, 55))[3])
+
+        # Light grey-bordered white appliance -> enclosed panel must stay opaque when has_white_body=True.
+        white_unit = Image.new('RGBA', (240, 240), (0, 0, 0, 0))
+        dw = ImageDraw.Draw(white_unit)
+        dw.rectangle((40, 40, 200, 200), fill=(215, 218, 222, 255))
+        dw.rectangle((80, 80, 160, 160), fill=(252, 252, 252, 255))
+        cleaned_white = image_studio.clean_white_holes_and_shadows(white_unit, has_white_body=True)
+        self.assertEqual(255, cleaned_white.getpixel((120, 120))[3])
+
+    def test_decontaminate_alpha_edges_removes_white_bleed_halo(self):
+        im = Image.new('RGBA', (20, 20), (0, 0, 0, 0))
+        # Simulate a 50% black edge pixel blended with pure white studio background -> rgb=(128,128,128), alpha=128
+        im.putpixel((10, 10), (128, 128, 128, 128))
+        out = image_studio.decontaminate_alpha_edges(im, bg_rgb=(255, 255, 255))
+        r, g, b, a = out.getpixel((10, 10))
+        self.assertEqual(128, a)
+        self.assertLessEqual(max(r, g, b), 10)
+
+    def test_local_first_hybrid_succeeds_without_cloudflare_deadlock(self):
+        assets = {
+            f'https://ae01.alicdn.com/kf/item{i}.png': _solid_studio_photo(i, dirty_bg=True)
+            for i in range(4)
+        }
+        cand = {
+            'product_id': '999001', 'title': 'Articulated inspection scope',
+            'image_url': next(iter(assets)), 'image_urls': list(assets),
+        }
+
+        def exhausted_budget(*_a):
+            raise cf_image_budget.BudgetExhausted('cf_image_daily_budget', 99999.0)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            idx = {'n': 0}
+
+            def fake_comp(_raw, **_kw):
+                idx['n'] += 1
+                return _good_cutout(idx['n'])
+
+            prep = reviewed_media.ReviewedMediaPreparer(
+                root / 'cache',
+                source_loader=assets.__getitem__,
+                reviewer=lambda *a, **k: _approved_review(),
+                compositor=fake_comp,
+                generator=lambda **_kw: self.fail('local_first must succeed without calling FLUX.2'),
+                generation_budget=exhausted_budget,
+                hybrid_mode=True,
+                local_first=True,
+            )
+            stage = root / 'stage'
+            stage.mkdir()
+            media = prep.prepare(cand, 'auto-999001', stage)
+            self.assertTrue(reviewed_media.verify_review_bindings(media))
+            self.assertEqual(3, idx['n'])
+
+    def test_vision_gallery_planner_ranks_roles_and_rejects_broken_galleries(self):
+        assets = {
+            f'https://ae01.alicdn.com/kf/g{i}.png': _solid_studio_photo(i + 10)
+            for i in range(4)
+        }
+        cand = {
+            'product_id': '999002', 'title': 'Smart coffee grinder',
+            'image_url': next(iter(assets)), 'image_urls': list(assets),
+        }
+
+        # Case 1: Planner marks photos cleanly -> picks index 3 for hero, 2 for application, 1 for result, skipping index 0 collage.
+        chosen_urls = []
+
+        def fake_plan(_title, _photos):
+            return {
+                'has_white_or_light_body': False,
+                'usable_count': 3,
+                'photos': [
+                    {'index': 0, 'score': 1.5, 'background_type': 'collage_or_promo', 'has_text_overlay': True,
+                     'is_cropped': False, 'same_variant': True, 'best_role': 'reject', 'reason': 'promo collage'},
+                    {'index': 1, 'score': 8.2, 'background_type': 'lifestyle', 'has_text_overlay': False,
+                     'is_cropped': False, 'same_variant': True, 'best_role': 'result', 'reason': 'clean result'},
+                    {'index': 2, 'score': 8.5, 'background_type': 'lifestyle', 'has_text_overlay': False,
+                     'is_cropped': False, 'same_variant': True, 'best_role': 'application', 'reason': 'clean action'},
+                    {'index': 3, 'score': 9.4, 'background_type': 'white_studio', 'has_text_overlay': False,
+                     'is_cropped': False, 'same_variant': True, 'best_role': 'hero', 'reason': 'clean hero'},
+                ],
+            }
+
+        def record_reviewer(_src, _out, **ctx):
+            chosen_urls.append((ctx['role'], len(chosen_urls)))
+            return _approved_review()
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            idx = {'n': 0}
+
+            def next_cutout(_raw, **_kw):
+                idx['n'] += 1
+                return _good_cutout(idx['n'] + 20)
+
+            prep = reviewed_media.ReviewedMediaPreparer(
+                root / 'cache1',
+                source_loader=assets.__getitem__,
+                reviewer=record_reviewer,
+                planner=fake_plan,
+                compositor=next_cutout,
+            )
+            stage = root / 'stage1'
+            stage.mkdir()
+            media = prep.prepare(cand, 'auto-999002', stage)
+            urls = [f['source_url'] for f in media['media_review']['frames']]
+            self.assertEqual([
+                'https://ae01.alicdn.com/kf/g3.png',
+                'https://ae01.alicdn.com/kf/g2.png',
+                'https://ae01.alicdn.com/kf/g1.png',
+            ], urls)
+
+        # Case 2: Fewer than 3 usable photos fast-fails cleanly with MediaStopped('insufficient_clean_gallery').
+        def bad_plan(_title, _photos):
+            return {
+                'has_white_or_light_body': False,
+                'usable_count': 1,
+                'photos': [
+                    {'index': 0, 'score': 8.0, 'background_type': 'white_studio', 'same_variant': True, 'best_role': 'hero'},
+                    {'index': 1, 'score': 1.0, 'background_type': 'collage_or_promo', 'same_variant': True, 'best_role': 'reject'},
+                    {'index': 2, 'score': 2.0, 'background_type': 'collage_or_promo', 'same_variant': True, 'best_role': 'reject'},
+                    {'index': 3, 'score': 1.5, 'background_type': 'white_studio', 'same_variant': False, 'best_role': 'reject'},
+                ],
+            }
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            prep2 = reviewed_media.ReviewedMediaPreparer(
+                root / 'cache2',
+                source_loader=assets.__getitem__,
+                reviewer=lambda *a, **k: self.fail('must stop before per-slot review'),
+                planner=bad_plan,
+                compositor=lambda _raw, **_kw: self.fail('must stop before compositing'),
+            )
+            stage2 = root / 'stage2'
+            stage2.mkdir()
+            with self.assertRaises(reviewed_media.MediaStopped) as err:
+                prep2.prepare(cand, 'auto-999002', stage2)
+            self.assertEqual('insufficient_clean_gallery', err.exception.code)
+
+
+class SeoAndStateHardeningTests(unittest.TestCase):
+    def test_check_texts_accepts_technical_units_and_rejects_english_words(self):
+        probs_ok = []
+        check_texts.check_string('Сканер 400-1000 nm с LiFePO4, BLE и CNC-корпусом до 12000 rpm.', 'ru', 'ru.description', probs_ok)
+        self.assertEqual([], probs_ok)
+        probs_he_ok = []
+        check_texts.check_string('בדיקת שדות בעזרת חיישן CNC עד 20 kPa ותאורת LED.', 'he', 'he.description', probs_he_ok)
+        self.assertEqual([], probs_he_ok)
+        probs_bad = []
+        check_texts.check_string('Удобный wireless фонарь для работы.', 'ru', 'ru.description', probs_bad)
+        self.assertTrue(probs_bad)
+
+    def test_numeric_units_glued_and_pre_lint_normalizer(self):
+        units = ai_seo._numeric_units('Automatic220V Mini Welder MMA120A 1200W 220VAC')
+        self.assertTrue({'220v', '120a', '1200w'} <= units)
+
+        self.assertEqual(
+            "Appareil compact\u00a0: vérifiez la prise d'alimentation\u00a0!",
+            ai_seo._pre_lint_normalize_text('Appareil compact: vérifiez la prise de alimentation!', 'fr', is_sentence=True),
+        )
+        self.assertEqual(
+            'Revisa el ajuste. ¿Cómo se calibra?',
+            ai_seo._pre_lint_normalize_text('Revisa el ajuste . Cómo se calibra?', 'es', is_sentence=True),
+        )
+
+    def test_parallel_r2_sync_skips_matching_immutables(self):
+        img_bytes = b'immutable-cutout-bytes'
+        import hashlib
+        digest = hashlib.sha256(img_bytes).hexdigest()
+        rel_img = f'fluxixo_site/reserve/reviewed-media/auto-1/hero-{digest}.webp'
+        rel_db = 'data/fluxixo_pending.sqlite3'
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / rel_img).parent.mkdir(parents=True, exist_ok=True)
+            (root / rel_img).write_bytes(img_bytes)
+            (root / 'data').mkdir(parents=True, exist_ok=True)
+            (root / rel_db).write_bytes(b'sqlite-bytes')
+
+            puts = []
+
+            class FakeResp:
+                def __init__(self, status=200, body=b'{}'):
+                    self.status = status
+                    self._body = body
+
+                def read(self, *_a):
+                    return self._body
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *_a):
+                    return None
+
+            def fake_urlopen(req, timeout=30):
+                if req.get_method() == 'GET' and req.full_url.endswith('/api/r2-state'):
+                    listing = {'objects': [{'key': rel_img, 'size': len(img_bytes)}]}
+                    return FakeResp(200, json.dumps(listing).encode('utf-8'))
+                if req.get_method() == 'PUT':
+                    puts.append(req.full_url)
+                    return FakeResp(200, b'{"ok":true}')
+                raise AssertionError(f'unexpected request: {req.get_method()} {req.full_url}')
+
+            state_checkpoint._UPLOADED_DIGESTS.clear()
+            state_checkpoint._REMOTE_R2_SIZES.clear()
+            with patch.dict(os.environ, {'AUTOPILOT_SYNC_TOKEN': 'tok', 'CLOUDFLARE_API_TOKEN': ''}, clear=False), \
+                 patch('urllib.request.urlopen', side_effect=fake_urlopen):
+                res = state_checkpoint.sync_state_to_r2(root=root, force=True)
+            self.assertEqual(2, res['checked'])
+            self.assertEqual(1, res['uploaded'])
+            self.assertTrue(puts[0].endswith(rel_db))
+
+
+if __name__ == '__main__':
+    unittest.main()

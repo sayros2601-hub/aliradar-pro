@@ -367,6 +367,24 @@ def deploy_release() -> None:
         check=True,
     )
 
+    zone_id = (os.environ.get("CLOUDFLARE_ZONE_ID") or "0a749e16dd703e724d26aab01f7ca58a").strip()
+    if token and zone_id:
+        try:
+            purge_req = urllib.request.Request(
+                f"https://api.cloudflare.com/client/v4/zones/{zone_id}/purge_cache",
+                data=json.dumps({"purge_everything": True}).encode("utf-8"),
+                headers={
+                    "Authorization": f"Bearer {token}",
+                    "Content-Type": "application/json",
+                    "User-Agent": "FLUXIXO-Daily-Rotate/2.0",
+                },
+                method="POST",
+            )
+            with urllib.request.urlopen(purge_req, timeout=15) as resp:
+                print(f"[Cloudflare purge] HTTP {resp.status}")
+        except Exception as exc:
+            print(f"[Cloudflare purge] warning: {exc}", file=sys.stderr)
+
 
 
 def _submit_global_indexnow() -> None:

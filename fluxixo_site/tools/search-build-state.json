@@ -1,11 +1,11 @@
 {
   "/": {
-    "sha256": "2e41144b199b0978f9f6104246c44847b6030a0a52aea430ac2dbd40a0e14049",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "01554aa15e8469c8ac757489e739498e1e23654113e012a78731ceccefd35241",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/catalog/": {
-    "sha256": "87b66848f5fddce0cf8e7f6aa81a53273eee6497da5cf8cee3818ae28aab092d",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "d63f72ec108a47c99b253b3bcabba38f5fef5f8d914db9529b9c813aaa05de56",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/auto-1005012530867091/": {
     "sha256": "b287af5c5a9a5287ce6381440156bc96a2fbe66486bb869905065f5330d36432",
@@ -16,12 +16,12 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/en/products/auto-1005012869308314/": {
-    "sha256": "819c7ac65e8ea0e30b14021316805e3792cda9bd6441b84800d211098f5672fe",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "5f91e6781fe3194add3b507a36f43ae5ee5dc0991ef9c1419e76eba314f0500a",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/auto-1005011837050347/": {
-    "sha256": "772bb1875ca8c85683f0771b5bbbe15446a7a5705edf59878c0f9700da3dcee3",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "24b059b4f906cdc47c4464e6222d4d9e6de4c1f24847bd16108f1df0cd57840b",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/auto-1005004283109553/": {
     "sha256": "1716f152d2d33e6ffb69a7f1f99b831fa32d45af99deb38f678a6649dfe75936",
@@ -120,8 +120,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/en/products/auto-1005012599444039/": {
-    "sha256": "3ceb7af1527f2bac8ea855d370d99aa87f836bd8cf1ccf009b69cc1be391d976",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "ef7a250780ca32af5be7cc2146107c131752a82fb28ab346f8187cd0c7970409",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/auto-1005004679234788/": {
     "sha256": "771b3286147c3e03f59d7837362b98c9d8cf96836c0e9a81c29a5ab252a3602b",
@@ -360,16 +360,16 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/en/products/find-043-weather-station/": {
-    "sha256": "97f4867ec9c76f0eae5e13ab771f79595c21a5773417d7a9d7a5b2aade6a0034",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "158e24a75a9277a5b1d29a9b98db8ba3262da54b51ad46ec5218b5a52932d467",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/find-044-crepe-maker/": {
     "sha256": "2477f891146daafa4ec2da441bff6908f9101f163ff9a7ccf0a36dd9c28ec400",
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/en/products/find-045-white-noise/": {
-    "sha256": "d3b9ab015e4102bdfe5e40913f211a35fadb803841a3d94be9d35f400f79446b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "988ed9b086bc82ad1a8ca534af711b94752f93b1ee122ef5568e4ffad1337988",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/find-046-eye-massager/": {
     "sha256": "3d46b8d7fff3a60fb5980632d3d7b502fb5ee00d1bbf155677e474066113155f",
@@ -380,8 +380,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/en/products/find-048-hydroponic/": {
-    "sha256": "ee69746e977921faa8691ccac6e3ca57a998bac62edd990e4ab9d9c58ffd7fba",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "09cd0498dc4dc33db3dcb2ee462ffdc8ccdad45846d5377c8a9e4169ae34b1e4",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/find-049-electric-scrubber/": {
     "sha256": "c05d341131cb107c27435d748c6beb8c743e7522404c416e60bd84df119da2b7",
@@ -456,8 +456,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/en/products/import-0499/": {
-    "sha256": "208bad1eeb635285b81bf06b0417ce3850b76cd60574492a7c81f488e6474499",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "20d5702c6ec5fac0dd46ef2338173e3312f6e41276aead3c3866b8aab5073000",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/import-0129/": {
     "sha256": "7b316f6bcb8682180a7a3161e5983e468f04613aaddc555e1dc78d4079069773",
@@ -500,8 +500,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/en/categories/home/": {
-    "sha256": "35460089e0273ea1126b96f72ef36b01c46b4246cff5392aafdfb96da3d04c9b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "e099ebe7918077137c398b41bdb58b49226e3960b3beb482635ec4f6ef540ba7",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/categories/pets/": {
     "sha256": "b72f382f2797e1e4b8ff6476af6c704f586f8cc0014ad84584f7f3edb42e53d9",
@@ -540,12 +540,12 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/pt/products/auto-1005012869308314/": {
-    "sha256": "9a115ad09d0ababb109a4ab8a8e66fbb6a945802c77e3c3f74055d47c0695b59",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "00524d2d2749c97ef255ff8c82ce6e1572afcaf538b975bed97de04a25701376",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/pt/products/auto-1005011837050347/": {
-    "sha256": "3991043bba176580853e856e813af7a76abf72c343f125f189bbb34b38ca8bee",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "5b2b467d43e1ac717dbe7a5d885cdbe7d163652baf95efef6e40e89aa8d54c8b",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/pt/products/auto-1005004283109553/": {
     "sha256": "fb6961cd54a4588e1c17306e7ad5087f2007259b3c3bd830144fdf2b53210e51",
@@ -884,16 +884,16 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/pt/products/find-043-weather-station/": {
-    "sha256": "9842a1154dd501f2f694073b439418b663a753edfb977199079ac598ca2c95a2",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "f552150c2438dc6bba617ecbe5243b6a88ec805c23381098ce2f0e468b192e8e",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/pt/products/find-044-crepe-maker/": {
     "sha256": "ae54285c368d61820eb2a4ccac8a1c6ff53fe88efa16532e2fe5ec172597de67",
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/pt/products/find-045-white-noise/": {
-    "sha256": "0f635d5d3d027fa903c01121b2d478d15557caccbcb33aff511e2e0af6566eb0",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "4901fb4b95a189f646e680b770cbce440161ec8d45ec2b80e868e79fb39640c3",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/pt/products/find-046-eye-massager/": {
     "sha256": "5708e24b62aca773f49e1578739b743e8004334ea149a6335cb53e58a65a9430",
@@ -904,8 +904,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/pt/products/find-048-hydroponic/": {
-    "sha256": "ad27b88cfa9eed60506efe9b0550eb8aad4dd244aa229fc9eb4a6a1eef2de7dc",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "b705a38735290d35c78a2cf67f76c3355c6be38f273e216ad25ecf249b2ba3e6",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/pt/products/find-049-electric-scrubber/": {
     "sha256": "36f706d6fd40260d42c35ffd202f864043bbfbc7bb67bf4fa744ea695591cfe0",
@@ -980,8 +980,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/pt/products/import-0499/": {
-    "sha256": "f58b451f2665069d48cb37b38b01971d43f6b45c6039db098ea96048c29a6bb7",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "f5d797cccbd5f719d210997f8ce466d51649ea42fac098fe4b50a52e6d2775c7",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/pt/products/import-0129/": {
     "sha256": "e57a65aa5ff742a909160be1926c08c9ba0aea34cea62fb2e72eefaeb7e7470b",
@@ -1024,8 +1024,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/pt/categories/casa/": {
-    "sha256": "7b781dbf3e1b113154fc362e535395fd87e46f89052e9243945381842a64e215",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "3887df12677ca334e7873fa0ee587a0838ec7839699ef7fe4c4ee13ae1840f3f",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/pt/categories/pets/": {
     "sha256": "943ffbb4e25ed8c850849187550ba3c7fefbbed4d79f100a74e36d516b75081b",
@@ -1052,8 +1052,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/pt/": {
-    "sha256": "3a1dc540900a4c03472c5c224a463e30a250ef045f0558357c643ef8f579ca14",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "b7e811de4c9c3ea8f1c1c8aa8737eb4d8ce7ee4dadad07daa5892d5146e45514",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/auto-1005012530867091/": {
     "sha256": "7c9fac26969c03ceee14a1a0712c31fe9b90c70ea7b68c84b61d83fd0d6d0c71",
@@ -1064,12 +1064,12 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/es/products/auto-1005012869308314/": {
-    "sha256": "a317e6c75461a8ef002551cc53c0bf3c6b3771c48a29f164523b6b14c418ac9a",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "acd55cc7711b57c56bb0912cc0629bdb457e4b0bd45aa702215280304e0d89ce",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/auto-1005011837050347/": {
-    "sha256": "9061be0d0be974b63dc24e3972a083fad4d12136840367f81a40bbecb9aac025",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "fa99abbd273a466a88084f9a040c28fc08c0742d987d9e7a4dca25d2796e407f",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/auto-1005004283109553/": {
     "sha256": "3b8ea1c4cc66628a52535d2e9e82f6ed72ffc4340c1efb7fb7c096ffba7c7915",
@@ -1092,8 +1092,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/es/products/auto-1005008721169426/": {
-    "sha256": "4f1fc402f35f95843c673f677782354c2719ff9fa15c9356ca1809f920e11fdc",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "62a1a4c0764a6cbe264e8e3322a367064f21d3f0868dba25323bcba7ab291546",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/auto-1005003729947715/": {
     "sha256": "62aae04169218c7bb31a9bc1288727a67754efc9ba9d3b66c28cdbe0503f05ba",
@@ -1168,8 +1168,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/es/products/auto-1005012599444039/": {
-    "sha256": "26a5eea79c9e21eae55cf7bfda16b6177899df629f0496cc58466e42e030cff8",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "891b4019a2aed10372731a4abe3a9fa8a8a4e4bf29f5c6130ff3ad6d96d90729",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/auto-1005004679234788/": {
     "sha256": "b85082f45aec7da6351f1695c958696d4ab398e46f06a3a748ff08aa762df5b8",
@@ -1416,8 +1416,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/es/products/find-045-white-noise/": {
-    "sha256": "198abdc9289d8c486a60585c560f78c6ed680d2ed4adb5b999da456e3d187d26",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "5b51270a8569397b4127ba7a1e2ff36e88606c909a660f934e9779ae3c0a56c1",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/find-046-eye-massager/": {
     "sha256": "2319b25d14022b4e2e9d2c472e919ff080516b5a6a8e58952fe2bdea3da791b3",
@@ -1428,8 +1428,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/es/products/find-048-hydroponic/": {
-    "sha256": "763be1176d1ef126743df13e22fcf9da8785d6959fecf13136c5e0d7395f38ab",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "986f3cb43955fe8b33eca3d0a51f6f5dc13e8a3264f55a04ffa2d557dd87ad0e",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/find-049-electric-scrubber/": {
     "sha256": "a5052abd12738a0a0429507ae2439f8f042fd2a3f7e289fd755d53574d1b89da",
@@ -1504,8 +1504,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/es/products/import-0499/": {
-    "sha256": "1fb3f2d8b92b3d58e53c5ce9bba504c625458fdaf9303c310e83a85f7e5f3cfa",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "50bc44f2b495b7adb0d949c5624ccb98932b56cf27e059563011f7134bfc2ff3",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/import-0129/": {
     "sha256": "ecee63fa2149839b69dfa33d0861b1e51742f945f45c36bd234effda23b17ff1",
@@ -1548,8 +1548,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/es/categories/hogar/": {
-    "sha256": "8a63186e7d7d5519c39079ad1f58b4b94aa319d6b42ee820293e4fd96feb2d90",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "bf713edfe2554699d707713d7898dd61957058f952ddd8fca400fd51ee51c418",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/categories/mascotas/": {
     "sha256": "bd500510617b9fe47496358da3e5669dc6d15c8cff6d27624307d6c0121f649f",
@@ -1576,8 +1576,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/es/": {
-    "sha256": "fb6a04daa87d3a66640c3f9bd79d5e59256e9c74f82b095504e7583c852128a1",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "918693fee64120e1871862f458d1a576fde1216f048e01b043edb4f5a69f15b4",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/auto-1005012530867091/": {
     "sha256": "a4babf93b37f3a44f88e1d3f8dffe9a60d374d6bbe85a3b6ac0261b5505709e2",
@@ -1588,12 +1588,12 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/fr/products/auto-1005012869308314/": {
-    "sha256": "f815163531074c7ee61182bd33d7a919d375981f27d052a5a09f0bc976b5a7dd",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "a805079e55f161692a2e8dbdcfc8e25e33fc038cd71cae0398d7148a03d026b9",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/auto-1005011837050347/": {
-    "sha256": "8e9ee92c899e4699b49d8c5f003d94a50ea24e2ba622d0e2aefcd9a0ae695761",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "0990b090944361ff760a41b1162aa08fbcbf78b695814773701a91013f776b30",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/auto-1005004283109553/": {
     "sha256": "4babdcd035cfea1b7b082b782f258d0a57f0d8e5530637be32afc8487609e42d",
@@ -1612,8 +1612,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/fr/products/auto-1005006728238948/": {
-    "sha256": "837bf6e19d3dae2be19477229d1de5ff4eb6f2439da1972760939a3065bd3af5",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "6f2a5ad8763ff5ec45e7d2758849cb2560cf3d2f987738c62ea9b59ae6f2d63b",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/auto-1005008721169426/": {
     "sha256": "1f58eefbe56513a0a93842bca6ebbf134bf9131d4c9cb098b5b1a249e352d609",
@@ -1692,8 +1692,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/fr/products/auto-1005012599444039/": {
-    "sha256": "fa0ab74f7470b6d833d17e988a931a1683f03eace7acf286f545e2c362b378bd",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "f9f283d51de7202cdfaea9bf3785cd1dcf283f3300a584448d008f16cee74f66",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/auto-1005004679234788/": {
     "sha256": "a3f7afc0aeee70625fcf67543a191416f64f42db2378d41d222305bcfeafbbad",
@@ -1940,8 +1940,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/fr/products/find-045-white-noise/": {
-    "sha256": "80cb0a76d8320be2bcaced63ebfa7ce8034bd9ce5e8cae6eda46a673b8ac2ae8",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "beacbd06c2acd1e314acdf3a609cf1d3c054790271d403d1418f92af362c50ce",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/find-046-eye-massager/": {
     "sha256": "180869c849dc8c54744dcf00fcd63d8fa8e51adad025815149a0abd556a2a347",
@@ -1952,8 +1952,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/fr/products/find-048-hydroponic/": {
-    "sha256": "54b24c91c1789e29c506eede5d9dbef35e6d58881ee0ac0b8d94672aa5fe3313",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "20a38eaa3d53b59d2e9e8d083b5393eda59f980a3b789b1252be27a4449a1814",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/find-049-electric-scrubber/": {
     "sha256": "7ab542a3039a19a29b6d290710a96a761f310245ec8cfc48ecf11464fa2232d8",
@@ -2028,8 +2028,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/fr/products/import-0499/": {
-    "sha256": "776cf1a6706ec4507c36236e64c3f38125a83f0b0d126d0643618e34f5ac948f",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "d5585b09385f878a834f05d8b223f35aa46d98fc7276c761754ff8f746b2c715",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/import-0129/": {
     "sha256": "f02697837f023fefc84dbe1c2c9d49b442b664e84201a975a434b2382c14b9d8",
@@ -2072,8 +2072,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/fr/categories/maison/": {
-    "sha256": "5ab417da83564f80ff9502445e986df4770d713f525369ac8c8fa409345eac8c",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "bc5decfe3fa6851920b113d60f7485508e756fc3150772f634a026454ff8ba48",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/categories/animaux/": {
     "sha256": "6710cc30bf9fe00db9c63013f8a3e703bcd458f0b1ea94149e810c1a5f502ca5",
@@ -2100,8 +2100,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/fr/": {
-    "sha256": "8659426935da138b33ba144c44d1eb994377ef035de0d583b23c6d0a60372ea6",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "daf6c57e6b68e4c4fe8102c9e83a8a2e192b9b586bfba46e1ea3c4744531a4c6",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/auto-1005012530867091/": {
     "sha256": "c445997525fcbcf5d77fefeb67e7f75409ea0872e0333d5dd86febe7f47b244a",
@@ -2112,12 +2112,12 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/he/products/auto-1005012869308314/": {
-    "sha256": "6572878e32f1664b02779f91554165335a2ce7e1b52a2481af4db808bacee494",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "411338bbfd9c7a5999839a459c53cbeda38b87eeb8d7bee9e1178c98ce96623b",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/auto-1005011837050347/": {
-    "sha256": "5dbabbb37b63b4ccd059e827a2aa4a757218e1ab00760158d508e34027cf2e26",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "68cfac0577ea4bbb7e7e434026dee30a618b6a127f77bb2451da325b3a0e70ff",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/auto-1005004283109553/": {
     "sha256": "ea4d6e88b94a1ba65e4a6a19530e63df4f84ac9bf6b3a8319542361e531d1f39",
@@ -2216,8 +2216,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/he/products/auto-1005012599444039/": {
-    "sha256": "0e6144bf8f1d3c202c03cb4662dd34934fd6d363da1a960f200975f0153f6cee",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "1e6815138a26cbdd8fecbe394260f6ee4aa3921924b4fc7cae21d275bff015a7",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/auto-1005004679234788/": {
     "sha256": "acdef548e0f6c3acca959afb68bf3b184e8d6b78c494da311e74ca26c139af0c",
@@ -2456,16 +2456,16 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/he/products/find-043-weather-station/": {
-    "sha256": "cd3a95e03cc2402545e630458ee92c95b2c66199d67d7ade33deac09e3a41589",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "71fbf77f49d199b91bf62ff1d26087ea47cfd9eb9754ffd6c19e6e04d8e7de55",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/find-044-crepe-maker/": {
     "sha256": "331a94663667ddde274e7fc60ccbf89d173e063d8bf08f7e05d03213d588571b",
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/he/products/find-045-white-noise/": {
-    "sha256": "c2759b4c4c68d3469c899db12715e944f8e431212f3060c29c217c629a7dd5dc",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "5d16d78c29a38fca89e0fe22405f81ac204e16befe419e930923dd3c15476ba8",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/find-046-eye-massager/": {
     "sha256": "34f09b7e6c20b5571fef151ca022d39044a026bea80c317ea24ee98e3c05ff72",
@@ -2476,8 +2476,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/he/products/find-048-hydroponic/": {
-    "sha256": "9daa4a01fc9adda9644d022ec284b1d5a161a70b297760efaad5ea0d3ab1290a",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "9b592dffdccdd9a10f40d3a4e626cb755196b734d50c5ec409ba6d9f7edc0112",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/find-049-electric-scrubber/": {
     "sha256": "2ef77c384bcd7c1300572ab6ee609016c69821ae5c76d27eaa177c4897e59dc8",
@@ -2552,8 +2552,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/he/products/import-0499/": {
-    "sha256": "168368ca430a7d3b77c4189bc5f435288dac3eb620d290c06bff3ec2f2a8b17f",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "28475e052f294ad3dec0f5f60ef3e25deb3a73ee8cd64225bf65f31100ee1966",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/import-0129/": {
     "sha256": "b2f4ade0943b9fd5d5b0752c80f0deffb10c7ab23b9a70ab9234fbbc648f3c07",
@@ -2596,8 +2596,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/he/categories/home/": {
-    "sha256": "ec8fdf6e228d00477387994a0a3ed91198d6e675b0b8c0858b5ba4f6e80ef3c1",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "ddf5514ecdd1c1500886b2db16eeb599fce811a8069b00b49bd3fb7b0cb7c4cf",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/categories/pets/": {
     "sha256": "309cfaa38f435614e14d7d7b44ace38e2aca8c489a3be3f12132d3715164b053",
@@ -2624,8 +2624,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/he/": {
-    "sha256": "c30a3c6f5a3efeceb9bcee3511340bc816544ba371abbdff7eb4c841f5124a92",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "4d562cf331e292b9ea518a093c6733c22a9d7f01deab5a9fdf014d1ecd147e08",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/about/": {
     "sha256": "c0a2b9036e2fa443d0d0dd36819929faadecd9f3cabfa0a92905b35b1af28cce",
@@ -3180,8 +3180,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/categories/dom/": {
-    "sha256": "42208bdee5151cfac002e0bdb516333fbbadce0f02ec8565b1076c9da80857d5",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "af84337c661eab8ef012ccefd8ccd944eb22b39e6e9f48b5aa1b40ee50d1fa63",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/categories/instrumenty/": {
     "sha256": "0fc87139a1c3c9de0114ac67418e60e3ae59fcddd3ebf18251677a2d347570fb",
@@ -3224,12 +3224,12 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/products/auto-1005012869308314/": {
-    "sha256": "c8f0cf574bce65021463847e3048ccdfed73cc686b387e2f13cd563c64fe6efd",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "d286a02a11d7db4440ca5568e402109e2ba5750e7c8cd475f33fbcddecb0e5df",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/products/auto-1005011837050347/": {
-    "sha256": "2e135f09bc7051bbf54d5323cbe053b82d6198b90f3c5d473f159cde2fa4ddcb",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "22b468cd35599471924e646fefb9d191d2f185ad1967501259e4e9c508cf0a4c",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/products/auto-1005004283109553/": {
     "sha256": "629abcc3ce4a9c631e8283b9de834ec7b14063db72e8a0785de2032909cdeb63",
@@ -3252,8 +3252,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/products/auto-1005008721169426/": {
-    "sha256": "666bb092674ad976849f36b9786eb9914c7f18bdf3574865c33b464aa5b4e635",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "9772f459edc3ff27ed6f583dd5fb938d91c8174d3fa0dddb3d276d2b5a5f6264",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/products/auto-1005003729947715/": {
     "sha256": "0507aa22b8a0ec34b1b6ecee087afa8a94eda2fb363a716574a511c998afcd04",
@@ -3328,8 +3328,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/products/auto-1005012599444039/": {
-    "sha256": "6a67b972c15dac3ab6b009e4481530b3199c2a60f2ba42565bd1cd6344670e30",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "15d8d0311de089e6ef60c60fadbcf3140fa7043d3400665d080acdfe87887a90",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/products/auto-1005004679234788/": {
     "sha256": "c86313b36364d98e6743fbd58dfef4f796781250bcec69d0d5ae289d72a1e606",
@@ -3576,8 +3576,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/products/find-045-white-noise/": {
-    "sha256": "17f72c371a663a9f7fb0bf9a27be0e572cf644be7d7c2fce01780a5d95006a07",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "41e924137a5ad94b1c4d0f0a58fd000efd453385910f96d4c81fe069769610b5",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/products/find-046-eye-massager/": {
     "sha256": "67f9ce631866de68a3fdf0272afb93e0767f55996cbf450c65122b6c9dbe0086",
@@ -3588,8 +3588,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/products/find-048-hydroponic/": {
-    "sha256": "e96acd42bdbacbc48708008499aa1c5a91714adba8b6f482023f6100794ddc5b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "03461e166d0ce2333f1bb9cc6f40a7e3fe640a392b6d022b2ab24b5454cbe72c",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/products/find-049-electric-scrubber/": {
     "sha256": "94c40582c92913309efe6d434f28a4f80942add5975c24358304d6b9360d05dd",
@@ -3664,8 +3664,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/products/import-0499/": {
-    "sha256": "835844e7e52b0f73de7410dd1329559bee1625ecdb08a63f10d86888a00ad4ce",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "a15a2c8d63d92254fc49b1b81afb03ddae1fdf8baf28bf45c07c256f2ccddbc9",
+    "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/products/import-0129/": {
     "sha256": "a2101684f7b94f457721cf12ab0e31017a5afe0779ec088f46521be8ff7e12a1",

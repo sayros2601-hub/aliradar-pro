@@ -788,12 +788,16 @@ def verify_markets_for_candidate(
     candidate: dict[str, Any],
     markets_to_check: tuple[str, ...] | list[str],
     utc_iso: str,
+    *,
+    min_markets: int = 0,
+    required_markets: tuple[str, ...] | list[str] = (),
 ) -> dict[str, Any]:
     """Query AliExpress productdetail.get per market and enforce regional voltage/plug compatibility."""
     pid = str(candidate['product_id'])
     title = str(candidate.get('title') or '')
     primary_market = candidate.get('source', {}).get('queried_market') or candidate.get('market')
     voltage_ok = set(compatible_markets_for_title(title, tuple(markets_to_check)))
+    req_must = set(required_markets or ()) & voltage_ok
 
     confirmed: list[str] = []
     market_states = dict(candidate.get('markets') or {})
@@ -801,11 +805,18 @@ def verify_markets_for_candidate(
         if primary_market in voltage_ok:
             confirmed.append(primary_market)
 
-    for market in markets_to_check:
-        if market not in ALL_MARKETS:
-            continue
-        if market == primary_market and market in market_states:
-            continue
+    pending_markets = [
+        market for market in markets_to_check
+        if market in ALL_MARKETS and not (market == primary_market and market in market_states)
+    ]
+    for idx, market in enumerate(pending_markets):
+        if min_markets:
+            possible_remaining = sum(
+                1 for m in pending_markets[idx:]
+                if m in voltage_ok and m not in confirmed
+            )
+            if len(confirmed) + possible_remaining < min_markets:
+                break
         # One more try when the API errors: a country that did not answer is not a country that does not sell it
         # (2026-11-15: a cat ball sold in France was first recorded without France).
         for attempt in range(2):
@@ -837,6 +848,8 @@ def verify_markets_for_candidate(
                         confirmed.append(market)
             except Exception:
                 pass
+            break
+        if market in req_must and market not in confirmed:
             break
 
     # Preserve canonical order from ALL_MARKETS.

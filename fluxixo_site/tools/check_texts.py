@@ -22,8 +22,8 @@ MIXED_SCRIPT_WORD = re.compile(
 )
 FOREIGN_DIACRITIC = re.compile(r'[\u0110\u0111\u1E00-\u1EFF]')
 # Brand names, units and tech terms that legitimately stay in Latin letters inside Hebrew or Russian text.
-LATIN_OK = re.compile(r'^(AliExpress|FLUXIXO|KATORD|PETKIT|ATTACK|SHARK|CABLETIME|UGREEN|Logitech|Baseus|Vgate|XOSS|AGM|USB|LED|LCD|UV|GPS|TPMS|HUD|RGB|AI|NFC|RJ\d*|E\d+|Type|C|Bluetooth|Wi|Fi|WiFi|App|iOS|Android|'
-                      r'mm|cm|ml|kg|mAh|W|V|Hz|Mbps|GHz|GaN|USPS|NBR|CE|IP\d*|IPX\d*|HD|FHD|K|D|in|pH|TDS|PD|AC|DC|OLED|IPS|SOS|PSI|BMS|MagSafe|CarPlay|OBD|DIY|Sous|Vide|'
+LATIN_OK = re.compile(r'^(AliExpress|FLUXIXO|KATORD|PETKIT|ATTACK|SHARK|CABLETIME|UGREEN|Logitech|Baseus|Vgate|XOSS|AGM|USB|LED|LCD|UV|UVA|UVB|UVC|IR|GPS|TPMS|HUD|RGB|RGBW|AI|NFC|RJ\d*|E\d+|Type|C|Bluetooth|Wi|Fi|WiFi|App|APP|QR|iOS|Android|'
+                      r'mm|cm|ml|kg|mAh|Ah|mA|mW|kW|W|V|Hz|kHz|Mbps|GHz|GaN|nm|rpm|RPM|bar|kPa|MPa|dB|lux|ppm|fps|bit|USPS|NBR|CE|IP\d*|IPX\d*|HD|FHD|UHD|4K|8K|3D|2D|K|D|in|pH|TDS|EC|NPK|PD|AC|DC|OLED|IPS|AMOLED|TFT|SOS|PSI|BMS|PWM|MPPT|TTL|ANT|BLE|COB|SMD|BGA|CNC|TIG|MIG|MMA|ARC|LiFePO|LiFePO4|ANSI|HDR|HDMI|AUX|RCA|XLR|HEPA|ABS|TPU|PTFE|PLA|PETG|DPI|PPI|SD|TF|RV|SUV|EMF|Pro|Mini|Max|Plus|Ultra|Lite|MagSafe|CarPlay|OBD|OBD2|DIY|Sous|Vide|'
                       r'[A-Z]{1,5}\d*|\d+[A-Za-z]+)$')
 
 # Words that mark the wrong regional variety.

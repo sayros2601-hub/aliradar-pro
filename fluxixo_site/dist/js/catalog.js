@@ -1,4 +1,3 @@
-/* FLUXIXO catalog: existing collection + daily accumulated finds. */
 window.MIRA_CATALOG = {
   "version": 1,
   "brand": "FLUXIXO",
@@ -78,8 +77,8 @@ window.MIRA_CATALOG = {
         "frames": [
           {
             "role": "hero",
-            "source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
-            "image_sha256": "22da36e7e511aac216738bfca3fe65ca5aa06195c6cbc1977fffb28ac60c7f88",
+            "source_sha256": "6ed7307b924651b0eb3b60e2e2da8e55dda187f2f166330f24783db6fe4486ed",
+            "image_sha256": "d7f6b1d1c984c95d854eb39329a1bcab326e781d3a456a4bc51c37f5efc3331c",
             "prior_image_sha256": [],
             "identity_source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7500c55581ed4bd48912e15b524e7886v.jpg",
@@ -97,16 +96,16 @@ window.MIRA_CATALOG = {
               "distinct": true,
               "material_defects": [],
               "reasons": [
-                "Clean studio hero of the Weishi No.1000 multifunction timegrapher console paired with its wired watch microphone clamp."
+                "Clean studio hero of the complete No.1000 multifunction timegrapher console wired to the coiled U-stand acoustic microphone clamp."
               ]
             }
           },
           {
             "role": "application",
-            "source_sha256": "33613835868fc0359ae244c62fd1b0f932bb8c815fc866ca6dbf57cf47c1f0d1",
-            "image_sha256": "79af17d66b46986edcb2cf45cbe4abdb1e5180324b1a926a567fb3ae12a311c1",
+            "source_sha256": "df1223882f2d4aa4e12c99fb99cf5bb3c8f941013dacda54bd7588af42583a2c",
+            "image_sha256": "f567697c4f11143564bef1ef2a806e82f9854e54c49fabfccc0cfbddd4e29a73",
             "prior_image_sha256": [
-              "22da36e7e511aac216738bfca3fe65ca5aa06195c6cbc1977fffb28ac60c7f88"
+              "d7f6b1d1c984c95d854eb39329a1bcab326e781d3a456a4bc51c37f5efc3331c"
             ],
             "identity_source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S1f9a588243e74c288691bc307bce2989u.jpg",
@@ -124,17 +123,17 @@ window.MIRA_CATALOG = {
               "distinct": true,
               "material_defects": [],
               "reasons": [
-                "Straight front console view showing rate, amplitude, beat error labels, LCD readout panel, and control buttons cleanly isolated."
+                "In-use application view of the No.1000 timegrapher with a stainless-steel mechanical watch mounted inside the acoustic microphone clamp."
               ]
             }
           },
           {
             "role": "result",
-            "source_sha256": "55739c04de102e7e046db809c98ef31f4a29e393fbaea99e09c6a214568afd4a",
-            "image_sha256": "7bf440a11d86310ffd43b194b28676c816319cd1f618682e9ef679ce0ef6283f",
+            "source_sha256": "99d5714781156164124973363db712da1e7fae5c7010cf473a3aadbb323a67b3",
+            "image_sha256": "d7c220440051991999731e407e4d0ccd4f2cfdb4234068291bfa215dfe212aa9",
             "prior_image_sha256": [
-              "22da36e7e511aac216738bfca3fe65ca5aa06195c6cbc1977fffb28ac60c7f88",
-              "79af17d66b46986edcb2cf45cbe4abdb1e5180324b1a926a567fb3ae12a311c1"
+              "d7f6b1d1c984c95d854eb39329a1bcab326e781d3a456a4bc51c37f5efc3331c",
+              "f567697c4f11143564bef1ef2a806e82f9854e54c49fabfccc0cfbddd4e29a73"
             ],
             "identity_source_sha256": "9526ddb3a303898914e35b0bda782917dca2cafb3d048902e8336fea504cb056",
             "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd15bf183de414fd2873f4ccf61926a4ei.jpg",
@@ -152,7 +151,7 @@ window.MIRA_CATALOG = {
               "distinct": true,
               "material_defects": [],
               "reasons": [
-                "Powered active view displaying live LCD timing figures alongside a watch mounted in the acoustic sensor clamp."
+                "Closer backlit active readout result view displaying timing traces (+002s/d 288 deg 0.1ms 28800) with watch mounted in the sensor clamp."
               ]
             }
           }
@@ -163,29 +162,29 @@ window.MIRA_CATALOG = {
         "assets/images/auto-1005012530867091-v2.webp",
         "assets/images/auto-1005012530867091-v3.webp"
       ],
-      "sourceImageSha256": "85203cf4719d4485b600c2e3bd9b4379d3bf61117e61cbcf0b44dba9244e0406",
-      "sourcePixelSha256": "85203cf4719d4485b600c2e3bd9b4379d3bf61117e61cbcf0b44dba9244e0406",
-      "imageDhash": "24447143673a190d",
-      "imageAhash": "fef6b080938f8dff",
-      "imageAspect": "1.37",
-      "sourceImageDhash": "00247553373b0904",
-      "sourceImageAhash": "fff6b0808387cfff",
+      "sourceImageSha256": "3d085676dbecbe02830f3b325b3b614b5f10241baa8cbbe516b6e1f76a44935b",
+      "sourcePixelSha256": "3d085676dbecbe02830f3b325b3b614b5f10241baa8cbbe516b6e1f76a44935b",
+      "imageDhash": "04647141333a1b09",
+      "imageAhash": "fef69080918f8fff",
+      "imageAspect": "1.54",
+      "sourceImageDhash": "1ba465633b1be31c",
+      "sourceImageAhash": "ffffb080818dffff",
       "imageQualityVerified": true,
       "imageQualityMetrics": {
-        "fg_width": 889,
-        "fg_height": 649,
-        "fg_max_side": 889,
-        "fg_min_side": 649,
-        "upscale_ratio": 1.001,
-        "sharpness": 20.039,
-        "fg_mean_luma": 145.69,
-        "fg_luma_std": 83.99,
+        "fg_width": 1040,
+        "fg_height": 676,
+        "fg_max_side": 1040,
+        "fg_min_side": 676,
+        "upscale_ratio": 0.856,
+        "sharpness": 17.872,
+        "fg_mean_luma": 129.85,
+        "fg_luma_std": 80.45,
         "max_border_clip": 0.0,
         "clipped_edges": 0,
-        "halo_fringe_ratio": 0.435,
+        "halo_fringe_ratio": 0.224,
         "reasons": []
       },
-      "pixelSha256": "22da36e7e511aac216738bfca3fe65ca5aa06195c6cbc1977fffb28ac60c7f88"
+      "pixelSha256": "d7f6b1d1c984c95d854eb39329a1bcab326e781d3a456a4bc51c37f5efc3331c"
     },
     {
       "id": "auto-1005009247638308",

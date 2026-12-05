@@ -507,6 +507,7 @@ def discover(
     required_markets=(),
     min_markets=None,
     use_ai_judge=None,
+    ai_queries_cache=None,
 ):
     """Compare API results, screen rarity/price/media, AI-judge uniqueness, verify markets, and request links.
 
@@ -537,9 +538,14 @@ def discover(
             preferred_markets=pref_tuple or None,
             category_counts=category_counts,
         )
-        ai_queries = discovery_curator.generate_ai_discovery_queries(
-            existing, target_markets=pref_tuple or discovery_curator.ALL_MARKETS, limit=6,
-        )
+        if ai_queries_cache is not None and ai_queries_cache[0] is not None:
+            ai_queries = list(ai_queries_cache[0])
+        else:
+            ai_queries = discovery_curator.generate_ai_discovery_queries(
+                existing, target_markets=pref_tuple or discovery_curator.ALL_MARKETS, limit=6,
+            )
+            if ai_queries_cache is not None:
+                ai_queries_cache[0] = list(ai_queries)
         task_seeds = ai_queries + rotated
     else:
         task_seeds = list(SEEDS)
@@ -706,16 +712,17 @@ def discover(
             full_overlap_count = 0
             iter_candidates = sorted_eligible[:5] if check_all_markets else sorted_eligible
             for base_neg_score, pid, item in iter_candidates:
+                compat_mkts = set(discovery_curator.compatible_markets_for_title(
+                    item['title'], discovery_curator.ALL_MARKETS,
+                ))
+                req_min = min(effective_min_markets, len(compat_mkts))
+                req_must = set(required_markets or ()) & compat_mkts
                 if check_all_markets:
                     discovery_curator.verify_markets_for_candidate(
                         call, item, discovery_curator.ALL_MARKETS, utc_now.isoformat(),
+                        min_markets=req_min, required_markets=req_must,
                     )
                     avail = item.get('availableMarkets') or []
-                    compat_mkts = set(discovery_curator.compatible_markets_for_title(
-                        item['title'], discovery_curator.ALL_MARKETS,
-                    ))
-                    req_min = min(effective_min_markets, len(compat_mkts))
-                    req_must = set(required_markets or ()) & compat_mkts
                     if not avail or len(avail) < req_min or not (req_must <= set(avail)):
                         continue
                     overlap = len(set(avail) & pref_set) if pref_set else 0
@@ -1351,6 +1358,7 @@ def _default_media_preparer():
                 generator=_cf_generator,
                 generation_budget=_cf_budget,
                 hybrid_mode=True,
+                local_first=True,
             ).prepare
         # Default fallback when hybrid generation is disabled: use authenticated seller imagery + review.
         return ReviewedMediaPreparer(root).prepare
@@ -1806,11 +1814,13 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
     using_default_discover = discover_fn is None
     must_sell_in = required_markets() if using_default_discover else ()
     min_mkts = min_confirmed_markets() if using_default_discover else 0
+    review_required = os.environ.get('FLUXIXO_REVIEW_REQUIRED') == '1'
     if discover_fn is None:
+        cached_ai_queries = [None]
         discover_fn = lambda existing, amount, when: discover(
             get_api(),
             existing,
-            amount,
+            min(3, max(amount, 3 if review_required else amount)),
             when,
             use_curated_pool=True,
             check_all_markets=True,
@@ -1819,6 +1829,7 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
             preferred_markets=preferred_markets,
             required_markets=must_sell_in,
             min_markets=min_mkts,
+            ai_queries_cache=cached_ai_queries,
         )
     if refresh_fn is None:
         refresh_fn = lambda entry, when: refresh_queued(get_api(), entry, when)
@@ -1838,7 +1849,6 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
         if enforce_unique_copy is None else bool(enforce_unique_copy)
     )
     old = catalog['products']
-    review_required = os.environ.get('FLUXIXO_REVIEW_REQUIRED') == '1'
     pending = None
     if review_required:
         from .pending_products import PendingProducts
@@ -1965,7 +1975,8 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
                     # A queued candidate was found before this rule: check every country now, before any image work.
                     try:
                         discovery_curator.verify_markets_for_candidate(
-                            get_api(), candidate, discovery_curator.ALL_MARKETS, instant.astimezone(timezone.utc).isoformat())
+                            get_api(), candidate, discovery_curator.ALL_MARKETS, instant.astimezone(timezone.utc).isoformat(),
+                            min_markets=req_min_now, required_markets=req_must_now)
                     except Exception:
                         pass
                     avail_now = set(candidate.get('availableMarkets') or ())

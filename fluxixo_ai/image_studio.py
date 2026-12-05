@@ -6,6 +6,7 @@ lightweight CI jobs and offline tests import cleanly without rembg or numpy.
 from __future__ import annotations
 
 import base64
+from collections import deque
 from io import BytesIO
 import json
 import math
@@ -1085,6 +1086,238 @@ def _clear_enclosed_bg_holes(
                 fg[ci] = 0
 
 
+def _clear_white_studio_holes(
+    fg: bytearray,
+    raw_rgb: bytes,
+    w: int,
+    h: int,
+    bg_rgb: tuple[int, int, int] = (255, 255, 255),
+    *,
+    has_white_body: bool = False,
+    min_hole_pixels: int = 48,
+    max_hole_frac: float = 0.14,
+) -> None:
+    """Clear enclosed white/shadow studio pockets inside cables, handles, and stands without punching white products."""
+    total = w * h
+    if total < 4:
+        return
+    bg_r, bg_g, bg_b = bg_rgb
+    max_hole_pixels = max(min_hole_pixels + 1, int(total * max_hole_frac))
+    # Include lightly shadowed neutral white tabletop paper inside dark cable loops & arches (down to ~224),
+    # while requiring strong surrounding contrast so white/grey product bodies remain solid.
+    seed_min_c = 236 if has_white_body else 224
+    max_chroma = 10 if has_white_body else 15
+    max_dist_sq = (22 * 22) if has_white_body else (38 * 38)
+    visited = bytearray(total)
+
+    def _is_white_pocket(off: int) -> bool:
+        r, g, b = raw_rgb[off], raw_rgb[off + 1], raw_rgb[off + 2]
+        mn = r if r <= g and r <= b else (g if g <= b else b)
+        if mn < seed_min_c:
+            return False
+        mx = r if r >= g and r >= b else (g if g >= b else b)
+        if (mx - mn) > max_chroma:
+            return False
+        dr, dg, db = r - bg_r, g - bg_g, b - bg_b
+        return (dr * dr + dg * dg + db * db) <= max_dist_sq
+
+    for start in range(total):
+        if fg[start] == 0 or visited[start]:
+            continue
+        if not _is_white_pocket(start * 3):
+            continue
+        comp = [start]
+        ring: set[int] = set()
+        visited[start] = 1
+        stack = [start]
+        touches_edge = False
+        while stack:
+            idx = stack.pop()
+            y, x = divmod(idx, w)
+            if x == 0 or x + 1 == w or y == 0 or y + 1 == h:
+                touches_edge = True
+            for ni in (
+                (idx - 1 if x > 0 else -1),
+                (idx + 1 if x + 1 < w else -1),
+                (idx - w if y > 0 else -1),
+                (idx + w if y + 1 < h else -1),
+            ):
+                if ni < 0 or fg[ni] == 0:
+                    continue
+                if visited[ni]:
+                    if not _is_white_pocket(ni * 3):
+                        ring.add(ni)
+                    continue
+                if _is_white_pocket(ni * 3):
+                    visited[ni] = 1
+                    comp.append(ni)
+                    stack.append(ni)
+                else:
+                    ring.add(ni)
+        if touches_edge or len(comp) < min_hole_pixels or len(comp) > max_hole_pixels or len(ring) < 12:
+            continue
+        contrast_hits = 0
+        dark_hits = 0
+        for ri in ring:
+            roff = ri * 3
+            rr, rg, rb = raw_rgb[roff], raw_rgb[roff + 1], raw_rgb[roff + 2]
+            rmn = rr if rr <= rg and rr <= rb else (rg if rg <= rb else rb)
+            rmx = rr if rr >= rg and rr >= rb else (rg if rg >= rb else rb)
+            lum = (rr * 299 + rg * 587 + rb * 114) // 1000
+            if lum <= 145:
+                dark_hits += 1
+            if lum <= 190 or (rmx - rmn) >= 26:
+                contrast_hits += 1
+        dark_frac = dark_hits / len(ring)
+        contrast_frac = contrast_hits / len(ring)
+        pure_bg = 0
+        for ci in comp:
+            coff = ci * 3
+            dr = raw_rgb[coff] - bg_r
+            dg = raw_rgb[coff + 1] - bg_g
+            db = raw_rgb[coff + 2] - bg_b
+            if (dr * dr + dg * dg + db * db) <= (14 * 14 if has_white_body else 28 * 28):
+                pure_bg += 1
+        pure_frac = pure_bg / len(comp)
+        if has_white_body:
+            should_clear = dark_frac >= 0.78 and pure_frac >= 0.85 and len(ring) >= 16
+        else:
+            should_clear = contrast_frac >= 0.58 and pure_frac >= 0.65
+        if should_clear:
+            for ci in comp:
+                fg[ci] = 0
+
+
+def decontaminate_alpha_edges(
+    rgba_image: Image.Image,
+    *,
+    bg_rgb: tuple[int, int, int] = (255, 255, 255),
+) -> Image.Image:
+    """Remove studio backdrop color bleed from semi-transparent cutout edge pixels."""
+    rgba = rgba_image if rgba_image.mode == 'RGBA' else rgba_image.convert('RGBA')
+    w, h = rgba.size
+    if w < 2 or h < 2:
+        return rgba
+    alpha_bytes = rgba.getchannel('A').tobytes()
+    rgb_out = bytearray(rgba.convert('RGB').tobytes())
+    bg_r, bg_g, bg_b = bg_rgb
+    changed = False
+    for idx, a in enumerate(alpha_bytes):
+        if 24 <= a < 245:
+            off = idx * 3
+            r, g, b = rgb_out[off], rgb_out[off + 1], rgb_out[off + 2]
+            # Unmix only when the edge pixel actually carries light/backdrop bleed; keep dark edges rich.
+            if (r - bg_r) ** 2 + (g - bg_g) ** 2 + (b - bg_b) ** 2 <= 165 * 165 or a < 220:
+                _decontaminate_rim_pixel(rgb_out, idx, a, bg_rgb)
+                changed = True
+    if not changed:
+        return rgba
+    out = Image.frombytes('RGB', (w, h), bytes(rgb_out)).convert('RGBA')
+    out.putalpha(rgba.getchannel('A'))
+    return out
+
+
+def clean_white_holes_and_shadows(
+    rgba_image: Image.Image,
+    *,
+    bg_rgb: tuple[int, int, int] = (255, 255, 255),
+    has_white_body: bool = False,
+    strip_floor_shadow: bool = True,
+) -> Image.Image:
+    """Clear trapped white studio pockets inside dark loops/stands and peel soft neutral floor shadow smudges."""
+    rgba = rgba_image if rgba_image.mode == 'RGBA' else rgba_image.convert('RGBA')
+    w, h = rgba.size
+    total = w * h
+    if total < 16:
+        return rgba
+    alpha_arr = bytearray(rgba.getchannel('A').tobytes())
+    raw_rgb = rgba.convert('RGB').tobytes()
+
+    _clear_white_studio_holes(
+        alpha_arr,
+        raw_rgb,
+        w,
+        h,
+        bg_rgb,
+        has_white_body=has_white_body,
+    )
+
+    if strip_floor_shadow:
+        bg_r, bg_g, bg_b = bg_rgb
+        # Estimate bottom edge row of foreground to confine floor-shadow peeling to tabletop zones.
+        max_fg_y = 0
+        min_fg_y = h
+        for idx, a in enumerate(alpha_arr):
+            if a >= 24:
+                y = idx // w
+                if y > max_fg_y:
+                    max_fg_y = y
+                if y < min_fg_y:
+                    min_fg_y = y
+        bottom_zone_y = min_fg_y + int((max_fg_y - min_fg_y) * 0.62)
+        peeled = bytearray(total)
+        queue: deque[int] = deque()
+
+        def _is_floor_shadow(idx: int) -> bool:
+            a = alpha_arr[idx]
+            if a == 0:
+                return False
+            off = idx * 3
+            r, g, b = raw_rgb[off], raw_rgb[off + 1], raw_rgb[off + 2]
+            mn = r if r <= g and r <= b else (g if g <= b else b)
+            mx = r if r >= g and r >= b else (g if g >= b else b)
+            chroma = mx - mn
+            if chroma > 16:
+                return False
+            y = idx // w
+            # Soft partial-alpha neutral fringe anywhere on exterior, or pale shadow smudges in lower studio zone.
+            if a < 228 and mn >= 180:
+                return True
+            if not has_white_body and y >= bottom_zone_y and mn >= 216:
+                dr, dg, db = r - bg_r, g - bg_g, b - bg_b
+                if dr * dr + dg * dg + db * db <= 42 * 42:
+                    return True
+            return False
+
+        for idx in range(total):
+            if alpha_arr[idx] == 0:
+                continue
+            x = idx % w
+            y = idx // w
+            adj_zero = (
+                x == 0 or x + 1 == w or y == 0 or y + 1 == h
+                or alpha_arr[idx - 1] == 0 or alpha_arr[idx + 1] == 0
+                or alpha_arr[idx - w] == 0 or alpha_arr[idx + w] == 0
+            )
+            if adj_zero and _is_floor_shadow(idx):
+                peeled[idx] = 1
+                queue.append(idx)
+
+        max_peel = int(total * 0.08)
+        cleared_shadow = 0
+        while queue and cleared_shadow < max_peel:
+            idx = queue.popleft()
+            if alpha_arr[idx] == 0:
+                continue
+            alpha_arr[idx] = 0
+            cleared_shadow += 1
+            x = idx % w
+            y = idx // w
+            for ni in (
+                (idx - 1 if x > 0 else -1),
+                (idx + 1 if x + 1 < w else -1),
+                (idx - w if y > 0 else -1),
+                (idx + w if y + 1 < h else -1),
+            ):
+                if ni >= 0 and alpha_arr[ni] > 0 and not peeled[ni] and _is_floor_shadow(ni):
+                    peeled[ni] = 1
+                    queue.append(ni)
+
+    out = rgba.copy()
+    out.putalpha(Image.frombytes('L', (w, h), bytes(alpha_arr)))
+    return decontaminate_alpha_edges(out, bg_rgb=bg_rgb)
+
+
 def extract_isolated_studio_alpha(
     image: Image.Image,
     *,
@@ -1201,7 +1434,8 @@ def extract_isolated_studio_alpha(
         euc_dist_bytes = bg_dist_ch.tobytes()
 
     # When neural salient segmentation (rembg) is available on full-resolution (>=960px) studio renders,
-    # use U2Net as outer shadow cleaner on white backdrops, and intersect cleanly with colored-hole masks.
+    # use isnet-general-use (with u2net fallback) as outer shadow cleaner on white backdrops,
+    # and intersect cleanly with colored-hole masks.
     import sys as _sys
     used_rembg = False
     if min(w, h) >= 960 and _sys.modules.get('rembg', True) is not None and os.environ.get('FLUXIXO_DISABLE_REMBG_REFINE') != '1':
@@ -1209,7 +1443,10 @@ def extract_isolated_studio_alpha(
             from rembg import remove as _rembg_remove, new_session as _new_session
             global _STUDIO_REMBG_SESSION
             if '_STUDIO_REMBG_SESSION' not in globals() or _STUDIO_REMBG_SESSION is None:
-                _STUDIO_REMBG_SESSION = _new_session('u2net')
+                try:
+                    _STUDIO_REMBG_SESSION = _new_session('isnet-general-use')
+                except Exception:
+                    _STUDIO_REMBG_SESSION = _new_session('u2net')
             rem_a = _rembg_remove(rgb, session=_STUDIO_REMBG_SESSION).convert('RGBA').getchannel('A').tobytes()
             fg_pixels = sum(1 for v in rem_a if v >= 128)
             if fg_pixels >= total * 0.04:

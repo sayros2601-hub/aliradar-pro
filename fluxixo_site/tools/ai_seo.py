@@ -106,34 +106,41 @@ NATIVE_STYLE_GUIDES = {
     'ru': (
         'Русский (ru): живой предметный стиль редактора каталога без канцелярита и аукционного жаргона '
         '(не пишите «лот», «живые цены»). Начинайте с назначения или конструкции предмета, варьируйте подачу. '
+        'Не копируйте латинские названия брендов и продавцов (Sunshine, CYCPLUS, Magcubic и т. п.) — называйте тип устройства по-русски; '
+        'латиницей допустимы только стандартные технические аббревиатуры и единицы (USB, LED, Wi-Fi, Type-C, BLE, CNC и т. д.). '
         'Длина name — строго 4..58 символов, без пробела перед «:» и «?».'
     ),
     'en': (
         'US English (en): natural, concise American editorial voice (color, aluminum, organizer, tires, trunk, flashlight). '
-        'Avoid internal jargon like "studio cutout" (use "studio visual"). Vary sentence structure cleanly.'
+        'Avoid internal jargon like "studio cutout" (use "studio visual"). Paraphrase source_title naturally with fresh wording '
+        '(NEVER copy 4+ consecutive words from source_title) and vary sentence structure across products.'
     ),
     'pt': (
-        'Português do Brasil (pt): use vocabulário brasileiro natural (celular, tela, variação, tomada NBR 14136, bivolt, frete) e tratamento com "você". '
+        'Português do Brasil (pt): use vocabulário brasileiro natural (celular, tela, variação, tomada NBR 14136, bivolt, frete, geladeira) e tratamento com "você". '
         'Use iniciais minúsculas no nome após a primeira palavra (apenas siglas/marcas em maiúsculas), prefira próclise ("se fixa") e "temporizador" (não "cronômetro") para timers regressivos. '
-        'Nunca use termos europeus (ecrã, telemóvel, utilizador) nem espanhol ("usted") nem "preços ao vivo" (use "preços em tempo real").'
+        'Nunca use termos europeus (ecrã, telemóvel, utilizador, frigorífico) nem espanhol ("usted") nem "preços ao vivo" (use "preços em tempo real").'
     ),
     'es': (
-        'Español de México (es): use español mexicano natural (celular, computadora, auto, bocina, audífonos, el clima, manguera, '
-        'llantas, foco, quitapelusas, publicación) y tuteo uniforme ("tú", "tu/tus", "revisa", "verifica", "confirma"). '
-        'Use mayúscula inicial solo en la primera palabra del nombre (mantenga siglas), nunca use "usted", vocabulario de España (coche, ordenador, móvil, rasuradora), palabras en portugués (sua, seu, você), ni "!" o "¡" en headline. '
+        'Español de México (es): use español mexicano natural (celular, computadora, auto, bocina, audífonos, refrigerador, hielera, llantas, foco, quitapelusas, publicación) '
+        'y tuteo uniforme ("tú", "tu/tus", "revisa", "verifica", "confirma"). '
+        'Use mayúscula inicial solo en la primera palabra del nombre (mantenga siglas), nunca use "usted", vocabulario de España (coche, ordenador, móvil, nevera, altavoz, auriculares, rasuradora), '
+        'palabras en portugués (sua, seu, você), ni "!" o "¡" en headline. '
         'En preguntas use siempre apertura "¿". Nunca escriba "precios en vivo".'
     ),
     'fr': (
         'Français (fr): style éditorial fluide de France métropolitaine, minuscules après le premier mot dans name (hormis sigles/marques), 230 V / prise européenne et « plan de travail » en cuisine. '
-        'Respectez toujours une espace avant « ? », « ! », « : », « ; » et évitez « tarifs en direct ».'
+        'Respectez toujours une espace avant « ? », « ! », « : », « ; » (et élidez « de » en « d’ » devant voyelle) et évitez « tarifs en direct ». '
+        'Variez la phrase finale de vérification pour ne pas répéter les mêmes formulations entre fiches.'
     ),
     'he': (
         'עברית ישראלית מודרנית (he): כתבו עברית טבעית, חדה וברורה של עורך ישראלי, בלי תרגום מילולי מאנגלית או רוסית. '
         'אין לכתוב «יש לבדוק עם המוכר», «עיינו», «לצורך שלכם» או «ברשותכם» — העדיפו פנייה ישירה ברבים («בדקו בעמוד המוצר», «השוו», «ודאו» ב־ו׳ יחידה בראש מילה). '
-        'ציינו מתח 230V בהתאמה לישראל והקפידו שגלאי EMF מודד שדות אלקטרומגנטיים ולא קרינה גרעינית. '
+        'אל תשאירו שמות מותגי מוכרים באנגלית (כגון Sunshine, CYCPLUS, Magcubic) — תארו את המוצר בעברית בלבד; רק קיצורים טכניים מוכרים כמו USB/LED/Wi-Fi/Type-C/nm מותרים. '
+        'במוצרים המחוברים לרשת החשמל בלבד, הזכירו כתזכורת בדיקה התאמה למתח 230V ותקע ישראלי (בלי להבטיח תמיכה מובנית אם אינה רשומה). '
+        'הקפידו שגלאי EMF מודד שדות אלקטרומגנטיים ולא קרינה גרעינית. '
         'אסור להשתמש בצירופים שגויים כמו «מחירים חיים» (במקום «מחירים בזמן אמת»), «קולר» למאוורר צוואר, «נשיכות» בדיג («אכילות»), '
         '«מאוורר יין» («מחמצן יין»), «כדוריות בד» («מוך»), «דוקרן» במזון («מחט»), «דו-יחידתי», «שוקת» לכלבים («קערית שתייה») או «לוח אם» לשעון. '
-        'צמדו תחיליות ב־/ל־/מ־ במקף עברי (ב־AliExpress), ללא מילים באנגלית שאינן תקניות, ללא רווח לפני נקודתיים או סימן שאלה, וגוונו את פתיחת התיאור.'
+        'צמדו תחיליות ב־/ל־/מ־ במקף עברי (ב־AliExpress), ללא רווח לפני נקודתיים או סימן שאלה, וגוונו את פתיחת התיאור.'
     ),
 }
 
@@ -571,11 +578,99 @@ def complete_json(system_prompt, user_prompt, keys=None, transport=_post_json):
 
 
 def _numeric_units(text):
+    cleaned = re.sub(r'(?<=[a-z])(?=\d)', ' ', str(text or '').lower())
     matches = re.findall(
-        r'\b(\d+(?:[.,]\d+)?)\s?(w|v|mah|wh|gb|tb|mbps|ghz|mhz|ml|l|mm|cm|m|kg|g|oz|db|lm|k|a(?!\s+(?:\d|la\b|el\b|los\b|las\b|un\b|una\b|os\b|as\b|um\b|uma\b|o\b|ao\b|al\b)))\b',
-        str(text or '').lower(),
+        r'\b(\d+(?:[.,]\d+)?)\s?(w|v|mah|wh|gb|tb|mbps|ghz|mhz|ml|l|mm|cm|m|kg|g|oz|db|lm|k)(?=\b|ac\b|dc\b)'
+        r'|\b(\d+(?:[.,]\d+)?)a\b'
+        r'|\b(\d+(?:[.,]\d+)?)\s+a(?!\s+(?:\d|la\b|el\b|los\b|las\b|un\b|una\b|os\b|as\b|um\b|uma\b|o\b|ao\b|al\b))\b',
+        cleaned,
     )
-    return {f"{num.replace(',', '.')}{unit}" for num, unit in matches}
+    out = set()
+    for n1, u1, n2, n3 in matches:
+        num = n1 or n2 or n3
+        unit = u1 or 'a'
+        out.add(f"{num.replace(',', '.')}{unit}")
+    return out
+
+
+def _pre_lint_normalize_text(text, lang, *, is_sentence=False):
+    """Apply zero-risk typographic normalization before validation without altering clean prose."""
+    if not isinstance(text, str):
+        return text
+    s = ' '.join(text.split())
+    if not s:
+        return s
+    s = re.sub(r'\s+([,.])', r'\1', s)
+    s = re.sub(r'(?<!\.),,(?!\.)', ',', s)
+    s = re.sub(r';;', ';', s)
+    if 'http://' not in s and 'https://' not in s:
+        s = re.sub(r'([,;!?])([A-Za-zА-Яа-я֐-׿])', r'\1 \2', s)
+        s = re.sub(r':([A-Za-zА-Яа-я֐-׿])', r': \1', s)
+    if lang == 'fr' and 'http://' not in s and 'https://' not in s:
+        s = re.sub(r'([^\s\u00a0\u202f])([!?;:])(?=\s|$)', '\\1\u00a0\\2', s)
+        s = re.sub(r'\bde ([aàâeéèêiîoôuûy]\w+)', r"d'\1", s, flags=re.IGNORECASE)
+    if lang == 'es':
+        if s.endswith('?') and '¿' not in s:
+            m = re.search(r'(?:^|[.!]\s+)([^.!?]*\?)$', s)
+            if m:
+                idx = m.start(1)
+                s = s[:idx] + '¿' + s[idx:]
+        if s.endswith('!') and '¡' not in s:
+            m = re.search(r'(?:^|[.?]\s+)([^.!?]*!)$', s)
+            if m:
+                idx = m.start(1)
+                s = s[:idx] + '¡' + s[idx:]
+    if is_sentence and s[-1].isalnum():
+        s += '.'
+    return s
+
+
+def _normalize_bundle_copy(candidate):
+    if not isinstance(candidate, dict):
+        return candidate
+    out = dict(candidate)
+    for lang in LANGS:
+        entry = out.get(lang)
+        if not isinstance(entry, dict):
+            continue
+        cleaned = dict(entry)
+        if isinstance(cleaned.get('name'), str):
+            cleaned['name'] = _pre_lint_normalize_text(cleaned['name'], lang, is_sentence=False)
+        if isinstance(cleaned.get('headline'), list):
+            cleaned['headline'] = [_pre_lint_normalize_text(line, lang, is_sentence=False) if isinstance(line, str) else line for line in cleaned['headline']]
+        if isinstance(cleaned.get('description'), str):
+            cleaned['description'] = _pre_lint_normalize_text(cleaned['description'], lang, is_sentence=True)
+        out[lang] = cleaned
+    return out
+
+
+def _normalize_ru_long_copy(candidate):
+    if not isinstance(candidate, dict):
+        return candidate
+    out = dict(candidate)
+    if isinstance(out.get('who'), str):
+        out['who'] = _pre_lint_normalize_text(out['who'], 'ru', is_sentence=True)
+    if isinstance(out.get('check'), list):
+        out['check'] = [_pre_lint_normalize_text(c, 'ru', is_sentence=True) if isinstance(c, str) else c for c in out['check']]
+    return out
+
+
+def _normalize_editorial_copy(candidate):
+    if not isinstance(candidate, dict):
+        return candidate
+    out = dict(candidate)
+    for lang in LANGS:
+        entry = out.get(lang)
+        if not isinstance(entry, dict):
+            continue
+        cleaned = dict(entry)
+        for block in ('who', 'skip', 'compare'):
+            if isinstance(cleaned.get(block), str):
+                cleaned[block] = _pre_lint_normalize_text(cleaned[block], lang, is_sentence=True)
+        if isinstance(cleaned.get('check'), list):
+            cleaned['check'] = [_pre_lint_normalize_text(c, lang, is_sentence=True) if isinstance(c, str) else c for c in cleaned['check']]
+        out[lang] = cleaned
+    return out
 
 
 def free_web_check_enabled():
@@ -819,7 +914,8 @@ def _gemini_claim_problems(source_title, proposed_copy, fields, *, keys, transpo
         '(e.g. pet for dog/cat, set/kit for multi-piece counts), obvious direct purposes of the named item type '
         '(e.g. building grip strength for a grip strengthener, cooling facial refresh for cooling facial globes, '
         'keeping hair tidy for a hair clip), realistic everyday usage contexts, and conditional buyer reminders to '
-        'verify options/specs/dimensions on the seller page without asserting unstated features are included. '
+        'verify local mains voltage/plug compatibility (such as 110V/127V/220V/230V or regional plug types), '
+        'options, specs, or dimensions on the seller page without asserting unstated features are included. '
         'Do not invent missing specs or infer unstated hardware controls from similar products. '
         'Return strict JSON: {"accepted": boolean, "checks": {locale: {field: boolean}}, '
         '"unsupported_claims": [{"locale": string, "field": string, "claim": string, "reason": string}]}. '
@@ -900,7 +996,8 @@ def enrich_ru_long_copy(product_context, bundle_ru_and_en, keys=None, transport=
     if is_gemini:
         def generate(problems):
             request = {**payload, 'validation_errors': problems[:6]} if problems else payload
-            return complete_json(system_prompt, json.dumps(request, ensure_ascii=False), keys=resolved, transport=transport)
+            cand_raw, prov = complete_json(system_prompt, json.dumps(request, ensure_ascii=False), keys=resolved, transport=transport)
+            return _normalize_ru_long_copy(cand_raw), prov
         try:
             cand, provider = run_bounded_copy(
                 source_title, scope='ru_long', state=copy_state, checkpoint=checkpoint, generate=generate,
@@ -1004,7 +1101,8 @@ def enrich_product_editorial(product_context, enriched_bundle, keys=None, transp
     if is_gemini:
         def generate(problems):
             request = {**payload, 'validation_errors': problems[:8]} if problems else payload
-            return complete_json(system_prompt, json.dumps(request, ensure_ascii=False), keys=resolved, transport=transport)
+            cand_raw, prov = complete_json(system_prompt, json.dumps(request, ensure_ascii=False), keys=resolved, transport=transport)
+            return _normalize_editorial_copy(cand_raw), prov
         try:
             cand, provider = run_bounded_copy(
                 source_title, scope='editorial', state=copy_state, checkpoint=checkpoint, generate=generate,
@@ -1097,7 +1195,8 @@ def enrich_product_copy(
             request = ({**user_payload, 'previous_validation_errors': problems[:8],
                         'instruction': 'Rewrite every unsupported claim and validation error using only seller facts; return all six languages.'}
                        if problems else user_payload)
-            return complete_json(system_prompt, json.dumps(request, ensure_ascii=False), keys=resolved, transport=transport)
+            cand_raw, prov = complete_json(system_prompt, json.dumps(request, ensure_ascii=False), keys=resolved, transport=transport)
+            return _normalize_bundle_copy(cand_raw), prov
         candidate, provider = run_bounded_copy(
             source_title, scope='bundle', state=copy_state, checkpoint=checkpoint, generate=generate,
             validate=lambda candidate: validate_product_bundle(

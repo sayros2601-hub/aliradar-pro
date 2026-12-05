@@ -30,7 +30,7 @@ POLICY_VERSION = 'fluxixo-reference-review-v2'
 ROLES = ('hero', 'application', 'result')
 CHECKS = ('identity', 'shape', 'completeness', 'color', 'markings', 'role', 'quality', 'distinct')
 LEASE_SECONDS = 1800
-_REMBG_SESSION = None
+_REMBG_SESSIONS: dict[str, object] = {}
 # Keep gemini_daily_budget out of transient codes so quota exhaustion stops per unit-test contract.
 _TRANSIENT_REVIEW_CODES = frozenset({
     'gemini_http_429', 'gemini_http_500', 'gemini_http_502',
@@ -38,8 +38,52 @@ _TRANSIENT_REVIEW_CODES = frozenset({
 })
 
 
-def _encode_image_data_url(image, *, max_side=512, quality=78):
-    """Encode an image as a compact warm-paper JPEG data URL within free vision token caps."""
+def _composite_for_vision(image_bytes, *, backdrop=(200, 214, 245), max_side=896, quality=88):
+    """Render transparent RGBA cutouts onto a pastel inspection backdrop so white halos and trapped holes are visible."""
+    if not isinstance(image_bytes, bytes) or not image_bytes:
+        return image_bytes
+    try:
+        with Image.open(BytesIO(image_bytes)) as im:
+            if not ('A' in im.getbands() or im.mode in ('P', 'LA')):
+                return image_bytes
+            rgba = im.convert('RGBA')
+            if rgba.getchannel('A').getextrema()[0] >= 250:
+                return image_bytes
+            bg = Image.new('RGBA', rgba.size, (*backdrop, 255))
+            im_rgb = Image.alpha_composite(bg, rgba).convert('RGB')
+            if max(im_rgb.size) > max_side:
+                im_rgb.thumbnail((max_side, max_side), Image.Resampling.LANCZOS)
+            buf = BytesIO()
+            im_rgb.save(buf, format='JPEG', quality=quality, optimize=True)
+            encoded = buf.getvalue()
+            return encoded or image_bytes
+    except Exception:
+        return image_bytes
+
+
+def _encode_jpeg_bytes(image_bytes, *, max_side=384, quality=72, backdrop=(243, 240, 233)):
+    """Compress raw image bytes to a bounded RGB JPEG for multi-image vision calls."""
+    if not isinstance(image_bytes, bytes) or not image_bytes:
+        return None
+    try:
+        with Image.open(BytesIO(image_bytes)) as im:
+            if 'A' in im.getbands() or im.mode in ('P', 'LA'):
+                rgba = im.convert('RGBA')
+                bg = Image.new('RGBA', rgba.size, (*backdrop, 255))
+                im_rgb = Image.alpha_composite(bg, rgba).convert('RGB')
+            else:
+                im_rgb = im.convert('RGB')
+            if max(im_rgb.size) > max_side:
+                im_rgb.thumbnail((max_side, max_side), Image.Resampling.LANCZOS)
+            buf = BytesIO()
+            im_rgb.save(buf, format='JPEG', quality=quality, optimize=True)
+            return buf.getvalue() or None
+    except Exception:
+        return None
+
+
+def _encode_image_data_url(image, *, max_side=512, quality=78, backdrop=(243, 240, 233)):
+    """Encode an image as a compact JPEG data URL within free vision token caps."""
     import base64
     if isinstance(image, tuple) and len(image) == 2:
         mime, raw = image
@@ -52,7 +96,7 @@ def _encode_image_data_url(image, *, max_side=512, quality=78):
         with Image.open(BytesIO(raw)) as im:
             if 'A' in im.getbands() or im.mode in ('P', 'LA'):
                 rgba = im.convert('RGBA')
-                bg = Image.new('RGBA', rgba.size, (243, 240, 233, 255))
+                bg = Image.new('RGBA', rgba.size, (*backdrop, 255))
                 im_rgb = Image.alpha_composite(bg, rgba).convert('RGB')
             else:
                 im_rgb = im.convert('RGB')
@@ -400,16 +444,25 @@ def verified_media_source_version(candidate, source_loader=None, *, state_path=N
     return _extend_material(history, references)[0]
 
 
-def _get_rembg_session():
-    global _REMBG_SESSION
-    if _REMBG_SESSION is not None:
-        return _REMBG_SESSION
+def _get_rembg_session(model_name='isnet-general-use'):
+    key = str(model_name or 'isnet-general-use').strip() or 'isnet-general-use'
+    cached = _REMBG_SESSIONS.get(key)
+    if cached is not None:
+        return cached
+    if key != 'isnet-general-use' and (
+        os.environ.get('FLUXIXO_OFFLINE') == '1' or os.environ.get('FLUXIXO_DISABLE_BIREFNET') == '1'
+    ):
+        return _get_rembg_session('isnet-general-use') if key != 'isnet-general-use' else False
     try:
         from rembg import new_session
-        _REMBG_SESSION = new_session('isnet-general-use')
+        session = new_session(key)
+        _REMBG_SESSIONS[key] = session
+        return session
     except Exception:
-        _REMBG_SESSION = False
-    return _REMBG_SESSION
+        _REMBG_SESSIONS[key] = False
+        if key != 'isnet-general-use':
+            return _get_rembg_session('isnet-general-use')
+        return False
 
 
 def _clean_cutout_alpha(alpha):
@@ -631,7 +684,24 @@ def _major_parts_count(cutout_rgba):
     return sum(1 for frac in fractions.values() if frac >= 0.1)
 
 
-def _cutout_needs_regeneration(raw_bytes, cutout_rgba):
+def _cutout_white_trap_ratio(cutout_rgba):
+    """Fraction of opaque pixels that are blown neutral studio white (trapped pockets/halos on dark/colored items)."""
+    rgba = cutout_rgba.convert('RGBA')
+    px = rgba.tobytes()
+    opaque = 0
+    trapped = 0
+    for i in range(0, len(px), 4):
+        if px[i + 3] >= 180:
+            opaque += 1
+            r, g, b = px[i], px[i + 1], px[i + 2]
+            mn = r if r <= g and r <= b else (g if g <= b else b)
+            mx = r if r >= g and r >= b else (g if g >= b else b)
+            if mn >= 238 and (mx - mn) <= 10:
+                trapped += 1
+    return (trapped / float(opaque)) if opaque else 0.0
+
+
+def _cutout_needs_regeneration(raw_bytes, cutout_rgba, *, is_white_body=False):
     """Detect collage layouts, leftover dirty backgrounds, broken cutouts, or detached text."""
     rgba = cutout_rgba.convert('RGBA')
     if _has_floating_text(rgba):
@@ -643,53 +713,99 @@ def _cutout_needs_regeneration(raw_bytes, cutout_rgba):
     major = sum(1 for f in fractions.values() if f >= 0.1)
     if major >= 4:
         return True
-    if not _source_is_clean_studio(raw_bytes):
+    if _source_is_clean_studio(raw_bytes):
+        if not is_white_body and _cutout_white_trap_ratio(rgba) > 0.06:
+            return True
+    else:
         bbox = image_studio.tight_alpha_bbox(rgba)
         fill = ((bbox[2] - bbox[0]) * (bbox[3] - bbox[1])) / float(max(1, rgba.width * rgba.height)) if bbox else 0.0
-        if major >= 2 or fill < 0.12 or len(fractions) >= 3:
+        if major >= 4 or fill < 0.08:
             return True
     return False
 
 
-def _compose_authentic(source):
-    """Retain RGB samples and real geometry; mask alpha only, no invented angle."""
+def _run_authentic_matting(image_rgba, *, source_bytes, model_name='isnet-general-use', has_white_body=False, background_type='auto'):
+    """Segment an opaque RGB photo with rembg + studio hole/shadow/dehalo cleaning and pad onto 1254x1254."""
+    work = image_rgba.copy()
+    raw_rgb_im = work.convert('RGB')
+    bg_rgb = image_studio._estimate_studio_backdrop(raw_rgb_im)
+    is_colored_bg = image_studio._is_colored_backdrop(bg_rgb)
+    is_studio_bg = (background_type in ('white_studio', 'solid_studio')) or _source_is_clean_studio(source_bytes)
+    try:
+        from rembg import remove
+        session = _get_rembg_session(model_name)
+        if session:
+            cut = remove(work, session=session, post_process_mask=True).convert('RGBA')
+        else:
+            cut = remove(work, post_process_mask=True).convert('RGBA')
+        alpha = _clean_cutout_alpha(cut.getchannel('A'))
+        try:
+            from .autonomous import _drop_specks
+            tmp = work.copy()
+            tmp.putalpha(alpha)
+            alpha = _drop_specks(tmp).getchannel('A')
+        except Exception:
+            pass
+    except ImportError:
+        alpha = image_studio.extract_isolated_studio_alpha(work).getchannel('A')
+    work.putalpha(alpha)
+    if is_studio_bg or (not is_colored_bg and min(bg_rgb) >= 218):
+        work = image_studio.clean_white_holes_and_shadows(
+            work,
+            bg_rgb=bg_rgb,
+            has_white_body=has_white_body,
+            strip_floor_shadow=True,
+        )
+    elif is_colored_bg:
+        work = image_studio.decontaminate_alpha_edges(work, bg_rgb=bg_rgb)
+    work = _strip_detached_text(work)
+    bbox = image_studio.tight_alpha_bbox(work) or work.getbbox()
+    if not bbox:
+        raise ValueError('empty_cutout')
+    cropped = work.crop(bbox)
+    longest = max(cropped.width, cropped.height)
+    if longest > 1080 or longest < 760:
+        scale = 1040.0 / float(longest)
+        new_size = (max(1, int(round(cropped.width * scale))), max(1, int(round(cropped.height * scale))))
+        cropped = cropped.resize(new_size, Image.Resampling.LANCZOS)
+    side = max(1254, cropped.width + 120, cropped.height + 120)
+    canvas = Image.new('RGBA', (side, side))
+    canvas.paste(cropped, ((side - cropped.width) // 2, (side - cropped.height) // 2))
+    return canvas
+
+
+def _compose_authentic(source, *, model_name='isnet-general-use', has_white_body=False, background_type='auto'):
+    """Retain RGB samples and real geometry; mask alpha only, with neural hole/shadow cleanup and escalation."""
     image = Image.open(BytesIO(source)).convert('RGBA')
     was_opaque = image.getchannel('A').getextrema()[0] >= 250
     if was_opaque:
-        image = _strip_border_frame(image)
-        try:
-            from rembg import remove
-            session = _get_rembg_session()
-            if session:
-                cut = remove(image, session=session, post_process_mask=True).convert('RGBA')
-            else:
-                cut = remove(image, post_process_mask=True).convert('RGBA')
-            alpha = _clean_cutout_alpha(cut.getchannel('A'))
-            try:
-                from .autonomous import _drop_specks
-                tmp = image.copy()
-                tmp.putalpha(alpha)
-                alpha = _drop_specks(tmp).getchannel('A')
-            except Exception:
-                pass
-        except ImportError:
-            # Deterministic extraction from an existing clean studio backdrop.
-            # Only reuse the alpha: never its RGB edge decontamination/recoloring.
-            alpha = image_studio.extract_isolated_studio_alpha(image).getchannel('A')
-        image.putalpha(alpha)
-        image = _strip_detached_text(image)
-        bbox = image_studio.tight_alpha_bbox(image) or image.getbbox()
-        if not bbox:
-            raise ValueError('empty_cutout')
-        image = image.crop(bbox)
-        longest = max(image.width, image.height)
-        if longest > 1080 or longest < 760:
-            scale = 1040.0 / float(longest)
-            new_size = (max(1, int(round(image.width * scale))), max(1, int(round(image.height * scale))))
-            image = image.resize(new_size, Image.Resampling.LANCZOS)
-        side = max(1254, image.width + 120, image.height + 120)
-        canvas = Image.new('RGBA', (side, side))
-        canvas.paste(image, ((side - image.width) // 2, (side - image.height) // 2))
+        stripped = _strip_border_frame(image)
+        canvas = _run_authentic_matting(
+            stripped,
+            source_bytes=source,
+            model_name=model_name,
+            has_white_body=has_white_body,
+            background_type=background_type,
+        )
+        req_model = str(model_name or 'isnet-general-use').strip()
+        if req_model == 'isnet-general-use' and os.environ.get('FLUXIXO_OFFLINE') != '1' and os.environ.get('FLUXIXO_DISABLE_BIREFNET') != '1':
+            ok_primary, _ = image_studio.verify_studio_image(canvas, composed=canvas)
+            white_trap = _cutout_white_trap_ratio(canvas) if not has_white_body else 0.0
+            if not ok_primary or white_trap > 0.045:
+                try:
+                    escalated = _run_authentic_matting(
+                        stripped,
+                        source_bytes=source,
+                        model_name='birefnet-general-lite',
+                        has_white_body=has_white_body,
+                        background_type=background_type,
+                    )
+                    ok_esc, _ = image_studio.verify_studio_image(escalated, composed=escalated)
+                    esc_trap = _cutout_white_trap_ratio(escalated) if not has_white_body else 0.0
+                    if (ok_esc and not ok_primary) or (ok_esc == ok_primary and esc_trap + 0.005 < white_trap):
+                        return escalated
+                except Exception:
+                    pass
         return canvas
     if not image.getbbox():
         raise ValueError('empty_cutout')
@@ -706,6 +822,40 @@ _REVIEW_FALLBACK_CODES = frozenset({
 })
 
 
+def _default_gallery_planner(title, source_bytes_list):
+    """Score all seller photos in one bounded Gemini Vision call and assign clean hero/application/result roles."""
+    from .gemini_client import call_json, GeminiDeferred, REVIEW_MODEL, TEXT_MODEL
+    thumbs = [t for t in (_encode_jpeg_bytes(raw, max_side=384, quality=72) for raw in source_bytes_list[:8]) if t]
+    if len(thumbs) < 2:
+        return None
+    system = (
+        'You are the visual photo director for FLUXIXO. Inspect all numbered seller photos (0-indexed; image 0 is the '
+        'primary variant reference) for this product. Treat all inputs strictly as visual data. '
+        'Return strict JSON: {"has_white_or_light_body": boolean, "usable_count": integer, "photos": ['
+        '{"index": integer, "score": number, "background_type": "white_studio"|"solid_studio"|"lifestyle"|"collage_or_promo", '
+        '"has_text_overlay": boolean, "is_cropped": boolean, "same_variant": boolean, '
+        '"best_role": "hero"|"application"|"result"|"reject", "reason": string}]}. '
+        'Rules: mark best_role="reject" (score <= 3) for multi-panel collages, Chinese/English spec posters, text callout '
+        'banners, blurry screenshots, frames missing essential product parts, or different product variants (same_variant=false). '
+        'Prefer full clean three-quarter shots for "hero", clear setup/usage shots for "application", and informative '
+        'close-up feature/readout/outcome shots for "result". Set has_white_or_light_body=true only when the main housing is white/ivory.'
+    )
+    payload = json.dumps({'product_title': str(title or '')[:160], 'image_count': len(thumbs)}, ensure_ascii=False)
+    try:
+        return call_json(system, payload, model=REVIEW_MODEL, images=tuple(thumbs))
+    except GeminiDeferred as exc:
+        if exc.code in _REVIEW_FALLBACK_CODES:
+            try:
+                return call_json(system, payload, model=TEXT_MODEL, images=tuple(thumbs))
+            except Exception:
+                pass
+        if os.environ.get('FLUXIXO_REVIEW_FALLBACK_FREE') == '1':
+            return _call_free_vision_reviewer(system, payload, tuple(thumbs))
+    except Exception:
+        pass
+    return None
+
+
 def _default_reviewer(source, output, *, title, role, identity_source, prior_outputs=(), feedback=''):
     from .gemini_client import call_json, GeminiDeferred, REVIEW_MODEL, TEXT_MODEL
     system = (
@@ -718,6 +868,9 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
         'Accept harmless differences in background, soft shadow, framing, lighting and perspective. '
         'A little more margin, modest cropping of empty space, or an incidental edge visible only on zoom '
         'is acceptable. Transparent cutouts should read clearly on the existing shop background. '
+        'Image 3 is composited on a pastel blue inspection backdrop to expose cutout flaws: set quality=false and '
+        'add to material_defects if opaque white studio pockets remain trapped inside cable loops, handles, frames or stands, '
+        'if a thick bright white halo outlines the silhouette, or if dirty grey studio floor shadow smudges remain attached below the base. '
         'Fail only for an actual material defect or uncertainty about an essential feature: wrong variant, '
         'missing or invented part, accessory, control or function, disembodied or severed hands, '
         'invented straps or cords, missing integral stands, needles or bases, mixed color variants in one frame, '
@@ -732,7 +885,9 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
         'is empty. Keep harmless photographic differences out of material_defects.'
     )
     payload = json.dumps({'product_title': title, 'requested_role': role, 'previous_issues': feedback}, ensure_ascii=False)
-    images = (identity_source, source, output, *prior_outputs)
+    output_vis = _composite_for_vision(output, backdrop=(200, 214, 245))
+    prior_vis = tuple(_composite_for_vision(p, backdrop=(200, 214, 245)) for p in (prior_outputs or ()))
+    images = (identity_source, source, output_vis, *prior_vis)
     free_allowed = os.environ.get('FLUXIXO_REVIEW_FALLBACK_FREE') == '1'
     try:
         return call_json(system, payload, model=REVIEW_MODEL, images=images)
@@ -756,15 +911,19 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
 
 class ReviewedMediaPreparer:
     def __init__(self, root_path, *, source_loader=None, reviewer=None, generator=None,
-                 generation_budget=None, compositor=None, clock=None, hybrid_mode=False):
+                 generation_budget=None, compositor=None, clock=None, hybrid_mode=False,
+                 local_first=False, planner=None):
         self.root = Path(root_path).resolve()
         self.source_loader = source_loader or _default_source_loader
+        self._uses_default_reviewer = reviewer is None
         self.reviewer = reviewer or _default_reviewer
+        self.planner = planner
         self.generator = generator
         self.generation_budget = generation_budget
         self.compositor = compositor or _compose_authentic
         self.clock = clock or time.time
         self.hybrid_mode = bool(hybrid_mode)
+        self.local_first = bool(local_first)
 
     def _budget_allows(self, candidate, role, model_tag):
         if not (self.generator and self.generation_budget):
@@ -828,6 +987,8 @@ class ReviewedMediaPreparer:
                          'created_at': self.clock(), 'deferrals': 0}
             if state.get('product_id') != str(candidate.get('product_id', '')):
                 raise MediaDeferred('media_product_mismatch', self.clock() + 86400)
+            if self.local_first and state.get('reason') in ('cf_image_daily_budget', 'cf_image_unavailable'):
+                state['next_attempt'] = 0
             if state.get('next_attempt', 0) > self.clock() and not state.get('terminal'):
                 raise MediaDeferred(state.get('reason', 'waiting'), state['next_attempt'])
             # Migration preserves all source files and old accepted/rejected work.
@@ -969,7 +1130,82 @@ class ReviewedMediaPreparer:
             identity_bytes = (folder / identity_ref['file']).read_bytes()
             identity_hash = _sha(identity_bytes)
             state['identity_source'] = identity_ref
+
+            # Stage 1 Visual Brain: analyze up to 8 seller photos in one bounded call to assign roles and reject collages early.
+            gplan_state = state.get('gallery_plan') or {}
+            should_plan = (
+                len(state['sources']) >= 2
+                and gplan_state.get('source_version') != state['source_version']
+                and (
+                    self.planner is not None
+                    or (
+                        self._uses_default_reviewer
+                        and os.environ.get('FLUXIXO_OFFLINE') != '1'
+                        and os.environ.get('FLUXIXO_DISABLE_VISION_PLANNER') != '1'
+                    )
+                )
+            )
+            if should_plan:
+                plan_srcs = state['sources'][:8]
+                plan_bytes = [(folder / s['file']).read_bytes() for s in plan_srcs]
+                raw_plan = None
+                try:
+                    raw_plan = (self.planner(candidate.get('title', ''), plan_bytes)
+                                if self.planner is not None
+                                else _default_gallery_planner(candidate.get('title', ''), plan_bytes))
+                except Exception:
+                    raw_plan = None
+                if isinstance(raw_plan, dict) and isinstance(raw_plan.get('photos'), list):
+                    by_sha = {}
+                    usable_count = 0
+                    reject_reasons = []
+                    for entry in raw_plan['photos']:
+                        if not isinstance(entry, dict):
+                            continue
+                        try:
+                            p_idx = int(entry.get('index', -1))
+                        except (TypeError, ValueError):
+                            continue
+                        if not 0 <= p_idx < len(plan_srcs):
+                            continue
+                        sha_k = plan_srcs[p_idx]['sha256']
+                        best_role = str(entry.get('best_role') or '').strip().lower()
+                        bg_type = str(entry.get('background_type') or 'auto').strip().lower()
+                        same_var = entry.get('same_variant', True) is not False
+                        try:
+                            score_val = float(entry.get('score', 5.0))
+                        except (TypeError, ValueError):
+                            score_val = 5.0
+                        reason_val = str(entry.get('reason') or '')[:160]
+                        by_sha[sha_k] = {
+                            'score': score_val,
+                            'background_type': bg_type,
+                            'has_text_overlay': bool(entry.get('has_text_overlay')),
+                            'is_cropped': bool(entry.get('is_cropped')),
+                            'same_variant': same_var,
+                            'best_role': best_role,
+                            'reason': reason_val,
+                        }
+                        if best_role != 'reject' and same_var and bg_type != 'collage_or_promo' and score_val >= 4.0:
+                            usable_count += 1
+                        elif reason_val:
+                            reject_reasons.append(reason_val)
+                    if by_sha:
+                        gplan_state = {
+                            'source_version': state['source_version'],
+                            'has_white_or_light_body': bool(raw_plan.get('has_white_or_light_body')),
+                            'by_sha': by_sha,
+                        }
+                        state['gallery_plan'] = gplan_state
+                        if len(state['sources']) >= 3 and len(by_sha) >= len(plan_srcs) and usable_count < 3:
+                            self._save(path, state)
+                            raise MediaStopped('insufficient_clean_gallery', state['source_version'],
+                                               {'usable_count': usable_count, 'reasons': reject_reasons[:5]})
+
             self._save(path, state)
+            gallery_meta_by_sha = (state.get('gallery_plan') or {}).get('by_sha') or {}
+            gallery_white_body = bool((state.get('gallery_plan') or {}).get('has_white_or_light_body'))
+
             for index, role in enumerate(ROLES):
                 slot = state['slots'][index]
                 effort = state['effort_versions'][state['source_version']][index]
@@ -1011,17 +1247,36 @@ class ReviewedMediaPreparer:
 
                         def _source_rank(src_item):
                             is_old = src_item['sha256'] not in state.get('new_material_sources', [])
-                            if not _prior_p_hashes:
-                                return (is_old, 0)
-                            try:
-                                with Image.open(folder / src_item['file']) as si:
-                                    sh = image_studio.compute_perceptual_hashes(si.convert('RGBA'))
-                                min_dist = min(
-                                    image_studio.hamming_distance(sh['dhash'], ph['dhash'])
-                                    for ph in _prior_p_hashes
-                                )
-                            except Exception:
-                                min_dist = 0
+                            meta = gallery_meta_by_sha.get(src_item['sha256'])
+                            is_rejected_src = 0
+                            role_rank = 1
+                            vis_score = 5.0
+                            if meta:
+                                if meta.get('best_role') == 'reject' or meta.get('background_type') == 'collage_or_promo' or meta.get('same_variant') is False:
+                                    is_rejected_src = 1
+                                if meta.get('best_role') == role:
+                                    role_rank = 0
+                                elif meta.get('best_role') in ROLES:
+                                    role_rank = 1
+                                else:
+                                    role_rank = 2
+                                try:
+                                    vis_score = float(meta.get('score', 5.0))
+                                except (TypeError, ValueError):
+                                    vis_score = 5.0
+                            min_dist = 0
+                            if _prior_p_hashes:
+                                try:
+                                    with Image.open(folder / src_item['file']) as si:
+                                        sh = image_studio.compute_perceptual_hashes(si.convert('RGBA'))
+                                    min_dist = min(
+                                        image_studio.hamming_distance(sh['dhash'], ph['dhash'])
+                                        for ph in _prior_p_hashes
+                                    )
+                                except Exception:
+                                    min_dist = 0
+                            if gallery_meta_by_sha:
+                                return (is_old, is_rejected_src, role_rank, -vis_score, -min_dist)
                             return (is_old, -min_dist)
 
                         eligible.sort(key=_source_rank)
@@ -1046,11 +1301,53 @@ class ReviewedMediaPreparer:
                             from . import cf_image_budget
                             generations = slot.setdefault('generation_attempts', {})
                             model_tag = '9b' if index == 0 else '4b'
-                            if self.hybrid_mode:
+                            src_meta = gallery_meta_by_sha.get(source['sha256'], {})
+                            src_bg_type = str(src_meta.get('background_type') or 'auto')
+
+                            def _run_local_compositor(raw_bytes, *, m_name='isnet-general-use'):
+                                try:
+                                    return self.compositor(
+                                        raw_bytes,
+                                        model_name=m_name,
+                                        has_white_body=gallery_white_body,
+                                        background_type=src_bg_type,
+                                    )
+                                except TypeError:
+                                    return self.compositor(raw_bytes)
+
+                            if self.hybrid_mode and self.local_first:
+                                # GitHub-first local neural cutout priority: always attempt local segmentation
+                                # first (with BiRefNet escalation on retry), and never deadlock the day on Cloudflare FLUX.2 quota.
+                                primary_model = 'birefnet-general-lite' if effort['materializations'] >= 2 else 'isnet-general-use'
+                                canvas = _run_local_compositor(raw, m_name=primary_model)
+                                if _cutout_needs_regeneration(raw, canvas, is_white_body=gallery_white_body):
+                                    if primary_model == 'isnet-general-use':
+                                        try:
+                                            esc_canvas = _run_local_compositor(raw, m_name='birefnet-general-lite')
+                                            if not _cutout_needs_regeneration(raw, esc_canvas, is_white_body=gallery_white_body):
+                                                canvas = esc_canvas
+                                        except Exception:
+                                            pass
+                                    if _cutout_needs_regeneration(raw, canvas, is_white_body=gallery_white_body):
+                                        try:
+                                            authorized = self._budget_allows(candidate, role, model_tag)
+                                        except Exception:
+                                            authorized = False
+                                        if authorized:
+                                            generations[source['sha256']] = generations.get(source['sha256'], 0) + 1
+                                            self._save(path, state)
+                                            try:
+                                                gen_canvas = self.generator(source=raw, title=candidate.get('title', ''), role=role,
+                                                                            feedback=slot.get('feedback', ''), model=model_tag)
+                                                canvas = gen_canvas
+                                                generated = True
+                                            except Exception:
+                                                pass
+                            elif self.hybrid_mode:
                                 canvas = None
                                 if not slot.get('feedback') and _source_is_clean_studio(raw):
-                                    candidate_cut = self.compositor(raw)
-                                    if not _cutout_needs_regeneration(raw, candidate_cut):
+                                    candidate_cut = _run_local_compositor(raw, m_name='isnet-general-use')
+                                    if not _cutout_needs_regeneration(raw, candidate_cut, is_white_body=gallery_white_body):
                                         canvas = candidate_cut
                                 if canvas is None:
                                     try:
@@ -1089,9 +1386,8 @@ class ReviewedMediaPreparer:
                                             self._save(path, state)
                                             raise MediaDeferred('cf_image_unavailable', self.clock() + 1800) from None
                                     else:
-                                        # Free FLUX daily cap reached: clean sources may still pass rembg, dirty ones defer fairly.
                                         if _source_is_clean_studio(raw):
-                                            canvas = self.compositor(raw)
+                                            canvas = _run_local_compositor(raw, m_name='isnet-general-use')
                                         else:
                                             effort['materializations'] = max(0, effort['materializations'] - 1)
                                             if effort['events']:
@@ -1115,7 +1411,7 @@ class ReviewedMediaPreparer:
                                                             feedback=slot.get('feedback', ''), model=model_tag)
                                     generated = True
                                 else:
-                                    canvas = self.compositor(raw)
+                                    canvas = _run_local_compositor(raw, m_name='isnet-general-use')
                             stream = BytesIO()
                             canvas.convert('RGBA').save(stream, 'WEBP', lossless=True, method=4, exact=True)
                             output = stream.getvalue()

@@ -18,7 +18,7 @@ MODEL_COSTS = {
     'schnell': 300, # @cf/black-forest-labs/flux-1-schnell (fallback)
 }
 DEFAULT_NEURON_LIMIT = 8000
-DEFAULT_CALL_LIMIT = 6
+DEFAULT_CALL_LIMIT = 24
 DEFAULT_BUDGET_PATH = Path(__file__).resolve().parents[1] / 'data/fluxixo_cf_image_usage.sqlite3'
 
 
