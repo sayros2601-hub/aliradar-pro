@@ -85,6 +85,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: a4be28e05f73ad2b3939d364ea8b2817
         run: |
           python -B fluxixo_site/tools/r2_media_sync.py --source fluxixo_site/release --manifest data/r2_media_manifest.json --originals fluxixo_site/dist/assets/originals || true
+          python -B -m fluxixo_ai.state_checkpoint --prune-published || true
           python -B -m fluxixo_ai.state_checkpoint --sync-r2 || true
 
       - name: Audit AliExpress affiliate links across catalog
@@ -101,6 +102,7 @@ jobs:
           if [ -f fluxixo_site/tools/sitemap-routes.json ]; then git add -f fluxixo_site/tools/sitemap-routes.json; fi
           if [ -f fluxixo_site/tools/indexnow-submitted.json ]; then git add -f fluxixo_site/tools/indexnow-submitted.json; fi
           if [ -d fluxixo_site/dist ]; then git add -f fluxixo_site/dist; fi
+          if [ -d fluxixo_site/reserve/reviewed-media ]; then git add -A -- fluxixo_site/reserve/reviewed-media; fi
           if [ -f data/link_health_report.json ]; then git add -f -- data/link_health_report.json; fi
           if [ -f data/r2_media_manifest.json ]; then git add -f -- data/r2_media_manifest.json; fi
           if ! git diff --cached --quiet; then

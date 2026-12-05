@@ -53,7 +53,7 @@ jobs:
       FLUXIXO_WAITING_RETRY_MINUTES: '10'
       FLUXIXO_REVIEW_FALLBACK_FREE: '1'
       FLUXIXO_TEXT_FALLBACK_FREE: '1'
-      FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '1000'
+      FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '60'
       FLUXIXO_GEMINI_REVIEW_LIMIT: '250'
       FLUXIXO_GEMINI_TEXT_LIMIT: '250'
       AUTOPILOT_SYNC_TOKEN: ${{ secrets.AUTOPILOT_SYNC_TOKEN }}
@@ -178,7 +178,7 @@ jobs:
           FLUXIXO_WEB_CHECK: '1'
           FLUXIXO_WEB_CHECK_PROVIDER: tavily_free
           FLUXIXO_DURABLE_CHECKPOINT: r2
-          FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '1000'
+          FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '60'
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           # Batch frequent mid-run checkpoints to avoid git push storms; the always() step flushes final state.
           FLUXIXO_CHECKPOINT_MIN_INTERVAL: '120'
@@ -304,7 +304,9 @@ jobs:
           if [ "$RECORD_PUBLICATION" = "true" ]; then
             python -B -m fluxixo_ai.daily_schedule mark-published --ledger "$LEDGER" --state "$PUBLISH_STATE" --day "$DAY"
           fi
+          python -B -m fluxixo_ai.state_checkpoint --prune-published || true
           git add "$PUBLISH_STATE"
+          if [ -d fluxixo_site/reserve/reviewed-media ]; then git add -A -- fluxixo_site/reserve/reviewed-media; fi
           git add -f fluxixo_site/tools/indexnow-submitted.json fluxixo_site/tools/yandex-indexnow-state.json
           if [ -f data/r2_media_manifest.json ]; then git add -f -- data/r2_media_manifest.json; fi
           if ! git diff --cached --quiet; then

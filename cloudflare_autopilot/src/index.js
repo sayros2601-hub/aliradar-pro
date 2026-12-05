@@ -2004,14 +2004,24 @@ async function handleR2State(request, env, rawSubkey, url) {
     if (fullPrefix.includes("..")) {
       return jsonResponse({ ok: false, error: "Invalid state prefix" }, 400, NO_STORE);
     }
-    const listed = await env.MEDIA_BUCKET.list({ prefix: fullPrefix, limit: 1000 });
-    const objects = (listed?.objects || []).map((obj) => ({
-      key: String(obj.key || "").replace(/^state\//, ""),
-      r2_key: obj.key,
-      bytes: obj.size,
-      etag: obj.etag || null,
-      uploaded: obj.uploaded ? new Date(obj.uploaded).toISOString() : null,
-    }));
+    const objects = [];
+    let cursor = undefined;
+    let pages = 0;
+    do {
+      const listOpts = cursor ? { prefix: fullPrefix, limit: 1000, cursor } : { prefix: fullPrefix, limit: 1000 };
+      const listed = await env.MEDIA_BUCKET.list(listOpts);
+      for (const obj of listed?.objects || []) {
+        objects.push({
+          key: String(obj.key || "").replace(/^state\//, ""),
+          r2_key: obj.key,
+          bytes: obj.size,
+          etag: obj.etag || null,
+          uploaded: obj.uploaded ? new Date(obj.uploaded).toISOString() : null,
+        });
+      }
+      cursor = listed?.truncated ? listed.cursor : undefined;
+      pages += 1;
+    } while (cursor && pages < 50);
     return jsonResponse({ ok: true, bucket: "fluxixo", count: objects.length, objects }, 200, NO_STORE);
   }
 

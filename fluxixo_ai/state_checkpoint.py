@@ -16,6 +16,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import time
 import urllib.error
@@ -239,6 +240,7 @@ def restore_state_from_r2(*, root=ROOT, overwrite: bool = True) -> dict:
         return {'restored': 0, 'skipped': True}
 
     allowed_exact = set(STATE_FILE_ALLOWLIST)
+    prunable_ids = _prunable_published_ids(root)
     to_download: list[tuple[str, Path, str | None]] = []
     for rel in remote_index:
         if not rel or '..' in rel:
@@ -248,6 +250,10 @@ def restore_state_from_r2(*, root=ROOT, overwrite: bool = True) -> dict:
         )
         if rel not in allowed_exact and not is_reviewed:
             continue
+        if is_reviewed and prunable_ids:
+            parts = rel.split('/')
+            if len(parts) >= 5 and parts[3] in prunable_ids:
+                continue
         target = (root / rel).resolve()
         if not target.is_relative_to(root):
             continue
@@ -302,6 +308,110 @@ def restore_state_from_r2(*, root=ROOT, overwrite: bool = True) -> dict:
                 if ok:
                     restored += 1
     return {'restored': restored, 'skipped': False}
+
+
+def _published_catalog_ids(root: Path) -> set[str]:
+    cat_path = root / 'fluxixo_site/dist/js/catalog.js'
+    if not cat_path.is_file():
+        return set()
+    try:
+        text = cat_path.read_text(encoding='utf-8')
+        start = text.find('[')
+        end = text.rfind(']')
+        if start < 0 or end <= start:
+            return set()
+        rows = json.loads(text[start:end + 1])
+    except Exception:
+        return set()
+    out: set[str] = set()
+    if isinstance(rows, list):
+        for item in rows:
+            if not isinstance(item, dict):
+                continue
+            pid = item.get('id')
+            if isinstance(pid, str) and pid and '/' not in pid and '\\' not in pid and '..' not in pid:
+                out.add(pid)
+    return out
+
+
+def _prunable_published_ids(root: Path) -> set[str]:
+    images_dir = root / 'fluxixo_site/dist/assets/images'
+    if not images_dir.is_dir():
+        return set()
+    return {pid for pid in _published_catalog_ids(root) if (images_dir / f'{pid}.webp').is_file()}
+
+
+def _r2_delete(relative: str, *, autopilot_url: str, sync_token: str) -> bool:
+    if not (autopilot_url and sync_token and relative) or '..' in relative:
+        return False
+    req = urllib.request.Request(
+        f'{autopilot_url}/api/r2-state/{relative}',
+        headers={'Authorization': f'Bearer {sync_token}', 'User-Agent': 'FLUXIXO-R2-Checkpoint/1.0'},
+        method='DELETE',
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            ok = 200 <= resp.status < 300 or resp.status == 404
+    except urllib.error.HTTPError as exc:
+        ok = exc.code == 404
+    except Exception:
+        ok = False
+    if ok:
+        _UPLOADED_DIGESTS.pop(relative, None)
+        _REMOTE_R2_SIZES.pop(relative, None)
+    return ok
+
+
+def prune_published_reviewed_media(*, root=ROOT, sync_r2: bool = True) -> dict:
+    """Remove local & R2 scratch `reviewed-media/<id>` folders once product assets are live in dist/catalog."""
+    root = Path(root).resolve()
+    prunable_ids = _prunable_published_ids(root)
+    pruned_local_dirs = 0
+    pruned_local_files = 0
+    freed_bytes = 0
+    rev_root = root / 'fluxixo_site/reserve/reviewed-media'
+    if rev_root.is_dir() and prunable_ids:
+        rev_resolved = rev_root.resolve()
+        for pid in sorted(prunable_ids):
+            folder = (rev_root / pid).resolve()
+            if not folder.is_relative_to(rev_resolved) or folder == rev_resolved or not folder.is_dir():
+                continue
+            files = [f for f in folder.rglob('*') if f.is_file()]
+            fbytes = sum(f.stat().st_size for f in files)
+            shutil.rmtree(folder)
+            pruned_local_dirs += 1
+            pruned_local_files += len(files)
+            freed_bytes += fbytes
+
+    pruned_r2_objects = 0
+    if sync_r2 and prunable_ids:
+        autopilot_url = (os.environ.get('CLOUDFLARE_AUTOPILOT_URL') or DEFAULT_AUTOPILOT_URL).strip().rstrip('/')
+        sync_token = os.environ.get('AUTOPILOT_SYNC_TOKEN', '').strip()
+        if autopilot_url and sync_token:
+            remote_index = _fetch_r2_listing(autopilot_url, sync_token) or {}
+            to_delete: list[str] = []
+            for rel in remote_index:
+                if not rel.startswith('fluxixo_site/reserve/reviewed-media/') or '..' in rel:
+                    continue
+                parts = rel.split('/')
+                if len(parts) >= 5 and parts[3] in prunable_ids:
+                    to_delete.append(rel)
+            if to_delete:
+                workers = min(8, len(to_delete))
+                with ThreadPoolExecutor(max_workers=workers) as pool:
+                    for ok in pool.map(
+                        lambda r: _r2_delete(r, autopilot_url=autopilot_url, sync_token=sync_token),
+                        to_delete,
+                    ):
+                        if ok:
+                            pruned_r2_objects += 1
+
+    return {
+        'pruned_local_dirs': pruned_local_dirs,
+        'pruned_local_files': pruned_local_files,
+        'freed_bytes': freed_bytes,
+        'pruned_r2_objects': pruned_r2_objects,
+    }
 
 
 def checkpoint(*, root=ROOT, force=False):
@@ -372,7 +482,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--restore-r2', action='store_true', help='Restore durable state files from Cloudflare R2')
     parser.add_argument('--sync-r2', action='store_true', help='Upload durable state files to Cloudflare R2')
+    parser.add_argument('--prune-published', action='store_true', help='Remove reviewed-media scratch folders for already-published catalog items')
+    parser.add_argument('--no-r2', action='store_true', help='Skip remote R2 deletes during --prune-published')
     args = parser.parse_args()
+    if args.prune_published:
+        print(json.dumps(prune_published_reviewed_media(sync_r2=not args.no_r2)))
+        return 0
     if args.restore_r2:
         print(json.dumps(restore_state_from_r2(overwrite=True)))
         return 0

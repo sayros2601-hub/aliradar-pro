@@ -496,6 +496,84 @@ class SeoAndStateHardeningTests(unittest.TestCase):
             )
         self.assertEqual(['88801001'], [p['product_id'] for p in picks])
 
+    def test_prune_published_reviewed_media_cleans_local_and_r2_and_blocks_resurrection(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'fluxixo_site/dist/js').mkdir(parents=True)
+            (root / 'fluxixo_site/dist/assets/images').mkdir(parents=True)
+            (root / 'fluxixo_site/dist/js/catalog.js').write_text(
+                'window.FLUXIXO_CATALOG = ' + json.dumps([
+                    {'id': 'auto-1001', 'name': 'Published With Asset'},
+                    {'id': 'auto-1002', 'name': 'Published Missing Asset'},
+                ]) + ';',
+                encoding='utf-8',
+            )
+            (root / 'fluxixo_site/dist/assets/images/auto-1001.webp').write_bytes(b'webp')
+
+            for pid in ('auto-1001', 'auto-1002', 'auto-pending'):
+                d = root / 'fluxixo_site/reserve/reviewed-media' / pid
+                d.mkdir(parents=True)
+                (d / 'state.json').write_text('{"status":"waiting"}', encoding='utf-8')
+                (d / f'hero-{"a"*64}.webp').write_bytes(b'cutout')
+
+            deleted_urls = []
+            restored_urls = []
+
+            class FakeResp:
+                def __init__(self, status=200, body=b'{}'):
+                    self.status = status
+                    self._body = body
+
+                def read(self, *_a):
+                    return self._body
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *_a):
+                    return None
+
+            def fake_urlopen(req, timeout=30):
+                m = req.get_method()
+                if m == 'GET' and req.full_url.endswith('/api/r2-state'):
+                    objs = [
+                        {'key': 'fluxixo_site/reserve/reviewed-media/auto-1001/state.json', 'bytes': 20},
+                        {'key': f'fluxixo_site/reserve/reviewed-media/auto-1001/hero-{"a"*64}.webp', 'bytes': 6},
+                        {'key': 'fluxixo_site/reserve/reviewed-media/auto-1002/state.json', 'bytes': 20},
+                        {'key': 'fluxixo_site/reserve/reviewed-media/auto-pending/state.json', 'bytes': 20},
+                    ]
+                    return FakeResp(200, json.dumps({'objects': objs}).encode('utf-8'))
+                if m == 'DELETE':
+                    deleted_urls.append(req.full_url)
+                    return FakeResp(200, b'{"ok":true}')
+                if m == 'GET':
+                    restored_urls.append(req.full_url)
+                    return FakeResp(200, b'{"status":"waiting"}')
+                raise AssertionError(f'unexpected: {m} {req.full_url}')
+
+            with patch.dict(os.environ, {'AUTOPILOT_SYNC_TOKEN': 'tok'}, clear=False), \
+                 patch('urllib.request.urlopen', side_effect=fake_urlopen):
+                prune_res = state_checkpoint.prune_published_reviewed_media(root=root, sync_r2=True)
+                rest_res = state_checkpoint.restore_state_from_r2(root=root)
+
+            self.assertEqual(1, prune_res['pruned_local_dirs'])
+            self.assertEqual(2, prune_res['pruned_local_files'])
+            self.assertEqual(2, prune_res['pruned_r2_objects'])
+            self.assertFalse((root / 'fluxixo_site/reserve/reviewed-media/auto-1001').exists())
+            self.assertTrue((root / 'fluxixo_site/reserve/reviewed-media/auto-1002').exists())
+            self.assertTrue((root / 'fluxixo_site/reserve/reviewed-media/auto-pending').exists())
+            self.assertTrue(all('auto-1001' in u for u in deleted_urls))
+            self.assertFalse(any('auto-1001' in u for u in restored_urls))
+            self.assertEqual(2, rest_res['restored'])
+
+    def test_worker_r2_state_listing_uses_cursor_pagination(self):
+        worker_src = (ROOT / 'cloudflare_autopilot/src/index.js').read_text(encoding='utf-8')
+        start = worker_src.index('async function handleR2State')
+        snippet = worker_src[start:start + 1800]
+        self.assertIn('listed?.truncated', snippet)
+        self.assertIn('listed.cursor', snippet)
+        self.assertIn('cursor', snippet)
+
 
 if __name__ == '__main__':
     unittest.main()
