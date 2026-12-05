@@ -1,15 +1,19 @@
 {
   "/": {
-    "sha256": "01554aa15e8469c8ac757489e739498e1e23654113e012a78731ceccefd35241",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "d2b94d3f4dffc7a17855018c232b027ff5578ad743e33a546379fd4c46c3aec2",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/catalog/": {
-    "sha256": "d63f72ec108a47c99b253b3bcabba38f5fef5f8d914db9529b9c813aaa05de56",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "8ec26520aa7b134c10ab3e2e822a2ec2e8171faa3f4f60a84483fb1daf61e691",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
+  "/en/products/auto-1005009783961868/": {
+    "sha256": "b02722f2e29f6a6923b7672ce3cc3f7a1a615fc93a3a6dd9baf05ff2e21fc848",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/products/auto-1005012530867091/": {
-    "sha256": "b287af5c5a9a5287ce6381440156bc96a2fbe66486bb869905065f5330d36432",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "37c4e6534943ff73318229c239719e52eaf7e5001234a569e0a685450d8bec4e",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/products/auto-1005009247638308/": {
     "sha256": "c43ad099add69ffd00858ca0a46a6c6eb277630228d589fdc7a60e399cc4f0cb",
@@ -120,12 +124,12 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/en/products/auto-1005012599444039/": {
-    "sha256": "ef7a250780ca32af5be7cc2146107c131752a82fb28ab346f8187cd0c7970409",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "143e4ace9426101f4b81dec4ea76bc016938367d752dac8f4c7e2e6c13c59751",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/products/auto-1005004679234788/": {
-    "sha256": "771b3286147c3e03f59d7837362b98c9d8cf96836c0e9a81c29a5ab252a3602b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "a873c2f868e5875ce1a0d4e2ba3710fba5a3ec9efc780b3b33187bfecc7e49ea",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/products/find-064-book-light/": {
     "sha256": "4dde1866308b086948c91b8b475b5cfca3f91c5df50e76248d60dc4215cd48d3",
@@ -460,16 +464,16 @@
     "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/en/products/import-0129/": {
-    "sha256": "7b316f6bcb8682180a7a3161e5983e468f04613aaddc555e1dc78d4079069773",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "32753954819067542ceff83d9394a3bec2a4f61ab8996fc2982471dfce2fef15",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/products/import-0211/": {
-    "sha256": "1b32ff7ba6b8ddfb8ed2eee9e43bc12bf56cb88a63d8c135ba375b2cce8e74b1",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "2b1861f18154959d64da511d2140b2e5fa43b82d6bd541aa58f1bbebe01a0f44",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/products/import-0216/": {
-    "sha256": "532a267fc9ec2b9b3a417e064df0b995c7ec06609230d37ba5ad5507533a6e1a",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "7a24c9c88abc2e3159f97d6732829ab2b23e0ae91fa51bd12e6306c96a3bad8e",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/products/import-0231/": {
     "sha256": "19dc6183aa10c14d5641c6c923b26fe0026fd34bcf2a5f4fc07331dddac7b371",
@@ -484,56 +488,60 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/en/products/import-0064/": {
-    "sha256": "a5e3314e7d4b56208fd1e2babd926f0d8c82592e800a5a557e381f702d4730d7",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "6f8649a97910ee43c529c2598a8955a2a6c5545613aa10dc905e8fd7374706af",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/products/katord-wifi-repeater/": {
     "sha256": "fb873f7e552cc235eee6a22f89d790111d9c287f410f5e73ae085a9ec20e6c38",
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
+  "/en/categories/auto-travel/": {
+    "sha256": "ce3e335fba0d3376075cf64faef176821ef3d82f1f7b7f34d3a7d9b18dc45cb5",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
   "/en/categories/tech/": {
-    "sha256": "5e6bd6a8f00befee24c02baf8c4388c25bc45c6f974d0a1cf4638ea45e5c586a",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "08930b48cb949f6f98ba812d9af71d4635d462bebf2c4b1e5e5f56216752dece",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/categories/tools/": {
-    "sha256": "863c4a2624bb58938c8fba9833c8182d2c94d7f75393c2e297e27c2d89a936d3",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "7d81e9469d650b32750d8f39bbebe84e4e034e274b31c5d01fd45072e6d6149d",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/categories/home/": {
-    "sha256": "e099ebe7918077137c398b41bdb58b49226e3960b3beb482635ec4f6ef540ba7",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "976524a459f8a806b382eaeee32cf9fbf4078f25ec8b9d95a576109516bd9547",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/categories/pets/": {
-    "sha256": "b72f382f2797e1e4b8ff6476af6c704f586f8cc0014ad84584f7f3edb42e53d9",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "39145220aa06e4f54b398b5067edd4079f56efd3110412211192426af170f8cc",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/categories/sports/": {
-    "sha256": "608c33aca2cada213b800cc4d6015ff89457fa763a58cd934b7a025b96450ce6",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "d879b2374d80cbe29587b24bb704b30f2e5d4fff575eda0bd9b6482e2c64a189",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/categories/outdoors/": {
-    "sha256": "f06cdb726d11638f96b13aa39764807684c2af1b89c14dfafa4e2fa92ff68a0d",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "00b1337b243fde7bada0957149256996d2dfd7a3bc99afa6cef20fc8c7656884",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/categories/beauty-care/": {
-    "sha256": "ff829313066eae5af69a1897f59df7c529da8ccb58ff46c0c01d7f553df7dc33",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "68b8d2da0f3c8fdf939d849fb6f7288e7059b002e350f9a33c742552da426b14",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/categories/kitchen/": {
-    "sha256": "83539471094d13eabd225021ce964a7272d8ca2bd30a555afcbbe6f75a2e925d",
-    "lastmod": "2026-12-04T19:15:15+00:00"
-  },
-  "/en/categories/auto-travel/": {
-    "sha256": "db46a3b0f05099a490ef64540f9000f5856f1d5f8568cfb71e9c72f76f6b7cdb",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "b4a2d9092512c480569bc888d4db26515713cc57df62efc9a6132961c0fd3e5a",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/": {
-    "sha256": "4255cc43731b776b8b32b4e6b4c22eedfd289c636dd11b0ce2cb4301f02a1768",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "9c2872a40895e5aa71f384e9e8be747019fe3c5ebddc555d6f3565f824b74230",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
+  "/pt/products/auto-1005009783961868/": {
+    "sha256": "d2250f5de6281fd01749a1f66e123956566672a3aab564f41a0cad7f9a70e011",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/products/auto-1005012530867091/": {
-    "sha256": "080b7378dccc1576f6d4409646c1519162a0912f3cc702e9bac7c7454036b0cd",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "ee6ee063d64ddf073e489739770c6699c9be18016e46d311f446879097821483",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/products/auto-1005009247638308/": {
     "sha256": "32c5d67124c5840286eea1d5c682e8d35bc2b24a268667a11d13fe6f969bc637",
@@ -648,8 +656,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/pt/products/auto-1005004679234788/": {
-    "sha256": "7668291278a97e58fff8c52b4261d420ab09126a72eaa0c1ed7977e3b6451246",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "967a87afd46e8b9be0f215bf60ded3d08e93c4cca823067dada74637930282bd",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/products/find-064-book-light/": {
     "sha256": "61a425ebe4a1b406c47946f24db45404b660c6c67a87529842f067e157203fc1",
@@ -984,16 +992,16 @@
     "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/pt/products/import-0129/": {
-    "sha256": "e57a65aa5ff742a909160be1926c08c9ba0aea34cea62fb2e72eefaeb7e7470b",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "2cbbe3bd653a30ffb96655e50f588d0ee4fd09ea1840131b12082fe153c6feda",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/products/import-0211/": {
-    "sha256": "9c8ee2be6da879e5a5eb664ee46e267429a911bb4957d7520a0237fab3bfaed9",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "ab3f2bea8765b58b58d37f35a0ef380d6a9392bcfa96cc1d4bc7a55ddfa04a74",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/products/import-0216/": {
-    "sha256": "73b7e4e23b1bb3a196ba82a60f9db3d46a41110ae6283648feec56edd6800ecd",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "c5f3ff465c7486f47c500dfc02a94c380ca8c18f07340daa1c53c4206e2a68b1",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/products/import-0231/": {
     "sha256": "a2c42c502220da97df2018751837132e4628cc55bf4ba74d0ae357cd36955646",
@@ -1008,56 +1016,60 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/pt/products/import-0064/": {
-    "sha256": "8530779d940a77949a673ace58b3cb1df577c8bca7a49f9069487706237d693b",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "def41037da10f14a054b604a52cdb180ecfb331ce0fec116f476d49175d25136",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/products/katord-wifi-repeater/": {
     "sha256": "9d996173fc0b7da334e078cf7818179bd17faf786fcf54cbc2a593ffef0017d0",
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
+  "/pt/categories/automotivo-viagem/": {
+    "sha256": "b220a8b342020ec0e967d1f78aa1b3557c42408649f2d6e0d97cb9b0c36eeab5",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
   "/pt/categories/tecnologia/": {
-    "sha256": "4cb52df43fcaf788ab83f435b0abac017bddfb73fe63d8f941c6d40006827f15",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "ac828546f701f515d640faa6658eff951064db5cfd01ec8311bda2279b735f35",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/categories/ferramentas/": {
-    "sha256": "375a239ebb2cc59e8ecd1b38b1fef16b385cfc265b70988e2a15be719fa06d7c",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "ca94eaa201c0be4acef6f09b039872252067058ffd264ff0b0b189ceb69a1137",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/categories/casa/": {
-    "sha256": "3887df12677ca334e7873fa0ee587a0838ec7839699ef7fe4c4ee13ae1840f3f",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "9da2b21f8b935643f84d157685b2cafb7d20886a38e31d84a08d115347d4cccc",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/categories/pets/": {
-    "sha256": "943ffbb4e25ed8c850849187550ba3c7fefbbed4d79f100a74e36d516b75081b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "def8479a67a913fbaf1d73976303da595c8620b9238590a6fb27b1ea68d2f52b",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/categories/esporte/": {
-    "sha256": "544f899948de564f52a0d0b488fe27e884aa593b5bff0037c0e83402a90c7995",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "72ba1fdcd63ea8229405f1342434ed2feaf36017695b10ee37b87c51e4062606",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/categories/ar-livre/": {
-    "sha256": "5fbc389383f6b3538a54631b0a714bc45229e3d7cb90f8022afe49ecb3eea1ec",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "35b6a8e0db60a8db9657e067134c9772d758781a32329fbc360f0a23bd624c89",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/categories/cuidados-pessoais/": {
-    "sha256": "ec55aa13267e2e67cfe32b46182f060136b77ff55f7a1c95f384ba859be6e8fe",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "92a5f24ed94e60a9b95d6c0794ac9cd0d27c172f1e677c283cd29f6c0b47d9fd",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/categories/cozinha/": {
-    "sha256": "848306f79bc2e1b924e0e990633694fab09f11a24f3fc3c317dac58bf00fb355",
-    "lastmod": "2026-12-04T19:15:15+00:00"
-  },
-  "/pt/categories/automotivo-viagem/": {
-    "sha256": "0d256b0eeef04e6b812f181032c418d0d72ea7ff717214f2cf76e0fd5e2968f2",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "28333aebc8d5c4daedd95546c8251389dc54892bdf852e80e594bed83e0bc99a",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/": {
-    "sha256": "b7e811de4c9c3ea8f1c1c8aa8737eb4d8ce7ee4dadad07daa5892d5146e45514",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "0ef112272b3ad321a356de205f865b613630e26e3d0402bed9efc8e08fa125f6",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
+  "/es/products/auto-1005009783961868/": {
+    "sha256": "f2b6ce84589546ccff527553497f58f495dbd9b777621645d800470f6f4f02d4",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/products/auto-1005012530867091/": {
-    "sha256": "7c9fac26969c03ceee14a1a0712c31fe9b90c70ea7b68c84b61d83fd0d6d0c71",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "61cb65e418e94124dfe990cb8ff8ad82c4b6afba2507a0c0f8db9f305cfc05cc",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/products/auto-1005009247638308/": {
     "sha256": "b5ff015747fcd4712ce1b79c039095e60b014e1ff07218d7bb21457190f5e0a9",
@@ -1168,8 +1180,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/es/products/auto-1005012599444039/": {
-    "sha256": "891b4019a2aed10372731a4abe3a9fa8a8a4e4bf29f5c6130ff3ad6d96d90729",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "e5464ed724e3eb8a5caa29b624d1bbe4de90f2167ba61cab0d7dc6ba96eacf9f",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/products/auto-1005004679234788/": {
     "sha256": "b85082f45aec7da6351f1695c958696d4ab398e46f06a3a748ff08aa762df5b8",
@@ -1508,16 +1520,16 @@
     "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/es/products/import-0129/": {
-    "sha256": "ecee63fa2149839b69dfa33d0861b1e51742f945f45c36bd234effda23b17ff1",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "adb1e7ed8e34287b8a90fba804e48c28a830f8f8a04604069c7ec0d6d801587e",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/products/import-0211/": {
-    "sha256": "4cf02cf6418a2b8e3374dbbcd094eaa23155540dd79b376bfa75308b9324d0b7",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "89289efb2bffae096c938f534c55457e88a8966b4d5fda69d17c5754ba6cc765",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/products/import-0216/": {
-    "sha256": "3485fda2fcedf24d28ed01e81afe83d60b8b9e5253462c4b96612e4c049a07df",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "3f05508efbbf4efa01c6d1a633c861ad87f4ad71bf2e7f35523c3bcc264b1f31",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/products/import-0231/": {
     "sha256": "7e165268dc54308cf9bddf7bd0b64402426607bc11dca6189d8e2b105d625412",
@@ -1532,60 +1544,64 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/es/products/import-0064/": {
-    "sha256": "d26e6b17ed613f9ed484c7a8cc3c1555c1b4867b60c193bfddcf593e4d66c868",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "3beb2c8b84b3d28abc027dc46da722606092f8efe032b60f390518867f84f84b",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/products/katord-wifi-repeater/": {
     "sha256": "a15dc18bef148911beb8f91a8df85bebdf7fefb76f22d6341150102c0ffc6a9c",
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
+  "/es/categories/auto-viaje/": {
+    "sha256": "a741f80f754bf061659f27363a81621ae502f2eaba0a485713a8564a1e886d38",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
   "/es/categories/tecnologia/": {
-    "sha256": "074e9d513077163583f28c3fe95fed6e3b8933b64368f8f78110b4ef58532e51",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "56d2284a2596d474e8e5d9ae833e9614e14f31c3bd1de5c51fa33833380d8901",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/categories/herramientas/": {
-    "sha256": "787997393cc5d32556a209f5a318c7ca99087114050aef318b12a0ac633b64f0",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "ca50f28c2d8d25f35a575cd5f4f5f98e1db9338fdcf59ae65b8b0931bf75133f",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/categories/hogar/": {
-    "sha256": "bf713edfe2554699d707713d7898dd61957058f952ddd8fca400fd51ee51c418",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "a4651d31eed5e64f1ae3bba471c126968ff4c599185da2672a2b081e3b1bfed0",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/categories/mascotas/": {
-    "sha256": "bd500510617b9fe47496358da3e5669dc6d15c8cff6d27624307d6c0121f649f",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "fc2e0aa49b778bef4dd6bef894712b84803586ff5df469707763b47b4cef42cc",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/categories/deporte/": {
-    "sha256": "2ca0c93a2fb27f0751b4fbef733620df334040cf0dc91f2c84302ad2eeeee730",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "9f9a6fc5f6a4ab76686bc9fcf03412de57dd087b7149246f7fbb174fab3ca9d6",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/categories/aire-libre/": {
-    "sha256": "76b68c37ae4f9e1ad31281e06991e5ae4ea877509789c520434722bb5367b051",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "8eeac65b50b7eac52233c223060192e91193af0d9ae43a3d6e2ad0a144c71284",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/categories/cuidado-personal/": {
-    "sha256": "b417e006d27a31249329d9b303f4aab7aeed922f8b819116e884e3db1de8150d",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "a00e403ccdc61d479663c6376c55018d8ef68dfd8efdd953c1a1bc19e480d775",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/categories/cocina/": {
-    "sha256": "fb31746742034ea236a65f9abd127fcb3f7a70ae06bfc0644bfefe65566b13eb",
-    "lastmod": "2026-12-04T19:15:15+00:00"
-  },
-  "/es/categories/auto-viaje/": {
-    "sha256": "1044885b963c0f419accd6ed459f24da84e6b672c214e01a28f9d81308edcaf9",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "06c9bea23c44b1e5be771aaecfdcdc42ecb18847cee2d4b434032554b23229f1",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/": {
-    "sha256": "918693fee64120e1871862f458d1a576fde1216f048e01b043edb4f5a69f15b4",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "e8eb1c5022c34918ad9aa6a013780383243c0d8fbe64b9142bfa214ad3abe20f",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
+  "/fr/products/auto-1005009783961868/": {
+    "sha256": "7b31c19c1899952c6d9b7f0e6767950328a51c96fcacbdf4f4b515ba7bba0985",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/products/auto-1005012530867091/": {
     "sha256": "a4babf93b37f3a44f88e1d3f8dffe9a60d374d6bbe85a3b6ac0261b5505709e2",
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/fr/products/auto-1005009247638308/": {
-    "sha256": "c4575bd41a89987c4ecfba7eaca9b258731e4a99537fa5137145b8c710fd8191",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "789e3a0eaef5079ee4b665a67de011d52d1c1d16e80af72594a3ce063468813f",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/products/auto-1005012869308314/": {
     "sha256": "a805079e55f161692a2e8dbdcfc8e25e33fc038cd71cae0398d7148a03d026b9",
@@ -2032,16 +2048,16 @@
     "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/fr/products/import-0129/": {
-    "sha256": "f02697837f023fefc84dbe1c2c9d49b442b664e84201a975a434b2382c14b9d8",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "a26b86bf6e591edea4488179967e6ad4915345bc2893eab92e9bcb68955f2c4a",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/products/import-0211/": {
-    "sha256": "25aed2f78cc57b685f59e1324e8ed0d5a1e6e9eafa81612e7bc6adc7db648d63",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "350c9b21d806cb3f1599e586fc616c439e372d42094570e5de78945a9034b25c",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/products/import-0216/": {
-    "sha256": "21aaf0fae8a49e137ab1e4dfd1c309366f2c6f0f0a7a5291e444b98f826cd79d",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "357b3fc652742b7c1ac61a590a87bb109b08f83d56301fbc7d18cf9ee2dced1c",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/products/import-0231/": {
     "sha256": "f450b2e92d804757999f9be45d6ffd27e63948d18360a3ca5a5399e4d678d0b1",
@@ -2056,12 +2072,16 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/fr/products/import-0064/": {
-    "sha256": "2246c76ddd4cfbe3afbfc6cc67e6e72167122a3ba34a72c6d8bde145d496fed3",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "8978d45c8a02d5ddacecbd1cff4ca2f60d5543718723bd5e9a2f69e69e306f41",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/products/katord-wifi-repeater/": {
-    "sha256": "0ba21240c7f2233cd358097842226329ca70f1941118a5c48f85d6f7b863b468",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "2bbf67f79623f6375f925340e67070159cb09e651f93dc3f6c3e1e82d9926188",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
+  "/fr/categories/auto-mobilite/": {
+    "sha256": "ed0cff09105691ea0cc25bdb459a97928a72be410dac34a7e26b64e66473edd0",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/categories/high-tech/": {
     "sha256": "7ff668cf937678629cc6ba9f8bca5a3760a840c2a2aea8f0ed9e90634ebca9f3",
@@ -2095,17 +2115,17 @@
     "sha256": "46c86d697daa55cdf58ca845f01ca7560bf4b9f73eef9535f491e57c974d0ba0",
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
-  "/fr/categories/auto-mobilite/": {
-    "sha256": "025acea48e09d5c045eeee58441b7f2ee1e9aa11f725330a41f1d998046fe58e",
-    "lastmod": "2026-12-04T19:15:15+00:00"
-  },
   "/fr/": {
-    "sha256": "daf6c57e6b68e4c4fe8102c9e83a8a2e192b9b586bfba46e1ea3c4744531a4c6",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "04cd067e4d3eb349bea90a92ee638e7c277aa82e5ce314b67a33d1fe8e7db3ac",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
+  "/he/products/auto-1005009783961868/": {
+    "sha256": "f58ae9b478bbbd6112922b39187a26fe82fc9c8b46680f14787ba6f5c2dd006e",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/products/auto-1005012530867091/": {
-    "sha256": "c445997525fcbcf5d77fefeb67e7f75409ea0872e0333d5dd86febe7f47b244a",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "845a4b5d3a60d4d5397de62e6dee7d44d970e3bed85117ad420f5db5f82360af",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/products/auto-1005009247638308/": {
     "sha256": "c9fb6dad7172d0ce11cc71c3d41fbc6e162d750659f7bcb4de9e1ecc5ae3ed81",
@@ -2216,12 +2236,12 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/he/products/auto-1005012599444039/": {
-    "sha256": "1e6815138a26cbdd8fecbe394260f6ee4aa3921924b4fc7cae21d275bff015a7",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "192ced981aa2b2cb3432f94357d586b2f545916904cdc697d4163da3f9dc3570",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/products/auto-1005004679234788/": {
-    "sha256": "acdef548e0f6c3acca959afb68bf3b184e8d6b78c494da311e74ca26c139af0c",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "c3907b9aeeef05837ec621386efda57a4b5385c636f12bdba3a6d9d97b891888",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/products/find-064-book-light/": {
     "sha256": "263cc4c73cd1f588d95cf5f63df167c68e5f252c14a5c1f50d608bba94263676",
@@ -2556,16 +2576,16 @@
     "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/he/products/import-0129/": {
-    "sha256": "b2f4ade0943b9fd5d5b0752c80f0deffb10c7ab23b9a70ab9234fbbc648f3c07",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "50efe97f0e7cbc0943b264715d2b153047101da8035710a32a1e532fecc035a6",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/products/import-0211/": {
-    "sha256": "ca311cc2786b236683da550305cf0aa7173ea4f164184dead77148ec946628c0",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "7cd583abbad8040683379a2557c73c75bb4158b3804e6777632eeb6c74c9bfb2",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/products/import-0216/": {
-    "sha256": "2eebb72a0f2c2a382618eb5ddf8d48d03e14495885861b4bdd983de953082483",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "7d22eba6e27c973e7697f73da3143a1ea6187fafb0523187b9b7c30ee112b1c3",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/products/import-0231/": {
     "sha256": "250120857c4d1e1ca722d4d8cf98a28d9e7b8e339f074516f4d211f3b8607571",
@@ -2580,76 +2600,76 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/he/products/import-0064/": {
-    "sha256": "5dd543538bac70e99d9b3182eee0b39bb6cb0ecdc7d3aa88325eac231f07a638",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "b695ba8d372aff5b61561dc3ea8ae52305e7cd7d29001076ab009e1461f672d8",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/products/katord-wifi-repeater/": {
     "sha256": "d331aa380fa1f58102a1dbcfd7c13820eedcba677177cd0e34531843a084e710",
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
+  "/he/categories/auto-travel/": {
+    "sha256": "3955a301ea85b04ad968272bb3d2252ac7196c784524de90ead88647e96b8089",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
   "/he/categories/tech/": {
-    "sha256": "ad288c1dc3cc042529fcd5b2de6394eefa5e15309bba20a968df0788b4c61111",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "cd1063e2b9345aa7f9187149d5de6c733e045fd49152c7917f251053e1d0aaf8",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/categories/tools/": {
-    "sha256": "fcb2151e7f4187b9d84c7d5fe4130e3b1cceecd41ce30dd92ae8b51de3cc0268",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "83fe55ea28f3d20fdd2ffecbddf38610ce8ec816b924fa148264bfcd7abbf923",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/categories/home/": {
-    "sha256": "ddf5514ecdd1c1500886b2db16eeb599fce811a8069b00b49bd3fb7b0cb7c4cf",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "7656d273750abb3ce4f669222486d1347274ca5d7f910638821a0c9862520a7d",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/categories/pets/": {
-    "sha256": "309cfaa38f435614e14d7d7b44ace38e2aca8c489a3be3f12132d3715164b053",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "2e75b807a0891cc8cfb56de2953344dbe6b77adbc47153a9fe1abe5edc54526a",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/categories/sports/": {
-    "sha256": "3a26a4d5abd3ff048ef828804e746b34d5084fbd816b6e75e51dd1884c51823b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "ee38a99591a0dde58b7b634bf8a33f8fd28aedd4a905ea50de5152b6532e8cf9",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/categories/outdoors/": {
-    "sha256": "4e834175a40557297f2912e34dbfa37e1f3c5ae5ab0b5e319a745503995deb3a",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "2079ce331b05d44a91ae97c988e8670b320698acdd20b48ffd8e9045babdce89",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/categories/beauty-care/": {
-    "sha256": "1e0166331a9a0dd037ffc0a499a6b05e7a7171855a54be5426d0929f4003b3f3",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "10f74aa460c5c135f38d33035c2a592e77d7f652c81c7c0d8ca38bc6d20e8abf",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/categories/kitchen/": {
-    "sha256": "82fc5697602a40545c443efef69b7774b79cb2fc842b6b5d6bdee25a09c1e21f",
-    "lastmod": "2026-12-04T19:15:15+00:00"
-  },
-  "/he/categories/auto-travel/": {
-    "sha256": "c52521103903934146375af89d8100340048889a66588169522a3b59d204c8eb",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "c0a079e3e7ddec2ed0821bb9424f368c7420c2b7026fdd5ef969f77ea15d5835",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/": {
-    "sha256": "4d562cf331e292b9ea518a093c6733c22a9d7f01deab5a9fdf014d1ecd147e08",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "c031556986f7a48763f0fcc9389a953d5412ac336b95b9dbc10f5637b929b5fa",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/about/": {
-    "sha256": "c0a2b9036e2fa443d0d0dd36819929faadecd9f3cabfa0a92905b35b1af28cce",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "6e735a1ea38a304d72b43575b62bf1afcf0bb54109d9930b490bad6c228ab725",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/about/": {
-    "sha256": "c82a78e37e7e765d5c1864eb40db7dc4f2f3e34d411dc46833f3439f60cccb71",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "fa025e65193acdffc0dbdca569bf4c071e4cf483c5f87094717cddc7c2f8098a",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/about/": {
-    "sha256": "fa55afc35619aaa0a8000974ec97991e9bbe338cedb1e059bc0084ce448f9e8a",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "cd1ecb796dc4567001f4dafa1bd0974d46f72fd176ccb2b3cb623b8e1f03c672",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/about/": {
-    "sha256": "c93d200070f0cf5133b11267cc2af44b15986558a440d19221e0a582bfa13ce5",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "2e6f867837d5b8149c25158d5ab4d3db9a902e459b7a551b16bdce93c55dd68e",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/about/": {
     "sha256": "66158a592e4251856d26cdb1b1b89a1b4d1f86df7ad06c6d064469164dc14ed3",
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/he/about/": {
-    "sha256": "c524b30846c45be5a74a5e26020e7f1a2db5a9cf8a79761a69dbd28ecb92b7c4",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "afef06e538d8569901672db03993706d489e529e1ec3bff555dbb5a038f2ac8c",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/journal/compare-the-final-price/": {
     "sha256": "304e20c0fd076d0f459f5eeced4a4fb161209baba3d0576a6ed93e2b6eacb659",
@@ -2724,8 +2744,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/journal/travel-car-gear-comparison/": {
-    "sha256": "7e52da3a52a90f1b314428be088fd962ef751fd3b59ef156fb1f1edacdbbc720",
-    "lastmod": "2026-11-26T14:12:41+00:00"
+    "sha256": "af5ca858ac92c4a873abb171759bf621b5edad7d2e76a8e64d7ab8e9a9767cdd",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/journal/pet-care-accessories-comparison/": {
     "sha256": "76a12009e4fbb825f8597c15af387a0d49946061efa85216e22c1d11793429d0",
@@ -2736,8 +2756,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/journal/": {
-    "sha256": "971c685c8d541090616d3f1c8ec2ea9266bf289ce6a929e5f488507db3f61716",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "8dd6c8bf1384fd06fbe1496bad9e7c51942ee46af2bc73026a134dfda786cf17",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/journal/compare-the-final-price/": {
     "sha256": "9dc34918ca4ac33b78aea52a937447d040776cc947f353c7d9961067867af9a5",
@@ -2812,8 +2832,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/en/journal/travel-car-gear-comparison/": {
-    "sha256": "ecb599b8a6bdc2e6defad270ac5c020b544edc4619f9b558639f4737f445adab",
-    "lastmod": "2026-11-26T14:12:41+00:00"
+    "sha256": "863a722efb79a9e13d730e095ccf6f5252abe59acc98856ac3987c385a31aa34",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/en/journal/pet-care-accessories-comparison/": {
     "sha256": "014d58550a865283cbadaa176844073b90289e14d9a214dd62fd4ff6e3cdcbcf",
@@ -2824,8 +2844,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/en/journal/": {
-    "sha256": "f4eb45db8c76bd06b25cff6d177b41f8a33d85ed80030e87148856290aa6d18a",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "7a8c7618eaf56a83f66c87c87bbf3a0e54911018f822129a89924e09305efcdd",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/journal/compare-the-final-price/": {
     "sha256": "60e1e165fd58bea3cc751308eab90d1df4fdfc0248c40429c83bb22de8c96267",
@@ -2900,8 +2920,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/pt/journal/travel-car-gear-comparison/": {
-    "sha256": "6382c032d012ccbf3a0c58c120543d873dab1320ed56ff76aa50eb5c48de9f1d",
-    "lastmod": "2026-11-26T14:12:41+00:00"
+    "sha256": "01a076c7c81274fd94c0bc7ee37180d33ed4ac19ba99d035d380397f13506a05",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/pt/journal/pet-care-accessories-comparison/": {
     "sha256": "dde7e46afbb372cb2c19fc6236e91c7398536f82035707cf1c971e12832f07b0",
@@ -2912,8 +2932,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/pt/journal/": {
-    "sha256": "09a91c61aac36d5a9b97768ec427e0563285d02a790ea712103880c0af51149b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "992554940adad4a1a0aecb81d6b727be16ab8a0051c5b7679ddbfbf5a9ea0621",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/journal/compare-the-final-price/": {
     "sha256": "e424584a7d3dd55de9355a8245c20e0d9db0b6b6b6f766384c1f2ac2f05b9818",
@@ -2988,8 +3008,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/es/journal/travel-car-gear-comparison/": {
-    "sha256": "0459057e6a60c652f437b3540f52c8a2fb1620e716edbd5bdc2366e1da2951cb",
-    "lastmod": "2026-11-26T14:12:41+00:00"
+    "sha256": "d5aadffc3b98be0e4942857b5282b4c8898879ab980dfbb555ed1b03552abd14",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/es/journal/pet-care-accessories-comparison/": {
     "sha256": "b3b9e5e2706629caecd9e31b021ee9ba59e1e5dc7c0caa3bb25d9d0b3074d24a",
@@ -3000,8 +3020,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/es/journal/": {
-    "sha256": "89304ed12c77919ccea852eebe05e785593dde4647edb33f7743ee446e6835dc",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "ba072a2ab30d5fc16b9c4aaa42fdce7d9b062ef41de0be5a17f89bb7cd85bcaf",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/journal/compare-the-final-price/": {
     "sha256": "8511e032f82babe0e044f9f5a64606d498058c492c583f4a4161bf2068ec3bdc",
@@ -3076,8 +3096,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/fr/journal/travel-car-gear-comparison/": {
-    "sha256": "7c2897b502324e9221802879a6caafb8d8d46bae7a286ffca719192feabe9155",
-    "lastmod": "2026-11-26T14:12:41+00:00"
+    "sha256": "4c422e1021892b920f771505db4c7732fe6de4c2ba6cd178fa59f5ff7a6c6122",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/fr/journal/pet-care-accessories-comparison/": {
     "sha256": "0d32f66f3b8453faef47a1ed88bc1cc59503ce0f22d5158ae1f5474b1c6be582",
@@ -3164,8 +3184,8 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/he/journal/travel-car-gear-comparison/": {
-    "sha256": "224d5da9e5f990783ffc5adad3c44c1ece85a210908e71a82be8caac14d8ed75",
-    "lastmod": "2026-11-26T14:12:41+00:00"
+    "sha256": "f8ae26b044ad2942c14f30a811d25e8f029da049c8d1d697954a4b0e1ba15de1",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/he/journal/pet-care-accessories-comparison/": {
     "sha256": "5d6d24a4f1199e1efd393f5c9cd97f802f7ff0f9986c4db8a90286f3aace7a7b",
@@ -3176,48 +3196,52 @@
     "lastmod": "2026-12-04T19:15:15+00:00"
   },
   "/he/journal/": {
-    "sha256": "91b8455d8f90f6fc7c33d400e0d1b7b66ac9c5653d29636da3e3660582fb7da8",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "8c3562197be082b9d52f93b7b956336070bf8db87dfc4a7243d50e940a6c876d",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/dom/": {
-    "sha256": "af84337c661eab8ef012ccefd8ccd944eb22b39e6e9f48b5aa1b40ee50d1fa63",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "0a6b6d30a63d217098cf9480b4dfd2ac1747b7ab15ea0c053fb12bce0e6e2d67",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/instrumenty/": {
-    "sha256": "0fc87139a1c3c9de0114ac67418e60e3ae59fcddd3ebf18251677a2d347570fb",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "af23aa71c21018f4f0187743ba978b6c88dc1ed81ae2816a222e678c8c429a55",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/kuhnya/": {
-    "sha256": "8c5f6bf1bbac9bc511e98c8de8f751c69410fd1a8051d24766a66eb1c9b74f96",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "db965f728b00efe33f78f602255d8ca7adb34cb543b133924ddeff5db2fb4588",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/na-prirode/": {
-    "sha256": "0affed32850e529f7dd2895dbd9ee691e79fbac9474f5bacf1df3cd9f3b3fd98",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "8abe62da580e197e62f4cc514f9e72f3b3f31eeff63a8fa30eeb7eb7a8c0ae59",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/pitomcy/": {
-    "sha256": "1566cf9d985b065747ba75bb0bcf4de2cec3285d3e3adab3a4b3b1707d0b9ad4",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "7d040fecf1d4fb6f79063689c197f72068b220b9678ffdbff13367195008e83e",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/sport/": {
-    "sha256": "05dffc32c44efd480d29004e777a05d437c3c1dcc3c02afaf6ca11b48107790b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "7bb78dca4961e9de33300de8619f297f848f199f5f31f9feefd4b0f4a3fb3348",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/tehnika/": {
-    "sha256": "02724e737a843e625a82db422888100164db458ac9eb9e019f47fa5ac706726b",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "6c6b861a1835874308682a4e11f74fdbab04e55e82855d6516633cee55d2b404",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/uhod/": {
-    "sha256": "37dfe5300112cb90e0e22a10878800b6f813ec08ee9983fcac91cb1ca52a4630",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "d176a7ac91e4666d7da7d151008cb3765691fb2a602d1ea697185a4298703795",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/categories/v-doroge/": {
-    "sha256": "d540c47c93b2bd8852a90b5d73eb1175fad43f43e3183bd49142b7d31e8460eb",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "9deed2b101ff7bd1bb7f2ce60cb89bf98e9ddb05cc84fa71388372306ad9663e",
+    "lastmod": "2026-12-05T16:11:36+00:00"
+  },
+  "/products/auto-1005009783961868/": {
+    "sha256": "9a11505454afd78be387f284d5cb53c8a24ece75a14dc4ebfbe2c682c540f0e9",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/products/auto-1005012530867091/": {
-    "sha256": "619796396480d5e2986b933371b5150ece6a7d1ca55becfa9feb9e67e0a7c360",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "fc2b4fec8a52ee247907c70116213794e9c5fe2a747c2fee89965c71c069686d",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/products/auto-1005009247638308/": {
     "sha256": "567e56586e5e27673547ad3e4e9cd2b51d94d3e6d5b1e9bcef0e41d01763c284",
@@ -3328,12 +3352,12 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/products/auto-1005012599444039/": {
-    "sha256": "15d8d0311de089e6ef60c60fadbcf3140fa7043d3400665d080acdfe87887a90",
-    "lastmod": "2026-12-05T14:36:04+00:00"
+    "sha256": "7c803cb3dfc3c99344dfed58abf43e75ce32aec567af3354a64a4867da9e3f8b",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/products/auto-1005004679234788/": {
-    "sha256": "c86313b36364d98e6743fbd58dfef4f796781250bcec69d0d5ae289d72a1e606",
-    "lastmod": "2026-12-04T19:15:15+00:00"
+    "sha256": "9b92d3dd74d24c8da08bcdb2593fcb576b86e6627aa135996957c017913785f4",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/products/find-064-book-light/": {
     "sha256": "c6089e6032cc3d9409c8a7a75d0f203227eaac6c8891806d7e46d417a0846e31",
@@ -3668,16 +3692,16 @@
     "lastmod": "2026-12-05T14:36:04+00:00"
   },
   "/products/import-0129/": {
-    "sha256": "a2101684f7b94f457721cf12ab0e31017a5afe0779ec088f46521be8ff7e12a1",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "22691d317dab236bf50cff02fb7ae58aff5506ae731d13c7796c678edc386f13",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/products/import-0211/": {
-    "sha256": "72b6f0fd3561a4e3683c9726890a9c1b0b8b1ec7bf77ce4994c0a986d7368a8b",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "2415d79b671a1d8d5267f33e9b97decf5913d8fb858e124b515a449354e2a758",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/products/import-0216/": {
-    "sha256": "d4ae02cf430b7bac78548bd70f7f1ec7f08083c575cf6c3877354d84c4b7b40c",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "7ed29931b41093b70f7dc3f1e21fed79cf65565653881a7302c04a57b9663705",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/products/import-0231/": {
     "sha256": "72d00de56ef71e974bc4cbe50388ca34c202fc4cfd3600468e68c17d9f885642",
@@ -3692,8 +3716,8 @@
     "lastmod": "2026-11-26T21:03:40+00:00"
   },
   "/products/import-0064/": {
-    "sha256": "64a04cef6b75228257a61068e851127f254fe9d88f1987278c9d79955575a254",
-    "lastmod": "2026-11-26T21:03:40+00:00"
+    "sha256": "8860f6ead3f91acd7e123e63aac2ab9748c26599440b45a0a6418e4ac57f6662",
+    "lastmod": "2026-12-05T16:11:36+00:00"
   },
   "/products/katord-wifi-repeater/": {
     "sha256": "bb578e75f3d907f280fdc940c9c1f3e01875ade8fdc91a7e3b130167f5a68859",

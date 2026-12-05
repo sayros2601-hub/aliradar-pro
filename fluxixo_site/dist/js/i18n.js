@@ -7283,6 +7283,48 @@
       ],
       "description": "מכשיר שולחני ייעודי הכולל מהדק מיקרופון אקוסטי ותצוגה קדמית ברורה למעקב אחר סדירות הפעימות של מנגנונים מכניים לאחר טיפול או כיוונון. מתאים לבדיקת שעוני יד על שולחן העבודה בלי לפרק את הגב. לפני ההזמנה בדקו את תקע החשמל ותכולת הערכה המדויקת."
     }
+  },
+  "auto-1005009783961868": {
+    "en": {
+      "name": "8L Portable 12V Compressor Car Refrigerator",
+      "headline": [
+        "Fast cooling on the go",
+        "Built for travel and RVs"
+      ],
+      "description": "This compact 8-liter compressor-driven cooler is designed to keep your food and drinks chilled during road trips, outdoor picnics, and recreational vehicle journeys while utilizing a standard 12-volt vehicle power source. Before finalizing your purchase, verify that the unit dimensions and power socket compatibility match your vehicle's interior layout."
+    },
+    "pt": {
+      "name": "Geladeira portátil automotiva de 8L com compressor",
+      "headline": [
+        "Refrigeração rápida no carro",
+        "Ideal para viagens e acampamentos"
+      ],
+      "description": "Este refrigerador portátil com capacidade de oito litros e sistema de compressor foi desenvolvido para manter seus alimentos gelados durante viagens de carro, passeios ao ar livre e estadas em motorhomes. O equipamento funciona conectado à tomada de doze volts do veículo, proporcionando resfriamento eficiente onde quer que você esteja, e antes de fazer o pedido é recomendável verificar o espaço interno disponível."
+    },
+    "es": {
+      "name": "Refrigerador portátil para auto de 8 litros con compresor",
+      "headline": [
+        "Enfriamiento rápido en ruta",
+        "Ideal para viajes y campo"
+      ],
+      "description": "Este refrigerador portátil con compresor y capacidad de ocho litros está diseñado para mantener tus alimentos y bebidas fríos durante viajes largos, excursiones al aire libre o trayectos en vehículos recreativos. Funciona conectado a la corriente de doce volts del auto, ofreciendo un rendimiento de enfriamiento eficiente, y antes de confirmar tu compra, revisa el espacio disponible en tu vehículo."
+    },
+    "fr": {
+      "name": "Glacière compresseur portable 12v de 8 litres pour auto",
+      "headline": [
+        "Froid rapide en déplacement",
+        "Parfait pour la route"
+      ],
+      "description": "Cette glacière portable à compresseur d'une capacité de huit litres permet de conserver vos provisions au frais lors de vos déplacements en voiture, en camping-car ou lors de pique-niques. L'appareil fonctionne sur une alimentation de douze volts pour assurer un refroidissement rapide, et avant d'effectuer votre commande, vérifiez l'espace d'installation disponible dans votre habitacle."
+    },
+    "he": {
+      "name": "מקרר קומפרסור נייד לרכב בנפח 8 ליטר",
+      "headline": [
+        "קירור מהיר בנסיעות ובדרך",
+        "מתאים לטיולים ולרכבי פנאי"
+      ],
+      "description": "מקרר קומפרסור נייד זה בנפח שמונה ליטר מיועד לשמור על טמפרטורה קרה של מזון ומשקאות במהלך נסיעות ברכב, טיולים בטבע או שהייה בקרוואן. המכשיר פועל באמצעות חיבור למתח של 12 וולט ומספק ביצועי קירור יעילים תוך כדי תנועה, וטרם ביצוע ההזמנה מומלץ לבדוק את מידות המקום הפנוי ברכב ואת תאימות שקע החשמל."
+    }
   }
 };
 
