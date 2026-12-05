@@ -1,8 +1,188 @@
+/* FLUXIXO catalog: existing collection + daily accumulated finds. */
 window.MIRA_CATALOG = {
   "version": 1,
   "brand": "FLUXIXO",
   "tagline": "Находки с другой стороны",
   "products": [
+    {
+      "id": "auto-1005009783961868",
+      "name": "Портативный компрессорный автохолодильник 8Л",
+      "headline": [
+        "Охлаждение в дороге",
+        "Работа от 12В питания"
+      ],
+      "description": "Портативный компрессорный автохолодильник емкостью восемь литров создан для поддержания низких температур во время поездок на автомобиле или доме на колесах. Устройство функционирует от бортовой сети автомобиля двенадцать вольт, обеспечивая быстрое охлаждение и заморозку продуктов для пикников и путешествий, а перед заказом полезно проверить доступное пространство в салоне.",
+      "category": "В дороге",
+      "image": "assets/images/auto-1005009783961868.webp",
+      "original": "assets/originals/auto-1005009783961868.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c4aExFxj",
+      "sourceUrl": "https://www.aliexpress.com/item/1005009783961868.html",
+      "sourceProductId": "1005009783961868",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005009783961868.html",
+      "sourceTitle": "8L Alpicool Auto Car RV Refrigerator 12V Compressor Portable Freezer Fridge Quick Refrigeration Travel Outdoor Picnic Cooler",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sfb7e2a607cad42d4a4a865cb3d9e6c03m.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "MX",
+      "sourceTask": "rare_portable_car_fridge",
+      "demo": false,
+      "theme": "coral",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Портативный компрессорный автохолодильник емкостью восемь литров создан для поддержания низких температур во время поездок на автомобиле или доме на колесах. Устройство функционирует от бортовой сети автомобиля двенадцать вольт, обеспечивая быстрое охлаждение и заморозку продуктов для пикников и путешествий, а перед заказом полезно проверить доступное пространство в салоне.",
+      "facts": [],
+      "availableMarkets": [
+        "RU",
+        "US",
+        "BR",
+        "MX",
+        "IL"
+      ],
+      "sourceShopId": "1100177094",
+      "hasVideo": true,
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "1ee9495b050fa10e4515f65ffe0694164ea110e81dab4bdad24dae34030d1b71",
+            "checked_at": 1796486510.9685287
+          },
+          "en": {
+            "sha256": "6d17ba78e5730f9858b52c87b223b9ab403c6cef86118ce5c20e1779fa459bf6",
+            "checked_at": 1796486513.050646
+          },
+          "pt": {
+            "sha256": "2d5b5ac12bbf79be42dc7d88db1ee847c155eb8708b39073795ed39df01dc1bc",
+            "checked_at": 1796486517.6202993
+          },
+          "es": {
+            "sha256": "d97a8418aba2cb0bf4716c66c022beee8bd8bb8f87327eb9438ae9db76122f89",
+            "checked_at": 1796486520.6689522
+          },
+          "fr": {
+            "sha256": "cef22933145769f1ffe180c3343ee25d2a09832c4598aabc03c8bf386aa6e159",
+            "checked_at": 1796486522.5243783
+          },
+          "he": {
+            "sha256": "e4a5402e9daf2627b3e2573c123ecc5eb80a3df56d7eb493d33d10bab11dcb04",
+            "checked_at": 1796486526.7902648
+          }
+        }
+      },
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005009783961868",
+        "source_title_sha256": "d798cda39311090fb1562ee453384f61946d412cd8f5e57b2000e5c339fa3d58",
+        "identity_source_sha256": "5b7801c26a9ae653e01db5b6204c15bb949ff888294d9fc4c8faedfab01d22ad",
+        "identity_source_asset": "assets/originals/auto-1005009783961868-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "d31199d087e43539f1cddced91a4e10dde461fc65c4b27491542448a41c81dec",
+            "image_sha256": "7932628de4bae14ee410ad3812927c911ed3c076af9b0f86e240500e4b58b9ef",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "5b7801c26a9ae653e01db5b6204c15bb949ff888294d9fc4c8faedfab01d22ad",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfb7e2a607cad42d4a4a865cb3d9e6c03m.jpg",
+            "source_asset": "assets/originals/auto-1005009783961868-review-1.png",
+            "output_asset": "assets/images/auto-1005009783961868.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "5df5024d74760ba2ba9858019a03ab11bd72b06f081604a1eef4584b43c1634c",
+            "image_sha256": "af43a8d88806aee1790f4d5c017efe69e852f077f65a1c230dec97e461e8bf2b",
+            "prior_image_sha256": [
+              "7932628de4bae14ee410ad3812927c911ed3c076af9b0f86e240500e4b58b9ef"
+            ],
+            "identity_source_sha256": "5b7801c26a9ae653e01db5b6204c15bb949ff888294d9fc4c8faedfab01d22ad",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb4f84aa4082e4b2db2d9382c0d63a656j.jpg",
+            "source_asset": "assets/originals/auto-1005009783961868-review-2.png",
+            "output_asset": "assets/images/auto-1005009783961868-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "Valid setup depiction showing open cooler interior.",
+                "Clean cutout with accurate geometry and features."
+              ]
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "96667913c60b2ee02b0d5e0606d98401cbf3e995a2eb9c7826462f53d88047b3",
+            "image_sha256": "5016b63909cc41efb0d99a8a7a79fdd5ff0304626076a523a4989f363e3999fe",
+            "prior_image_sha256": [
+              "7932628de4bae14ee410ad3812927c911ed3c076af9b0f86e240500e4b58b9ef",
+              "af43a8d88806aee1790f4d5c017efe69e852f077f65a1c230dec97e461e8bf2b"
+            ],
+            "identity_source_sha256": "5b7801c26a9ae653e01db5b6204c15bb949ff888294d9fc4c8faedfab01d22ad",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Saafec49ec80a44e68b02f6aa14798a56Q.jpg",
+            "source_asset": "assets/originals/auto-1005009783961868-review-3.png",
+            "output_asset": "assets/images/auto-1005009783961868-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005009783961868-v2.webp",
+        "assets/images/auto-1005009783961868-v3.webp"
+      ],
+      "sourceImageSha256": "c658c574fdc58d148ddce8c0bb6b7efde59adcf5909dabe6e71d0ad56872d79a",
+      "sourcePixelSha256": "716b643a05ae407e05ae39523aeb9e31a1e15212bab8a5143219a29fe80ccdbd",
+      "imageDhash": "3ff1c0030cc3c759",
+      "imageAhash": "0000ffffff7b7bff",
+      "imageAspect": "0.69",
+      "sourceImageDhash": "1816160e2626b618",
+      "sourceImageAhash": "ffc3c3e7c3d3c3ff",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 720,
+        "fg_height": 1040,
+        "fg_max_side": 1040,
+        "fg_min_side": 720,
+        "upscale_ratio": 0.856,
+        "sharpness": 11.073,
+        "fg_mean_luma": 160.28,
+        "fg_luma_std": 67.68,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.094,
+        "reasons": []
+      }
+    },
     {
       "id": "auto-1005012530867091",
       "name": "Таймграфер для проверки механических часов",
