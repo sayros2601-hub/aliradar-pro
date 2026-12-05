@@ -120,10 +120,10 @@
   ],
   "created_at": 1796472218.5386405,
   "deferrals": 1,
-  "lease_owner": "9adbddaf0f86433dbe4a9a3ea8907e0b",
+  "lease_owner": "d1c14dfc1a444137891efa133545471b",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 0.0,
+  "status": "stopped",
+  "next_attempt": 0,
   "source_refresh_after": 1796558621.022212,
   "source_version": "e4a922e17f7315e11d7664578ddc0f77edfe03ecb1c3532ad25c54386c454e12",
   "effort_versions": {
@@ -180,5 +180,80 @@
     "sha256": "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1",
     "original_sha256": "7f1d33b8703719e6a60dbb5bfafbf4bf933fc8ed577b6a8952d96af3433ca7e1"
   },
-  "reason": "cf_image_daily_budget"
+  "reason": "insufficient_clean_gallery",
+  "gallery_plan": {
+    "source_version": "e4a922e17f7315e11d7664578ddc0f77edfe03ecb1c3532ad25c54386c454e12",
+    "has_white_or_light_body": true,
+    "by_sha": {
+      "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1": {
+        "score": 2.5,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Cropped user review snapshot missing the product base and essential functional parts."
+      },
+      "1dc6e38bd8b7a3fbd5b1cdea002643c3cab46f3114aa02b91cc899b877a77e34": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Promotional graphic featuring Chinese header text and a split-color concept render."
+      },
+      "6255fbc6ed55d7d5c674c6a7afc31d3d280153d90f22c61bdf7f0c02864e7ba1": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains a prominent Chinese text callout banner across the bottom."
+      },
+      "f0b6174fadb530fd68fbd230d18f2346852264a9f6c294e60182d957e49bc73a": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Shows a different all-black product variant with Chinese text overlay."
+      },
+      "fda0d9523ad21d490e216af1a1006bd16106d32e6df90fdbc5e7cc8750c6a15e": {
+        "score": 8.5,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear, fully visible, high-quality shot of the white cat exercise wheel in use within an interior setting."
+      },
+      "0f8fb5d323ce15d57f63b473bcf46801950211e16cb1fe72505f6f71718aa090": {
+        "score": 2.5,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Blurry video screengrab with strong motion blur, cluttered background, and cropped framing."
+      }
+    }
+  },
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "e4a922e17f7315e11d7664578ddc0f77edfe03ecb1c3532ad25c54386c454e12",
+    "details": {
+      "usable_count": 1,
+      "reasons": [
+        "Cropped user review snapshot missing the product base and essential functional parts.",
+        "Promotional graphic featuring Chinese header text and a split-color concept render.",
+        "Contains a prominent Chinese text callout banner across the bottom.",
+        "Shows a different all-black product variant with Chinese text overlay.",
+        "Blurry video screengrab with strong motion blur, cluttered background, and cropped framing."
+      ]
+    },
+    "at": 1796484031.861694
+  }
 }

@@ -87,29 +87,121 @@
   ],
   "slots": [
     {
-      "generation_attempts": {}
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-228758a71df755e10701c0e5e9b4cbf313dd6025474ed5e5e38ed6c7912b2d72.png",
+      "source_sha256": "228758a71df755e10701c0e5e9b4cbf313dd6025474ed5e5e38ed6c7912b2d72",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S35d706f573384d04831d17178c4ea820X.jpg",
+      "original_sha256": "f2ad439d2829fd751b99c515419a906d39a3709a559b4d76ee34c015cb8e0204",
+      "output_file": "hero-a7a775d2046551c2d4fd796bdbd976701ac7c10169ce322d89784912d8471af2.webp",
+      "image_sha256": "a7a775d2046551c2d4fd796bdbd976701ac7c10169ce322d89784912d8471af2",
+      "metrics": {
+        "fg_width": 952,
+        "fg_height": 1040,
+        "fg_max_side": 1040,
+        "fg_min_side": 952,
+        "upscale_ratio": 0.856,
+        "sharpness": 15.715,
+        "fg_mean_luma": 153.09,
+        "fg_luma_std": 65.45,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.097,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "d56bf9e4c9c584d011215cc402b20a763fc6cabecc433d7c0ce77d6337dac326",
+      "source_title_sha256": "0ab1c8c2c6967ad766b56c5a3279106d450a2cac947092b5dada009b62b460b2",
+      "reviewed_at": 1796484596.3556077
     },
-    {},
+    {
+      "generation_attempts": {},
+      "pending": {
+        "source_file": "reference-72f36dc39c6502f01084398c651fd26b0d9243663442e602738da75756a1e9b7.png",
+        "source_sha256": "72f36dc39c6502f01084398c651fd26b0d9243663442e602738da75756a1e9b7",
+        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf8011a5046eb43238919cb3ec3b757201.jpg",
+        "original_sha256": "95763c24fb302b1ef5a01b5e0e39b975ffd50a957a8e94356370ebf45c966486",
+        "output_file": "application-e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e.webp",
+        "image_sha256": "e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e",
+        "metrics": {
+          "fg_width": 1040,
+          "fg_height": 836,
+          "fg_max_side": 1040,
+          "fg_min_side": 836,
+          "upscale_ratio": 0.856,
+          "sharpness": 24.778,
+          "fg_mean_luma": 128.55,
+          "fg_luma_std": 78.99,
+          "max_border_clip": 0.0,
+          "clipped_edges": 0,
+          "halo_fringe_ratio": 0.111,
+          "reasons": []
+        },
+        "generated": false
+      }
+    },
     {}
   ],
   "created_at": 1796479848.3546553,
   "deferrals": 1,
-  "lease_owner": "7ead464b36a24b40b07c6543aef7a790",
-  "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 0.0,
+  "lease_owner": "c7146a168a794884bdf0762e1b4f8dea",
+  "lease_until": 1796486262.6707063,
+  "status": "processing",
+  "next_attempt": 0,
   "source_refresh_after": 1796566249.9362576,
   "source_version": "69d15e88a9a184e653c71953302784c28a34d895c340f71d31e5a61e3d42885b",
   "effort_versions": {
     "69d15e88a9a184e653c71953302784c28a34d895c340f71d31e5a61e3d42885b": [
       {
-        "materializations": 0,
-        "events": [],
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "228758a71df755e10701c0e5e9b4cbf313dd6025474ed5e5e38ed6c7912b2d72",
+            "at": 1796484523.582652,
+            "code": "pending_review",
+            "image_sha256": "a7a775d2046551c2d4fd796bdbd976701ac7c10169ce322d89784912d8471af2"
+          }
+        ],
         "last_code": "materialization_interrupted"
       },
       {
-        "materializations": 0,
-        "events": []
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "72f36dc39c6502f01084398c651fd26b0d9243663442e602738da75756a1e9b7",
+            "at": 1796484596.5112264,
+            "code": "pending_review",
+            "image_sha256": "e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e"
+          }
+        ],
+        "last_code": "materialization_interrupted"
       },
       {
         "materializations": 0,
@@ -117,12 +209,94 @@
       }
     ]
   },
-  "review_attempts": {},
+  "review_attempts": {
+    "a7a775d2046551c2d4fd796bdbd976701ac7c10169ce322d89784912d8471af2": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "e7fff533f467cc1db2a4c223c4a0781750498982a124a2903ac2b5a49ad0421e": {
+      "opportunities": 1,
+      "last_code": "assessment_interrupted"
+    }
+  },
   "identity_source": {
     "url": "https://ae-pic-a1.aliexpress-media.com/kf/S81327182aa2444ad837863f3c57e23019.png",
     "file": "reference-d56bf9e4c9c584d011215cc402b20a763fc6cabecc433d7c0ce77d6337dac326.png",
     "sha256": "d56bf9e4c9c584d011215cc402b20a763fc6cabecc433d7c0ce77d6337dac326",
     "original_sha256": "ca50873cf5e2a04795186069aa389433a670f51a564f3ee2fd93d84f508c6223"
   },
-  "reason": "cf_image_daily_budget"
+  "reason": "cf_image_daily_budget",
+  "gallery_plan": {
+    "source_version": "69d15e88a9a184e653c71953302784c28a34d895c340f71d31e5a61e3d42885b",
+    "has_white_or_light_body": true,
+    "by_sha": {
+      "d56bf9e4c9c584d011215cc402b20a763fc6cabecc433d7c0ce77d6337dac326": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional collage with marketing graphics, certification badges, and heavy text overlays."
+      },
+      "b0794fcce2e78791030e3668b6419ec4a6a9693ee750a47c57379d4bcf67dcc9": {
+        "score": 6.8,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Three-quarter view of the machine with an inset demonstrative water cavitation bubble test."
+      },
+      "228758a71df755e10701c0e5e9b4cbf313dd6025474ed5e5e38ed6c7912b2d72": {
+        "score": 8.5,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean, uncropped frontal studio shot of the fully assembled machine and handles on a white background."
+      },
+      "8b4c76e3ac6f2ab78efc5c15acacba4cfe8427d0e1708b677b522e93af246012": {
+        "score": 7.5,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Rear high-angle view showing the probe holders, plug connections, and chassis design."
+      },
+      "9cd900de68d16b2931f587a381934a1ad63e08781e640a383cba14b50eeb8860": {
+        "score": 2.5,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Four-panel split grid collage showing close-ups of probe heads."
+      },
+      "72f36dc39c6502f01084398c651fd26b0d9243663442e602738da75756a1e9b7": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear overhead lay of complete package contents, including all probes, rack, power brick, and manual."
+      }
+    }
+  }
 }

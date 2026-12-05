@@ -94,10 +94,10 @@
   ],
   "created_at": 1796476423.3556268,
   "deferrals": 1,
-  "lease_owner": "d0f5f3784edd46b79d7c37339f860e68",
+  "lease_owner": "e4abf7ad8abe4aedb358316999b6d1ac",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 0.0,
+  "status": "stopped",
+  "next_attempt": 0,
   "source_refresh_after": 1796562825.0128398,
   "source_version": "7dfaa6386af22ba5453e9705c4543dbc9fdd5ca83e5e7c6d4d6a21389e789634",
   "effort_versions": {
@@ -124,5 +124,80 @@
     "sha256": "305dd132196765a58d9065d32e817033eefafda4de25c16523a9909d770d3262",
     "original_sha256": "575fd3522093377e04cebc902625524b37eb71ba8fcce59ba4683a46504bd8dc"
   },
-  "reason": "cf_image_daily_budget"
+  "reason": "insufficient_clean_gallery",
+  "gallery_plan": {
+    "source_version": "7dfaa6386af22ba5453e9705c4543dbc9fdd5ca83e5e7c6d4d6a21389e789634",
+    "has_white_or_light_body": false,
+    "by_sha": {
+      "305dd132196765a58d9065d32e817033eefafda4de25c16523a9909d770d3262": {
+        "score": 6.5,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Front view of scanner mounted on handle with smartphone on white background, despite promotional border overlay."
+      },
+      "c1c822d00f4576598973a50cdd486115863f7ddbf87de509928078067689442b": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Marketing infographic with speed comparison bar chart and text overlay."
+      },
+      "9e52be6bb4e8ef0679e17228438611c80a5b651404ff55a3e1c0eed61a9895c4": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner slide with feature callout icons, spec text, and digital beam effects."
+      },
+      "843ef9630dc5290da2e2fbc0723ce3c0b8afede948a40cc9d32883391b795f58": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional slide featuring a text callout banner and synthetic 3D rendering rather than a clean photograph."
+      },
+      "5abe94cbdb464b46ac6f376198ecad8afc7b37273246311d17bd5e081f47550d": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel collage combining multiple usage modes and 3D renders with promotional text."
+      },
+      "ea60b9529873f69c401747843991e7d1806a1ed6da2c75d846d7726dd2ab7f4f": {
+        "score": 2.5,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Marketing spec poster with a large descriptive text paragraph and simulated scanning rays."
+      }
+    }
+  },
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "7dfaa6386af22ba5453e9705c4543dbc9fdd5ca83e5e7c6d4d6a21389e789634",
+    "details": {
+      "usable_count": 1,
+      "reasons": [
+        "Marketing infographic with speed comparison bar chart and text overlay.",
+        "Promotional banner slide with feature callout icons, spec text, and digital beam effects.",
+        "Promotional slide featuring a text callout banner and synthetic 3D rendering rather than a clean photograph.",
+        "Multi-panel collage combining multiple usage modes and 3D renders with promotional text.",
+        "Marketing spec poster with a large descriptive text paragraph and simulated scanning rays."
+      ]
+    },
+    "at": 1796484460.1307158
+  }
 }
