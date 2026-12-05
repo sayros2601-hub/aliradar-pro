@@ -168,9 +168,9 @@
       "sha256": "af43a8d88806aee1790f4d5c017efe69e852f077f65a1c230dec97e461e8bf2b"
     },
     "assets/images/auto-1005009783961868-v3.webp": {
-      "bytes": 245048,
+      "bytes": 696332,
       "content_type": "image/webp",
-      "sha256": "5016b63909cc41efb0d99a8a7a79fdd5ff0304626076a523a4989f363e3999fe"
+      "sha256": "a26e664c40265be3d34dcb40b888a6663f1df889083b9c4947508625ef0f0a52"
     },
     "assets/images/auto-1005009783961868.webp": {
       "bytes": 284822,
@@ -2633,9 +2633,9 @@
       "sha256": "5df5024d74760ba2ba9858019a03ab11bd72b06f081604a1eef4584b43c1634c"
     },
     "assets/originals/auto-1005009783961868-review-3.png": {
-      "bytes": 424383,
+      "bytes": 843514,
       "content_type": "image/png",
-      "sha256": "96667913c60b2ee02b0d5e0606d98401cbf3e995a2eb9c7826462f53d88047b3"
+      "sha256": "2d21b6077b6d4f06b53274dab5dc751bb6a0e74a1584a8b9bf78ae8fc06d9b5a"
     },
     "assets/originals/auto-1005009783961868.webp": {
       "bytes": 96104,
@@ -5053,19 +5053,19 @@
       "sha256": "41b73ba114c9e308d567cfeae14e666c62711f8d68a3e7215cb6c79cab389bca"
     },
     "assets/thumbs/auto-1005009783961868-v3-320.webp": {
-      "bytes": 9842,
+      "bytes": 12062,
       "content_type": "image/webp",
-      "sha256": "a750b5bea69824de5eaa64ebded2f9bb71ca0de7181ec8db4afd6cc32bd321e6"
+      "sha256": "cd9be534c04f551e4d0174614619eb0411a11dad7ad4d5d52e02bc86c138a6fe"
     },
     "assets/thumbs/auto-1005009783961868-v3-480.webp": {
-      "bytes": 17908,
+      "bytes": 21850,
       "content_type": "image/webp",
-      "sha256": "27b58aae2ddc059d933c3cb16bdf96126439098e26388173afb379453f197a6b"
+      "sha256": "5457bea57bd3ca34e20347f5983bb2d2ee1634c0858f45b9bb685228c3373e09"
     },
     "assets/thumbs/auto-1005009783961868-v3-800.webp": {
-      "bytes": 36532,
+      "bytes": 55582,
       "content_type": "image/webp",
-      "sha256": "c4f3047ac3e1f213a36268c4123bcc0fae95508f0cd072017c8c80a68b3323b0"
+      "sha256": "c40786b4ff3c4724b8b80582da2ddb27de813010abf929cb8870b68323b2f4dc"
     },
     "assets/thumbs/auto-1005010092410193-320.webp": {
       "bytes": 7634,
