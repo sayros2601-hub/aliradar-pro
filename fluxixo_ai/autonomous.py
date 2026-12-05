@@ -1370,20 +1370,25 @@ def _default_media_preparer():
             def _cf_budget(_candidate, _role, model_tag='9b'):
                 return cf_image_budget.can_spend(model_tag)
 
-            def _cf_generator(*, source, title, role, feedback='', model='9b'):
+            def _cf_generator(*, source, title, role, feedback='', model='9b', visual_spec='', role_prompt=''):
                 cf_image_budget.reserve(model)
                 cf_model = (
                     image_studio.FALLBACK_IMAGE_MODEL
                     if '4b' in str(model).lower()
                     else image_studio.DEFAULT_IMAGE_MODEL
                 )
-                angle = role_angles.get(role, 'hero front three-quarter studio view')
+                bespoke_angle = ' '.join(str(role_prompt or '').split())[:220]
+                angle = bespoke_angle or role_angles.get(role, 'hero front three-quarter studio view')
                 clean_fb = ' '.join(str(feedback or '').split())[:180]
                 if clean_fb:
                     angle = f'{angle}; {clean_fb}'
                 with Image.open(BytesIO(source)) as opened:
                     ref_img = opened.convert('RGB')
-                use_vision = os.environ.get('FLUXIXO_USE_VISION_SPEC', '').strip().lower() in ('1', 'true', 'yes')
+                clean_spec = ' '.join(str(visual_spec or '').split())[:300] or None
+                use_vision = (
+                    not clean_spec
+                    and os.environ.get('FLUXIXO_USE_VISION_SPEC', '').strip().lower() in ('1', 'true', 'yes')
+                )
                 canvas = image_studio.generate_studio_cutout(
                     title,
                     reference_image=ref_img,
@@ -1391,6 +1396,7 @@ def _default_media_preparer():
                     model=cf_model,
                     background_hex='#FFFFFF',
                     cutout_alpha=True,
+                    visual_spec=clean_spec,
                     use_vision=use_vision,
                 )
                 canvas = _drop_specks(canvas)

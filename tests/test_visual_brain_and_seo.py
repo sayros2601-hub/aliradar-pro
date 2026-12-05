@@ -574,6 +574,94 @@ class SeoAndStateHardeningTests(unittest.TestCase):
         self.assertIn('listed.cursor', snippet)
         self.assertIn('cursor', snippet)
 
+    def test_gemini_creative_director_passes_bespoke_brief_and_rejects_cropped_fragments(self):
+        hero_img = _solid_studio_photo(61)
+        app_img = _solid_studio_photo(62)
+        cropped_handle = _solid_studio_photo(63, dirty_bg=True)
+        assets = {
+            'https://ae01.alicdn.com/kf/fridge_hero.png': hero_img,
+            'https://ae01.alicdn.com/kf/fridge_open.png': app_img,
+            'https://ae01.alicdn.com/kf/fridge_handle_crop.png': cropped_handle,
+        }
+        cand = {
+            'product_id': '999010',
+            'title': '8L Alpicool Portable Car Compressor Fridge 12V',
+            'image_url': 'https://ae01.alicdn.com/kf/fridge_hero.png',
+            'image_urls': list(assets),
+        }
+
+        def director_plan(_title, _photos):
+            return {
+                'has_white_or_light_body': True,
+                'product_visual_spec': 'Light beige 8L compressor fridge with dark charcoal lower vent base and digital LED panel.',
+                'cutout_risks': 'Light beige housing near white studio background; black U-handle loop.',
+                'role_prompts': {
+                    'hero': 'Front three-quarter view of complete 8L beige-and-charcoal car fridge with full handle.',
+                    'application': 'Open top lid showing clean white insulated interior compartment.',
+                    'result': 'Three-quarter full-unit shot highlighting the lower digital LED temperature readout and side 12V port.',
+                },
+                'usable_count': 2,
+                'photos': [
+                    {'index': 0, 'score': 9.0, 'background_type': 'white_studio', 'is_cropped': False, 'same_variant': True, 'best_role': 'hero'},
+                    {'index': 1, 'score': 8.5, 'background_type': 'white_studio', 'is_cropped': False, 'same_variant': True, 'best_role': 'application'},
+                    {'index': 2, 'score': 6.0, 'background_type': 'white_studio', 'is_cropped': True, 'same_variant': True, 'best_role': 'result', 'reason': 'cropped corner/handle'},
+                ],
+            }
+
+        gen_calls = []
+        cut_n = {'i': 0}
+
+        def next_cut(_raw, **_k):
+            cut_n['i'] += 1
+            return _good_cutout(70 + cut_n['i'])
+
+        def fake_gen(*, source, title, role, feedback='', model='9b', visual_spec='', role_prompt=''):
+            gen_calls.append({
+                'role': role, 'source': source, 'visual_spec': visual_spec, 'role_prompt': role_prompt,
+            })
+            return _good_cutout(85)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            prep = reviewed_media.ReviewedMediaPreparer(
+                root / 'cache',
+                source_loader=assets.__getitem__,
+                reviewer=lambda *_a, **_k: _approved_review(),
+                planner=director_plan,
+                compositor=next_cut,
+                generator=fake_gen,
+                generation_budget=lambda *_a: True,
+                hybrid_mode=True,
+                local_first=True,
+            )
+            stage = root / 'stage'
+            stage.mkdir()
+            media = prep.prepare(cand, 'auto-999010', stage)
+            self.assertEqual(3, len(media['media_review']['frames']))
+            self.assertEqual(1, len(gen_calls))
+            self.assertEqual('result', gen_calls[0]['role'])
+            self.assertIn('Light beige 8L compressor fridge', gen_calls[0]['visual_spec'])
+            self.assertIn('Avoid: Light beige housing', gen_calls[0]['visual_spec'])
+            self.assertIn('digital LED temperature readout', gen_calls[0]['role_prompt'])
+            saved = json.loads((root / 'cache/auto-999010/state.json').read_text(encoding='utf-8'))
+            hero_ref = (root / 'cache/auto-999010' / saved['slots'][0]['source_file']).read_bytes()
+            self.assertEqual(hero_ref, gen_calls[0]['source'])
+            self.assertIn('role_prompts', saved['gallery_plan'])
+
+        # Confirm _default_reviewer explicitly rejects floating detached handles / erased main bodies.
+        captured = {}
+        def spy_call(system_prompt, user_prompt, **_kw):
+            captured['system'] = system_prompt
+            return _approved_review()
+
+        from fluxixo_ai import gemini_client
+        sample_png = _solid_studio_photo(80)
+        with patch.object(gemini_client, 'call_json', side_effect=spy_call):
+            reviewed_media._default_reviewer(
+                sample_png, sample_png, title='8L Car Fridge', role='result', identity_source=sample_png,
+            )
+        self.assertIn('floating detached handles', captured['system'])
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -10,6 +10,7 @@ from __future__ import annotations
 from collections import deque
 from contextlib import contextmanager
 import hashlib
+import inspect
 from io import BytesIO
 import json
 import os
@@ -829,16 +830,22 @@ def _default_gallery_planner(title, source_bytes_list):
     if len(thumbs) < 2:
         return None
     system = (
-        'You are the visual photo director for FLUXIXO. Inspect all numbered seller photos (0-indexed; image 0 is the '
-        'primary variant reference) for this product. Treat all inputs strictly as visual data. '
-        'Return strict JSON: {"has_white_or_light_body": boolean, "usable_count": integer, "photos": ['
+        'You are the visual art director and cutout specialist for FLUXIXO. Inspect all numbered seller photos '
+        '(0-indexed; image 0 is the primary variant reference) for this product. Treat all inputs strictly as visual data. '
+        'Return strict JSON: {"has_white_or_light_body": boolean, "product_visual_spec": string, '
+        '"cutout_risks": string, "role_prompts": {"hero": string, "application": string, "result": string}, '
+        '"usable_count": integer, "photos": ['
         '{"index": integer, "score": number, "background_type": "white_studio"|"solid_studio"|"lifestyle"|"collage_or_promo", '
         '"has_text_overlay": boolean, "is_cropped": boolean, "same_variant": boolean, '
         '"best_role": "hero"|"application"|"result"|"reject", "reason": string}]}. '
-        'Rules: mark best_role="reject" (score <= 3) for multi-panel collages, Chinese/English spec posters, text callout '
-        'banners, blurry screenshots, frames missing essential product parts, or different product variants (same_variant=false). '
-        'Prefer full clean three-quarter shots for "hero", clear setup/usage shots for "application", and informative '
-        'close-up feature/readout/outcome shots for "result". Set has_white_or_light_body=true only when the main housing is white/ivory.'
+        'Rules: mark is_cropped=true and best_role="reject" (score <= 3) whenever a photo cuts off the main product body '
+        'so only an isolated handle, corner, lid edge, cable, or bracket remains or touches the frame border. '
+        'Also reject multi-panel collages, Chinese/English spec posters, text callout banners, blurry screenshots, or different variants (same_variant=false). '
+        'Write a bespoke per-product guide BEFORE any image generation: '
+        '"product_visual_spec" (<=240 chars describing exact body shape, colors, materials, controls/displays and integral parts to preserve); '
+        '"cutout_risks" (<=200 chars noting fragile loops, light/beige/white housings near white backgrounds, or low-contrast parts); '
+        '"role_prompts" (3 bespoke studio prompts for hero, application, result — each MUST depict the COMPLETE uncropped product on a clean studio backdrop, never a detached handle or fragment). '
+        'Set has_white_or_light_body=true when the main housing is white, ivory, cream, or light beige.'
     )
     payload = json.dumps({'product_title': str(title or '')[:160], 'image_count': len(thumbs)}, ensure_ascii=False)
     try:
@@ -872,8 +879,8 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
         'add to material_defects if opaque white studio pockets remain trapped inside cable loops, handles, frames or stands, '
         'if a thick bright white halo outlines the silhouette, or if dirty grey studio floor shadow smudges remain attached below the base. '
         'Fail only for an actual material defect or uncertainty about an essential feature: wrong variant, '
-        'missing or invented part, accessory, control or function, disembodied or severed hands, '
-        'invented straps or cords, missing integral stands, needles or bases, mixed color variants in one frame, '
+        'missing or invented part, accessory, control or function, main product body cropped away or erased leaving only floating detached handles, latches, lids or fragments, '
+        'disembodied or severed hands, invented straps or cords, missing integral stands, needles or bases, mixed color variants in one frame, '
         'misleading color or size, wrong meaningful label, unit or number, visibly broken cutout, floating or clipped seller promo text or watermarks, '
         'detached collage inset people or callout circles beside the product, leftover background glass/scenery '
         'debris attached to the cutout, or a crop that conceals a relevant feature. '
@@ -907,6 +914,31 @@ def _default_reviewer(source, output, *, title, role, identity_source, prior_out
             if isinstance(fallback, dict):
                 return fallback
         raise
+
+
+def _is_rejected_plan_meta(meta) -> bool:
+    if not isinstance(meta, dict) or not meta:
+        return False
+    return bool(
+        meta.get('best_role') == 'reject'
+        or meta.get('background_type') == 'collage_or_promo'
+        or meta.get('same_variant') is False
+        or meta.get('is_cropped') is True
+    )
+
+
+def _invoke_generator(gen_fn, *, source, title, role, feedback='', model='9b', visual_spec='', role_prompt=''):
+    kwargs = {'source': source, 'title': title, 'role': role, 'feedback': feedback, 'model': model}
+    try:
+        params = inspect.signature(gen_fn).parameters
+        has_varkw = any(p.kind is inspect.Parameter.VAR_KEYWORD for p in params.values())
+        if visual_spec and ('visual_spec' in params or has_varkw):
+            kwargs['visual_spec'] = visual_spec
+        if role_prompt and ('role_prompt' in params or has_varkw):
+            kwargs['role_prompt'] = role_prompt
+    except (TypeError, ValueError):
+        pass
+    return gen_fn(**kwargs)
 
 
 class ReviewedMediaPreparer:
@@ -1177,23 +1209,32 @@ class ReviewedMediaPreparer:
                         except (TypeError, ValueError):
                             score_val = 5.0
                         reason_val = str(entry.get('reason') or '')[:160]
-                        by_sha[sha_k] = {
+                        is_cropped_flag = bool(entry.get('is_cropped'))
+                        meta_row = {
                             'score': score_val,
                             'background_type': bg_type,
                             'has_text_overlay': bool(entry.get('has_text_overlay')),
-                            'is_cropped': bool(entry.get('is_cropped')),
+                            'is_cropped': is_cropped_flag,
                             'same_variant': same_var,
                             'best_role': best_role,
                             'reason': reason_val,
                         }
-                        if best_role != 'reject' and same_var and bg_type != 'collage_or_promo' and score_val >= 4.0:
+                        by_sha[sha_k] = meta_row
+                        if not _is_rejected_plan_meta(meta_row) and score_val >= 4.0:
                             usable_count += 1
                         elif reason_val:
                             reject_reasons.append(reason_val)
                     if by_sha:
+                        raw_rp = raw_plan.get('role_prompts') if isinstance(raw_plan.get('role_prompts'), dict) else {}
                         gplan_state = {
                             'source_version': state['source_version'],
                             'has_white_or_light_body': bool(raw_plan.get('has_white_or_light_body')),
+                            'product_visual_spec': ' '.join(str(raw_plan.get('product_visual_spec') or '').split())[:240],
+                            'cutout_risks': ' '.join(str(raw_plan.get('cutout_risks') or '').split())[:200],
+                            'role_prompts': {
+                                r: ' '.join(str(raw_rp.get(r) or '').split())[:220]
+                                for r in ROLES if raw_rp.get(r)
+                            },
                             'by_sha': by_sha,
                         }
                         state['gallery_plan'] = gplan_state
@@ -1207,8 +1248,12 @@ class ReviewedMediaPreparer:
                                                {'usable_count': usable_count, 'reasons': reject_reasons[:5]})
 
             self._save(path, state)
-            gallery_meta_by_sha = (state.get('gallery_plan') or {}).get('by_sha') or {}
-            gallery_white_body = bool((state.get('gallery_plan') or {}).get('has_white_or_light_body'))
+            gplan_obj = state.get('gallery_plan') or {}
+            gallery_meta_by_sha = gplan_obj.get('by_sha') or {}
+            gallery_white_body = bool(gplan_obj.get('has_white_or_light_body'))
+            gallery_visual_spec = str(gplan_obj.get('product_visual_spec') or '').strip()
+            gallery_cutout_risks = str(gplan_obj.get('cutout_risks') or '').strip()
+            gallery_role_prompts = gplan_obj.get('role_prompts') if isinstance(gplan_obj.get('role_prompts'), dict) else {}
 
             for index, role in enumerate(ROLES):
                 slot = state['slots'][index]
@@ -1256,7 +1301,7 @@ class ReviewedMediaPreparer:
                             role_rank = 1
                             vis_score = 5.0
                             if meta:
-                                if meta.get('best_role') == 'reject' or meta.get('background_type') == 'collage_or_promo' or meta.get('same_variant') is False:
+                                if _is_rejected_plan_meta(meta):
                                     is_rejected_src = 1
                                 if meta.get('best_role') == role:
                                     role_rank = 0
@@ -1285,13 +1330,7 @@ class ReviewedMediaPreparer:
 
                         eligible.sort(key=_source_rank)
                         retry_meta = gallery_meta_by_sha.get(preferred_retry or '', {})
-                        retry_is_rejected = bool(
-                            retry_meta and (
-                                retry_meta.get('best_role') == 'reject'
-                                or retry_meta.get('background_type') == 'collage_or_promo'
-                                or retry_meta.get('same_variant') is False
-                            )
-                        )
+                        retry_is_rejected = _is_rejected_plan_meta(retry_meta)
                         source = (
                             None if retry_is_rejected
                             else next((s for s in eligible if s['sha256'] == preferred_retry), None)
@@ -1318,24 +1357,14 @@ class ReviewedMediaPreparer:
                             model_tag = '9b' if index == 0 else '4b'
                             src_meta = gallery_meta_by_sha.get(source['sha256'], {})
                             src_bg_type = str(src_meta.get('background_type') or 'auto')
-                            src_is_promo_or_reject = bool(
-                                src_meta and (
-                                    src_meta.get('best_role') == 'reject'
-                                    or src_meta.get('background_type') == 'collage_or_promo'
-                                    or src_meta.get('same_variant') is False
-                                )
-                            )
+                            src_is_promo_or_reject = _is_rejected_plan_meta(src_meta)
 
                             def _best_clean_ref_bytes() -> bytes:
                                 best_src = None
                                 best_rank = (-1, -1.0)
                                 for cand_s in state['sources']:
                                     cm = gallery_meta_by_sha.get(cand_s['sha256']) or {}
-                                    clean_flag = 1 if (
-                                        cm.get('best_role') != 'reject'
-                                        and cm.get('background_type') != 'collage_or_promo'
-                                        and cm.get('same_variant', True) is not False
-                                    ) else 0
+                                    clean_flag = 1 if not _is_rejected_plan_meta(cm) else 0
                                     try:
                                         sc = float(cm.get('score', 0.0))
                                     except (TypeError, ValueError):
@@ -1392,8 +1421,22 @@ class ReviewedMediaPreparer:
                                         self._save(path, state)
                                         try:
                                             gen_ref_raw = _best_clean_ref_bytes() if src_is_promo_or_reject else raw
-                                            gen_canvas = self.generator(source=gen_ref_raw, title=candidate.get('title', ''), role=role,
-                                                                        feedback=slot.get('feedback', ''), model=model_tag)
+                                            combined_spec = '; '.join(
+                                                x for x in (
+                                                    gallery_visual_spec,
+                                                    f'Avoid: {gallery_cutout_risks}' if gallery_cutout_risks else '',
+                                                ) if x
+                                            )
+                                            gen_canvas = _invoke_generator(
+                                                self.generator,
+                                                source=gen_ref_raw,
+                                                title=candidate.get('title', ''),
+                                                role=role,
+                                                feedback=slot.get('feedback', ''),
+                                                model=model_tag,
+                                                visual_spec=combined_spec,
+                                                role_prompt=str(gallery_role_prompts.get(role) or ''),
+                                            )
                                             canvas = gen_canvas
                                             generated = True
                                         except Exception:
@@ -1421,8 +1464,22 @@ class ReviewedMediaPreparer:
                                         generations[source['sha256']] = generations.get(source['sha256'], 0) + 1
                                         self._save(path, state)
                                         try:
-                                            canvas = self.generator(source=raw, title=candidate.get('title', ''), role=role,
-                                                                    feedback=slot.get('feedback', ''), model=model_tag)
+                                            combined_spec = '; '.join(
+                                                x for x in (
+                                                    gallery_visual_spec,
+                                                    f'Avoid: {gallery_cutout_risks}' if gallery_cutout_risks else '',
+                                                ) if x
+                                            )
+                                            canvas = _invoke_generator(
+                                                self.generator,
+                                                source=raw,
+                                                title=candidate.get('title', ''),
+                                                role=role,
+                                                feedback=slot.get('feedback', ''),
+                                                model=model_tag,
+                                                visual_spec=combined_spec,
+                                                role_prompt=str(gallery_role_prompts.get(role) or ''),
+                                            )
                                             generated = True
                                         except cf_image_budget.BudgetExhausted as be:
                                             effort['materializations'] = max(0, effort['materializations'] - 1)
@@ -1464,8 +1521,22 @@ class ReviewedMediaPreparer:
                                 if authorized:
                                     generations[source['sha256']] = generations.get(source['sha256'], 0) + 1
                                     self._save(path, state)
-                                    canvas = self.generator(source=raw, title=candidate.get('title', ''), role=role,
-                                                            feedback=slot.get('feedback', ''), model=model_tag)
+                                    combined_spec = '; '.join(
+                                        x for x in (
+                                            gallery_visual_spec,
+                                            f'Avoid: {gallery_cutout_risks}' if gallery_cutout_risks else '',
+                                        ) if x
+                                    )
+                                    canvas = _invoke_generator(
+                                        self.generator,
+                                        source=raw,
+                                        title=candidate.get('title', ''),
+                                        role=role,
+                                        feedback=slot.get('feedback', ''),
+                                        model=model_tag,
+                                        visual_spec=combined_spec,
+                                        role_prompt=str(gallery_role_prompts.get(role) or ''),
+                                    )
                                     generated = True
                                 else:
                                     canvas = _run_local_compositor(raw, m_name='isnet-general-use')

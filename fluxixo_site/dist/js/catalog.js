@@ -129,8 +129,8 @@ window.MIRA_CATALOG = {
           },
           {
             "role": "result",
-            "source_sha256": "96667913c60b2ee02b0d5e0606d98401cbf3e995a2eb9c7826462f53d88047b3",
-            "image_sha256": "5016b63909cc41efb0d99a8a7a79fdd5ff0304626076a523a4989f363e3999fe",
+            "source_sha256": "2d21b6077b6d4f06b53274dab5dc751bb6a0e74a1584a8b9bf78ae8fc06d9b5a",
+            "image_sha256": "a26e664c40265be3d34dcb40b888a6663f1df889083b9c4947508625ef0f0a52",
             "prior_image_sha256": [
               "7932628de4bae14ee410ad3812927c911ed3c076af9b0f86e240500e4b58b9ef",
               "af43a8d88806aee1790f4d5c017efe69e852f077f65a1c230dec97e461e8bf2b"
