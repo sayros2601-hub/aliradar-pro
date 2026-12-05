@@ -94,11 +94,11 @@
   ],
   "created_at": 1796476423.3556268,
   "deferrals": 1,
-  "lease_owner": null,
+  "lease_owner": "6b8fe56bbee145dd963659b2a46d2c31",
   "lease_until": 0,
-  "status": "waiting",
+  "status": "stopped",
   "next_attempt": 0,
-  "source_refresh_after": 1796562825.0128398,
+  "source_refresh_after": 1796572843.199923,
   "source_version": "7dfaa6386af22ba5453e9705c4543dbc9fdd5ca83e5e7c6d4d6a21389e789634",
   "effort_versions": {
     "7dfaa6386af22ba5453e9705c4543dbc9fdd5ca83e5e7c6d4d6a21389e789634": [
@@ -198,7 +198,7 @@
         "Marketing spec poster with a large descriptive text paragraph and simulated scanning rays."
       ]
     },
-    "at": 1796484460.1307158
+    "at": 1796486443.671588
   },
   "error": null
 }

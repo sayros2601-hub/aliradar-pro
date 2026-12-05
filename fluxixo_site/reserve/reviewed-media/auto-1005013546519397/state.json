@@ -92,11 +92,11 @@
   ],
   "created_at": 1796485582.3965755,
   "deferrals": 0,
-  "lease_owner": null,
+  "lease_owner": "6e3f0c86a0ce4a2186458c24fb887dab",
   "lease_until": 0,
-  "status": "waiting",
+  "status": "stopped",
   "next_attempt": 0,
-  "source_refresh_after": 1796571984.0748208,
+  "source_refresh_after": 1796572846.8311076,
   "source_version": "8e0e76d22d69400f16b4514c2f43f2bae9e417f8c9781262fb4f4522c8d8650e",
   "effort_versions": {
     "8e0e76d22d69400f16b4514c2f43f2bae9e417f8c9781262fb4f4522c8d8650e": [
@@ -195,7 +195,7 @@
         "Multi-panel specification poster with text callouts."
       ]
     },
-    "at": 1796485592.3882585
+    "at": 1796486447.193554
   },
   "error": null
 }
