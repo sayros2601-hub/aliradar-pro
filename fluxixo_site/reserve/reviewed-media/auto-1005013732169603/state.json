@@ -1,0 +1,432 @@
+{
+  "input_key": "49e2ac76cf6ca114995f54c44065810c8f75b6e2885683f4a688ccacb87acfce",
+  "product_id": "1005013732169603",
+  "id": "auto-1005013732169603",
+  "source_title_sha256": "c3fd1e2e80d68b7e21fc1a532dae8a038782608759ecb371f903207e1ae2e417",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7cef72633f49418687b86045ae15ea848.jpg",
+      "file": "reference-3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9.png",
+      "sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+      "original_sha256": "0f784fe96d10db587990c0368fa1476520c47da60187ae00829228268ead8ed1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf595018389424368b529627c6bbd18b9Y.jpg",
+      "file": "reference-3c479989da152bb1fccd93e6c84aa9b0fc458715aebe5bda5f8d709c56df87f1.png",
+      "sha256": "3c479989da152bb1fccd93e6c84aa9b0fc458715aebe5bda5f8d709c56df87f1",
+      "original_sha256": "13d65a3f01a0a92937d8637761d546e3ff1a16877d9b7a261ab107aa7bec4ead"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S90f8ec6627a648b18ada73a3cfae66c3T.jpg",
+      "file": "reference-d19fc4357b07f174e61a683c83946a6c3b463864b644dbe9b6bd36ced75f87e9.png",
+      "sha256": "d19fc4357b07f174e61a683c83946a6c3b463864b644dbe9b6bd36ced75f87e9",
+      "original_sha256": "93d43e6d2990203a9ed9d0802f5d7b324ae9eddccac7c8ef48ba3e46557a98ae"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S78132e9fcfc043e5bbb9f18b6df6d4cdq.jpg",
+      "file": "reference-393ebd7eacd7ea4c9119b5c6b81e525a6bb3d8c2841548ab4ec567e2a67a0863.png",
+      "sha256": "393ebd7eacd7ea4c9119b5c6b81e525a6bb3d8c2841548ab4ec567e2a67a0863",
+      "original_sha256": "f91a31c2e824cfc9c09f0b84cf2691f1f3636b5d820f39915fd156e1e72b85fb"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5958ff3953024238a1d9a0cd9ff73f2bN.jpg",
+      "file": "reference-7ea3e5f9f377f45e679dc2968e1c9323be181f221e05e3d2bc8a18afd48b2556.png",
+      "sha256": "7ea3e5f9f377f45e679dc2968e1c9323be181f221e05e3d2bc8a18afd48b2556",
+      "original_sha256": "85a6b10cbb12f9f5cc59eb63cc7d9749f7c7cfaedd92cb9a0079774fae374858"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7cef72633f49418687b86045ae15ea848.jpg",
+      "file": "reference-3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9.png",
+      "sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+      "original_sha256": "0f784fe96d10db587990c0368fa1476520c47da60187ae00829228268ead8ed1",
+      "material_sha256": "471beffb8c0a8c37c07405bbec5c09622a234e2f01d91a56e13745a16de8cda6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf595018389424368b529627c6bbd18b9Y.jpg",
+      "file": "reference-3c479989da152bb1fccd93e6c84aa9b0fc458715aebe5bda5f8d709c56df87f1.png",
+      "sha256": "3c479989da152bb1fccd93e6c84aa9b0fc458715aebe5bda5f8d709c56df87f1",
+      "original_sha256": "13d65a3f01a0a92937d8637761d546e3ff1a16877d9b7a261ab107aa7bec4ead",
+      "material_sha256": "5935c5afa8f6f27dd040826930d121b5d9c9962e6edc5e8d5ba5ec91725d9830"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S90f8ec6627a648b18ada73a3cfae66c3T.jpg",
+      "file": "reference-d19fc4357b07f174e61a683c83946a6c3b463864b644dbe9b6bd36ced75f87e9.png",
+      "sha256": "d19fc4357b07f174e61a683c83946a6c3b463864b644dbe9b6bd36ced75f87e9",
+      "original_sha256": "93d43e6d2990203a9ed9d0802f5d7b324ae9eddccac7c8ef48ba3e46557a98ae",
+      "material_sha256": "2878887d5f7e7937048627a617f775bf86fd1cce4f646cd01f0d28b3f29604d2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S78132e9fcfc043e5bbb9f18b6df6d4cdq.jpg",
+      "file": "reference-393ebd7eacd7ea4c9119b5c6b81e525a6bb3d8c2841548ab4ec567e2a67a0863.png",
+      "sha256": "393ebd7eacd7ea4c9119b5c6b81e525a6bb3d8c2841548ab4ec567e2a67a0863",
+      "original_sha256": "f91a31c2e824cfc9c09f0b84cf2691f1f3636b5d820f39915fd156e1e72b85fb",
+      "material_sha256": "c1594d08d349ac6f5f360606a66aa482b892418ceb5ef12baeefaeffd8643e8e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5958ff3953024238a1d9a0cd9ff73f2bN.jpg",
+      "file": "reference-7ea3e5f9f377f45e679dc2968e1c9323be181f221e05e3d2bc8a18afd48b2556.png",
+      "sha256": "7ea3e5f9f377f45e679dc2968e1c9323be181f221e05e3d2bc8a18afd48b2556",
+      "original_sha256": "85a6b10cbb12f9f5cc59eb63cc7d9749f7c7cfaedd92cb9a0079774fae374858",
+      "material_sha256": "c645d90287a26fe52aecc1d672c1f9f8176e479158dc4774b9905f437a21f660"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9": 2
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Product matches the reference in geometry, variant, and parts.",
+          "Clean background cutout suitable for hero presentation."
+        ]
+      },
+      "rejected_images": [
+        "0d3a9efec3fe56b23af2ed091fe7cc5553f9e7fcf159aa130cff4bd73f379f28"
+      ],
+      "retry_source_sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+      "rejected_sources": [],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9.png",
+      "source_sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S7cef72633f49418687b86045ae15ea848.jpg",
+      "original_sha256": "0f784fe96d10db587990c0368fa1476520c47da60187ae00829228268ead8ed1",
+      "output_file": "hero-178c9c1f020bbfe9e66fce1cbcb36803ebf5eaad8d0be6a828af9add2748dc67.webp",
+      "image_sha256": "178c9c1f020bbfe9e66fce1cbcb36803ebf5eaad8d0be6a828af9add2748dc67",
+      "metrics": {
+        "fg_width": 890,
+        "fg_height": 730,
+        "fg_max_side": 890,
+        "fg_min_side": 730,
+        "upscale_ratio": 1.0,
+        "sharpness": 24.306,
+        "fg_mean_luma": 153.38,
+        "fg_luma_std": 48.5,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.008,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Product matches the reference in geometry, variant, and parts.",
+          "Clean background cutout suitable for hero presentation."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+      "source_title_sha256": "c3fd1e2e80d68b7e21fc1a532dae8a038782608759ecb371f903207e1ae2e417",
+      "reviewed_at": 1796471976.303332
+    },
+    {
+      "generation_attempts": {
+        "393ebd7eacd7ea4c9119b5c6b81e525a6bb3d8c2841548ab4ec567e2a67a0863": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-393ebd7eacd7ea4c9119b5c6b81e525a6bb3d8c2841548ab4ec567e2a67a0863.png",
+      "source_sha256": "393ebd7eacd7ea4c9119b5c6b81e525a6bb3d8c2841548ab4ec567e2a67a0863",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S78132e9fcfc043e5bbb9f18b6df6d4cdq.jpg",
+      "original_sha256": "f91a31c2e824cfc9c09f0b84cf2691f1f3636b5d820f39915fd156e1e72b85fb",
+      "output_file": "application-160c7f55d47fb78cbb9028ba4be079287b85935cfc965fc7c8b7975cdbf70dd1.webp",
+      "image_sha256": "160c7f55d47fb78cbb9028ba4be079287b85935cfc965fc7c8b7975cdbf70dd1",
+      "metrics": {
+        "fg_width": 890,
+        "fg_height": 681,
+        "fg_max_side": 890,
+        "fg_min_side": 681,
+        "upscale_ratio": 1.0,
+        "sharpness": 20.708,
+        "fg_mean_luma": 190.54,
+        "fg_luma_std": 59.1,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.143,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [
+        "178c9c1f020bbfe9e66fce1cbcb36803ebf5eaad8d0be6a828af9add2748dc67"
+      ],
+      "identity_source_sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+      "source_title_sha256": "c3fd1e2e80d68b7e21fc1a532dae8a038782608759ecb371f903207e1ae2e417",
+      "reviewed_at": 1796471996.3106077
+    },
+    {
+      "generation_attempts": {
+        "d19fc4357b07f174e61a683c83946a6c3b463864b644dbe9b6bd36ced75f87e9": 2
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "The drive belt connecting the flywheel to the generator is missing",
+          "Does not show the requested result or an informative functional detail of operation"
+        ],
+        "reasons": [
+          "The image is a static cutout of the engine and does not show the engine running, generating power, or demonstrating its functional result as requested.",
+          "The red drive belt required to run the generator pulley is missing from the assembly."
+        ]
+      },
+      "rejected_images": [
+        "52eaf022e8ec66dabc02b5d052bad5e1dc60ef9fc6be0e86a797f6bdc74106c3",
+        "39350da9f7a6d91adeec4e20414076397c631047f7a66daabcec86c2d5ffb8fd"
+      ],
+      "rejected_sources": [
+        "d19fc4357b07f174e61a683c83946a6c3b463864b644dbe9b6bd36ced75f87e9"
+      ],
+      "feedback": "Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail."
+    }
+  ],
+  "created_at": 1796471819.9819655,
+  "deferrals": 0,
+  "lease_owner": "d4e8a0572e1a4b2eaffd89f46d5e79ca",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796558221.2683558,
+  "source_version": "82cb1500bee94502d8b6f72ee67a6ef1f643cac3855554c1e5513e1c1e79526f",
+  "effort_versions": {
+    "82cb1500bee94502d8b6f72ee67a6ef1f643cac3855554c1e5513e1c1e79526f": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+            "at": 1796471821.4061599,
+            "code": "pending_review",
+            "image_sha256": "0d3a9efec3fe56b23af2ed091fe7cc5553f9e7fcf159aa130cff4bd73f379f28"
+          },
+          {
+            "source_sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+            "at": 1796471897.0363514,
+            "code": "pending_review",
+            "image_sha256": "178c9c1f020bbfe9e66fce1cbcb36803ebf5eaad8d0be6a828af9add2748dc67"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "393ebd7eacd7ea4c9119b5c6b81e525a6bb3d8c2841548ab4ec567e2a67a0863",
+            "at": 1796471976.4262512,
+            "code": "pending_review",
+            "image_sha256": "160c7f55d47fb78cbb9028ba4be079287b85935cfc965fc7c8b7975cdbf70dd1"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "d19fc4357b07f174e61a683c83946a6c3b463864b644dbe9b6bd36ced75f87e9",
+            "at": 1796471996.4402037,
+            "code": "pending_review",
+            "image_sha256": "52eaf022e8ec66dabc02b5d052bad5e1dc60ef9fc6be0e86a797f6bdc74106c3"
+          },
+          {
+            "source_sha256": "d19fc4357b07f174e61a683c83946a6c3b463864b644dbe9b6bd36ced75f87e9",
+            "at": 1796472041.5270283,
+            "code": "pending_review",
+            "image_sha256": "39350da9f7a6d91adeec4e20414076397c631047f7a66daabcec86c2d5ffb8fd"
+          }
+        ],
+        "last_code": "review_rejected"
+      }
+    ]
+  },
+  "review_attempts": {
+    "0d3a9efec3fe56b23af2ed091fe7cc5553f9e7fcf159aa130cff4bd73f379f28": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "The turntable base has a visibly broken cutout with jagged, irregular borders and black cutouts encroaching onto the surface.",
+          "The suspension coil springs around the four support feet are missing and replaced with solid stepped metal feet."
+        ],
+        "reasons": [
+          "The cutout around the turntable is visibly broken with jagged, incomplete edges.",
+          "Missing integral coil springs on the four mounting feet compared to the seller product.",
+          "Fasteners have been altered from hex socket cap screws to Phillips screws."
+        ]
+      }
+    },
+    "178c9c1f020bbfe9e66fce1cbcb36803ebf5eaad8d0be6a828af9add2748dc67": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Product matches the reference in geometry, variant, and parts.",
+          "Clean background cutout suitable for hero presentation."
+        ]
+      }
+    },
+    "160c7f55d47fb78cbb9028ba4be079287b85935cfc965fc7c8b7975cdbf70dd1": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "52eaf022e8ec66dabc02b5d052bad5e1dc60ef9fc6be0e86a797f6bdc74106c3": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Does not fulfill the requested 'result' role, showing a static isolated product shot rather than demonstrating operation or a functional outcome",
+          "Visibly broken cutout clipping into the top and right edges of the cylinder cooling block and mounting flange",
+          "Incorrect fasteners throughout the assembly, replacing hex socket cap screws and acorn nuts with Phillips-head screws"
+        ],
+        "reasons": [
+          "The requested role is 'result', but the image is a static isolated cutout that fails to demonstrate function, operation, or outcome.",
+          "Cutout clipping visibly cuts away portions of the top cylinder cooling fins and frame.",
+          "Fasteners across the base and linkage do not match the authentic product variant's hex socket bolts and acorn nuts."
+        ]
+      }
+    },
+    "39350da9f7a6d91adeec4e20414076397c631047f7a66daabcec86c2d5ffb8fd": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "The drive belt connecting the flywheel to the generator is missing",
+          "Does not show the requested result or an informative functional detail of operation"
+        ],
+        "reasons": [
+          "The image is a static cutout of the engine and does not show the engine running, generating power, or demonstrating its functional result as requested.",
+          "The red drive belt required to run the generator pulley is missing from the assembly."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7cef72633f49418687b86045ae15ea848.jpg",
+    "file": "reference-3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9.png",
+    "sha256": "3c40c37084854a9f1adcb074295babb10b7ab022be4769d98f114f8b5e655ef9",
+    "original_sha256": "0f784fe96d10db587990c0368fa1476520c47da60187ae00829228268ead8ed1"
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "82cb1500bee94502d8b6f72ee67a6ef1f643cac3855554c1e5513e1c1e79526f",
+    "details": {
+      "role": "result",
+      "failed_checks": [
+        "completeness",
+        "role"
+      ],
+      "reasons": [
+        "The image is a static cutout of the engine and does not show the engine running, generating power, or demonstrating its functional result as requested.",
+        "The red drive belt required to run the generator pulley is missing from the assembly."
+      ],
+      "materializations": 2
+    },
+    "at": 1796472079.5696638
+  }
+}

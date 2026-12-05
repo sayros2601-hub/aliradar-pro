@@ -1,0 +1,184 @@
+{
+  "input_key": "b37c781985ae4d4e7c2b8b5ec88a81c56f052faece2bb94a1d434e7c1a25f036",
+  "product_id": "1005011623397688",
+  "id": "auto-1005011623397688",
+  "source_title_sha256": "0672eeedcdfa6b6fb4b9a61e93956f216751fa89d4cd0d0982f717795041c602",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S410ebca261d4459db79299a480cf5a3bb.jpg",
+      "file": "reference-964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1.png",
+      "sha256": "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1",
+      "original_sha256": "7f1d33b8703719e6a60dbb5bfafbf4bf933fc8ed577b6a8952d96af3433ca7e1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa62b0137100a4195a50546868f7f73f5v.jpg",
+      "file": "reference-1dc6e38bd8b7a3fbd5b1cdea002643c3cab46f3114aa02b91cc899b877a77e34.png",
+      "sha256": "1dc6e38bd8b7a3fbd5b1cdea002643c3cab46f3114aa02b91cc899b877a77e34",
+      "original_sha256": "3507944b46758a31d8822c80e0002978bbf66668b76bf8b87e50c4646632326f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7d9c3c86ae54db1bc6adb7a091e07e4l.jpg",
+      "file": "reference-6255fbc6ed55d7d5c674c6a7afc31d3d280153d90f22c61bdf7f0c02864e7ba1.png",
+      "sha256": "6255fbc6ed55d7d5c674c6a7afc31d3d280153d90f22c61bdf7f0c02864e7ba1",
+      "original_sha256": "733557addb4085d70d6715fac25af2dbacda07fbd3d5bd88ebe7f91eea3e9c77"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se0a5a484f2b14347978b0ec6851980caZ.jpg",
+      "file": "reference-f0b6174fadb530fd68fbd230d18f2346852264a9f6c294e60182d957e49bc73a.png",
+      "sha256": "f0b6174fadb530fd68fbd230d18f2346852264a9f6c294e60182d957e49bc73a",
+      "original_sha256": "3fbdfc75c584813a160b74ba198436253409e6e4a510a30ea759fb5e00834f1c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scaf1f2e322b145c2b14db51b17440acaI.jpg",
+      "file": "reference-fda0d9523ad21d490e216af1a1006bd16106d32e6df90fdbc5e7cc8750c6a15e.png",
+      "sha256": "fda0d9523ad21d490e216af1a1006bd16106d32e6df90fdbc5e7cc8750c6a15e",
+      "original_sha256": "be5e4135028e6fb7b625599b07a4e34d7c3313763eb6fec0d39dcc8c2d9569bc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S868cb5c72cec49cc8462b35a462b0537B.jpg",
+      "file": "reference-0f8fb5d323ce15d57f63b473bcf46801950211e16cb1fe72505f6f71718aa090.png",
+      "sha256": "0f8fb5d323ce15d57f63b473bcf46801950211e16cb1fe72505f6f71718aa090",
+      "original_sha256": "d25b646f588c71fce4675a5ddf9e835bd3f8b17c993edbe7bf18ed5eaee4644f"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S410ebca261d4459db79299a480cf5a3bb.jpg",
+      "file": "reference-964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1.png",
+      "sha256": "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1",
+      "original_sha256": "7f1d33b8703719e6a60dbb5bfafbf4bf933fc8ed577b6a8952d96af3433ca7e1",
+      "material_sha256": "ef9958be862b525a4299baa6443732463d1e899d4ce7ea9ac13479adac33e2b9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa62b0137100a4195a50546868f7f73f5v.jpg",
+      "file": "reference-1dc6e38bd8b7a3fbd5b1cdea002643c3cab46f3114aa02b91cc899b877a77e34.png",
+      "sha256": "1dc6e38bd8b7a3fbd5b1cdea002643c3cab46f3114aa02b91cc899b877a77e34",
+      "original_sha256": "3507944b46758a31d8822c80e0002978bbf66668b76bf8b87e50c4646632326f",
+      "material_sha256": "fd303bb7d355b7d794ae5ac8e3289c694340a1d718dce744e1a71139049e369b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7d9c3c86ae54db1bc6adb7a091e07e4l.jpg",
+      "file": "reference-6255fbc6ed55d7d5c674c6a7afc31d3d280153d90f22c61bdf7f0c02864e7ba1.png",
+      "sha256": "6255fbc6ed55d7d5c674c6a7afc31d3d280153d90f22c61bdf7f0c02864e7ba1",
+      "original_sha256": "733557addb4085d70d6715fac25af2dbacda07fbd3d5bd88ebe7f91eea3e9c77",
+      "material_sha256": "ed05afe6f909ebf8f89dd6e441eaea253e63cf61eddc9bc24d6a67748dc5fa83"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se0a5a484f2b14347978b0ec6851980caZ.jpg",
+      "file": "reference-f0b6174fadb530fd68fbd230d18f2346852264a9f6c294e60182d957e49bc73a.png",
+      "sha256": "f0b6174fadb530fd68fbd230d18f2346852264a9f6c294e60182d957e49bc73a",
+      "original_sha256": "3fbdfc75c584813a160b74ba198436253409e6e4a510a30ea759fb5e00834f1c",
+      "material_sha256": "a4044444dbd5f0027abf4b9897a888f7b034b72729d0d5f20ee07e322017da82"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scaf1f2e322b145c2b14db51b17440acaI.jpg",
+      "file": "reference-fda0d9523ad21d490e216af1a1006bd16106d32e6df90fdbc5e7cc8750c6a15e.png",
+      "sha256": "fda0d9523ad21d490e216af1a1006bd16106d32e6df90fdbc5e7cc8750c6a15e",
+      "original_sha256": "be5e4135028e6fb7b625599b07a4e34d7c3313763eb6fec0d39dcc8c2d9569bc",
+      "material_sha256": "59022788b8c22ee8d92b5796dc8017a77d1e4d0ed2f18411030e4d16841a1de3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S868cb5c72cec49cc8462b35a462b0537B.jpg",
+      "file": "reference-0f8fb5d323ce15d57f63b473bcf46801950211e16cb1fe72505f6f71718aa090.png",
+      "sha256": "0f8fb5d323ce15d57f63b473bcf46801950211e16cb1fe72505f6f71718aa090",
+      "original_sha256": "d25b646f588c71fce4675a5ddf9e835bd3f8b17c993edbe7bf18ed5eaee4644f",
+      "material_sha256": "737eac7ca6c46feef975648e2773b0f1dcf8223e6e4caa9f9ae51128cb08dd4f"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "missing integral base or stand needed for a cat exercise wheel"
+        ],
+        "reasons": [
+          "missing integral base, rendering the cat exercise wheel incomplete and unrecognizable as a treadmill",
+          "the item is cut out into an isolated ring with an artificially filled white center, missing essential functional components"
+        ]
+      },
+      "rejected_images": [
+        "2a3734eb3fd06ce02c812a5f19cfc3e1721b2a1bb1ec5396032d05bd1cfaeb8d"
+      ],
+      "retry_source_sha256": "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1",
+      "rejected_sources": [],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796472218.5386405,
+  "deferrals": 1,
+  "lease_owner": "9adbddaf0f86433dbe4a9a3ea8907e0b",
+  "lease_until": 0,
+  "status": "waiting",
+  "next_attempt": 1796558221.4331486,
+  "source_refresh_after": 1796558621.022212,
+  "source_version": "e4a922e17f7315e11d7664578ddc0f77edfe03ecb1c3532ad25c54386c454e12",
+  "effort_versions": {
+    "e4a922e17f7315e11d7664578ddc0f77edfe03ecb1c3532ad25c54386c454e12": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1",
+            "at": 1796472221.2318604,
+            "code": "pending_review",
+            "image_sha256": "2a3734eb3fd06ce02c812a5f19cfc3e1721b2a1bb1ec5396032d05bd1cfaeb8d"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "2a3734eb3fd06ce02c812a5f19cfc3e1721b2a1bb1ec5396032d05bd1cfaeb8d": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "missing integral base or stand needed for a cat exercise wheel"
+        ],
+        "reasons": [
+          "missing integral base, rendering the cat exercise wheel incomplete and unrecognizable as a treadmill",
+          "the item is cut out into an isolated ring with an artificially filled white center, missing essential functional components"
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S410ebca261d4459db79299a480cf5a3bb.jpg",
+    "file": "reference-964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1.png",
+    "sha256": "964f6e67169f2119bc357c14f2ca7b03fba6902bb6c0df8f28cd3fc685afadf1",
+    "original_sha256": "7f1d33b8703719e6a60dbb5bfafbf4bf933fc8ed577b6a8952d96af3433ca7e1"
+  },
+  "reason": "cf_image_daily_budget"
+}
