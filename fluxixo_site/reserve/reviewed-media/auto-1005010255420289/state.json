@@ -97,7 +97,7 @@
   "lease_owner": "d0f5f3784edd46b79d7c37339f860e68",
   "lease_until": 0,
   "status": "waiting",
-  "next_attempt": 1796558221.4331486,
+  "next_attempt": 0,
   "source_refresh_after": 1796562825.0128398,
   "source_version": "7dfaa6386af22ba5453e9705c4543dbc9fdd5ca83e5e7c6d4d6a21389e789634",
   "effort_versions": {
@@ -124,5 +124,5 @@
     "sha256": "305dd132196765a58d9065d32e817033eefafda4de25c16523a9909d770d3262",
     "original_sha256": "575fd3522093377e04cebc902625524b37eb71ba8fcce59ba4683a46504bd8dc"
   },
-  "reason": "cf_image_daily_budget"
+  "reason": "ready_for_local_cutout"
 }
