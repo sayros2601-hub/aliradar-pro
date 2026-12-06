@@ -599,14 +599,6 @@ def main() -> None:
         deploy_release()
         if not args.skip_indexnow:
             submit_indexnow()
-        for script_name, label in (("tumblr_autopost.py", "Tumblr"), ("wpcom_autopost.py", "WordPress.com")):
-            try:
-                subprocess.run(
-                    [sys.executable, str(SITE_ROOT / "tools" / script_name), "--max-posts", "1"],
-                    check=False,
-                )
-            except Exception as exc:
-                print(f"{label} autopost warning: {exc}")
         report_autopilot_sync(
             "deploy",
             {"addCount": args.add_count, "deployExisting": bool(args.deploy_existing)},

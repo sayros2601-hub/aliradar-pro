@@ -72,3 +72,16 @@ CREATE TABLE IF NOT EXISTS affiliate_clicks (
 
 CREATE INDEX IF NOT EXISTS idx_affiliate_clicks_at ON affiliate_clicks(clicked_at);
 CREATE INDEX IF NOT EXISTS idx_affiliate_clicks_product ON affiliate_clicks(product_id, clicked_at);
+
+CREATE TABLE IF NOT EXISTS social_posts (
+  platform TEXT NOT NULL,
+  item_key TEXT NOT NULL,
+  source_url TEXT NOT NULL,
+  remote_id TEXT,
+  remote_url TEXT,
+  published_day TEXT NOT NULL,
+  published_at TEXT NOT NULL,
+  PRIMARY KEY (platform, item_key)
+);
+
+CREATE INDEX IF NOT EXISTS idx_social_posts_platform_day ON social_posts(platform, published_day);

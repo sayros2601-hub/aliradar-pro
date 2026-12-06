@@ -26,6 +26,7 @@ DEFAULT_IMAGE_MODEL = "@cf/black-forest-labs/flux-2-klein-9b"
 FALLBACK_IMAGE_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
 DEFAULT_TEXT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 DEFAULT_VISION_MODEL = "@cf/meta/llama-4-scout-17b-16e-instruct"
+TUMBLR_BLOG = "fluxixo.tumblr.com"
 
 [observability]
 enabled = true

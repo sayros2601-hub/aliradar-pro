@@ -17,6 +17,7 @@ const protectedPosts = [
   '/api/seo-sync',
   '/api/catalog-sync',
   '/api/review-media',
+  '/api/social-publish',
 ];
 
 function loadWorker(mockFetch = () => assert.fail('unexpected network call'), Clock = Date) {
@@ -609,4 +610,252 @@ test('r2-state endpoint requires auth and supports PUT, GET, LIST and DELETE in 
   );
   assert.equal(delRes.status, 200);
   assert.equal((await delRes.json()).deleted, true);
+});
+
+test('social-publish posts cleanly to Tumblr and WordPress.com and deduplicates per day in D1', async () => {
+  const fixedNow = '2026-12-06T14:00:00Z';
+  class FixedClock extends Date {
+    constructor(...args) {
+      super(...(args.length ? args : [fixedNow]));
+    }
+  }
+
+  let outboundCalls = 0;
+  let capturedTumblr = null;
+  let capturedWpMedia = null;
+  let capturedWpPost = null;
+
+  const sampleSocialFeed = [
+    {
+      id: 'auto-999',
+      en_title: 'Compact Tire Pump',
+      en_category: 'Auto & On the Go',
+      en_text:
+        'Compact Tire Pump (Auto & On the Go)\n\nReliable portable compressor.\n\nRead more: https://www.fluxixo.shop/en/products/auto-999/?utm_source=social\n\nAffiliate disclosure: test',
+      en_page_url: 'https://www.fluxixo.shop/en/products/auto-999/',
+      image_url: 'https://www.fluxixo.shop/assets/pinterest/auto-999.jpg',
+      tags: ['Auto', 'Gadgets', 'FLUXIXO'],
+    },
+  ];
+  const sampleJournalRss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <item>
+      <title>USB-C Buying Checklist</title>
+      <guid>https://www.fluxixo.shop/en/journal/usb-c-buying-checklist/</guid>
+      <description>Check wattage and cable rating before buying.</description>
+      <media:content url="https://www.fluxixo.shop/assets/pinterest/usb.jpg" width="1000" height="1500" />
+    </item>
+  </channel>
+</rss>`;
+
+  const socialWorker = loadWorker(async (url, init = {}) => {
+    outboundCalls += 1;
+    if (url === 'https://www.fluxixo.shop/social-feed.json') {
+      return new Response(JSON.stringify(sampleSocialFeed), { status: 200 });
+    }
+    if (url === 'https://www.fluxixo.shop/en/journal/rss.xml') {
+      return new Response(sampleJournalRss, { status: 200 });
+    }
+    if (url === 'https://api.tumblr.com/v2/blog/fluxixo.tumblr.com/posts') {
+      capturedTumblr = {
+        auth: init.headers?.Authorization || init.headers?.authorization,
+        body: JSON.parse(init.body),
+      };
+      return new Response(
+        JSON.stringify({ response: { id_string: '11223344', post_url: 'https://fluxixo.tumblr.com/post/11223344' } }),
+        { status: 201 }
+      );
+    }
+    if (url === 'https://public-api.wordpress.com/rest/v1.1/sites/fluxixo.wordpress.com/media/new') {
+      capturedWpMedia = {
+        auth: init.headers?.Authorization,
+        body: JSON.parse(init.body),
+      };
+      return new Response(JSON.stringify({ media: [{ ID: 777 }] }), { status: 200 });
+    }
+    if (url === 'https://public-api.wordpress.com/rest/v1.1/sites/fluxixo.wordpress.com/posts/new') {
+      capturedWpPost = {
+        auth: init.headers?.Authorization,
+        body: JSON.parse(init.body),
+      };
+      return new Response(
+        JSON.stringify({ ID: 888, URL: 'https://fluxixo.wordpress.com/2026/12/06/compact-tire-pump/' }),
+        { status: 200 }
+      );
+    }
+    return assert.fail(`Unexpected fetch URL: ${url}`);
+  }, FixedClock);
+
+  const socialRows = [];
+  const cronRows = [];
+  const db = {
+    prepare(sql) {
+      return {
+        sql,
+        async all() {
+          if (sql.includes('FROM social_posts')) {
+            return { results: socialRows.map((r) => ({ ...r })) };
+          }
+          return { results: [] };
+        },
+        bind(...args) {
+          return {
+            async run() {
+              if (sql.includes('INSERT OR IGNORE INTO social_posts')) {
+                socialRows.push({
+                  platform: args[0],
+                  item_key: args[1],
+                  source_url: args[2],
+                  remote_id: args[3],
+                  remote_url: args[4],
+                  published_day: args[5],
+                  published_at: args[6],
+                });
+              } else if (sql.includes('INSERT INTO cron_runs')) {
+                cronRows.push({ cron: args[0], action: args[1], status: args[2], details: args[3] });
+              }
+            },
+          };
+        },
+      };
+    },
+  };
+
+  const env = {
+    AUTOPILOT_SYNC_TOKEN: syncToken,
+    SITE_ORIGIN: 'https://www.fluxixo.shop',
+    TUMBLR_BLOG: 'fluxixo.tumblr.com',
+    TUMBLR_CONSUMER_KEY: 'ck_test',
+    TUMBLR_CONSUMER_SECRET: 'cs_test',
+    TUMBLR_TOKEN: 'tk_test',
+    TUMBLR_TOKEN_SECRET: 'ts_test',
+    WPCOM_SITE: 'fluxixo.wordpress.com',
+    WPCOM_ACCESS_TOKEN: 'wp_bearer_test',
+    DB: db,
+  };
+
+  const firstRes = await socialWorker.fetch(post('/api/social-publish', {}), env);
+  assert.equal(firstRes.status, 200);
+  const firstJson = await firstRes.json();
+  assert.equal(firstJson.ok, true);
+  assert.equal(firstJson.skipped, false);
+  assert.equal(firstJson.results.tumblr.item_key, 'product:auto-999');
+  assert.equal(firstJson.results.wpcom.item_key, 'product:auto-999');
+
+  assert.match(capturedTumblr.auth, /^OAuth /);
+  assert.match(capturedTumblr.auth, /oauth_signature_method="HMAC-SHA1"/);
+  assert.equal(capturedTumblr.body.state, 'published');
+  assert.equal(capturedTumblr.body.source_url, 'https://www.fluxixo.shop/en/products/auto-999/');
+  assert.equal(JSON.stringify(capturedTumblr.body).includes('s.click.aliexpress.com'), false);
+
+  assert.equal(capturedWpMedia.auth, 'Bearer wp_bearer_test');
+  assert.equal(capturedWpPost.auth, 'Bearer wp_bearer_test');
+  assert.equal(capturedWpPost.body.featured_image, '777');
+  assert.match(capturedWpPost.body.content, /utm_source=wordpress&amp;utm_medium=organic/);
+  assert.equal(JSON.stringify(capturedWpPost.body).includes('s.click.aliexpress.com'), false);
+
+  assert.equal(socialRows.length, 2);
+  assert.equal(cronRows[0].action, 'social_autopost');
+
+  const callsBeforeSecond = outboundCalls;
+  const secondRes = await socialWorker.fetch(post('/api/social-publish', {}), env);
+  assert.equal(secondRes.status, 200);
+  const secondJson = await secondRes.json();
+  assert.equal(secondJson.skipped, true);
+  assert.equal(secondJson.reason, 'already_posted_today');
+  assert.equal(outboundCalls, callsBeforeSecond);
+});
+
+test('scheduled cron runs social autopost when published today and credentials are configured', async () => {
+  const fixedNow = '2026-12-06T14:00:00Z';
+  class FixedClock extends Date {
+    constructor(...args) {
+      super(...(args.length ? args : [fixedNow]));
+    }
+  }
+
+  let wpCalls = 0;
+  const scheduledWorker = loadWorker(async (url) => {
+    if (url === 'https://www.fluxixo.shop/social-feed.json') {
+      return new Response(
+        JSON.stringify([
+          {
+            id: 'auto-101',
+            en_title: 'Desk Organizer',
+            en_category: 'Home',
+            en_text: 'Solid organizer.\nhttps://www.fluxixo.shop/en/products/auto-101/',
+            en_page_url: 'https://www.fluxixo.shop/en/products/auto-101/',
+            image_url: 'https://www.fluxixo.shop/assets/pinterest/auto-101.jpg',
+            tags: ['Home'],
+          },
+        ]),
+        { status: 200 }
+      );
+    }
+    if (url === 'https://www.fluxixo.shop/en/journal/rss.xml') {
+      return new Response('<rss><channel></channel></rss>', { status: 200 });
+    }
+    if (url.includes('/media/new')) {
+      return new Response(JSON.stringify({ media: [{ ID: 91 }] }), { status: 200 });
+    }
+    if (url.includes('/posts/new')) {
+      wpCalls += 1;
+      return new Response(JSON.stringify({ ID: 92, URL: 'https://fluxixo.wordpress.com/p/92/' }), { status: 200 });
+    }
+    return assert.fail(`Unexpected scheduled fetch URL: ${url}`);
+  }, FixedClock);
+
+  const insertedCronActions = [];
+  const insertedSocial = [];
+  const db = {
+    prepare(sql) {
+      return {
+        sql,
+        async all() {
+          if (sql.includes('FROM social_posts')) {
+            return { results: insertedSocial.map((r) => ({ ...r })) };
+          }
+          return { results: [] };
+        },
+        bind(...args) {
+          return {
+            sql,
+            args,
+            async run() {
+              if (sql.includes('INSERT INTO cron_runs')) {
+                insertedCronActions.push(args[1]);
+              } else if (sql.includes('INSERT OR IGNORE INTO social_posts')) {
+                insertedSocial.push({ platform: args[0], item_key: args[1], published_day: args[5] });
+              }
+            },
+          };
+        },
+      };
+    },
+    async batch() {
+      return [
+        { results: [{ day: '2026-12-06', status: 'published', published_day: '2026-12-06' }] },
+        { results: [{ count: 1 }] },
+        { results: [{ published_day: '2026-12-06' }] },
+      ];
+    },
+  };
+
+  let pending;
+  await scheduledWorker.scheduled(
+    { cron: '30 10-18 * * *' },
+    {
+      SITE_ORIGIN: 'https://www.fluxixo.shop',
+      WPCOM_SITE: 'fluxixo.wordpress.com',
+      WPCOM_ACCESS_TOKEN: 'wp_cron_tok',
+      DB: db,
+    },
+    { waitUntil(op) { pending = op; } }
+  );
+  await pending;
+
+  assert.equal(wpCalls, 1);
+  assert.deepEqual(insertedCronActions, ['drop_1530_check', 'social_autopost']);
+  assert.equal(insertedSocial[0].item_key, 'product:auto-101');
 });

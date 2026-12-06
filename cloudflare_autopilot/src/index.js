@@ -1796,6 +1796,41 @@ async function runScheduledAction(controller, env) {
   )
     .bind(cron, action, status, JSON.stringify(details), ranAt)
     .run();
+
+  if (
+    (hasTumblrAuth(env) || hasWpcomAuth(env)) &&
+    (alreadyPublishedToday || dropMinutes >= 16 * 60)
+  ) {
+    let socialReport;
+    try {
+      socialReport = await runDailySocialAutopost(env, {
+        israelToday,
+        source: "cron",
+        dryRun: false,
+        force: false,
+      });
+    } catch (err) {
+      socialReport = {
+        ok: false,
+        skipped: false,
+        error: err instanceof Error ? err.message : String(err),
+      };
+    }
+    if (socialReport && !socialReport.skipped) {
+      console.log(JSON.stringify({ event: "social_autopost", cron, ok: socialReport.ok, israelToday }));
+      await env.DB.prepare(
+        "INSERT INTO cron_runs (cron, action, status, details_json, ran_at) VALUES (?, ?, ?, ?, ?)"
+      )
+        .bind(
+          cron,
+          "social_autopost",
+          socialReport.ok ? "ok" : "partial_error",
+          JSON.stringify(socialReport),
+          new Date().toISOString()
+        )
+        .run();
+    }
+  }
 }
 
 const ALLOWED_CLICK_ORIGINS = new Set([
@@ -2081,6 +2116,571 @@ async function handleR2State(request, env, rawSubkey, url) {
   return jsonResponse({ ok: false, error: "Method Not Allowed" }, 405, NO_STORE);
 }
 
+const SOCIAL_AFFILIATE_NOTICE =
+  "Affiliate disclosure: FLUXIXO is an independent editorial guide and may earn a commission from links on our site.";
+const FORBIDDEN_AFFILIATE_HOST = "s.click.aliexpress.com";
+
+function oauthPercentEncode(value) {
+  return encodeURIComponent(String(value ?? "")).replace(
+    /[!'()*]/g,
+    (ch) => "%" + ch.charCodeAt(0).toString(16).toUpperCase()
+  );
+}
+
+function randomHex(byteLen = 16) {
+  const buf = new Uint8Array(byteLen);
+  crypto.getRandomValues(buf);
+  return Array.from(buf, (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function buildTumblrOAuth1Header(method, targetUrl, creds, opts = {}) {
+  const parsed = new URL(targetUrl);
+  const baseUrl = `${parsed.protocol.toLowerCase()}//${parsed.host.toLowerCase()}${parsed.pathname}`;
+  const queryPairs = Array.from(parsed.searchParams.entries());
+  const oauthParams = {
+    oauth_consumer_key: String(creds.consumerKey || "").trim(),
+    oauth_nonce: String(opts.nonce || randomHex(16)),
+    oauth_signature_method: "HMAC-SHA1",
+    oauth_timestamp: String(opts.timestamp || Math.floor(Date.now() / 1000)),
+    oauth_token: String(creds.token || "").trim(),
+    oauth_version: "1.0",
+  };
+  const encodedPairs = [...queryPairs, ...Object.entries(oauthParams)]
+    .map(([k, v]) => [oauthPercentEncode(k), oauthPercentEncode(v)])
+    .sort((a, b) => (a[0] === b[0] ? (a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : 0) : a[0] < b[0] ? -1 : 1));
+  const paramStr = encodedPairs.map(([k, v]) => `${k}=${v}`).join("&");
+  const baseStr = [
+    oauthPercentEncode(method.toUpperCase()),
+    oauthPercentEncode(baseUrl),
+    oauthPercentEncode(paramStr),
+  ].join("&");
+  const signingKey = `${oauthPercentEncode(creds.consumerSecret)}&${oauthPercentEncode(creds.tokenSecret)}`;
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey(
+    "raw",
+    enc.encode(signingKey),
+    { name: "HMAC", hash: "SHA-1" },
+    false,
+    ["sign"]
+  );
+  const sigBuf = await crypto.subtle.sign("HMAC", key, enc.encode(baseStr));
+  oauthParams.oauth_signature = btoa(String.fromCharCode(...new Uint8Array(sigBuf)));
+  const headerItems = Object.keys(oauthParams)
+    .sort()
+    .map((k) => `${oauthPercentEncode(k)}="${oauthPercentEncode(oauthParams[k])}"`);
+  return `OAuth ${headerItems.join(", ")}`;
+}
+
+function escapeHtml(text) {
+  return String(text ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
+
+function stripCdata(raw) {
+  const s = String(raw || "").trim();
+  if (s.startsWith("<![CDATA[") && s.endsWith("]]>")) {
+    return s.slice(9, -3).trim();
+  }
+  return decodeXmlEntities(s).replaceAll("&apos;", "'");
+}
+
+function cleanTagsCsv(...groups) {
+  const seen = new Set();
+  const out = [];
+  for (const g of groups) {
+    const parts = Array.isArray(g) ? g : String(g || "").split(",");
+    for (const rawTag of parts) {
+      const tag = String(rawTag || "").replaceAll("#", "").trim();
+      const low = tag.toLowerCase();
+      if (!tag || seen.has(low) || low.includes(FORBIDDEN_AFFILIATE_HOST)) continue;
+      seen.add(low);
+      out.push(tag);
+      if (out.length >= 8) return out.join(", ");
+    }
+  }
+  return out.join(", ");
+}
+
+function stripFeedUrls(text, titlePrefix = "") {
+  const lines = [];
+  for (const rawLine of String(text || "").split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line) continue;
+    if (
+      line.includes(FORBIDDEN_AFFILIATE_HOST) ||
+      line.includes("fluxixo.shop") ||
+      line.startsWith("Affiliate disclosure:")
+    ) {
+      continue;
+    }
+    lines.push(line);
+  }
+  let joined = lines.join(" ").trim();
+  if (titlePrefix && joined.startsWith(titlePrefix)) {
+    joined = joined.slice(titlePrefix.length).trim();
+  }
+  return joined;
+}
+
+function parseJournalRssItems(xmlText, siteOrigin) {
+  const items = [];
+  const itemRe = /<item\b[^>]*>([\s\S]*?)<\/item>/gi;
+  let m;
+  while ((m = itemRe.exec(String(xmlText || ""))) !== null) {
+    const block = m[1];
+    const titleM = /<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(block);
+    const guidM = /<guid\b[^>]*>([\s\S]*?)<\/guid>/i.exec(block);
+    const linkM = /<link\b[^>]*>([\s\S]*?)<\/link>/i.exec(block);
+    const descM = /<description\b[^>]*>([\s\S]*?)<\/description>/i.exec(block);
+    const mediaTagM = /<media:content\b([^>]*)>/i.exec(block);
+
+    const title = titleM ? stripCdata(titleM[1]) : "";
+    const rawGuid = guidM ? stripCdata(guidM[1]) : linkM ? stripCdata(linkM[1]).split("?")[0] : "";
+    if (!title || !rawGuid.startsWith(`${siteOrigin}/en/journal/`)) continue;
+
+    const slugMatch = /\/en\/journal\/([^/?#]+)\/?/.exec(rawGuid);
+    if (!slugMatch) continue;
+    const slug = slugMatch[1];
+
+    let imageUrl = "";
+    let imageWidth = 1000;
+    let imageHeight = 1500;
+    if (mediaTagM) {
+      const attrs = mediaTagM[1];
+      const urlM = /\burl="([^"]+)"/i.exec(attrs);
+      const wM = /\bwidth="(\d+)"/i.exec(attrs);
+      const hM = /\bheight="(\d+)"/i.exec(attrs);
+      imageUrl = urlM ? decodeXmlEntities(urlM[1]) : "";
+      if (wM) imageWidth = Number(wM[1]) || 1000;
+      if (hM) imageHeight = Number(hM[1]) || 1500;
+    }
+
+    let summary = descM ? stripCdata(descM[1]) : "";
+    summary = summary.replaceAll(SOCIAL_AFFILIATE_NOTICE, "").trim();
+
+    items.push({
+      key: `guide:${slug}`,
+      kind: "guide",
+      title,
+      summary,
+      source_url: rawGuid.split("?")[0],
+      cta: "Read the complete buying guide on FLUXIXO →",
+      image_url: imageUrl,
+      image_width: imageWidth,
+      image_height: imageHeight,
+      tags: cleanTagsCsv(["buying guide", "gear checklist", "smart finds", "fluxixo", "everyday tech"]),
+    });
+  }
+  return items;
+}
+
+function buildProductSocialCandidates(socialFeed, siteOrigin) {
+  const out = [];
+  for (const item of Array.isArray(socialFeed) ? socialFeed : []) {
+    const pid = String(item?.id || "").trim();
+    const enTitle = String(item?.en_title || "").trim();
+    const enUrl = String(item?.en_page_url || "").trim().split("?")[0];
+    const imageUrl = String(item?.image_url || "").trim();
+    if (!pid || !enTitle || !enUrl || !imageUrl || !enUrl.startsWith(`${siteOrigin}/`)) continue;
+    const enCat = String(item?.en_category || "Everyday Finds").trim();
+    const summary = stripFeedUrls(item?.en_text || "", `${enTitle} (${enCat})`);
+    out.push({
+      key: `product:${pid}`,
+      kind: "product",
+      title: `${enTitle} — ${enCat}`,
+      summary,
+      source_url: enUrl,
+      cta: "Read the full 4-part review on FLUXIXO →",
+      image_url: imageUrl,
+      image_width: 1000,
+      image_height: 1500,
+      tags: cleanTagsCsv(item?.tags || [], ["buying guide", "useful hardware", "fluxixo"]),
+    });
+  }
+  return out;
+}
+
+async function fetchSocialCandidates(siteOrigin) {
+  const headers = { "User-Agent": "FLUXIXO-Autopilot/1.0" };
+  const [feedRes, rssRes] = await Promise.all([
+    fetch(`${siteOrigin}/social-feed.json`, { headers }),
+    fetch(`${siteOrigin}/en/journal/rss.xml`, { headers }),
+  ]);
+  if (!feedRes.ok) {
+    throw new Error(`Failed to fetch /social-feed.json: HTTP ${feedRes.status}`);
+  }
+  if (!rssRes.ok) {
+    throw new Error(`Failed to fetch /en/journal/rss.xml: HTTP ${rssRes.status}`);
+  }
+  const [feedJson, rssXml] = await Promise.all([feedRes.json(), rssRes.text()]);
+  const products = buildProductSocialCandidates(feedJson, siteOrigin);
+  const guides = parseJournalRssItems(rssXml, siteOrigin);
+
+  const mixed = [];
+  let pi = 0;
+  let gi = 0;
+  while (pi < products.length || gi < guides.length) {
+    if (pi < products.length) mixed.push(products[pi++]);
+    if (gi < guides.length) mixed.push(guides[gi++]);
+  }
+  return mixed;
+}
+
+function buildTumblrNpfPayload(cand) {
+  const cleanUrl = String(cand.source_url || "").split("?")[0];
+  const targetUrl = `${cleanUrl}?utm_source=tumblr&utm_medium=organic`;
+  const blocks = [
+    { type: "text", subtype: "heading1", text: String(cand.title || "") },
+  ];
+  if (cand.image_url) {
+    blocks.push({
+      type: "image",
+      media: [
+        {
+          url: cand.image_url,
+          type: cand.image_url.toLowerCase().endsWith(".png") ? "image/png" : "image/jpeg",
+          width: Number(cand.image_width || 1000),
+          height: Number(cand.image_height || 1500),
+        },
+      ],
+      alt_text: String(cand.title || ""),
+    });
+  }
+  if (cand.summary) {
+    blocks.push({ type: "text", text: String(cand.summary) });
+  }
+  const cta = String(cand.cta || "Read more on FLUXIXO →");
+  blocks.push({
+    type: "text",
+    text: cta,
+    formatting: [{ start: 0, end: cta.length, type: "link", url: targetUrl }],
+  });
+  blocks.push({
+    type: "text",
+    text: SOCIAL_AFFILIATE_NOTICE,
+    formatting: [{ start: 0, end: SOCIAL_AFFILIATE_NOTICE.length, type: "italic" }],
+  });
+
+  const payload = {
+    state: "published",
+    tags: String(cand.tags || "fluxixo"),
+    source_url: cleanUrl,
+    content: blocks,
+  };
+  if (JSON.stringify(payload).includes(FORBIDDEN_AFFILIATE_HOST)) {
+    throw new Error(`Forbidden affiliate link leaked into Tumblr payload for ${cand.key}`);
+  }
+  return payload;
+}
+
+function buildWpcomPostPayload(cand, featuredMediaId = null) {
+  const cleanUrl = String(cand.source_url || "").split("?")[0];
+  const targetUrl = `${cleanUrl}?utm_source=wordpress&utm_medium=organic`;
+  const htmlParts = [];
+  if (cand.image_url) {
+    htmlParts.push(
+      `<figure><img src="${escapeHtml(cand.image_url)}" alt="${escapeHtml(cand.title)}" /></figure>`
+    );
+  }
+  if (cand.summary) {
+    htmlParts.push(`<p>${escapeHtml(cand.summary)}</p>`);
+  }
+  htmlParts.push(
+    `<p><a href="${escapeHtml(targetUrl)}" rel="noopener">${escapeHtml(cand.cta)}</a></p>`
+  );
+  htmlParts.push(`<p><em>${escapeHtml(SOCIAL_AFFILIATE_NOTICE)}</em></p>`);
+
+  const payload = {
+    title: String(cand.title || ""),
+    content: htmlParts.join("\n"),
+    status: "publish",
+    categories: [cand.kind === "guide" ? "Buying Guides" : "Everyday Finds"],
+    tags: String(cand.tags || "fluxixo"),
+  };
+  if (featuredMediaId !== null && String(featuredMediaId).trim()) {
+    payload.featured_image = String(featuredMediaId).trim();
+  }
+  if (JSON.stringify(payload).includes(FORBIDDEN_AFFILIATE_HOST)) {
+    throw new Error(`Forbidden affiliate link leaked into WordPress.com payload for ${cand.key}`);
+  }
+  return payload;
+}
+
+function hasTumblrAuth(env) {
+  return Boolean(
+    String(env.TUMBLR_CONSUMER_KEY || "").trim() &&
+      String(env.TUMBLR_CONSUMER_SECRET || "").trim() &&
+      String(env.TUMBLR_TOKEN || "").trim() &&
+      String(env.TUMBLR_TOKEN_SECRET || "").trim()
+  );
+}
+
+function hasWpcomAuth(env) {
+  return Boolean(
+    String(env.WPCOM_SITE || "").trim() && String(env.WPCOM_ACCESS_TOKEN || "").trim()
+  );
+}
+
+async function publishToTumblr(env, cand) {
+  const blog = String(env.TUMBLR_BLOG || "fluxixo.tumblr.com").trim();
+  const endpoint = `https://api.tumblr.com/v2/blog/${encodeURIComponent(blog)}/posts`;
+  const payload = buildTumblrNpfPayload(cand);
+  const auth = await buildTumblrOAuth1Header("POST", endpoint, {
+    consumerKey: env.TUMBLR_CONSUMER_KEY,
+    consumerSecret: env.TUMBLR_CONSUMER_SECRET,
+    token: env.TUMBLR_TOKEN,
+    tokenSecret: env.TUMBLR_TOKEN_SECRET,
+  });
+  const res = await fetch(endpoint, {
+    method: "POST",
+    headers: {
+      Authorization: auth,
+      "Content-Type": "application/json; charset=utf-8",
+      Accept: "application/json",
+      "User-Agent": "FLUXIXO-Autopilot/1.0",
+    },
+    body: JSON.stringify(payload),
+  });
+  const text = await res.text();
+  if (!res.ok) {
+    throw new Error(`Tumblr HTTP ${res.status}: ${text.slice(0, 240)}`);
+  }
+  let parsed = {};
+  try {
+    parsed = JSON.parse(text);
+  } catch {
+    parsed = {};
+  }
+  const r = parsed?.response || {};
+  const remoteId = String(r.id_string || r.id || "");
+  const remoteUrl = String(r.post_url || (remoteId ? `https://www.tumblr.com/fluxixo/${remoteId}` : ""));
+  return { remote_id: remoteId, remote_url: remoteUrl };
+}
+
+async function publishToWpcom(env, cand) {
+  const site = encodeURIComponent(String(env.WPCOM_SITE || "").trim());
+  const bearerHeaders = {
+    Authorization: `Bearer ${String(env.WPCOM_ACCESS_TOKEN || "").trim()}`,
+    "Content-Type": "application/json; charset=utf-8",
+    Accept: "application/json",
+    "User-Agent": "FLUXIXO-Autopilot/1.0",
+  };
+  let featuredMediaId = null;
+  if (cand.image_url) {
+    try {
+      const mediaRes = await fetch(
+        `https://public-api.wordpress.com/rest/v1.1/sites/${site}/media/new`,
+        {
+          method: "POST",
+          headers: bearerHeaders,
+          body: JSON.stringify({ media_urls: [cand.image_url] }),
+        }
+      );
+      if (mediaRes.ok) {
+        const mediaJson = await mediaRes.json();
+        const firstId = mediaJson?.media?.[0]?.ID;
+        if (firstId !== undefined && firstId !== null) {
+          featuredMediaId = String(firstId);
+        }
+      }
+    } catch {
+      featuredMediaId = null;
+    }
+  }
+  const payload = buildWpcomPostPayload(cand, featuredMediaId);
+  const res = await fetch(
+    `https://public-api.wordpress.com/rest/v1.1/sites/${site}/posts/new`,
+    {
+      method: "POST",
+      headers: bearerHeaders,
+      body: JSON.stringify(payload),
+    }
+  );
+  const text = await res.text();
+  if (!res.ok) {
+    throw new Error(`WordPress.com HTTP ${res.status}: ${text.slice(0, 240)}`);
+  }
+  const parsed = JSON.parse(text);
+  return {
+    remote_id: String(parsed?.ID || ""),
+    remote_url: String(parsed?.URL || parsed?.short_URL || ""),
+  };
+}
+
+async function runDailySocialAutopost(
+  env,
+  {
+    israelToday = localDay(new Date(), DROP_TZ),
+    source = "cron",
+    dryRun = false,
+    force = false,
+    platforms = ["tumblr", "wpcom"],
+  } = {}
+) {
+  const wantTumblr = platforms.includes("tumblr") && hasTumblrAuth(env);
+  const wantWpcom = platforms.includes("wpcom") && hasWpcomAuth(env);
+  if (!wantTumblr && !wantWpcom) {
+    return { ok: true, skipped: true, reason: "no_social_credentials", israel_today: israelToday };
+  }
+
+  const rowsRes = await env.DB.prepare(
+    "SELECT platform, item_key, published_day FROM social_posts"
+  ).all();
+  const postedByPlatform = { tumblr: new Set(), wpcom: new Set() };
+  const daysByPlatform = { tumblr: new Set(), wpcom: new Set() };
+  for (const row of rowsRes?.results || []) {
+    if (postedByPlatform[row.platform]) {
+      postedByPlatform[row.platform].add(row.item_key);
+      daysByPlatform[row.platform].add(row.published_day);
+    }
+  }
+
+  const results = {};
+  const pendingPlatforms = [];
+  if (wantTumblr) {
+    if (!force && daysByPlatform.tumblr.has(israelToday)) {
+      results.tumblr = { ok: true, skipped: true, reason: "already_posted_today" };
+    } else {
+      pendingPlatforms.push("tumblr");
+    }
+  }
+  if (wantWpcom) {
+    if (!force && daysByPlatform.wpcom.has(israelToday)) {
+      results.wpcom = { ok: true, skipped: true, reason: "already_posted_today" };
+    } else {
+      pendingPlatforms.push("wpcom");
+    }
+  }
+
+  if (pendingPlatforms.length === 0) {
+    return {
+      ok: true,
+      skipped: true,
+      reason: "already_posted_today",
+      israel_today: israelToday,
+      source,
+      results,
+    };
+  }
+
+  const siteOrigin = String(env.SITE_ORIGIN || "https://www.fluxixo.shop").replace(/\/+$/, "");
+  const candidates = await fetchSocialCandidates(siteOrigin);
+  let overallOk = true;
+
+  for (const platform of pendingPlatforms) {
+    const nextCand = candidates.find((c) => !postedByPlatform[platform].has(c.key));
+    if (!nextCand) {
+      results[platform] = { ok: true, skipped: true, reason: "no_unposted_candidates" };
+      continue;
+    }
+    if (dryRun) {
+      results[platform] = {
+        ok: true,
+        dry_run: true,
+        item_key: nextCand.key,
+        source_url: nextCand.source_url,
+      };
+      continue;
+    }
+    try {
+      const posted =
+        platform === "tumblr"
+          ? await publishToTumblr(env, nextCand)
+          : await publishToWpcom(env, nextCand);
+      const nowIso = new Date().toISOString();
+      await env.DB.prepare(
+        "INSERT OR IGNORE INTO social_posts (platform, item_key, source_url, remote_id, remote_url, published_day, published_at) VALUES (?, ?, ?, ?, ?, ?, ?)"
+      )
+        .bind(
+          platform,
+          nextCand.key,
+          nextCand.source_url,
+          posted.remote_id || null,
+          posted.remote_url || null,
+          israelToday,
+          nowIso
+        )
+        .run();
+      results[platform] = {
+        ok: true,
+        skipped: false,
+        item_key: nextCand.key,
+        source_url: nextCand.source_url,
+        remote_id: posted.remote_id,
+        remote_url: posted.remote_url,
+      };
+    } catch (err) {
+      overallOk = false;
+      results[platform] = {
+        ok: false,
+        skipped: false,
+        item_key: nextCand.key,
+        error: err instanceof Error ? err.message : String(err),
+      };
+    }
+  }
+
+  const allSkipped = pendingPlatforms.every((p) => results[p]?.skipped);
+  return {
+    ok: overallOk,
+    skipped: allSkipped,
+    dry_run: Boolean(dryRun),
+    israel_today: israelToday,
+    source,
+    results,
+  };
+}
+
+async function handleSocialPublish(request, env) {
+  let body = {};
+  try {
+    const text = await request.text();
+    if (text.trim()) body = JSON.parse(text);
+  } catch {
+    return jsonResponse({ ok: false, error: "Invalid JSON body" }, 400, NO_STORE);
+  }
+  const dryRun = Boolean(body?.dry_run);
+  const force = Boolean(body?.force);
+  const platforms = Array.isArray(body?.platforms) ? body.platforms : ["tumblr", "wpcom"];
+  const israelToday = localDay(new Date(), DROP_TZ);
+
+  let report;
+  try {
+    report = await runDailySocialAutopost(env, {
+      israelToday,
+      source: "api",
+      dryRun,
+      force,
+      platforms,
+    });
+  } catch (err) {
+    return jsonResponse(
+      { ok: false, error: err instanceof Error ? err.message : String(err) },
+      502,
+      NO_STORE
+    );
+  }
+
+  if (!dryRun && !report.skipped) {
+    await env.DB.prepare(
+      "INSERT INTO cron_runs (cron, action, status, details_json, ran_at) VALUES (?, ?, ?, ?, ?)"
+    )
+      .bind(
+        "manual-api",
+        "social_autopost",
+        report.ok ? "ok" : "partial_error",
+        JSON.stringify(report),
+        new Date().toISOString()
+      )
+      .run();
+  }
+  return jsonResponse(report, report.ok ? 200 : 502, NO_STORE);
+}
+
 const PROTECTED_POST_HANDLERS = new Map([
   ["/api/generate-cutout", handleGenerateCutout],
   ["/api/describe-product", handleDescribeProduct],
@@ -2089,6 +2689,7 @@ const PROTECTED_POST_HANDLERS = new Map([
   ["/api/seo-sync", handleSeoSync],
   ["/api/catalog-sync", handleCatalogSync],
   ["/api/review-media", handleReviewMedia],
+  ["/api/social-publish", handleSocialPublish],
 ]);
 
 export default {
