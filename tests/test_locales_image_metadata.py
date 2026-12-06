@@ -147,6 +147,17 @@ class LocalesImageMetadataTests(unittest.TestCase):
             r'\.js\s+\.rv\s*,\s*\.js\s+\.day-slides\.rv\s*\{[^}]*opacity\s*:\s*1[^}]*transform\s*:\s*none',
         )
 
+    def test_mobile_overflow_and_grid_invariants(self):
+        css = (REDESIGN_DIR / 'static' / 'style.css').read_text(encoding='utf-8')
+        self.assertRegex(css, r'html\s*\{[^}]*overflow-x\s*:\s*clip')
+        self.assertRegex(css, r'body\s*\{[^}]*overflow-x\s*:\s*clip')
+        self.assertRegex(css, r'\.card\s*\{[^}]*contain-intrinsic-size\s*:\s*none\s+260px')
+        self.assertNotRegex(css, r'\.card\s*\{[^}]*contain-intrinsic-size\s*:\s*260px\s*[;}]')
+        self.assertRegex(css, r'\.grid\s*\{[^}]*grid-template-columns\s*:\s*repeat\(2\s*,\s*minmax\(0\s*,\s*1fr\)\)')
+        self.assertRegex(css, r'\.js\s+\.langs\s*\{[^}]*grid-template-columns\s*:\s*repeat\(2\s*,\s*minmax\(0\s*,\s*1fr\)\)')
+        self.assertRegex(css, r'ul\.grid\s*\{[^}]*list-style\s*:\s*none')
+        self.assertRegex(css, r'ul\.grid\s*\{[^}]*grid-template-columns\s*:\s*minmax\(0\s*,\s*1fr\)')
+
 
 if __name__ == '__main__':
     unittest.main()
