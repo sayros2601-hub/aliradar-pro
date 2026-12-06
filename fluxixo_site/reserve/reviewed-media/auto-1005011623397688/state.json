@@ -120,11 +120,11 @@
   ],
   "created_at": 1796472218.5386405,
   "deferrals": 1,
-  "lease_owner": null,
+  "lease_owner": "5859e89d58664f498d5c2f7af0a6a11d",
   "lease_until": 0,
-  "status": "waiting",
+  "status": "stopped",
   "next_attempt": 0,
-  "source_refresh_after": 1796558621.022212,
+  "source_refresh_after": 1796643163.3334005,
   "source_version": "e4a922e17f7315e11d7664578ddc0f77edfe03ecb1c3532ad25c54386c454e12",
   "effort_versions": {
     "e4a922e17f7315e11d7664578ddc0f77edfe03ecb1c3532ad25c54386c454e12": [
@@ -254,7 +254,7 @@
         "Blurry video screengrab with strong motion blur, cluttered background, and cropped framing."
       ]
     },
-    "at": 1796484031.861694
+    "at": 1796556763.7958364
   },
   "error": null
 }

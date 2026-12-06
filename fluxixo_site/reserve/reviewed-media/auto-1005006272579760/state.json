@@ -1,0 +1,397 @@
+{
+  "input_key": "b57f506fbbd182836ef4bef584c7037d63bc023407482bea19600a74476be3c8",
+  "product_id": "1005006272579760",
+  "id": "auto-1005006272579760",
+  "source_title_sha256": "63fe7562a0c5b84e44ff60b23578487175e54827a294bd17df9c28aac66c4852",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7fa7bf397eb0493baf7a7be8a4a3cd86r.jpg",
+      "file": "reference-f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164.png",
+      "sha256": "f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164",
+      "original_sha256": "a8546d27d59cbb14a6b22de35f0a05c7c0a847c90f7c276d326ac4952b9c70aa"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9bd4ea6d6454496b8a176ca1a90a7a49w.png",
+      "file": "reference-06ae3f4499bf8c87ffc7bf297304e59ae64e37cbcc9bc00f765009dcf1250975.png",
+      "sha256": "06ae3f4499bf8c87ffc7bf297304e59ae64e37cbcc9bc00f765009dcf1250975",
+      "original_sha256": "89fde9d9e75e6d8c2ed41b3ea62a43591b2ebb6b65201d4aaf0e6eb75029831e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8df78799e4e04921b1b2e3d5df3a874bs.png",
+      "file": "reference-6fe7429ec6869c24e88cd018f0b645f32a54790e95e76f253ed1da945c0d2fe3.png",
+      "sha256": "6fe7429ec6869c24e88cd018f0b645f32a54790e95e76f253ed1da945c0d2fe3",
+      "original_sha256": "6c2448a7c37413bd0e7367b0c036eed2b5ff5b20350fa54d28b9344dafc13567"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3cb31548c7664fe6abd92b277a16d454s.png",
+      "file": "reference-e9e5281890e109b98734994fce026bce5f37b60454038132a0d292414e7cce20.png",
+      "sha256": "e9e5281890e109b98734994fce026bce5f37b60454038132a0d292414e7cce20",
+      "original_sha256": "1c4158295c9afa02346cc857275882d260d6daaa52f2845d146e71ec8bbea69c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S655a304214dd4b5bbf7251fe126100cdf.jpg",
+      "file": "reference-142a8876d62b51350f7b915b30bab76837710c75cd79b89df2c2a945571e807a.png",
+      "sha256": "142a8876d62b51350f7b915b30bab76837710c75cd79b89df2c2a945571e807a",
+      "original_sha256": "752889fe3ca08512bb591695dfaf04ba572b0059ea6217f1765d28bb93dde8a2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/See763d77cadb4ae8969b5f308712dfb6i.jpg",
+      "file": "reference-0cec9d45dc169ff9b075b4f26a26eb53bb51343dd6c7649c5a3173cc2cea1b5d.png",
+      "sha256": "0cec9d45dc169ff9b075b4f26a26eb53bb51343dd6c7649c5a3173cc2cea1b5d",
+      "original_sha256": "9ae02d0790ef8b24ad574e2bee8c3b9b1de191b3e888bd90684f566f261ac91e"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7fa7bf397eb0493baf7a7be8a4a3cd86r.jpg",
+      "file": "reference-f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164.png",
+      "sha256": "f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164",
+      "original_sha256": "a8546d27d59cbb14a6b22de35f0a05c7c0a847c90f7c276d326ac4952b9c70aa",
+      "material_sha256": "8ef85a430f0ddb63ca3b9fc58bac51e08488885742c08f2c18bb710d0488f60c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9bd4ea6d6454496b8a176ca1a90a7a49w.png",
+      "file": "reference-06ae3f4499bf8c87ffc7bf297304e59ae64e37cbcc9bc00f765009dcf1250975.png",
+      "sha256": "06ae3f4499bf8c87ffc7bf297304e59ae64e37cbcc9bc00f765009dcf1250975",
+      "original_sha256": "89fde9d9e75e6d8c2ed41b3ea62a43591b2ebb6b65201d4aaf0e6eb75029831e",
+      "material_sha256": "578a043a2bd75ffb8a9890cf0a32ed7776b4d827729b5208d83fbc96ed532c80"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8df78799e4e04921b1b2e3d5df3a874bs.png",
+      "file": "reference-6fe7429ec6869c24e88cd018f0b645f32a54790e95e76f253ed1da945c0d2fe3.png",
+      "sha256": "6fe7429ec6869c24e88cd018f0b645f32a54790e95e76f253ed1da945c0d2fe3",
+      "original_sha256": "6c2448a7c37413bd0e7367b0c036eed2b5ff5b20350fa54d28b9344dafc13567",
+      "material_sha256": "c321bc14fa9de92687d0207c457253cf37e1451d2235a09cc3e5400b853ff47b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3cb31548c7664fe6abd92b277a16d454s.png",
+      "file": "reference-e9e5281890e109b98734994fce026bce5f37b60454038132a0d292414e7cce20.png",
+      "sha256": "e9e5281890e109b98734994fce026bce5f37b60454038132a0d292414e7cce20",
+      "original_sha256": "1c4158295c9afa02346cc857275882d260d6daaa52f2845d146e71ec8bbea69c",
+      "material_sha256": "825034a11acba4a1f9df5f2647a7537f7bef313cb5fb063a72a741caff91a71b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S655a304214dd4b5bbf7251fe126100cdf.jpg",
+      "file": "reference-142a8876d62b51350f7b915b30bab76837710c75cd79b89df2c2a945571e807a.png",
+      "sha256": "142a8876d62b51350f7b915b30bab76837710c75cd79b89df2c2a945571e807a",
+      "original_sha256": "752889fe3ca08512bb591695dfaf04ba572b0059ea6217f1765d28bb93dde8a2",
+      "material_sha256": "4a65154149e75d8b7fa71fe66ee29157e45d42db5209560dcbc94f45a4802f3a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/See763d77cadb4ae8969b5f308712dfb6i.jpg",
+      "file": "reference-0cec9d45dc169ff9b075b4f26a26eb53bb51343dd6c7649c5a3173cc2cea1b5d.png",
+      "sha256": "0cec9d45dc169ff9b075b4f26a26eb53bb51343dd6c7649c5a3173cc2cea1b5d",
+      "original_sha256": "9ae02d0790ef8b24ad574e2bee8c3b9b1de191b3e888bd90684f566f261ac91e",
+      "material_sha256": "82e7e56f43d55a2b26eb35cbfccf69bc902c180beda90556a5c689169447c115"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-0cec9d45dc169ff9b075b4f26a26eb53bb51343dd6c7649c5a3173cc2cea1b5d.png",
+      "source_sha256": "0cec9d45dc169ff9b075b4f26a26eb53bb51343dd6c7649c5a3173cc2cea1b5d",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/See763d77cadb4ae8969b5f308712dfb6i.jpg",
+      "original_sha256": "9ae02d0790ef8b24ad574e2bee8c3b9b1de191b3e888bd90684f566f261ac91e",
+      "output_file": "hero-48907801dabd2b7f4ee0c8a94690dda6683a70d23646c1ebb736b4fa22fbcaf8.webp",
+      "image_sha256": "48907801dabd2b7f4ee0c8a94690dda6683a70d23646c1ebb736b4fa22fbcaf8",
+      "metrics": {
+        "fg_width": 964,
+        "fg_height": 798,
+        "fg_max_side": 964,
+        "fg_min_side": 798,
+        "upscale_ratio": 0.923,
+        "sharpness": 30.931,
+        "fg_mean_luma": 89.7,
+        "fg_luma_std": 58.79,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.034,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164",
+      "source_title_sha256": "63fe7562a0c5b84e44ff60b23578487175e54827a294bd17df9c28aac66c4852",
+      "reviewed_at": 1796557935.0780463
+    },
+    {
+      "generation_attempts": {
+        "f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Severed disembodied hand floating in the frame as a detached collage element",
+          "Invented extra handheld tool shown working on a PCB while both the soldering iron and hot air gun remain docked in their stands",
+          "Altered brand name marking ('OCD' instead of 'JCD') and garbled panel text",
+          "Hot air gun features an incorrect white bulb tip instead of the metal nozzle"
+        ],
+        "reasons": [
+          "Image 3 includes a floating, severed hand working on a PCB as an unnatural collage inset.",
+          "Both the hot air rework gun and the soldering iron remain docked at the station, making the floating in-use tool redundant and contradictory.",
+          "The brand marking is distorted from 'JCD' to 'OCD', and the front panel labels are illegible gibberish.",
+          "The hot air gun nozzle is misshapen with an inaccurate white bulb tip."
+        ]
+      },
+      "rejected_images": [
+        "4ba0ef6b0939e494904ed33e8dac4ea333d727d9a58c488d459090fbff99b520",
+        "07cff6aa28c7dd86f7596ba548ee48901e0ac90aa4ea29953319c0d22eaabf47"
+      ],
+      "rejected_sources": [
+        "e9e5281890e109b98734994fce026bce5f37b60454038132a0d292414e7cce20",
+        "f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
+    },
+    {}
+  ],
+  "created_at": 1796557746.9112084,
+  "deferrals": 0,
+  "lease_owner": "e6826fe80172415ab599efe8caa86738",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796644149.4706175,
+  "source_version": "6bb051cfd39b35efc5e9feb5b3da9e65c2770f5835f8460bf6cfadd00aa35ac4",
+  "effort_versions": {
+    "6bb051cfd39b35efc5e9feb5b3da9e65c2770f5835f8460bf6cfadd00aa35ac4": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "0cec9d45dc169ff9b075b4f26a26eb53bb51343dd6c7649c5a3173cc2cea1b5d",
+            "at": 1796557758.4275775,
+            "code": "pending_review",
+            "image_sha256": "48907801dabd2b7f4ee0c8a94690dda6683a70d23646c1ebb736b4fa22fbcaf8"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "e9e5281890e109b98734994fce026bce5f37b60454038132a0d292414e7cce20",
+            "at": 1796557935.3116684,
+            "code": "pending_review",
+            "image_sha256": "4ba0ef6b0939e494904ed33e8dac4ea333d727d9a58c488d459090fbff99b520"
+          },
+          {
+            "source_sha256": "f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164",
+            "at": 1796558051.8514872,
+            "code": "pending_review",
+            "image_sha256": "07cff6aa28c7dd86f7596ba548ee48901e0ac90aa4ea29953319c0d22eaabf47"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "48907801dabd2b7f4ee0c8a94690dda6683a70d23646c1ebb736b4fa22fbcaf8": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "4ba0ef6b0939e494904ed33e8dac4ea333d727d9a58c488d459090fbff99b520": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "severely broken cutout with large portions of the handle erased where the hand was removed",
+          "detached floating connector fragment floating beside the nozzle",
+          "main soldering station and application context (circuit board) completely removed, failing to show the application role"
+        ],
+        "reasons": [
+          "The image is a severely broken cutout showing only detached fragments of the heat gun and plug.",
+          "Erasing the hand and board from the reference shot left a jagged, incomplete tool body and floating parts.",
+          "The requested application role is not fulfilled as the product is not shown in use."
+        ]
+      }
+    },
+    "07cff6aa28c7dd86f7596ba548ee48901e0ac90aa4ea29953319c0d22eaabf47": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Severed disembodied hand floating in the frame as a detached collage element",
+          "Invented extra handheld tool shown working on a PCB while both the soldering iron and hot air gun remain docked in their stands",
+          "Altered brand name marking ('OCD' instead of 'JCD') and garbled panel text",
+          "Hot air gun features an incorrect white bulb tip instead of the metal nozzle"
+        ],
+        "reasons": [
+          "Image 3 includes a floating, severed hand working on a PCB as an unnatural collage inset.",
+          "Both the hot air rework gun and the soldering iron remain docked at the station, making the floating in-use tool redundant and contradictory.",
+          "The brand marking is distorted from 'JCD' to 'OCD', and the front panel labels are illegible gibberish.",
+          "The hot air gun nozzle is misshapen with an inaccurate white bulb tip."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7fa7bf397eb0493baf7a7be8a4a3cd86r.jpg",
+    "file": "reference-f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164.png",
+    "sha256": "f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164",
+    "original_sha256": "a8546d27d59cbb14a6b22de35f0a05c7c0a847c90f7c276d326ac4952b9c70aa"
+  },
+  "gallery_plan": {
+    "source_version": "6bb051cfd39b35efc5e9feb5b3da9e65c2770f5835f8460bf6cfadd00aa35ac4",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black rectangular dual-display soldering station with dual rotary knobs, power switches, attached black hot air gun handle with metal nozzle, and separate black soldering iron stand with yellow sponge.",
+    "cutout_risks": "Dark black housing against white background may cause edge blending; thin black cables and cords require careful boundary masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of the complete JCD 8586D black soldering station unit with hot air gun docked and soldering iron on stand, clean white background, sharp focus, vibrant LED digital display.",
+      "application": "Close-up action shot of the JCD 8586D hot air gun being used precisely on a blue electronic circuit board PCB, clean studio lighting, realistic soldering environment.",
+      "result": "Professional product display showing the JCD 8586D soldering station neatly assembled on a clean white surface with all accessories arranged symmetrically around it, studio lighting."
+    },
+    "by_sha": {
+      "f0a7445d8e6dfda88aba3e8f65ba8e0db2c3d1ca5570b51ebd21ba8c2e651164": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Complete bundle flat lay showing the main station and all included accessories on a white background with a small brand logo overlay."
+      },
+      "06ae3f4499bf8c87ffc7bf297304e59ae64e37cbcc9bc00f765009dcf1250975": {
+        "score": 3.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature breakdown spec poster featuring numbered callouts and a descriptive instruction box at the bottom."
+      },
+      "6fe7429ec6869c24e88cd018f0b645f32a54790e95e76f253ed1da945c0d2fe3": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional marketing banner with large text overlays, temperature callouts, and nozzle dimensions inset."
+      },
+      "e9e5281890e109b98734994fce026bce5f37b60454038132a0d292414e7cce20": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear application photo showing the hot air gun actively being used on an electronic circuit board."
+      },
+      "142a8876d62b51350f7b915b30bab76837710c75cd79b89df2c2a945571e807a": {
+        "score": 3.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Marketing promo graphic focused on the soldering iron wand with prominent text and icon overlays."
+      },
+      "0cec9d45dc169ff9b075b4f26a26eb53bb51343dd6c7649c5a3173cc2cea1b5d": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Pristine, uncropped studio shot of the fully assembled JCD 8586D soldering station with no text overlays."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "6bb051cfd39b35efc5e9feb5b3da9e65c2770f5835f8460bf6cfadd00aa35ac4",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "identity",
+        "shape",
+        "completeness",
+        "markings",
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 includes a floating, severed hand working on a PCB as an unnatural collage inset.",
+        "Both the hot air rework gun and the soldering iron remain docked at the station, making the floating in-use tool redundant and contradictory.",
+        "The brand marking is distorted from 'JCD' to 'OCD', and the front panel labels are illegible gibberish.",
+        "The hot air gun nozzle is misshapen with an inaccurate white bulb tip."
+      ],
+      "materializations": 2
+    },
+    "at": 1796558250.8254552
+  }
+}

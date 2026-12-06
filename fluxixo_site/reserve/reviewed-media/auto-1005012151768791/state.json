@@ -1,0 +1,372 @@
+{
+  "input_key": "ca78e71d7339e4b98caf9c6ef7d03bff8d38c996792b073b9725c461e5c9be21",
+  "product_id": "1005012151768791",
+  "id": "auto-1005012151768791",
+  "source_title_sha256": "2290fa9b65dad97f64f5e53a68f8db799896c4e37910e010d6cbf32d13d37d77",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S39a6c9628c094e3ca54d9482c0d9ce97P.jpg",
+      "file": "reference-21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c.png",
+      "sha256": "21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c",
+      "original_sha256": "14760521cc01604077c3a8c1d7c160619b9e0476a13accb617e9f15a67cadffa"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4f778a051da4c0ea7b71c4bbd6308d3V.jpg",
+      "file": "reference-fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87.png",
+      "sha256": "fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87",
+      "original_sha256": "b57978ce837cd632e45a470583677438865a5eec2fcaab2e88daf2cbc8b42bf3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa74506afd73b4162813c64c00aecace80.jpg",
+      "file": "reference-f8d93dc2a73bb453e40856950dd1f4e1d8134b4f5bad20a350782d7e5ca2a004.png",
+      "sha256": "f8d93dc2a73bb453e40856950dd1f4e1d8134b4f5bad20a350782d7e5ca2a004",
+      "original_sha256": "bdd290ab0a20ca94f3ce7c80f9fe094b9755fbf3e0416abf5ede67814c2b5ecd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1c3fe7acaa004a189bbadf456b907926K.jpg",
+      "file": "reference-22aac782dc46abe826031deede0db29c8a2f2f1d6a249bbd91a4277ca78755ce.png",
+      "sha256": "22aac782dc46abe826031deede0db29c8a2f2f1d6a249bbd91a4277ca78755ce",
+      "original_sha256": "6a56391316a460b8b707da7aa43700469212943fdba947288110fcda2cfdd7fe"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Secf889218a9742c3ab521542aea277e6C.jpg",
+      "file": "reference-0fc6ad7f695398cdabd9a88995ac24cc63bc9bab840094e934d3eb70d7951014.png",
+      "sha256": "0fc6ad7f695398cdabd9a88995ac24cc63bc9bab840094e934d3eb70d7951014",
+      "original_sha256": "43e5b4f16be642eb374f1305ca067dd24344b72af5c22bb108be3611ac0fbbbf"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S39a6c9628c094e3ca54d9482c0d9ce97P.jpg",
+      "file": "reference-21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c.png",
+      "sha256": "21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c",
+      "original_sha256": "14760521cc01604077c3a8c1d7c160619b9e0476a13accb617e9f15a67cadffa",
+      "material_sha256": "95bbad18872adca0ad55f334e15e3898a5c23b5ca03f419cf5ad6f4e6b0e9717"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4f778a051da4c0ea7b71c4bbd6308d3V.jpg",
+      "file": "reference-fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87.png",
+      "sha256": "fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87",
+      "original_sha256": "b57978ce837cd632e45a470583677438865a5eec2fcaab2e88daf2cbc8b42bf3",
+      "material_sha256": "183ede516ce3ee8961d48efe04d05ab5a73820cac7375cf66704d02aafd5bcb9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa74506afd73b4162813c64c00aecace80.jpg",
+      "file": "reference-f8d93dc2a73bb453e40856950dd1f4e1d8134b4f5bad20a350782d7e5ca2a004.png",
+      "sha256": "f8d93dc2a73bb453e40856950dd1f4e1d8134b4f5bad20a350782d7e5ca2a004",
+      "original_sha256": "bdd290ab0a20ca94f3ce7c80f9fe094b9755fbf3e0416abf5ede67814c2b5ecd",
+      "material_sha256": "938d5da11820f1c46b05032962fa19bdb5d58b0565e1ac14ef6327b5da0de14f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1c3fe7acaa004a189bbadf456b907926K.jpg",
+      "file": "reference-22aac782dc46abe826031deede0db29c8a2f2f1d6a249bbd91a4277ca78755ce.png",
+      "sha256": "22aac782dc46abe826031deede0db29c8a2f2f1d6a249bbd91a4277ca78755ce",
+      "original_sha256": "6a56391316a460b8b707da7aa43700469212943fdba947288110fcda2cfdd7fe",
+      "material_sha256": "70b127fb8ea57c0afd7cf192090877a246e6ca370f53f27024d615dad6d71cce"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Secf889218a9742c3ab521542aea277e6C.jpg",
+      "file": "reference-0fc6ad7f695398cdabd9a88995ac24cc63bc9bab840094e934d3eb70d7951014.png",
+      "sha256": "0fc6ad7f695398cdabd9a88995ac24cc63bc9bab840094e934d3eb70d7951014",
+      "original_sha256": "43e5b4f16be642eb374f1305ca067dd24344b72af5c22bb108be3611ac0fbbbf",
+      "material_sha256": "82d9ed5a80ab29c3600eb02dc7f346e668b88dac755db8b82d44163fc7cd9b52"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The hero image presents the handheld arc welding machine cleanly cutout on the inspection background.",
+          "All components, cables, clamp, and welding rod match the reference product faithfully."
+        ]
+      },
+      "source_file": "reference-21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c.png",
+      "source_sha256": "21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S39a6c9628c094e3ca54d9482c0d9ce97P.jpg",
+      "original_sha256": "14760521cc01604077c3a8c1d7c160619b9e0476a13accb617e9f15a67cadffa",
+      "output_file": "hero-b58c5a1e2ec1dd974d0398ebf3ba42f38c3dabcbab2395722501352c6f1105ce.webp",
+      "image_sha256": "b58c5a1e2ec1dd974d0398ebf3ba42f38c3dabcbab2395722501352c6f1105ce",
+      "metrics": {
+        "fg_width": 1040,
+        "fg_height": 618,
+        "fg_max_side": 1040,
+        "fg_min_side": 618,
+        "upscale_ratio": 0.856,
+        "sharpness": 44.609,
+        "fg_mean_luma": 88.42,
+        "fg_luma_std": 68.42,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.014,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The hero image presents the handheld arc welding machine cleanly cutout on the inspection background.",
+          "All components, cables, clamp, and welding rod match the reference product faithfully."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c",
+      "source_title_sha256": "2290fa9b65dad97f64f5e53a68f8db799896c4e37910e010d6cbf32d13d37d77",
+      "reviewed_at": 1796556997.872887
+    },
+    {
+      "generation_attempts": {
+        "fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87": 2
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body cropped away or erased leaving only floating detached fragments",
+          "visibly broken cutout and deformed product parts"
+        ],
+        "reasons": [
+          "The welding tool is dismembered into floating, distorted fragments rather than showing the complete product in use.",
+          "The cutout is broken and cobbled together from collage artifacts, resulting in an unrecognizable and nonsensical presentation."
+        ]
+      },
+      "rejected_images": [
+        "f5e941f8a2ea3120de227298c7266c1f516bbacbdfdc24af8ee53b4f8cf6214e",
+        "644802141fb4d4f40f1f569c6977fe25195532db25906f6fd67787f081b7944a"
+      ],
+      "rejected_sources": [
+        "fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
+    },
+    {}
+  ],
+  "created_at": 1796556847.4363616,
+  "deferrals": 0,
+  "lease_owner": "4e4520f1b7a842f285d9ac24f01ca5a8",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796643249.5867019,
+  "source_version": "4192671439d20995f32609cf82a09f0ec8048004987c54b387135b4e2ec99f9e",
+  "effort_versions": {
+    "4192671439d20995f32609cf82a09f0ec8048004987c54b387135b4e2ec99f9e": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c",
+            "at": 1796556859.0134223,
+            "code": "pending_review",
+            "image_sha256": "b58c5a1e2ec1dd974d0398ebf3ba42f38c3dabcbab2395722501352c6f1105ce"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87",
+            "at": 1796556998.0193968,
+            "code": "pending_review",
+            "image_sha256": "f5e941f8a2ea3120de227298c7266c1f516bbacbdfdc24af8ee53b4f8cf6214e"
+          },
+          {
+            "source_sha256": "fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87",
+            "at": 1796557375.9367998,
+            "code": "pending_review",
+            "image_sha256": "644802141fb4d4f40f1f569c6977fe25195532db25906f6fd67787f081b7944a"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "b58c5a1e2ec1dd974d0398ebf3ba42f38c3dabcbab2395722501352c6f1105ce": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The hero image presents the handheld arc welding machine cleanly cutout on the inspection background.",
+          "All components, cables, clamp, and welding rod match the reference product faithfully."
+        ]
+      }
+    },
+    "f5e941f8a2ea3120de227298c7266c1f516bbacbdfdc24af8ee53b4f8cf6214e": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": false,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "The displayed product is a deformed hybrid tool with an incorrect olive-green lower housing and structural shape that does not match the product in Image 1",
+          "Disembodied floating hand",
+          "Severed power cord"
+        ],
+        "reasons": [
+          "The image shows a mutated, mismatched tool combining elements of different welding gun models rather than the item for sale.",
+          "The frame contains severe composite/generation defects including a severed hand and an abruptly cut-off cord."
+        ]
+      }
+    },
+    "644802141fb4d4f40f1f569c6977fe25195532db25906f6fd67787f081b7944a": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body cropped away or erased leaving only floating detached fragments",
+          "visibly broken cutout and deformed product parts"
+        ],
+        "reasons": [
+          "The welding tool is dismembered into floating, distorted fragments rather than showing the complete product in use.",
+          "The cutout is broken and cobbled together from collage artifacts, resulting in an unrecognizable and nonsensical presentation."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S39a6c9628c094e3ca54d9482c0d9ce97P.jpg",
+    "file": "reference-21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c.png",
+    "sha256": "21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c",
+    "original_sha256": "14760521cc01604077c3a8c1d7c160619b9e0476a13accb617e9f15a67cadffa"
+  },
+  "gallery_plan": {
+    "source_version": "4192671439d20995f32609cf82a09f0ec8048004987c54b387135b4e2ec99f9e",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Portable handheld inverter arc welding machine with ergonomic pistol-grip body in vibrant neon yellow-green and black, integrated trigger control, top power switch knob, front electrode holder, and attached grounding cable with copper clamp",
+    "cutout_risks": "Thin electrode rod extending from front nozzle, complex tangled black grounding cables and copper clamp requiring precise edge definition against white background.",
+    "role_prompts": {
+      "hero": "Professional commercial studio product photography of the complete neon yellow-green handheld inverter arc welding machine with attached grounding cable and copper clamp, centered on a pristine pure white seamless backdr",
+      "application": "Action studio shot of the complete neon yellow-green handheld welding machine actively welding metal pieces on a workshop workbench, brilliant bright welding sparks and glow, professional lighting, clean background.",
+      "result": "Studio product shot showcasing the complete neon yellow-green handheld welding machine displayed neatly next to a professionally welded metal joint with clean bead, neutral gray backdrop, crisp lighting."
+    },
+    "by_sha": {
+      "21f0aa45fb8be66385b9b03d3a8cde8dce9ec2ef18ce7dbb84f3e9132190cb8c": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot of neon yellow-green handheld welder with grounding cable and clamp on white background, complete product visible."
+      },
+      "fcd32fbfb2f919599f22071dd86fa2ea258ef2f56bc758bf92d8c98a42bc4f87": {
+        "score": 5.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Application shot showing welding in action with text overlays and weld result insets."
+      },
+      "f8d93dc2a73bb453e40856950dd1f4e1d8134b4f5bad20a350782d7e5ca2a004": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional lifestyle banner with heavy text overlays, callouts, and watermarks."
+      },
+      "22aac782dc46abe826031deede0db29c8a2f2f1d6a249bbd91a4277ca78755ce": {
+        "score": 3.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "X-ray graphic render showing internal circuit board rather than real product photo."
+      },
+      "0fc6ad7f695398cdabd9a88995ac24cc63bc9bab840094e934d3eb70d7951014": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Different color variant (silver/white body) compared to primary neon yellow-green reference variant."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "4192671439d20995f32609cf82a09f0ec8048004987c54b387135b4e2ec99f9e",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "identity",
+        "shape",
+        "completeness",
+        "markings",
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "The welding tool is dismembered into floating, distorted fragments rather than showing the complete product in use.",
+        "The cutout is broken and cobbled together from collage artifacts, resulting in an unrecognizable and nonsensical presentation."
+      ],
+      "materializations": 2
+    },
+    "at": 1796557568.0733716
+  }
+}
