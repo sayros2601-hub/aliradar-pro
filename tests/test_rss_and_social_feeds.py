@@ -16,6 +16,7 @@ if str(TOOLS) not in sys.path:
 
 import rss_feeds  # noqa: E402
 import tumblr_autopost  # noqa: E402
+import wpcom_autopost  # noqa: E402
 
 
 CONTENT_TAG = f'{{{rss_feeds.CONTENT_NS}}}encoded'
@@ -136,6 +137,38 @@ class MultilingualRssAndSocialFeedTests(unittest.TestCase):
         self.assertEqual(resp['response']['id_string'], '987654321')
         self.assertTrue(captured['endpoint'].endswith('/v2/blog/fluxixo.tumblr.com/posts'))
         self.assertTrue(captured['auth'].startswith('OAuth '))
+
+    def test_wpcom_payload_and_mocked_publish_use_bearer_and_clean_links(self):
+        candidates = tumblr_autopost.collect_candidates(DIST, {'posted': {}})
+        self.assertGreaterEqual(len(candidates), 20)
+        cand = candidates[0]
+        payload = wpcom_autopost.build_post_payload(cand, featured_media_id='555')
+        self.assertEqual(payload['status'], 'publish')
+        self.assertEqual(payload['featured_image'], '555')
+        self.assertIn('utm_source=wordpress&amp;utm_medium=organic', payload['content'])
+        self.assertIn('https://www.fluxixo.shop/en/', payload['content'])
+        self.assertNotIn('utm_source=tumblr', payload['content'])
+        self.assertNotIn('s.click.aliexpress.com', json.dumps(payload))
+
+        captured = {}
+
+        def fake_wp_post(endpoint, body, headers):
+            captured['endpoint'] = endpoint
+            captured['body'] = json.loads(body.decode('utf-8'))
+            captured['auth'] = headers['Authorization']
+            return {'ID': 42, 'URL': 'https://phenomenal-kilomint.wordpress.com/2026/12/06/test/'}
+
+        resp = wpcom_autopost.post_to_wpcom(
+            payload,
+            {'site': 'phenomenal-kilomint.wordpress.com', 'access_token': 'wp_tok_123'},
+            requester=fake_wp_post,
+        )
+        self.assertEqual(resp['ID'], 42)
+        self.assertEqual(
+            captured['endpoint'],
+            'https://public-api.wordpress.com/rest/v1.1/sites/phenomenal-kilomint.wordpress.com/posts/new',
+        )
+        self.assertEqual(captured['auth'], 'Bearer wp_tok_123')
 
 
 if __name__ == '__main__':
