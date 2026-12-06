@@ -599,6 +599,13 @@ def main() -> None:
         deploy_release()
         if not args.skip_indexnow:
             submit_indexnow()
+        try:
+            subprocess.run(
+                [sys.executable, str(SITE_ROOT / "tools" / "tumblr_autopost.py"), "--max-posts", "1"],
+                check=False,
+            )
+        except Exception as exc:
+            print(f"Tumblr autopost warning: {exc}")
         report_autopilot_sync(
             "deploy",
             {"addCount": args.add_count, "deployExisting": bool(args.deploy_existing)},

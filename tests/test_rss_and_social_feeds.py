@@ -15,6 +15,7 @@ if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 
 import rss_feeds  # noqa: E402
+import tumblr_autopost  # noqa: E402
 
 
 CONTENT_TAG = f'{{{rss_feeds.CONTENT_NS}}}encoded'
@@ -75,6 +76,66 @@ class MultilingualRssAndSocialFeedTests(unittest.TestCase):
             media = item.find(MEDIA_CONTENT_TAG)
             self.assertIsNotNone(media)
             self.assertGreaterEqual(int(media.get('width', '0')), 500)
+
+    def test_tumblr_oauth1_header_is_deterministic_and_valid(self):
+        creds = {
+            'consumer_key': 'ck_test',
+            'consumer_secret': 'cs_test',
+            'token': 'tk_test',
+            'token_secret': 'ts_test',
+        }
+        header = tumblr_autopost.build_oauth1_header(
+            'POST',
+            'https://api.tumblr.com/v2/blog/fluxixo.tumblr.com/posts',
+            creds,
+            timestamp='1796570000',
+            nonce='fixednonce123',
+        )
+        self.assertTrue(header.startswith('OAuth '))
+        self.assertIn('oauth_consumer_key="ck_test"', header)
+        self.assertIn('oauth_token="tk_test"', header)
+        self.assertIn('oauth_signature_method="HMAC-SHA1"', header)
+        self.assertIn('oauth_signature="', header)
+
+    def test_tumblr_npf_candidates_and_mocked_publish_contain_no_raw_affiliate_urls(self):
+        candidates = tumblr_autopost.collect_candidates(DIST, {'posted': {}})
+        self.assertGreaterEqual(len(candidates), 20)
+        kinds = {c['kind'] for c in candidates[:6]}
+        self.assertEqual(kinds, {'guide', 'product'})
+        for cand in candidates[:10]:
+            payload = tumblr_autopost.build_npf_payload(cand)
+            self.assertIsInstance(payload['tags'], str)
+            self.assertEqual(payload['state'], 'published')
+            self.assertTrue(payload['source_url'].startswith('https://www.fluxixo.shop/en/'))
+            self.assertNotIn('s.click.aliexpress.com', json.dumps(payload))
+            link_blocks = [
+                b for b in payload['content']
+                if b.get('type') == 'text' and any(f.get('type') == 'link' for f in (b.get('formatting') or []))
+            ]
+            self.assertTrue(link_blocks, msg=f'Missing clickable link formatting in {cand["key"]}')
+
+        captured = {}
+
+        def fake_post(endpoint, body, headers):
+            captured['endpoint'] = endpoint
+            captured['body'] = json.loads(body.decode('utf-8'))
+            captured['auth'] = headers['Authorization']
+            return {'response': {'id_string': '987654321', 'post_url': 'https://fluxixo.tumblr.com/post/987654321'}}
+
+        resp = tumblr_autopost.post_to_tumblr(
+            tumblr_autopost.build_npf_payload(candidates[0]),
+            {
+                'consumer_key': 'ck',
+                'consumer_secret': 'cs',
+                'token': 'tk',
+                'token_secret': 'ts',
+                'blog': 'fluxixo.tumblr.com',
+            },
+            requester=fake_post,
+        )
+        self.assertEqual(resp['response']['id_string'], '987654321')
+        self.assertTrue(captured['endpoint'].endswith('/v2/blog/fluxixo.tumblr.com/posts'))
+        self.assertTrue(captured['auth'].startswith('OAuth '))
 
 
 if __name__ == '__main__':
