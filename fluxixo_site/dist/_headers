@@ -66,6 +66,18 @@
 
 /rss.xml
   Content-Type: application/rss+xml; charset=utf-8
+/en/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+/es/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+/pt/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+/fr/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+/he/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
+/en/journal/rss.xml
+  Content-Type: application/rss+xml; charset=utf-8
 /pinterest-new.xml
   Content-Type: application/rss+xml; charset=utf-8
 /pinterest-feed.csv

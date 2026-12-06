@@ -30,6 +30,7 @@ sys.path.insert(0, str(HERE))
 import locales as L  # noqa: E402
 import journal_pages  # noqa: E402
 import market_seo  # noqa: E402
+import rss_feeds  # noqa: E402
 from ui_text import (CATALOG_EN, CATEGORY_COPY_RU, CATEGORY_GUIDES_HEADING, CATEGORY_LONG, CATEGORY_LONG_HEADING,  # noqa: E402
                      CATEGORY_LONG_RU, GUIDES_HEADING, MORE_HEADINGS, MORE_RU, ROOT_EN, RU_CHECKLIST_GUIDE, RU_CHECKLIST_WORLDS, UI)
 from featured_carousel import CAROUSEL_COPY, FEATURED_IMAGE_OVERRIDES, copy_featured_images, select_featured_products  # noqa: E402
@@ -469,7 +470,11 @@ class Site:
         j_path = journal_pages.index_path(self.lang)
         j_label = {'ru': 'Памятки', 'en': 'Guides', 'pt': 'Guias', 'es': 'Guías', 'fr': 'Guides', 'he': 'מדריכים'}.get(self.lang, 'Guides')
         robots = 'index,follow,max-image-preview:large' if PROD and not noindex else 'noindex,follow'
-        rss = f'<link rel="alternate" type="application/rss+xml" title="FLUXIXO — Новые находки с AliExpress" href="{ORIGIN}/rss.xml">\n' if self.lang == 'ru' else ''
+        rss_title = rss_feeds.CHANNEL_META.get(self.lang, rss_feeds.CHANNEL_META['en'])[0]
+        rss_href = f'{ORIGIN}{rss_feeds.rss_path_for_lang(self.lang)}'
+        rss = f'<link rel="alternate" type="application/rss+xml" title="{e(rss_title)}" href="{rss_href}">\n'
+        if self.lang == 'en':
+            rss += f'<link rel="alternate" type="application/rss+xml" title="FLUXIXO Journal" href="{ORIGIN}{rss_feeds.JOURNAL_RSS_PATH}">\n'
         alternates = '\n' + L.alternates(ORIGIN, alt_paths) if hreflang and alt_paths else ''
         fonts = FONT_CSS['latin'] + FONT_CSS.get(self.lang, '')
         preload = FONT_PRELOAD.get(self.lang, 'bricolage-grotesque-normal-latin')

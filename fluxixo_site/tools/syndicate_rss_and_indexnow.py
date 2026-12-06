@@ -50,17 +50,27 @@ def syndicate_all():
         except Exception as e:
             results["indexnow"].append({"engine": name, "error": str(e)})
 
-    for name, hub in [
-        ("Google PubSubHubbub / WebSub Hub", "https://pubsubhubbub.appspot.com/"),
-        ("Superfeedr Open WebSub Hub", "https://pubsubhubbub.superfeedr.com/"),
-    ]:
-        try:
-            form = urllib.parse.urlencode({"hub.mode": "publish", "hub.url": RSS_URL}).encode("utf-8")
-            r = urllib.request.Request(hub, data=form, headers={"Content-Type": "application/x-www-form-urlencoded"}, method="POST")
-            with urllib.request.urlopen(r, timeout=15) as resp:
-                results["websub_and_rss_pings"].append({"hub": name, "status": resp.getcode()})
-        except Exception as e:
-            results["websub_and_rss_pings"].append({"hub": name, "error": str(e)})
+    feed_urls = [
+        RSS_URL,
+        f"{ORIGIN}/en/rss.xml",
+        f"{ORIGIN}/es/rss.xml",
+        f"{ORIGIN}/pt/rss.xml",
+        f"{ORIGIN}/fr/rss.xml",
+        f"{ORIGIN}/he/rss.xml",
+        f"{ORIGIN}/en/journal/rss.xml",
+    ]
+    for feed_url in feed_urls:
+        for name, hub in [
+            ("Google PubSubHubbub / WebSub Hub", "https://pubsubhubbub.appspot.com/"),
+            ("Superfeedr Open WebSub Hub", "https://pubsubhubbub.superfeedr.com/"),
+        ]:
+            try:
+                form = urllib.parse.urlencode({"hub.mode": "publish", "hub.url": feed_url}).encode("utf-8")
+                r = urllib.request.Request(hub, data=form, headers={"Content-Type": "application/x-www-form-urlencoded"}, method="POST")
+                with urllib.request.urlopen(r, timeout=15) as resp:
+                    results["websub_and_rss_pings"].append({"hub": name, "feed": feed_url, "status": resp.getcode()})
+            except Exception as e:
+                results["websub_and_rss_pings"].append({"hub": name, "feed": feed_url, "error": str(e)})
 
     xml_rpc_body = f"""<?xml version="1.0"?>
 <methodCall>

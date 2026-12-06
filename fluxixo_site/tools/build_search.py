@@ -9,6 +9,7 @@ from locales import (
 )
 import journal_pages
 from pinterest_feed import build_pinterest_feed
+import rss_feeds
 from PIL import Image
 import csv
 import hashlib
@@ -104,7 +105,11 @@ def structured(data):
     return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False).replace('<','\\u003c')+'</script>'
 
 def metadata(title, description, path, image=default_image, language="ru"):
-    rss = f'<link rel="alternate" type="application/rss+xml" title="FLUXIXO — Новые находки с AliExpress" href="{ORIGIN}/rss.xml">\n' if language == 'ru' else ''
+    rss_href = f'{ORIGIN}{rss_feeds.rss_path_for_lang(language)}'
+    rss_title = rss_feeds.CHANNEL_META.get(language, rss_feeds.CHANNEL_META['en'])[0]
+    rss = f'<link rel="alternate" type="application/rss+xml" title="{e(rss_title)}" href="{rss_href}">\n'
+    if language == 'en':
+        rss += f'<link rel="alternate" type="application/rss+xml" title="FLUXIXO Journal" href="{ORIGIN}{rss_feeds.JOURNAL_RSS_PATH}">\n'
     return f"""<meta name="theme-color" content="#100f26">
 <link rel="canonical" href="{ORIGIN}{path}">
 {rss}<meta name="robots" content="index,follow,max-image-preview:large">
@@ -360,6 +365,8 @@ def build_llms_txt(prods, i18n_data, origin=ORIGIN):
         '## Sitemaps & Machine-Readable Feeds',
         f'- [Sitemap Index]({origin}/sitemap-index.xml)',
         f'- [Master Sitemap]({origin}/sitemap.xml)',
+        f'- [RSS Feed (EN)]({origin}/en/rss.xml)',
+        f'- [Buying Guides RSS Feed (EN)]({origin}/en/journal/rss.xml)',
         f'- [RSS Feed (RU)]({origin}/rss.xml)',
         f'- [Social Catalog JSON]({origin}/social-feed.json)',
     ])
@@ -383,33 +390,9 @@ write(key+'.txt', key)
 write('indexnow.txt', key)
 write('indexnow-key.txt', key)
 
-# Generate RSS 2.0 feed (/rss.xml)
+# Generate Flipboard/Feedly-compliant multilingual RSS 2.0 feeds (/rss.xml, /{lang}/rss.xml, /en/journal/rss.xml)
 now_dt = datetime.now(timezone.utc)
-rss_items = []
-for p in products[:40]:
-    p_url = f"{ORIGIN}{route(p)}?utm_source=rss&utm_medium=organic"
-    img_url = f"{ORIGIN}/{p['image']}"
-    rss_items.append(f"""    <item>
-      <title>{e(p['name'])} — {e(p['category'])}</title>
-      <link>{e(p_url)}</link>
-      <guid isPermaLink="true">{ORIGIN}{route(p)}</guid>
-      <pubDate>{format_datetime(now_dt)}</pubDate>
-      <description>{e(p['description'])}</description>
-      <enclosure url="{e(img_url)}" type="image/webp" length="65000"/>
-    </item>""")
-rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-  <channel>
-    <title>FLUXIXO — Находки с другой стороны</title>
-    <link>{ORIGIN}/catalog/</link>
-    <description>Ежедневно пополняемая коллекция полезных находок с AliExpress</description>
-    <language>ru</language>
-    <lastBuildDate>{format_datetime(now_dt)}</lastBuildDate>
-{chr(10).join(rss_items)}
-  </channel>
-</rss>
-"""
-write('rss.xml', rss_xml)
+rss_feeds.write_all_rss_feeds(DIST, products, i18n, now=now_dt)
 
 # Separate Pinterest subscription: baseline products are permanently excluded.
 write('pinterest-new.xml', build_pinterest_feed(
@@ -436,14 +419,26 @@ for p in products:
         '',
         f"AliExpress, {p['category']}, {p['name']}, находки для дома, гаджеты"
     ])
+    en_tr = (i18n.get('products', {}).get(p['id'], {}).get('en') or {})
+    en_name = (en_tr.get('name') or p['name']).strip()
+    en_desc = (en_tr.get('description') or p['description']).strip()
+    en_cat_key = category_key(p['category']) or p['category']
+    en_cat = ((i18n.get('cats', {}).get(en_cat_key, {}) or {}).get('en') or en_cat_key).strip()
+    en_page_url = f"{ORIGIN}{product_path(p, 'en')}"
+    ru_page_url = f"{ORIGIN}{route(p)}"
     social_posts.append({
         'id': p['id'],
         'title': p['name'],
         'category': p['category'],
-        'text': f"✨ {p['name']} ({p['category']})\n\n{p['description']}\n\n👉 3D-витрина и обзор: {ORIGIN}{route(p)}?utm_source=social&utm_medium=organic\n🛒 Карточка AliExpress: {p['affiliateUrl']}",
+        'text': f"✨ {p['name']} ({p['category']})\n\n{p['description']}\n\n👉 Подробный обзор и замеры до заказа: {ru_page_url}?utm_source=social&utm_medium=organic\n\n{rss_feeds.AFFILIATE_NOTICE['ru']}",
+        'en_title': en_name,
+        'en_category': en_cat,
+        'en_text': f"{en_name} ({en_cat})\n\n{en_desc}\n\nRead the 4-part review and pre-order checklist on FLUXIXO: {en_page_url}?utm_source=social&utm_medium=organic\n\n{rss_feeds.AFFILIATE_NOTICE['en']}",
+        'en_page_url': en_page_url,
         'image_url': img_url,
-        'page_url': f"{ORIGIN}{route(p)}",
-        'affiliate_url': p['affiliateUrl']
+        'page_url': ru_page_url,
+        'affiliate_url': p['affiliateUrl'],
+        'tags': [t for t in [en_cat, 'AliExpress Finds', 'Product Review', 'FLUXIXO'] if t],
     })
 write('pinterest-feed.csv', csv_buf.getvalue())
 write('social-feed.json', json.dumps(social_posts, ensure_ascii=False, indent=2))
