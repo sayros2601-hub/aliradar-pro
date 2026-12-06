@@ -8150,5 +8150,67 @@
         "השוו את מידות המקרר הנייד כדי לוודא מיקום נוח ברכב או בתא המטען."
       ]
     }
+  },
+  "auto-1005011833962412": {
+    "ru": {
+      "who": "Для любителей плавания и подводного плавания с аквалангом, которым нужен электрический буксировщик для комфортного перемещения в толще воды с меньшей физической нагрузкой.",
+      "skip": "Не стоит покупать тем, кто ищет профессиональное тяжелое водолазное снаряжение для глубоководных технических погружений или специализированных спасательных операций.",
+      "compare": "В отличие от традиционного плавания исключительно за счет ласт, данный водный скутер обеспечивает моторизованное ускорение, но требует внимания к управлению и заряду.",
+      "check": [
+        "Уточните комплектацию электрического буксировщика и наличие аккумулятора в наборе.",
+        "Проверьте информацию о назначении устройства для дайвинга или рекреационного плавания.",
+        "Ознакомьтесь с описанием элементов управления и ручек для удержания на воде."
+      ]
+    },
+    "en": {
+      "who": "Ideal for recreational swimmers and scuba divers looking for a motorized underwater propulsion device to glide through aquatic environments with less physical fatigue.",
+      "skip": "Pass on this if you require heavy-duty commercial diving equipment, professional rescue gear, or lack experience operating motorized water sports accessories.",
+      "compare": "Unlike standard fin-only swimming, this sea propeller delivers motorized speed, though it adds physical bulk and requires careful battery management.",
+      "check": [
+        "Verify what specific accessories and charging components are included in the package.",
+        "Check the seller's details regarding operational guidelines for underwater use.",
+        "Review the physical dimensions and handle layout for a comfortable grip while swimming."
+      ]
+    },
+    "pt": {
+      "who": "Perfeito para mergulhadores e nadadores recreativos que buscam um propulsor elétrico subaquático para se deslocar na água com menor esforço físico durante a natação.",
+      "skip": "Evite a compra se você precisa de equipamento profissional de mergulho profundo de grande porte ou se não tem familiaridade com dispositivos propulsores aquáticos.",
+      "compare": "Ao contrário do nado tradicional apenas com nadadeiras, este scooter marinho motorizado acelera o deslocamento, mas exige atenção ao controle de carga e manuseio.",
+      "check": [
+        "Verifique quais itens e componentes de bateria acompanham o propulsor elétrico.",
+        "Confirme as orientações do vendedor sobre os cuidados básicos de manutenção.",
+        "Analise o formato das alças para garantir uma pegada firme durante o uso na água."
+      ]
+    },
+    "es": {
+      "who": "Ideal para nadadores recreativos y buceadores que buscan un propulsor acuático eléctrico para desplazarse bajo el agua con menor esfuerzo físico en sus inmersiones.",
+      "skip": "Evita este artículo si requieres equipo de buceo profesional de alta exigencia, equipo de rescate pesado o no tienes experiencia con dispositivos de propulsión subacuática.",
+      "compare": "A diferencia del nado convencional con aletas, este scooter marino motorizado incrementa la velocidad, pero requiere mayor atención al manejo y control de energía.",
+      "check": [
+        "Verifica qué accesorios y componentes de carga incluye el paquete del propulsor.",
+        "Revisa la información del vendedor sobre las recomendaciones de uso en el agua.",
+        "Confirma el diseño de las empuñaduras para asegurar un agarre cómodo y firme."
+      ]
+    },
+    "fr": {
+      "who": "Idéal pour les plongeurs et les nageurs récréatifs souhaitant un propulseur aquatique électrique pour se déplacer sous l’eau avec moins d’effort physique lors d’explorations.",
+      "skip": "Passez votre tour si vous cherchez du matériel de plongée professionnelle profonde ou si vous manquez d’expérience avec des accessoires de propulsion subaquatique motorisés.",
+      "compare": "Contrairement à la nage classique avec palmes, ce scooter des mers motorisé accélère le déplacement, mais demande une gestion rigoureuse de l’énergie et du poids.",
+      "check": [
+        "Vérifiez quels accessoires et éléments de recharge sont fournis avec le propulseur.",
+        "Consultez les consignes du vendeur concernant l’utilisation sous-marine sécurisée.",
+        "Assurez-vous que la conception des poignées correspond à vos attentes de prise en main."
+      ]
+    },
+    "he": {
+      "who": "אידיאלי לשחיינים חובבים ולצוללנים המחפשים סקוטר מים חשמלי תת־ימי להנעה ותנועה קלה יותר מתחת לפני המים במהלך צלילה ושחייה.",
+      "skip": "וּתרו על המוצר אם אתם זקוקים לציוד צלילה מקצועי לעומקים רציניים או אם אין לכם ניסיון בהפעלת התקני הנעה ממונעים למים.",
+      "compare": "בניגוד לשחייה מסורתית בעזרת סנפירים בלבד, מעביר המים החשמלי מספק מהירות ממונעת, אך דורש תשומת לב לניהול הסוללה והחזקת המכשיר.",
+      "check": [
+        "ודאו היטב אילו אביזרים נלווים ורכיבי טעינה כלולים בערכת סקוטר המים.",
+        "בדקו בעמוד המוצר את המידע על אופן ההפעלה והאחיזה במכשיר התת־ימי.",
+        "השוו את מבנה הידיות והמידות כדי לוודא התאמה נוחה לצרכי השחייה שלכם."
+      ]
+    }
   }
 }

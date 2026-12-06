@@ -5,6 +5,194 @@ window.MIRA_CATALOG = {
   "tagline": "Находки с другой стороны",
   "products": [
     {
+      "id": "auto-1005011833962412",
+      "name": "Электрический подводный скутер для плавания",
+      "headline": [
+        "Тяга для погружений",
+        "Помощник под водой"
+      ],
+      "description": "Электрический буксировщик помогает дайверам и пловцам легко перемещаться под водой с помощью встроенного мотора и гребного винта. Перед заказом обязательно уточните параметры герметичности, условия обслуживания аккумулятора и совместимость устройства с вашим снаряжением для плавания.",
+      "category": "На природе",
+      "image": "assets/images/auto-1005011833962412.webp",
+      "original": "assets/originals/auto-1005011833962412.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c37JHebR",
+      "sourceUrl": "https://www.aliexpress.com/item/1005011833962412.html",
+      "sourceProductId": "1005011833962412",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005011833962412.html",
+      "sourceTitle": "Diver Propulsion Underwater Electric Water Scooter For Diving Swimming Propeller Sea Scooter Propulsion",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sf35283cecf9e4ab3a7159e4400c28fd6h.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "IL",
+      "sourceTask": "ai_rare_swimming_propulsion",
+      "demo": false,
+      "theme": "coral",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Электрический буксировщик помогает дайверам и пловцам легко перемещаться под водой с помощью встроенного мотора и гребного винта. Перед заказом обязательно уточните параметры герметичности, условия обслуживания аккумулятора и совместимость устройства с вашим снаряжением для плавания.",
+      "facts": [],
+      "availableMarkets": [
+        "RU",
+        "US",
+        "BR",
+        "MX",
+        "IL"
+      ],
+      "presearchStatus": {
+        "checked": false,
+        "status": "not_run",
+        "saturated": false
+      },
+      "sourceShopId": "1103297300",
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "3c54005488f17c912b7522ccb1cface63e14d96c102990ab04ac9e3b889b0c79",
+            "checked_at": 1796558305.4419749
+          },
+          "en": {
+            "sha256": "bc39dcf82b38fd27bc21aeabbe7b0c4ac86b095a69b5915ba963284809916056",
+            "checked_at": 1796558307.5740354
+          },
+          "pt": {
+            "sha256": "7865a4bc076cae1ad5f6482b15ec06b8450f5f77075528eba0d2de8c9c44bcac",
+            "checked_at": 1796558312.1718903
+          },
+          "es": {
+            "sha256": "ab5279fa8b8c2ad6fcd435938ad7e0ad2cf9d69eeaa4491a2b3a200eab920c80",
+            "checked_at": 1796558316.0020347
+          },
+          "fr": {
+            "sha256": "f48287fe33fd32502718d2a6349800334450d3599a4884a5d10febfbbafdb86a",
+            "checked_at": 1796558317.9140968
+          },
+          "he": {
+            "sha256": "5e6f6d7141e4993f21a24b47d0a4f7f7496b73ef11c645144182e92d47c52fee",
+            "checked_at": 1796558319.0437672
+          }
+        }
+      },
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005011833962412",
+        "source_title_sha256": "8b156d722b5d8dd2192e22fe832a0d59901759ddce9bd57ce07b80f8dd16fa21",
+        "identity_source_sha256": "89eddb4745cb92513ea47665eeaa2db4e6a9f62657e138ba26e3766e5695ccd6",
+        "identity_source_asset": "assets/originals/auto-1005011833962412-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "89eddb4745cb92513ea47665eeaa2db4e6a9f62657e138ba26e3766e5695ccd6",
+            "image_sha256": "5be37472bf3b45963bbe2b72053128ba9f28eae56ffaa9372d715cd0d6554d7c",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "89eddb4745cb92513ea47665eeaa2db4e6a9f62657e138ba26e3766e5695ccd6",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf35283cecf9e4ab3a7159e4400c28fd6h.jpg",
+            "source_asset": "assets/originals/auto-1005011833962412-review-1.png",
+            "output_asset": "assets/images/auto-1005011833962412.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "5dc8c4acf2599409d128c5427a950832333c9cb5b96087b3bfa48bbaceb3cef5",
+            "image_sha256": "769e9f2d1ae738bba0895ed6ac8f18d5ddd08266bd05f2b2bce6fa9fd8d32c84",
+            "prior_image_sha256": [
+              "5be37472bf3b45963bbe2b72053128ba9f28eae56ffaa9372d715cd0d6554d7c"
+            ],
+            "identity_source_sha256": "89eddb4745cb92513ea47665eeaa2db4e6a9f62657e138ba26e3766e5695ccd6",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se0d4a59317804de4871be798de8086c2E.jpg",
+            "source_asset": "assets/originals/auto-1005011833962412-review-2.png",
+            "output_asset": "assets/images/auto-1005011833962412-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "Depicts the same underwater scooter variant from an informative front three-quarter perspective with the headlight illuminated.",
+                "Cutout is clean and precise with no trapped background pockets, edge halos, or attached floor shadows.",
+                "Pose and camera angle are completely distinct from the earlier accepted top-view hero frame."
+              ]
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "6c4db8614b9ceb18c835a40d158c8a5f4a2085c3ba765cae27376fc1e5ee697b",
+            "image_sha256": "444b4d388c8118bf565d05dace81b91b73c348d6b7721f3002b819c719950f54",
+            "prior_image_sha256": [
+              "5be37472bf3b45963bbe2b72053128ba9f28eae56ffaa9372d715cd0d6554d7c",
+              "769e9f2d1ae738bba0895ed6ac8f18d5ddd08266bd05f2b2bce6fa9fd8d32c84"
+            ],
+            "identity_source_sha256": "89eddb4745cb92513ea47665eeaa2db4e6a9f62657e138ba26e3766e5695ccd6",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se8fda63ba98847fab5e6a46fa2e0951a7.jpg",
+            "source_asset": "assets/originals/auto-1005011833962412-review-3.png",
+            "output_asset": "assets/images/auto-1005011833962412-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "The underwater scooter is accurately presented from the side view against the inspection background, matching the reference product and variant.",
+                "The cutout is clean with no residual background artifacts or halos.",
+                "The pose and angle are distinct from the other frames, fulfilling the result role effectively."
+              ]
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005011833962412-v2.webp",
+        "assets/images/auto-1005011833962412-v3.webp"
+      ],
+      "sourceImageSha256": "2fc9391cdd6729da6a7f7495d5bcb87d69175bbf8268a8ded522ccf77d294e4c",
+      "sourcePixelSha256": "68ab139a4a7728ffa877db2216f1e45dc4d8ab56a77a62cced47976714eea40d",
+      "imageDhash": "0e0e96170e860f4d",
+      "imageAhash": "e7e7c300c3c3e7e7",
+      "imageAspect": "0.77",
+      "sourceImageDhash": "4d0c0f078e0e0d4d",
+      "sourceImageAhash": "e7e7c381c3c3e7e7",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 614,
+        "fg_height": 799,
+        "fg_max_side": 799,
+        "fg_min_side": 614,
+        "upscale_ratio": 1.114,
+        "sharpness": 17.206,
+        "fg_mean_luma": 57.26,
+        "fg_luma_std": 30.95,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.01,
+        "reasons": []
+      }
+    },
+    {
       "id": "auto-1005009783961868",
       "name": "Портативный компрессорный автохолодильник 8Л",
       "headline": [

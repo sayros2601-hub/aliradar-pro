@@ -164,7 +164,7 @@
       "published_day": "2026-12-05"
     },
     "2026-12-06": {
-      "status": "preparing",
+      "status": "prepared",
       "reserved_count": 1,
       "baseline_count": 0,
       "utc_day": "2026-12-06",
