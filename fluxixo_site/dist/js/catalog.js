@@ -5,6 +5,181 @@ window.MIRA_CATALOG = {
   "tagline": "Находки с другой стороны",
   "products": [
     {
+      "id": "auto-1005010745936074",
+      "name": "Ультразвуковой скрабер для глубокой чистки лица",
+      "headline": [
+        "Электрический прибор для пилинга",
+        "Очищение пор и уход за кожей"
+      ],
+      "description": "Ультразвуковой аппарат предназначен для глубокого очищения кожи лица, удаления загрязнений и ухода за порами в домашних условиях при помощи специальной лопаточки. Перед оформлением заказа обязательно убедитесь в комплектации выбранной модели и проверьте характеристики питания.",
+      "category": "Уход",
+      "image": "assets/images/auto-1005010745936074.webp",
+      "original": "assets/originals/auto-1005010745936074.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c4dsf7CZ",
+      "sourceUrl": "https://www.aliexpress.com/item/1005010745936074.html",
+      "sourceProductId": "1005010745936074",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005010745936074.html",
+      "sourceTitle": "Customizable Electric Ultrasonic Face Scrubber Facial Peeling Skin Scrubber Deep Face Cleaning Spatula Acne Pore Ultrasonic",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S3bbaa11f864e4db98c99cabdfcdecbcfd.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "RU",
+      "sourceTask": "rare_ultrasonic_skin_spatula",
+      "demo": false,
+      "theme": "rose",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Ультразвуковой аппарат предназначен для глубокого очищения кожи лица, удаления загрязнений и ухода за порами в домашних условиях при помощи специальной лопаточки. Перед оформлением заказа обязательно убедитесь в комплектации выбранной модели и проверьте характеристики питания.",
+      "facts": [],
+      "availableMarkets": [
+        "RU",
+        "US",
+        "BR",
+        "MX",
+        "IL"
+      ],
+      "sourceShopId": "1105248204",
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "1ccfce19991fc1f931ea0622cb582f4d451ae9826c13892ee8b5dcd67c3b0762",
+            "checked_at": 1796643891.1640983
+          },
+          "en": {
+            "sha256": "6190052be9b158d32cb381f837141a85a431e1697f5a08f28442b4deaba34bfc",
+            "checked_at": 1796643893.4016843
+          },
+          "pt": {
+            "sha256": "346d9a45bf8593efb15c285b758b67d117119f1cda34d965249b3c9d86093a05",
+            "checked_at": 1796643896.264836
+          },
+          "es": {
+            "sha256": "951f2bf13d62f103e799d7e53229ad67995ed1372cb04ca85666045862755a4b",
+            "checked_at": 1796643897.9377367
+          },
+          "fr": {
+            "sha256": "cd30323e20e479a555e85691b19cd3edf6ac7bbe13b094f194ee3f8326b99a55",
+            "checked_at": 1796643899.7084367
+          },
+          "he": {
+            "sha256": "5f2690bde840d9878cb177ff952864f61dacb45622c06fb6d2ef0c57311cc607",
+            "checked_at": 1796643901.0883906
+          }
+        }
+      },
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005010745936074",
+        "source_title_sha256": "01856ac5dfa255512f3fd8510a6f4db8a08e14f19ee5ab06d486fae06f9c66f9",
+        "identity_source_sha256": "5bf8af401abf722561909e2059892e43f719e1168d39cbfd984791e142d11abb",
+        "identity_source_asset": "assets/originals/auto-1005010745936074-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "5bf8af401abf722561909e2059892e43f719e1168d39cbfd984791e142d11abb",
+            "image_sha256": "3c6550888ec85f3fede180c8f661b191085da499d1bd0cf292008b826cd32311",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "5bf8af401abf722561909e2059892e43f719e1168d39cbfd984791e142d11abb",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3bbaa11f864e4db98c99cabdfcdecbcfd.jpg",
+            "source_asset": "assets/originals/auto-1005010745936074-review-1.png",
+            "output_asset": "assets/images/auto-1005010745936074.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "952829198fca8889b20089647070a66c339fe9b03687dc2d8f20c11b851756fa",
+            "image_sha256": "4d75d3f16c1ab9ceb85cb613e0e6f1d03e1c468e5e12177389e696f46725322b",
+            "prior_image_sha256": [
+              "3c6550888ec85f3fede180c8f661b191085da499d1bd0cf292008b826cd32311"
+            ],
+            "identity_source_sha256": "5bf8af401abf722561909e2059892e43f719e1168d39cbfd984791e142d11abb",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbd428c61e84e4259962bbeb6ba6b6f05i.jpg",
+            "source_asset": "assets/originals/auto-1005010745936074-review-2.png",
+            "output_asset": "assets/images/auto-1005010745936074-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "29c37c138196ed414d64afe809b7fd48216d30e206036e4b4d74d8843e92f6ff",
+            "image_sha256": "513bde3bd2adc324f6ecba2c945428f3bf457e1c9a016e913e1f4abe72fac90c",
+            "prior_image_sha256": [
+              "3c6550888ec85f3fede180c8f661b191085da499d1bd0cf292008b826cd32311",
+              "4d75d3f16c1ab9ceb85cb613e0e6f1d03e1c468e5e12177389e696f46725322b"
+            ],
+            "identity_source_sha256": "5bf8af401abf722561909e2059892e43f719e1168d39cbfd984791e142d11abb",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3d2c8d4c9149448a9f670d97fce972f4E.jpg",
+            "source_asset": "assets/originals/auto-1005010745936074-review-3.png",
+            "output_asset": "assets/images/auto-1005010745936074-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005010745936074-v2.webp",
+        "assets/images/auto-1005010745936074-v3.webp"
+      ],
+      "sourceImageSha256": "67d8adf961fa1302ac2dad3877daedfe2115608031fa8860926e55a0270eceb3",
+      "sourcePixelSha256": "58488d48dc2e231a3279dd7e0346cd24116f7a375956b623522d8f12fe739115",
+      "imageDhash": "c9c8d889b9100000",
+      "imageAhash": "6868e8c8fcfcfcfe",
+      "imageAspect": "0.83",
+      "sourceImageDhash": "2b2b0b4b13010901",
+      "sourceImageAhash": "f981e1e1e9f9f9ff",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 668,
+        "fg_height": 800,
+        "fg_max_side": 800,
+        "fg_min_side": 668,
+        "upscale_ratio": 1.113,
+        "sharpness": 13.435,
+        "fg_mean_luma": 202.74,
+        "fg_luma_std": 41.76,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.099,
+        "reasons": []
+      }
+    },
+    {
       "id": "auto-1005011833962412",
       "name": "Электрический подводный скутер для плавания",
       "headline": [
