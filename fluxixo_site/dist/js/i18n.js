@@ -7367,6 +7367,48 @@
       ],
       "description": "מכשיר הנעה ממונע זה משתמש במדחף חשמלי כדי לגרור שחיינים וצלולנים בצורה חלקה ונוחה במהלך פעילויות במים וספורט ימי. בטרם ההזמנה, ודאו את דרישות תחזוקת האטמים, את אופן טעינת הסוללה לרבות התאמה למתח 230V ותקע ישראלי במטען, ואת התאמת המוצר לציוד הצלילה שלכם."
     }
+  },
+  "auto-1005010745936074": {
+    "en": {
+      "name": "Ultrasonic Facial Peeling and Deep Skin Cleansing Spatula",
+      "headline": [
+        "Electric ultrasonic scrubber",
+        "For facial pore care at home"
+      ],
+      "description": "This electric ultrasonic spatula is designed for deep facial cleansing, gentle skin peeling, and targeted pore care. Before ordering, verify the included accessories and check the charging method to match your expectations."
+    },
+    "pt": {
+      "name": "Espátula ultrassônica elétrica para limpeza facial e peeling",
+      "headline": [
+        "Aparelho elétrico de peeling",
+        "Limpeza profunda dos poros"
+      ],
+      "description": "Este dispositivo ultrassônico elétrico foi desenvolvido para realizar a limpeza profunda da pele do rosto, remoção de impurezas e peeling facial. Antes de finalizar a compra, verifique os acessórios incluídos na embalagem e confirme a voltagem ou modo de carga compatível."
+    },
+    "es": {
+      "name": "Espátula ultrasónica eléctrica para limpieza facial y peeling",
+      "headline": [
+        "Limpiador facial ultrasónico",
+        "Cuidado profundo de los poros"
+      ],
+      "description": "Este aparato eléctrico ultrasónico está diseñado para la limpieza profunda del rostro, la exfoliación suave y el cuidado de los poros. Antes de confirmar tu pedido, revisa los accesorios incluidos y verifica las especificaciones de carga del equipo."
+    },
+    "fr": {
+      "name": "Spatule ultrasonique électrique pour le nettoyage du visage",
+      "headline": [
+        "Appareil de peeling facial",
+        "Nettoyage profond des pores"
+      ],
+      "description": "Cet appareil ultrasonique électrique est conçu pour nettoyer en profondeur la peau du visage, éliminer les impuretés et exfolier les cellules mortes. Avant de passer commande, vérifiez les accessoires fournis ainsi que les spécifications de charge de l’appareil."
+    },
+    "he": {
+      "name": "מכשיר ספטולה אולטרסוני חשמלי לניקוי עמוק של פנים",
+      "headline": [
+        "מרית אולטרסונית לניקוי פנים",
+        "טיפול ופילינג עדין לעור"
+      ],
+      "description": "מכשיר אולטרסוני חשמלי זה מיועד לניקוי עמוק של עור הפנים, הסרת לכלוך וטיפול ממוקד בנקבוביות. לפני ביצוע ההזמנה, בדקו את תכולת הערכה ואת אופן הטעינה של המוצר כדי לוודא התאמה מלאה לצרכים שלכם."
+    }
   }
 };
 

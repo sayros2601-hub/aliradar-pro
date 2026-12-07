@@ -1,15 +1,19 @@
 {
   "/": {
-    "sha256": "1cc81fde458bc1a7c6950e2a97a9cb07d84e653cc47f97f88d7ed88be72b35cb",
-    "lastmod": "2026-12-07T05:24:57+00:00"
+    "sha256": "9add9b82a81542e0456faa36b1de9272787dd518de03b95d2d1d3192c77e2e22",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/catalog/": {
-    "sha256": "cb3026dde454327ac53882ddb2241714c0a705396d92cb3ab06f8074108329f8",
-    "lastmod": "2026-12-07T05:24:57+00:00"
+    "sha256": "f6bb628166946b538b5d05d051513adf7b832c9f3bd4de4e02694602ae6eceb4",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
+  "/en/products/auto-1005010745936074/": {
+    "sha256": "fa937e0ad8670374ff3a0504b609146093442c583ea73cec4e7a8e63c7448305",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/products/auto-1005011833962412/": {
-    "sha256": "7b8867b5b7b35ae349dd76e50f594270ba8c96137625fd9231e8914847ff856c",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "662f834f2a8eea9fc7cda7428afd437e5ccb256b2053ffe7441362adca6811b5",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/products/auto-1005009783961868/": {
     "sha256": "fc2e057ca5345b1d69906d4c3261c4fda6397d28fcbe42aee11ab180e8b0da07",
@@ -132,8 +136,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/en/products/auto-1005004679234788/": {
-    "sha256": "00f144716f7ce3279e5974a3b13fd0949e953e38089dbc8692c6dec90ca3f47b",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "48953eb6bb0c56409b111f2364a64f589314263291582cf1f1acd4a5b9b86303",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/products/find-064-book-light/": {
     "sha256": "d3077ec4862e0b8ba36165c7eaeccc670d49c89f45cb437cedf3cc9405744330",
@@ -244,8 +248,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/en/products/find-012-hair-curler/": {
-    "sha256": "31c46d0e0cbf02c4dc3417245414c49b94cb374e5ac3040f5dbe39b750173c36",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "4d00cbc3684fff18017bc52404734d338c749ab1dafb5cc0e9e5b35ff7613240",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/products/find-013-kick-trainer/": {
     "sha256": "cbf53919663302bef37b9e4f16a25a3cb82f8036de4a61aee0fc6a1410871333",
@@ -296,8 +300,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/en/products/find-025-period-belt/": {
-    "sha256": "74d25a177ab691aaa5fafc934c12289ced1529e6989508e256f194013e9f94bd",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "cd991268beb29165ad524a6608b3cf7a09c10ebbb1718a169eb58e580a93cb48",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/products/find-026-veg-purifier/": {
     "sha256": "fbcc1610f1249d6fc0dc4528fc031c14f9595ac2188f968212691cfca3dd8928",
@@ -328,8 +332,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/en/products/find-033-callus-remover/": {
-    "sha256": "57e5dd3200b28811905c3313be76a0258e377ac11a0325d23ea558cf8d4c4882",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "20ef24d83c29a8d182fb3fac552026a627e4917d440b6026f4d428eb488bcafd",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/products/find-034-smart-rope/": {
     "sha256": "da74f07a3fdfbb6e4c2c9fcf81d7a7689bd43d4b45645722bd08629edd233ec0",
@@ -380,8 +384,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/en/products/find-046-eye-massager/": {
-    "sha256": "9916d74569b2d0998f63357e23951025467b9db94734e2b3ba99ea3daf7f5b49",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "d74763e8091eb4296ea43dccb59f4eaf9cef3a6af9e6814494d460b0c387f9b2",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/products/find-047-scanner-pen/": {
     "sha256": "63707ab755e9952507ef7cb1700f3dd3d5329723670aa0065145afb9a754cc43",
@@ -499,49 +503,53 @@
     "sha256": "ed9adf8ac52b991058ad466cd20cb954c35b880460741da778fcd96e4e34d64a",
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
+  "/en/categories/beauty-care/": {
+    "sha256": "2f15982bfa772462830539de31afee56153b0ab0e2c159e0ad473c4accfcbcdc",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
   "/en/categories/outdoors/": {
-    "sha256": "9270317d0281b52df044dcaf128fc5c847db108b377fb0f1c0a9a2ec4104967b",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "62c70b90b47441f70ee4d74303b74fac0a9b0be0029c9ab098299667e4c8da61",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/categories/auto-travel/": {
-    "sha256": "12e495e3d9c475d97ec16904b13f673661676b7dcc697fbe9bdb2d6108f4b299",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "db72cb667569689a2e89452907ca9f901845164fa4a3b9303eaf16927c1173e6",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/categories/tech/": {
-    "sha256": "e570c7f62faeb36e88bc6160e965818d0edba4c23e17f691c347a285870b1f20",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "2312955df66588961e320462c0c51043a587f8618fa3aeb0b1f1d27746b4b96e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/categories/tools/": {
-    "sha256": "7386be3fe3b9dc66ad1da9cb33532071f2ccaafa4a815da83062eb31114a3ba3",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "ea36c748714a47c7d2d543187e24141e21bc5f9f2d309fe5b181456e7d065c72",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/categories/home/": {
-    "sha256": "72627f7329ab664a67ee311af68aaabb2400eacf92d594781f369f5a6389f894",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "fd87e7218da6facce6afd1b0191e8c90f5bc2ba9e048c4c9e00947d8aa4dbcba",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/categories/pets/": {
-    "sha256": "3812ba62c8500c3ea207240bdc78d92b67fc1a313f3b49d9facd76d567c167af",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "da4b14da0ed33863426c070755f6d5eabadbfead208bdec6e9622d276f75a9df",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/categories/sports/": {
-    "sha256": "45c1168329d2fef12834511f6c66d44cff5b96b660577bc4a51172ea7a0166b9",
-    "lastmod": "2026-12-06T15:37:24+00:00"
-  },
-  "/en/categories/beauty-care/": {
-    "sha256": "4d8a8753e682884e0a9faa3cdbe2785a1cab5b695908b7c8e44148a8c9ff4975",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "58c048c238d275f878f96d006372234ffe08d35b34cfc75513740c7bd1a48921",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/categories/kitchen/": {
-    "sha256": "db85e82ba131cffc07485e15a0ab876faa39bc816b1033475da2b0d735a0c720",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "5700d2042fe04f15c8f1ba4624fc2df6dc1c016857177c7f263d2899688d0f7c",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/": {
-    "sha256": "b8936f524c17913c9aeacf0f741b65e4d43aaaf63ccdcaf68a933e017cd4dc99",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "bb65193f61bdaa68a9b7d9cd8c3e9f307ab359b9ea45920bad3be54b9a13c4af",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
+  "/pt/products/auto-1005010745936074/": {
+    "sha256": "159c38538ce9b2e0075e19ec649c4b4a635f9359b5fe1fb4a32a1ac88ed052c9",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/products/auto-1005011833962412/": {
-    "sha256": "17e9e966d996e59314e10040c7e65f364de7f1bc9f1b4577e8fb482a83e3f8c4",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "eaf83ea6c389e4b8e395f1253b05a798eff35ff69976fccb0327c76a24e7bbfb",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/products/auto-1005009783961868/": {
     "sha256": "1e5bdf7f95831e5039683b8d38586db81749f21ac0b488874c4d9929ca8333bd",
@@ -664,8 +672,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/pt/products/auto-1005004679234788/": {
-    "sha256": "bdbe332a3c011078a0bb6a051d2dbf185e62117323e9432155a11151461c72b8",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "4b09dd58e11d0b361adcd779de7971b9385f857a97cf419ace915945cf961da7",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/products/find-064-book-light/": {
     "sha256": "6b79406ef6a8f8e7d15eb747896f8023c2a495d00b2390ecb9c6c34bfc04ea51",
@@ -776,8 +784,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/pt/products/find-012-hair-curler/": {
-    "sha256": "06fd9b52489afa03521f1ed541e1a31804aa15c2750a7ad6c09fe5da7be318e3",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "20e06109525ab83d369fac017a5af9b08121a5bb9ea8c5b760f5b49e373b94a3",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/products/find-013-kick-trainer/": {
     "sha256": "8cb5eab9e78e255025b580d7f2027b64c3a38806479dac48a0b1581814c45237",
@@ -828,8 +836,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/pt/products/find-025-period-belt/": {
-    "sha256": "c1f74efbdb017c6faae6f31d1c2c376504373a1b18a4ada23c7a94b4ef70ae7a",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "a85392d225fb07164331622a586cd940c5a012cffc66dec867636661c71117b2",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/products/find-026-veg-purifier/": {
     "sha256": "6dd20820a81204a87d08112924eee31a41c9482fd752da082e28c825098763d6",
@@ -860,8 +868,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/pt/products/find-033-callus-remover/": {
-    "sha256": "28a3b9173636e9e3d596ee82e34934dd506fc07e9d08a083c433a653bf937b22",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "2c2490314792139d6eed74ccd4fef6f8bc7bb49979ddc7cf6dc5a829d79df1f5",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/products/find-034-smart-rope/": {
     "sha256": "08547db95a620259405e66c507955f380a9f889e5e4870a46a99679a2ee7b142",
@@ -912,8 +920,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/pt/products/find-046-eye-massager/": {
-    "sha256": "24f63ba924f80442007a6b89d946ee3fbcedcb41cfaea81f419b1fdfd546860b",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "837d963b55ce2bd716c9c898bed12b344ef6c2d39e67586a40bb1f38a8c1a292",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/products/find-047-scanner-pen/": {
     "sha256": "02d8080d6c2a3a342b8015b69fef4e4e6a7ed6f949309652dd5609efcc44ae4d",
@@ -1031,49 +1039,53 @@
     "sha256": "ae59e2cf5588eceb89fe44f2e4ee1ec92eeedf913fcfedbe1c92a8f6548747fc",
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
+  "/pt/categories/cuidados-pessoais/": {
+    "sha256": "60ba538772d7de88f1cb5d3af8d4f6fe887e3218eeea38486c3738abd846bd1d",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
   "/pt/categories/ar-livre/": {
-    "sha256": "1147f1e91675dc85ed0d2bb49a94576d0f26d4f61c4bb382a2a59518d3b1c3fa",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "d5da833dc5e5e36d373e58fe4f07fcdc857ebedffe7764a8bd073d94822e3356",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/categories/automotivo-viagem/": {
-    "sha256": "f72562f45dfcaf79d0c9e424635e19373cd2ad8d3a76612a9e80f2895ae1f80e",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "e64054a41281f60b212880c38e66e2c44cfc688dba416f881feebc75529ba830",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/categories/tecnologia/": {
-    "sha256": "b178d7de82b13e5c2aa8909b4916e123f480698752aac1724e8b1bf008f97015",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "c59f1a43fe9d30242183a84237b5e3f7f4e44503c08dbd6f41855927836ea834",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/categories/ferramentas/": {
-    "sha256": "bb62dc8b888d55f8a6e7b223ff0d65f18bc2f3d8a5f2abd9c6e1e7c9ab1cf37e",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "7ea7183b1bcee3fb0ec155a778c543cc825d9cafdbc872dbac84dd9c04aa10ae",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/categories/casa/": {
-    "sha256": "2da589d7a5f45e098347e7c5346c52d292d603534d3582a952ea29b1215d8fcb",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "49bf0207124222a5deed5d512c004bd3367e2efd5422ec2051194b281644a1b8",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/categories/pets/": {
-    "sha256": "832b8c225d5ecafe4a0275f35e2d5dcf0f51ba4b6e3e2d7e95ded2dbe02f662d",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "659cf64ba0a82bec3b9c8af428558ac71059ea7aa5703ed9a701dc46009454ee",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/categories/esporte/": {
-    "sha256": "35de5435c51f4a1464fd05401acc897a70523728949839374febf334be8f2e80",
-    "lastmod": "2026-12-06T15:37:24+00:00"
-  },
-  "/pt/categories/cuidados-pessoais/": {
-    "sha256": "97925004426518fa90a587bc9ffb2209c19b3cc0dde1c22e917de30b73034c7b",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "61611c24d7c9577baefa2516ba0912dacdc070709a2340d4cd914af79793e625",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/categories/cozinha/": {
-    "sha256": "0407697bb357b0142c6d9efd6d0be8f4183a8d96df9eff55403af133275c2b54",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "1110b701b406132394d60c73208bd387edc335edc76b50674f9244a6b2dd3daa",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/": {
-    "sha256": "c78a758f83d14f60f49e6e765cc9442775856b563209a5d81a860982cb919eba",
-    "lastmod": "2026-12-07T05:24:57+00:00"
+    "sha256": "7062658be996b564958195329cbfb799a6d0159c41c42ff03cbbae9161d29691",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
+  "/es/products/auto-1005010745936074/": {
+    "sha256": "5d2ea4afd22aee6d506d91893f5d3396b424e546c5abc5b847b673e535e94238",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/products/auto-1005011833962412/": {
-    "sha256": "89966f981b3216c0c08236c00f30d6c820fb31c28d5c35f5104625b461d18f5a",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "45c51cd3f17e807f930d832cadc889607a313da6d9c35840455f5c87dd9674eb",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/products/auto-1005009783961868/": {
     "sha256": "a7129cf95ad925a4affaef22748f3c50c5f830a70517ab244e79cea045b7a6c3",
@@ -1192,8 +1204,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/es/products/auto-1005012599444039/": {
-    "sha256": "5288335e140957b94c3f60e2631625cba63bd728bc1d72ff032d8f864851067e",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "99371a38918c76213e11ef38c148e8651be1c3b9c2f8e1a0307eac10b12a95de",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/products/auto-1005004679234788/": {
     "sha256": "61db73c32277e1f564fd26f97e9e543ef35067be2ae10f761206c900726f2535",
@@ -1308,8 +1320,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/es/products/find-012-hair-curler/": {
-    "sha256": "92ce5f1d6b36076bf8640f13ce670454049fc49ed1df1bfeb5e0472fada791eb",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "5c4d7303286d3c612128359813a52a144b777b5d91af8abb4646d788f1fb687d",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/products/find-013-kick-trainer/": {
     "sha256": "814c212b78319f9f21719098029bba5feba3778d8cd27e26a847ea45d8e11862",
@@ -1360,8 +1372,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/es/products/find-025-period-belt/": {
-    "sha256": "5088ee1ce3e0e58e1127b321abee457cae88694f1213f11c3881f09e696a5801",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "baed7395492b5a0e006022126e61861e11a81b6c2033f15488a0e04da8de33fe",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/products/find-026-veg-purifier/": {
     "sha256": "d8549875f1518fb30ae56a9d2fa7f0a66028f44e34b79f6614ebd362f0155206",
@@ -1392,8 +1404,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/es/products/find-033-callus-remover/": {
-    "sha256": "5dd8c4dbc90895e30b822a4cd07a5d44643fa9e3379f345a6094c1e0ed0c926e",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "22694b78d7aa31e57c480de79c5912ddb5604b4c154f968a4cbc78e90ddcf79d",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/products/find-034-smart-rope/": {
     "sha256": "cf18766677c4ee056db391199e05781b406430553967724857b6b48e842fc3b9",
@@ -1444,8 +1456,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/es/products/find-046-eye-massager/": {
-    "sha256": "a1b2796be42c52f6bf69113d761bc404d2f8c617dbafa229f7ad627d8de625c5",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "1b66b3efdc1bd34bd4cf7785a11865828a3d33c0f845bee12e991560f1d13673",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/products/find-047-scanner-pen/": {
     "sha256": "8b01354feb40494cce9ea5c520c852298a5dde7116f9c2da52e9e306cd4baab2",
@@ -1563,49 +1575,53 @@
     "sha256": "58c8d0f97cb1a8d1b48b79985dc3d07192867143f709b8e2c9f49f4b493aba03",
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
+  "/es/categories/cuidado-personal/": {
+    "sha256": "45e06811bc01ec327a032d8a9bf707b256468d53148129874089f700fa41a4ac",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
   "/es/categories/aire-libre/": {
-    "sha256": "19654c90a63c3a606b6e9e8d555e48de20402cd7abde095a7cf7d31408959ee3",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "63f28e8da679060bac50fe20294fa5cf3b99ebaca4e146953d99432c1577586e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/categories/auto-viaje/": {
-    "sha256": "33545ef3668f838633d47d5970da9485b6c36369c6d112644f9127f33a94abf1",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "34fa3f08bca8d48163624e783912b859c57df29233051833850b6f6b7974030e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/categories/tecnologia/": {
-    "sha256": "1f9e2adbbe94cbf932fa22511d6071f53e57eaaad1b5d4dd3f7ff9e9e4481f0e",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "6a4893073f23a01b4bf8eb9be0a71d1210a7e9c7242ba2e1a50155ddf6b78e22",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/categories/herramientas/": {
-    "sha256": "dea817e9b7451ffd44483ea4f461b3fe62088d571bcbff94d7a3b363b8ee5ec3",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "25c745abeecf71f1e441c42f1e3b898ead4b600a795646700fd3cfba38629eb9",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/categories/hogar/": {
-    "sha256": "78beb0b81cd51c40b3d5fff34dce5327d0b5a9e5ec34b2782829efd2034454d1",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "817821acdce8de2d3840621f7c6014966b2278bc39f6cef60dea3df1ccb414e4",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/categories/mascotas/": {
-    "sha256": "c1d8c7a16e292855c06af114a51c93efd4f169fb4fd90886796840c7e78a7635",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "a086d5803790bd3942c362cbb8f5af2fd91638a27ce7cf86118e50106c266d2a",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/categories/deporte/": {
-    "sha256": "360c77fc98501b473e6166b6c113212395e731a7259d18caa9633a38082fea91",
-    "lastmod": "2026-12-06T15:37:24+00:00"
-  },
-  "/es/categories/cuidado-personal/": {
-    "sha256": "7abf6b558d997828fafab1c58effa2a5a7cb00bc1bf99fe526e0d17d951056dd",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "1be2727d4d686f92b5848be731f6f85fcb87c05557fd4c5376eb17fe9d05fda5",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/categories/cocina/": {
-    "sha256": "f7a51eb507bb48c7ae792cc0cf24c1660df15703441719fc065cb868d9892727",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "1a858d001a972c7ff2648c07a745579958ca04a49161b7ca948d3ca0294e5ae8",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/": {
-    "sha256": "a05d6fac8e7c411fca6565e0e595d27cce1ee6cc314a37b4fba8468eb22a4d3a",
-    "lastmod": "2026-12-07T05:24:57+00:00"
+    "sha256": "b3901e88694ad3817001880f6adb69443898cdf3b41ecd6696c55848e0338285",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
+  "/fr/products/auto-1005010745936074/": {
+    "sha256": "a914b6e3edeb6072747154f02e0f2a4ee48b95572d34a6f70f9d702bb1ad3069",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/products/auto-1005011833962412/": {
-    "sha256": "0468ea7aca3e6ab4e01a04a074213419e8cb63d9b111cfe3574d6400dd5c50c0",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "78f6ec40bef1ede7d71ba2b462d5dc4ec57515756b35dd304682990b17855704",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/products/auto-1005009783961868/": {
     "sha256": "285110c7df61c5357383a04dbcd66dcabda719bde8f80e59080362485c7080b5",
@@ -1840,8 +1856,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/fr/products/find-012-hair-curler/": {
-    "sha256": "c1a37f9fbf25a001d2a43aa1317f12c8dd9703493f6ab162cd252f4bce55ebbd",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "1ebcf99705e5a8657f2caa21a5099ec52e782f20309472ec4d55a2cf5e07b55c",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/products/find-013-kick-trainer/": {
     "sha256": "710c8b81b74ed0c40e7140afc226afbc636b302d62324f07d524d27d78982e2c",
@@ -1892,8 +1908,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/fr/products/find-025-period-belt/": {
-    "sha256": "9c77fa967a04a8144e69991058c753ee553147337b8240964bf0949d1dcb9e88",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "8cf2b4d19c1ce3a2b8959015f065153125b8fde709e991d9acb9cc597c06c89d",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/products/find-026-veg-purifier/": {
     "sha256": "2fbb2eee820a910e14f72c46a50980e071068243fe5235991b063f8d78b0fa94",
@@ -1924,8 +1940,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/fr/products/find-033-callus-remover/": {
-    "sha256": "f6c20eb391ee0e86d0c0d9b2497a4ea4b2427da8b51a5556edfd6cd1ecad4565",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "e2b9637a32dd599d0e92ed3bfc11453bd92602a60cda0b7c4d56fd4dea306717",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/products/find-034-smart-rope/": {
     "sha256": "cce97fd81ef0e251e401c5611fc60951f5a581aefbcef94d351cf904f837ca64",
@@ -1976,8 +1992,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/fr/products/find-046-eye-massager/": {
-    "sha256": "cbc441a1774b263b1a1475255af90cbe4b76cc780f22188e886f028a40e097a7",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "9e3a763278288e3d0648f20f5d412659594a98c271d6db84c0f017b5017ba934",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/products/find-047-scanner-pen/": {
     "sha256": "6f0c39a24a8fda4ea0694df74827b207fa3edb704c8234f8f50dafa8b43a69a0",
@@ -2092,8 +2108,12 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/fr/products/katord-wifi-repeater/": {
-    "sha256": "bbeac7105924d95060f43dd7523f1c7ee5a6afb9870707c133503978bc69ae30",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "b044d0509ad39d81114dc811748d66a10995951e466efe2edeff719b37730d2e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
+  "/fr/categories/beaute-soin/": {
+    "sha256": "132fa1ae89e74d04e5aeaf0be3ca24e4fa9ef8e69105c7ef5f0d92dfbcda497c",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/categories/plein-air/": {
     "sha256": "185bd0c9a3586b56f61f646a2aa227c87c029e3a35e4837813ff9ddb1e2918c9",
@@ -2123,21 +2143,21 @@
     "sha256": "f0dafadc9595d1d98ffb8ccf59658928578a7b778bee7a66f55b6af43b1760f4",
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
-  "/fr/categories/beaute-soin/": {
-    "sha256": "c18ca79bee92d26880b1aa7f4856db3153068071a1c5015ccaf8dbf71a354936",
-    "lastmod": "2026-12-06T15:37:24+00:00"
-  },
   "/fr/categories/cuisine/": {
     "sha256": "e6f0bd2d3d0ef1ad518e26b720531032d68967b63d2761680833b4cdb7221f8d",
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/fr/": {
-    "sha256": "28ec8af7c2bd4bb9c5929d7c0275dc7048a746542251a433bec1cea977aacbc5",
-    "lastmod": "2026-12-07T05:24:57+00:00"
+    "sha256": "52a8db8ea8d2b78f61fd4ab415216de1c442880a621213f44e255aebcb8758e8",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
+  "/he/products/auto-1005010745936074/": {
+    "sha256": "e2ce56d48c8dbc280965fb339a872c6400327b710b810a8f6e0ee37196b33c3a",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/products/auto-1005011833962412/": {
-    "sha256": "26bd7a4398ee0fee8c214d458ceff797eb68c7fdb1f3bfa36bff32288cb48573",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "744bf3e31655e71cf3feee5a2c75dc319ccbec650b4a7c2d38de6bd39710df73",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/products/auto-1005009783961868/": {
     "sha256": "0d0708897a98991a3c6c067ec0ac3d60c6b70bd904a6d48e185af936ef5605e5",
@@ -2260,8 +2280,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/he/products/auto-1005004679234788/": {
-    "sha256": "315aa02814e9226b39d4f0930727d226e37a2f5f17c4d4397a2d859a76c1e564",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "8dd96da1477fa86d39e02db5fbbb020f67b295cb804e0527285c2082591acad8",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/products/find-064-book-light/": {
     "sha256": "45870edf3f3f93137d30eaa955ac383ef20cf4944867158b7c28d52a0fa1116d",
@@ -2372,8 +2392,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/he/products/find-012-hair-curler/": {
-    "sha256": "c966055fff4e12b7f5f7fa4e7f689fffe0f2127b11eaa111962d5f05bee1e790",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "c2f1b2af36afe32d65761ea46339a8bc1cf01c866a88e0137ff0fef8f9feef10",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/products/find-013-kick-trainer/": {
     "sha256": "db7440ddec5cf370e7170117e45662d13cc3d52c5abb38abda37dff440b765a5",
@@ -2424,8 +2444,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/he/products/find-025-period-belt/": {
-    "sha256": "3f2970458f6f0a5f6c7a01853832877f410c97b8132cd1b3e8e17a49571e1889",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "c80fdf7feefa4706973de50d61c3e17739db926ccd2db91af8db59ef1ffb2145",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/products/find-026-veg-purifier/": {
     "sha256": "61be5c28177844935d7e2ce169f634c42ebac71c8df3b323435219cc89c3011b",
@@ -2456,8 +2476,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/he/products/find-033-callus-remover/": {
-    "sha256": "a34877ffd6252c420fcc6164f147e730171fdfb50af1101efa68340169f99318",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "2b899af186ee6d50e5eb86de651aa767b5408741a0aea152c7fa884dc2ad800d",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/products/find-034-smart-rope/": {
     "sha256": "b62a4189aa3d6ce98a5c67cda1f90a8700e7236bf6626e64a60556bcd9e64aba",
@@ -2508,8 +2528,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/he/products/find-046-eye-massager/": {
-    "sha256": "af272b268af7c9f2e872063d7674c628e51709a2f0091093371a38fcdd41170a",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "53959b35ca7d73f2f4512bdeb3a48c783e9637f2303503c09685b8e1d7d4a428",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/products/find-047-scanner-pen/": {
     "sha256": "58e412bfa28fcf6a3bb78b9946c76247e9da3a237addddb660d4f4e2b251999d",
@@ -2627,69 +2647,69 @@
     "sha256": "e89af68801cf5044413f7d98627a5718bf65eabefb79a70340ce57fe4bc3cd6d",
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
+  "/he/categories/beauty-care/": {
+    "sha256": "0996d897c1a0a9502e430a0d6999004e29ab149a05b3a1e207d1332103424081",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
   "/he/categories/outdoors/": {
-    "sha256": "62b48ebbd64e9aab6221f67cb50761f0f6e6a73b7c4c505b723075a5de9098cb",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "7eec713fc71fc04da06e1d3f5892eda20569ce6b86a65b4fb52f5339e5abcac2",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/categories/auto-travel/": {
-    "sha256": "a505deb32b29280a1da2be41577bd4396ebccfe44bf5b4ecaa4489ac3531abe8",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "a33d7b56a4a6e40a0a3e677adb0e34090b885a73f3db6dc0db25b9e506071db5",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/categories/tech/": {
-    "sha256": "125ee8a6330f54eb55ee7218033363495581d1df99f2172c4dc1679bc54801e5",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "4cf50f5506184d0726fe8f41f03dde45dda819958d59261ee1b832be15dce1b7",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/categories/tools/": {
-    "sha256": "ce3d924cbf44bca183bd1d8be1e485b0b95f6aab727978a46bd5bd9bbecbfb7d",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "0b891a41ecb9a3670fbc4075d8958cb4e5c8a08fe6eba7f4468bb4d56da9274c",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/categories/home/": {
-    "sha256": "6f7c13b0b10d90ea18661098170dde37837894db412bb2467e089385d4fc11f6",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "e17f9d1c420166a6114bb771bcb4a66d62bdac3027dde0a86b061eac43bdeb9e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/categories/pets/": {
-    "sha256": "993994cb6cc4e4291ca68f5ce7318e4c3e0d3ec926f14ebb49e587e3dcd745bb",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "ea021b416db8eabea03970effdd2e4f809fb495bff42d76c8e864255c8b3087e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/categories/sports/": {
-    "sha256": "b65dfc3ccc39c72e78839bde2c01403a9dfd942bccc5f8abe0c6de0c0a5fbaae",
-    "lastmod": "2026-12-06T15:37:24+00:00"
-  },
-  "/he/categories/beauty-care/": {
-    "sha256": "96f1dea4e28106807f5108cd3281613a1f9cdff07a1a69aaacda5d9bb8a45b43",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "9361ad5db61bfe89a9469882b87db9f129210fc367f750f393aabc930b0880fe",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/categories/kitchen/": {
-    "sha256": "2dadf02a06253afff148e6a612d9196652ff1832f944e8a598a52692124a6d2b",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "233c15cb147337201f8af3f7e15b30d24ae32e48b555cf53567d9c6177485538",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/he/": {
-    "sha256": "c2a4513e197448f086b250c9e5f6eab6112dc72eff43705914fd112a1a1a8af5",
-    "lastmod": "2026-12-07T05:24:57+00:00"
+    "sha256": "4da7d574d5f66aad43f698e8e5f21c502d80d9b146c191dd0f99a44e9d79fe5e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/about/": {
-    "sha256": "8a7190066da248cc85b087d3352d7516424554339ba2a2e090464119ccb41ab6",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "bd77c8ff009ccf958ea200cd3fa9c0dc1c2c32f8e64604ece991323aebe4ae3b",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/about/": {
-    "sha256": "97a82a2db548bed7f75e2f6c26843e600454d355a21d8a34ae5546d74378107e",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "3ba5690c1a8d4a5904e91345cd988ddd1cc4f58c25acc69d74a58db003701aad",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/about/": {
-    "sha256": "fe96c4b4400dfda02180519e9bf936bb43e0491dc64e3ecba9ee86df55b09806",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "f256840c6ea44926ab01195c9fdee82c92dcc4df2fbc5b4f4189b87ab01d9efe",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/about/": {
-    "sha256": "1ff88d13577f8c1824872802459453087be80f37d423a1e3cbe4035b6d013eaa",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "7b1479f32e4d5824a6f34338147c8230b2c0fe101ee56a219f1ac8955a82fe42",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/about/": {
     "sha256": "2ed8704a1b0e65f5c585e0c143d558eaa0ba9ee00a2b9c9868d0db287f407c88",
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/he/about/": {
-    "sha256": "3cae586ea05de4e374028beee61dd305ef4e125bb269a4cdf917137f350f4a46",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "da74224ee338641ce50e222ce04079945b27ea58af55db3220b73deae0964d62",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/journal/compare-the-final-price/": {
     "sha256": "65312b8b80329fc7a7639e8de7651cb486904e9e489950d4c3bb43fc53d45558",
@@ -2776,8 +2796,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/journal/": {
-    "sha256": "8f790267b7e9c65e925c82d048a571dc850ed321ad59fae4af0f9b92e725520e",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "2b2e127e7314416fc84463508a85723609ccb77a6b86ca068d700a29711c094a",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/en/journal/compare-the-final-price/": {
     "sha256": "92cf3ab6034a562764ade38b92c81af8cf2012d3fe04d889851b78a945058526",
@@ -2864,8 +2884,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/en/journal/": {
-    "sha256": "551a185a50df38fc9dbecfd475a47533ea357057e357c455bcd7b61681d84c9a",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "96a35f3472dba56e5ca82e2e073129e780f5dadcc8a74b7fa9eeb44efd012aa0",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/pt/journal/compare-the-final-price/": {
     "sha256": "bc7ddf141cf5a7b7eb62d9197692905608ef3e92270715141114b90dad605be8",
@@ -2952,8 +2972,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/pt/journal/": {
-    "sha256": "2346757b85ffe1dfbb96a81d4e25a448e6e4d0ea8a6420aa57d55b7cbe2e7de5",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "54db5b30212b42102ff29b8341f82cebac51eafa3261c76e57562c02f6ea6f1e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/es/journal/compare-the-final-price/": {
     "sha256": "21710540cd62d2826fff282c18d14a81f5a7a915253f89b0d2eaf65741ff2a5b",
@@ -3040,8 +3060,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/es/journal/": {
-    "sha256": "47de3a554aecae10dc9d6bf3aecf7e7824928934cc2f77f4ac9ffa5c019aea62",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "ec41484148ac54b505cfe587b75e482ccb7aa08238abc4b114caedab36d19613",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/fr/journal/compare-the-final-price/": {
     "sha256": "509f74605e3728583c604913a23eefc47efcea1b1b4575bd7636ac76fc7e1fab",
@@ -3216,48 +3236,52 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/he/journal/": {
-    "sha256": "b9415d47c9bd6b14785759cefc284ec49cd71619f96ef7ee5b9f687093e0e284",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "1d627ebe2592b07b87acb7706417fe2ae9ecb9c45b0d83f7c136a4bab4ce97f0",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/dom/": {
-    "sha256": "6309556a7f8564009f58c5cad7b7e1b73b756c1ba9b3c9a9b556664cff4009b7",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "462f97f82e03f5cc85f2f3dee961aba09270bdbb1a22353fad0ad8ce7658ae35",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/instrumenty/": {
-    "sha256": "2a9bd7e70cc1b22ea587e6d836f6e28f4018177bb85b947916b41cd516b61ebb",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "7a4ebc8d362923dcafed9e956f33e7158bbe232a702a4e6a6b67685c603c7aca",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/kuhnya/": {
-    "sha256": "9415d777881d9eb8ef7ba7278f3d6d8cd3b2508c210dfbd3c358849d16f15df0",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "e92f0d3fd75bd87aa488b987a9761022e41635ac4d6630b724cc159c9c9f2a1c",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/na-prirode/": {
-    "sha256": "ca88dcb551705653a966135036c1393828bae93427e1f125de0cf89a3280ddf1",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "af85c14e0bb031b5946a12bfa8657d0de8ea424edd262bae4bb960f94c57949a",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/pitomcy/": {
-    "sha256": "933844914f00359ba0797ff4e47dabafc48fe93c2d24b70a763273c08b067cf4",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "d06fc15cb1322d964cd18378f6083a5eb199243f1c5cfcccabdc04e16313864a",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/sport/": {
-    "sha256": "c75e8ae9b8d669823c206bc556b8c4d88babb6b95ec3be47abf8395ba74da01b",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "c2d81849bb9c4424877350543b627a49a412a8b90d44634b02487ec31b30a57f",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/tehnika/": {
-    "sha256": "cd288aa208b50fa7814827cb962bfd715144124bbe2d39484e101757d1f5982e",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "042d7e2c586cc484dbfe26857006ec34133337aa6a38fa1cf74d6d6e0e9a6e0a",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/uhod/": {
-    "sha256": "c0545dd156e9b471840cbbafda71c7446c80ade269bbcbe6a136c3eb7a02382b",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "9b92ab60d24a4810fde586384c7c5e125b7cf802a5576475fc56e9a3dbaf373b",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/categories/v-doroge/": {
-    "sha256": "5da42e657c310e23667aeac8355dbf81eee39b5fa00f0f103c0a270b73b1c804",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "a763239b88692b7552148e471e91e2d037bd0e397954287ab6ab640dd9e81067",
+    "lastmod": "2026-12-07T13:31:59+00:00"
+  },
+  "/products/auto-1005010745936074/": {
+    "sha256": "c95b0ee8be721da77eb02a7544b13646013986961c0b511dfd06b1023f04274b",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/products/auto-1005011833962412/": {
-    "sha256": "0944f64115d013ac680c57d0fa18acfd25fb2d6e96dbd20fb4f36cccb478f782",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "abfd38601567f53353ccab50446c3da00e99fa5ba9ed1e7e4b81cc200b674dd4",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/products/auto-1005009783961868/": {
     "sha256": "53b05745c8ead2a8438d23896d48c991d0ea3b2324b1175ea7bdab500e7515b7",
@@ -3380,8 +3404,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/products/auto-1005004679234788/": {
-    "sha256": "ce586ab88baa833d018cc166bb94b0d108b4ac18245a4d0f9722ac98cdffd8f0",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "046e2b0630e9f5faa8922c778e49bd55d8e0310610b25bbd55b3629868f8f07a",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/products/find-064-book-light/": {
     "sha256": "bfbeebfb7b7be829170b276b40e67f38b9170d0c8e95d59d371d342ea8493a7a",
@@ -3492,8 +3516,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/products/find-012-hair-curler/": {
-    "sha256": "087f77727daf80e59ccf369fd1547d91bff9e62b809e64312c5cf2b1e1e26ef0",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "dfaf897f80b2ec0a7662c1827bd19547aa961c072cff678af4d677345b066a16",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/products/find-013-kick-trainer/": {
     "sha256": "0e8bc6c7d729873e0ff9606ebefed65360b131894938faf1a15b5e67e5e02539",
@@ -3544,8 +3568,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/products/find-025-period-belt/": {
-    "sha256": "a022c8714f277457d470d0e473e89faa8a5d48917619419a5c30b41d1bd032d2",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "94c7f9061b6838fff9b02a7aa376684ac1be9a36509951808b320c8451a3dbd9",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/products/find-026-veg-purifier/": {
     "sha256": "a2771237d0bd72472735706772558e3c88b0d72d9642356067851fb09abed2be",
@@ -3576,8 +3600,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/products/find-033-callus-remover/": {
-    "sha256": "b4c9aea2d5fb0b4160bf73771a1818da81d84a058755baf0310d1f82ec1d1e73",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "c10b28e30965193154a532eea62cdd95be00eb95ba57ef456b8d2d62c52dfa0e",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/products/find-034-smart-rope/": {
     "sha256": "5cda71d61e28ade207ab00ccfba34e236b1b0a0aa62fe9f1ff2b09db2dea566b",
@@ -3628,8 +3652,8 @@
     "lastmod": "2026-12-06T15:37:24+00:00"
   },
   "/products/find-046-eye-massager/": {
-    "sha256": "7c36dfb0cdbb947fa567ca6ca48b8e5bf25287d8d8058b805c1447d31c4c356c",
-    "lastmod": "2026-12-06T15:37:24+00:00"
+    "sha256": "a48eda1ecc92739c881bb39b39a634ff4504b1c3fd2db95f66315d3ea9101f92",
+    "lastmod": "2026-12-07T13:31:59+00:00"
   },
   "/products/find-047-scanner-pen/": {
     "sha256": "911b2739fd513ae0ca2501165c06190208f9a335f7e5d0f35188ef9f2aba9226",
