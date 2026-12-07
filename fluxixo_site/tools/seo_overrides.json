@@ -34,6 +34,20 @@
     "/products/find-024-trekking-poles/": {
       "title": "Треккинговые палки складные для походов | FLUXIXO",
       "description": "Складная треккинговая палка с темляком убирается в рюкзак и разгружает колени на спусках. Перед заказом проверьте, продаётся поштучно или парой."
+    },
+    "/products/auto-1005011833962412/": {
+      "title": "Электрический подводный скутер для плавания | FLUXIXO",
+      "description": "Электрический буксировщик помогает дайверам и пловцам легко перемещаться под водой с помощью встроенного мотора и гребного винта.",
+      "updated": "2026-12-07",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
+    },
+    "/pt/products/auto-1005011833962412/": {
+      "title": "Propulsor subaquático elétrico para natação | FLUXIXO",
+      "description": "Este equipamento motorizado utiliza um motor elétrico e uma hélice para puxar nadadores e mergulhadores com facilidade durante explorações aquáticas e.",
+      "updated": "2026-12-07",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
     }
   }
 }
