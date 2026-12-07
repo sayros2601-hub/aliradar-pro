@@ -403,6 +403,30 @@ def validate_product_page_uniqueness(
     return errors
 
 
+_SECTION_TAG_RE = re.compile(r'<section\b([^>]*)>(.*?)</section>', re.S | re.I)
+_CLASS_ATTR_RE = re.compile(r'\bclass\s*=\s*["\']([^"\']*)["\']', re.I)
+
+
+def validate_product_editorial_sections(product_html):
+    """Ensure every rendered product page includes the 4-block white editorial card (<section class="p-more">)."""
+    errors = []
+    for url, html in sorted((product_html or {}).items()):
+        has_valid_more = False
+        for attrs, inner in _SECTION_TAG_RE.findall(html or ''):
+            cls_m = _CLASS_ATTR_RE.search(attrs)
+            classes = set((cls_m.group(1) if cls_m else '').split())
+            if 'p-more' in classes and 'p-guides' not in classes:
+                h2_count = len(re.findall(r'<h2\b', inner, re.I))
+                has_ul = bool(re.search(r'<ul\b', inner, re.I))
+                li_count = len(re.findall(r'<li\b', inner, re.I))
+                if h2_count >= 4 and has_ul and li_count >= 3:
+                    has_valid_more = True
+                    break
+        if not has_valid_more:
+            errors.append(f'{url}: missing or incomplete <section class="p-more"> 4-block editorial section')
+    return errors
+
+
 def local_file(url_or_path):
     path = urlsplit(url_or_path).path.strip('/')
     if re.search(r'\.[a-z0-9]{2,5}$', path):
@@ -965,6 +989,8 @@ def main():
     }
     for err in validate_product_page_uniqueness(product_html):
         problems['product page uniqueness'].append(err)
+    for err in validate_product_editorial_sections(product_html):
+        problems['product editorial blocks'].append(err)
     for lang in ('en', 'pt', 'es', 'fr', 'he'):
         map_path = RELEASE / f'sitemap-{lang}.xml'
         if not map_path.exists():

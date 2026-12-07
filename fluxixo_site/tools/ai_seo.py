@@ -377,7 +377,7 @@ def _call_cloudflare_direct_copy(cf_token, account_id, system_prompt, user_promp
                 {'role': 'user', 'content': user_prompt},
             ],
             'temperature': 0.25,
-            'max_tokens': 4096,
+            'max_tokens': 6144,
             'response_format': {'type': 'json_object'},
         }
         try:
@@ -413,7 +413,7 @@ def _call_autopilot_copy(worker_base_url, system_prompt, user_prompt, transport=
         'model': preferred_model,
         'models': list(candidates),
         'temperature': 0.25,
-        'max_tokens': 4096,
+        'max_tokens': 6144,
         'response_format': {'type': 'json_object'},
         'messages': [
             {'role': 'system', 'content': system_prompt},
@@ -919,7 +919,10 @@ def _gemini_claim_problems(source_title, proposed_copy, fields, *, keys, transpo
         'Do not invent missing specs or infer unstated hardware controls from similar products. '
         'Return strict JSON: {"accepted": boolean, "checks": {locale: {field: boolean}}, '
         '"unsupported_claims": [{"locale": string, "field": string, "claim": string, "reason": string}]}. '
-        'Include every proposed locale and exactly every required field in checks. A check is true only '
+        'Include every proposed locale and exactly every required field in checks. '
+        'Even when a field such as "headline" or "check" is a list, checks[locale][field] MUST be a single boolean '
+        '(true or false) and unsupported_claims[].field MUST be the exact base field name from required_fields '
+        '(e.g. "check", never "check[0]"). A check is true only '
         'if all factual claims in that field are supported. accepted must be true only when every check is true '
         'and unsupported_claims is empty. Explain each unsupported claim briefly.'
     )
@@ -937,18 +940,29 @@ def _gemini_claim_problems(source_title, proposed_copy, fields, *, keys, transpo
     problems = []
     for lang in proposed_copy:
         reviewed = checks.get(lang)
-        if (not isinstance(reviewed, dict) or set(reviewed) != set(fields)
-                or any(type(value) is not bool for value in reviewed.values())):
+        if not isinstance(reviewed, dict) or set(reviewed) != set(fields):
             return invalid
         for field in fields:
-            if not reviewed[field]:
+            val = reviewed[field]
+            if (isinstance(proposed_copy[lang].get(field), list)
+                    and isinstance(val, list) and val and all(type(v) is bool for v in val)):
+                val = all(val)
+            elif type(val) is not bool:
+                return invalid
+            if not val:
                 problems.append(f'{lang}.{field}: source_claims: unsupported claim; use only seller source_title facts')
     for claim in claims:
-        if (not isinstance(claim, dict) or claim.get('locale') not in proposed_copy
-                or claim.get('field') not in fields
+        if not isinstance(claim, dict):
+            return invalid
+        claim_field = claim.get('field')
+        if isinstance(claim_field, str) and claim_field not in fields:
+            match_base = re.match(r'^([A-Za-z_]+)(?:\[\d+\]|\.\d+)$', claim_field.strip())
+            if match_base and match_base.group(1) in fields:
+                claim_field = match_base.group(1)
+        if (claim.get('locale') not in proposed_copy or claim_field not in fields
                 or not all(isinstance(claim.get(key), str) and claim[key].strip() for key in ('claim', 'reason'))):
             return invalid
-        problems.append(f"{claim['locale']}.{claim['field']}: source_claims: "
+        problems.append(f"{claim['locale']}.{claim_field}: source_claims: "
                         f"{_sanitize_for_prompt(claim['claim'])} — {_sanitize_for_prompt(claim['reason'])}")
     if not verdict['accepted'] and not problems:
         problems.append('source_claims: reviewer did not accept the proposed claims')
@@ -1041,6 +1055,8 @@ def validate_product_editorial(editorial_bundle, grounding_text=''):
                 val, lang, f'editorial.{lang}.{block}', max_len=mx, min_len=mn,
                 allow_numbers_from=grounding_text or None, require_terminal_punct=True,
             ))
+            if val and len(val.split()) < 14:
+                problems.append(f'editorial.{lang}.{block}: too few words ({len(val.split())} < 14)')
         checks = entry.get('check')
         if not isinstance(checks, list) or len(checks) != 3:
             problems.append(f'editorial.{lang}.check: must be a list of exactly 3 buyer checks')
@@ -1051,6 +1067,8 @@ def validate_product_editorial(editorial_bundle, grounding_text=''):
                     val, lang, f'editorial.{lang}.check[{idx}]', max_len=300, min_len=30,
                     allow_numbers_from=grounding_text or None, require_terminal_punct=True,
                 ))
+                if val and len(val.split()) < 6:
+                    problems.append(f'editorial.{lang}.check[{idx}]: too few words ({len(val.split())} < 6)')
     return problems
 
 
@@ -1068,13 +1086,13 @@ def enrich_product_editorial(product_context, enriched_bundle, keys=None, transp
     guides_block = '\n'.join(f'- {NATIVE_STYLE_GUIDES[lang]}' for lang in LANGS)
     system_prompt = (
         'You are the senior 6-language catalog editor for FLUXIXO. Return strict JSON with keys: '
-        'ru, en, pt, es, fr, he. Each locale maps to {"who": string (100..450 chars), '
-        '"skip": string (90..420 chars), "compare": string (90..420 chars), '
-        '"check": [string (40..240 chars), string, string] (exactly 3 strings)}.\n'
+        'ru, en, pt, es, fr, he. Each locale maps to {"who": string (16..55 words, 110..450 chars), '
+        '"skip": string (16..50 words, 100..420 chars), "compare": string (16..50 words, 100..420 chars), '
+        '"check": [string (8..32 words, 45..240 chars), string, string] (exactly 3 declarative strings; no questions, no buyer reviews or ratings)}.\n'
         'Hard factual & localization rules:\n'
         '1) Ground every detail ONLY in source_title — never invent dimensions, specs, materials, ratings, prices, shipping speed, or FAQ blocks;\n'
         '2) who = concrete realistic buyers/scenarios; skip = who should pass and honest limits; '
-        'compare = objective trade-off vs common alternatives; check = 3 practical buyer verification steps;\n'
+        'compare = objective trade-off vs common alternatives; check = 3 practical buyer verification steps ending with periods;\n'
         '3) Follow each locale standard strictly with zero cross-language/register leaks:\n' + guides_block
     )
     payload = {
@@ -1115,10 +1133,11 @@ def enrich_product_editorial(product_context, enriched_bundle, keys=None, transp
         return _normalize_editorial(cand), provider
 
     prompt = json.dumps(payload, ensure_ascii=False)
-    for _ in range(2):
+    for _ in range(3):
         cand, provider = complete_json(system_prompt, prompt, keys=resolved, transport=transport)
         if not cand:
             return None, provider
+        cand = _normalize_editorial_copy(cand)
         probs = validate_product_editorial(cand, grounding_text=grounding)
         if not probs:
             return _normalize_editorial(cand), provider

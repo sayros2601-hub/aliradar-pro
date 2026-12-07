@@ -1129,12 +1129,26 @@ def _lazy_check_texts():
         return check_texts
 
 
+def _lazy_ai_seo():
+    try:
+        from fluxixo_site.tools import ai_seo
+        return ai_seo
+    except ImportError:
+        tools_dir = str((__import__('pathlib').Path(__file__).resolve().parents[1] / 'fluxixo_site/tools'))
+        import sys
+        if tools_dir not in sys.path:
+            sys.path.insert(0, tools_dir)
+        import ai_seo  # noqa: E402
+        return ai_seo
+
+
 def pre_deploy_catalog_gate(
     prepared_items: list[dict[str, Any]],
     existing_catalog: list[dict[str, Any]],
     *,
     require_markets: bool = True,
     translations: dict[str, dict[str, Any]] | None = None,
+    require_editorial: bool = False,
 ) -> tuple[bool, list[str]]:
     """Final strict pre-publication audit before any newly prepared item can be committed/deployed."""
     errors: list[str] = []
@@ -1185,5 +1199,14 @@ def pre_deploy_catalog_gate(
                 lint_errs = check_texts.lint_ru_product(item, reject_placeholders=True)
             for err in lint_errs:
                 errors.append(f'{pid}:text_lint:{err}')
+
+        if require_editorial or '_product_editorial' in item:
+            ed_entry = item.get('_product_editorial')
+            if not isinstance(ed_entry, dict):
+                errors.append(f'{pid}:missing_product_editorial')
+            else:
+                ed_errs = _lazy_ai_seo().validate_product_editorial(ed_entry, grounding_text=src_title)
+                for err in ed_errs:
+                    errors.append(f'{pid}:editorial:{err}')
 
     return not errors, errors

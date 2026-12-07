@@ -463,3 +463,284 @@ class AutopostingOverhaulTests(unittest.TestCase):
         from fluxixo_ai import cf_image_budget
         self.assertEqual('schnell', cf_image_budget.infer_model_tag('@cf/black-forest-labs/flux-1-schnell'))
         self.assertEqual(300, cf_image_budget.cost_for_model('@cf/black-forest-labs/flux-1-schnell'))
+
+    @staticmethod
+    def _sample_valid_editorial():
+        return {
+            'ru': {
+                'who': 'Подходит для домашней мастерской и выездного ремонта узких креплений без громоздкого стационарного инструмента на верстаке.',
+                'skip': 'Не подойдёт для крупногабаритного промышленного крепежа или ударных гайковёртов с высоким крутящим моментом на СТО.',
+                'compare': 'В отличие от тяжёлых разводных ключей, набор из хром-ванадиевой стали занимает меньше места и точнее фиксирует грани.',
+                'check': [
+                    'Проверьте рабочий диапазон в миллиметрах в таблице размеров продавца.',
+                    'Уточните наличие чехла или пластикового держателя в выбранной комплектации.',
+                    'Сравните толщину губок, если работаете в узких нишах под капотом.',
+                ],
+            },
+            'en': {
+                'who': 'Built for apartment repairs, bike maintenance, and compact toolkits where carrying full wrench rolls stays impractical.',
+                'skip': 'Skip it for seized axle nuts or rusted suspension bolts needing long breaker bars and heavy torque.',
+                'compare': 'Unlike chunky adjustable wrenches that slip on tight fasteners, fixed metric openings seat cleanly around hex flats.',
+                'check': [
+                    'Confirm the full millimeter size span printed on the seller specification chart.',
+                    'Check whether a fabric pouch or storage rack ships with the selected kit.',
+                    'Compare jaw depth if you plan to reach recessed fittings.',
+                ],
+            },
+            'es': {
+                'who': 'Ideal para arreglos en casa, ajustes en bicicleta y estuches compactos donde cargar cajas grandes de llaves estorba demasiado.',
+                'skip': 'Evita este juego si trabajas con tuercas oxidadas de eje pesado o tornillería industrial que exige manerales largos.',
+                'compare': 'A diferencia de un perico ajustable que suele patinar bajo esfuerzo, la medida fija apoya firme en cada cara del tornillo.',
+                'check': [
+                    'Revisa el rango completo en milímetros dentro de las variantes de la publicación.',
+                    'Confirma si la opción elegida incluye funda enrollable o soporte organizador.',
+                    'Verifica el largo total del mango antes de usarla en espacios reducidos.',
+                ],
+            },
+            'pt': {
+                'who': 'Indicado para reparos domésticos, ajustes de bicicleta e kits enxutos onde carregar jogos pesados no porta-malas atrapalha.',
+                'skip': 'Não vale para porcas de roda travadas por ferrugem ou manutenção pesada que exige cabo de força comprido.',
+                'compare': 'Diferente de chaves ajustáveis que criam folga no sextavado, a medida fixa apoia por igual em torno do parafuso.',
+                'check': [
+                    'Confira as medidas em milímetros descritas na variação selecionada no anúncio.',
+                    'Verifique se o estojo organizador acompanha o pacote escolhido antes do pedido.',
+                    'Observe a espessura da cabeça para alcançar espaços estreitos com conforto.',
+                ],
+            },
+            'fr': {
+                'who': 'Conçu pour le bricolage domestique, l’entretien de vélo et les trousses compactes quand une mallette complète encombre inutilement.',
+                'skip': 'Écartez ce coffret pour les écrous grippés d’essieu lourd ou la mécanique intensive demandant de longues barres de force.',
+                'compare': 'Contrairement à une clé à molette qui prend du jeu sous charge, les empreintes fixes épousent nettement les six pans.',
+                'check': [
+                    'Vérifiez la plage exacte en millimètres dans les options proposées sur la fiche.',
+                    'Contrôlez si une pochette de rangement est fournie avec le jeu retenu.',
+                    'Comparez la longueur du manche si vous travaillez dans des recoins exigus.',
+                ],
+            },
+            'he': {
+                'who': 'מתאים לתיקונים בבית, לתחזוקת אופניים ולערכת כלים קומפקטית כשאין מקום לנשיאת ארגז מפתחות כבד במיוחד.',
+                'skip': 'דלגו על הסט אם אתם מתמודדים עם אומים תקועים מחלודה בכלי רכב כבדים הדורשים מוט הארכה ארוך במיוחד.',
+                'compare': 'בניגוד למפתח שוודי מתכוונן שעלול להחליק תחת עומס חזק, מידה קבועה אוחזת בצורה יציבה יותר בצלעות הבורג.',
+                'check': [
+                    'בדקו את טווח המידות המלא במילימטרים בתוך אפשרויות הדגם בדף המוצר.',
+                    'ודאו אם נרתיק בד או תפס אחסון כלול בערכה שבחרתם לפני ההזמנה.',
+                    'השוו את אורך הידית כאשר עובדים באזורים צפופים במיוחד.',
+                ],
+            },
+        }
+
+    def test_validate_product_editorial_enforces_word_count_floors(self):
+        short_ed = self._sample_valid_editorial()
+        short_ed['en']['who'] = 'x' * 95 + '.'
+        probs = ai_seo.validate_product_editorial(short_ed)
+        self.assertTrue(any('editorial.en.who: too few words' in p for p in probs), probs)
+
+        short_check = self._sample_valid_editorial()
+        short_check['ru']['check'][1] = 'П' * 40 + '.'
+        probs_chk = ai_seo.validate_product_editorial(short_check)
+        self.assertTrue(any('editorial.ru.check[1]: too few words' in p for p in probs_chk), probs_chk)
+
+    def test_gemini_claim_problems_handles_list_booleans_and_indexed_fields(self):
+        import os
+        import tempfile
+        from unittest.mock import patch
+        ed = self._sample_valid_editorial()
+        with tempfile.TemporaryDirectory() as tmp, \
+             patch.dict(os.environ, {'FLUXIXO_GEMINI_BUDGET_PATH': str(Path(tmp) / 'budget.sqlite3')}, clear=False):
+            verdict = {
+                'accepted': True,
+                'checks': {
+                    lang: {'who': True, 'skip': True, 'compare': True, 'check': [True, True, True]}
+                    for lang in ai_seo.LANGS
+                },
+                'unsupported_claims': [],
+            }
+            probs = ai_seo._gemini_claim_problems(
+                'Compact metric wrench set for bike and apartment maintenance',
+                ed, ('who', 'skip', 'compare', 'check'),
+                keys={'FLUXIXO_TEXT_PROVIDER': 'gemini', 'FLUXIXO_TEXT_GEMINI_API_KEY': 'k'},
+                transport=lambda *_: {'candidates': [{'finishReason': 'STOP', 'content': {'parts': [
+                    {'text': __import__('json').dumps(verdict)}
+                ]}}]},
+            )
+            self.assertEqual([], probs)
+
+            bad_verdict = {
+                'accepted': False,
+                'checks': {
+                    lang: {'who': True, 'skip': True, 'compare': True, 'check': [True, lang != 'en', True]}
+                    for lang in ai_seo.LANGS
+                },
+                'unsupported_claims': [
+                    {'locale': 'en', 'field': 'check[1]', 'claim': 'fabric pouch', 'reason': 'Not stated in title.'}
+                ],
+            }
+            probs_bad = ai_seo._gemini_claim_problems(
+                'Compact metric wrench set',
+                ed, ('who', 'skip', 'compare', 'check'),
+                keys={'FLUXIXO_TEXT_PROVIDER': 'gemini', 'FLUXIXO_TEXT_GEMINI_API_KEY': 'k'},
+                transport=lambda *_: {'candidates': [{'finishReason': 'STOP', 'content': {'parts': [
+                    {'text': __import__('json').dumps(bad_verdict)}
+                ]}}]},
+            )
+            self.assertTrue(any(p.startswith('en.check: source_claims:') for p in probs_bad), probs_bad)
+            self.assertFalse(any('malformed factual review' in p for p in probs_bad), probs_bad)
+
+            str_bool_verdict = {
+                'accepted': True,
+                'checks': {
+                    lang: {'who': 'true' if lang == 'pt' else True, 'skip': True, 'compare': True, 'check': True}
+                    for lang in ai_seo.LANGS
+                },
+                'unsupported_claims': [],
+            }
+            probs_str = ai_seo._gemini_claim_problems(
+                'Compact metric wrench set',
+                ed, ('who', 'skip', 'compare', 'check'),
+                keys={'FLUXIXO_TEXT_PROVIDER': 'gemini', 'FLUXIXO_TEXT_GEMINI_API_KEY': 'k'},
+                transport=lambda *_: {'candidates': [{'finishReason': 'STOP', 'content': {'parts': [
+                    {'text': __import__('json').dumps(str_bool_verdict)}
+                ]}}]},
+            )
+            self.assertTrue(any('malformed factual review' in p for p in probs_str), probs_str)
+
+    def test_autonomous_editorial_falls_back_to_worker_and_fails_closed_when_both_fail(self):
+        import os
+        from unittest.mock import patch
+        from fluxixo_ai import autonomous
+        from fluxixo_ai.gemini_client import GeminiDeferred
+
+        ed = self._sample_valid_editorial()
+        bundle = {
+            'ru': {
+                'name': 'Набор метрических гаечных ключей',
+                'headline': ['Точный хват', 'для крепежа'],
+                'description': 'Набор компактных гаечных ключей подходит для мелкого домашнего ремонта, настройки велосипеда и сборки узлов в стеснённом пространстве без громоздких кейсов.',
+            },
+            'en': {
+                'name': 'Compact Metric Wrench Set',
+                'headline': ['Fixed metric', 'tight-space grip'],
+                'description': 'A compact set of metric wrenches helps with apartment fixes, bike upkeep, and mechanical adjustments where bulky tool chests get in the way.',
+            },
+            'pt': {
+                'name': 'Jogo compacto de chaves métricas',
+                'headline': ['Aperto firme', 'em espaços curtos'],
+                'description': 'Este jogo compacto de chaves métricas ajuda em reparos domésticos, ajustes na bicicleta e manutenções simples onde caixas grandes ocupam espaço demais.',
+            },
+            'es': {
+                'name': 'Juego compacto de llaves métricas',
+                'headline': ['Ajuste firme', 'en poco espacio'],
+                'description': 'Este juego compacto de llaves métricas facilita reparaciones del hogar, ajustes en bicicleta y montajes donde una caja grande resulta estorbosa en casa.',
+            },
+            'fr': {
+                'name': 'Jeu compact de clés métriques',
+                'headline': ['Prise précise', 'en format compact'],
+                'description': 'Ce jeu compact de clés métriques convient aux réparations domestiques, aux réglages de vélo et aux montages courants lorsque une grande caisse encombre.',
+            },
+            'he': {
+                'name': 'סט מפתחות ברגים קומפקטי',
+                'headline': ['אחיזה מדויקת', 'למקום צפוף'],
+                'description': 'סט מפתחות קומפקטי זה מתאים לתיקונים בבית, לתחזוקת אופניים ולכיוונים מדויקים במקומות צפופים בלי לסחוב ארגז כלים כבד וגדול.',
+            },
+        }
+        record_item = {
+            'id': 'auto-90001',
+            'sourceProductId': '90001',
+            'sourceTitle': 'Compact Metric Wrench Set Tool Kit',
+            'category': 'Инструменты',
+            'sourceMarket': 'US',
+            **bundle['ru'],
+        }
+        translated = {k: bundle[k] for k in ai_seo.LANGS if k != 'ru'}
+        candidate = {'product_id': '90001', 'title': 'Compact Metric Wrench Set Tool Kit'}
+
+        seen_providers = []
+
+        def fake_enrich_editorial(_ctx, _enriched, keys=None, **_kw):
+            prov = (keys or {}).get('FLUXIXO_TEXT_PROVIDER')
+            seen_providers.append((prov, (keys or {}).get('CLOUDFLARE_AUTOPILOT_URL')))
+            if prov == 'gemini':
+                return None, 'rejected'
+            return ed, 'cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast'
+
+        with patch.dict(os.environ, {
+            'FLUXIXO_TEXT_PROVIDER': 'gemini',
+            'FLUXIXO_TEXT_GEMINI_API_KEY': 'fake-gem-key',
+            'FLUXIXO_TEXT_FALLBACK_FREE': '1',
+            'FLUXIXO_STRICT_COPY': '1',
+            'CLOUDFLARE_AUTOPILOT_URL': 'https://fluxixo-autopilot.sayros2601.workers.dev',
+            'AUTOPILOT_SYNC_TOKEN': 'sync-tok',
+            'FLUXIXO_AI_TRANSPORT': 'worker',
+        }, clear=False), \
+             patch.object(ai_seo, 'enrich_product_copy', return_value=(bundle, 'gemini:gemini-3.5-flash-lite:HIGH')), \
+             patch.object(ai_seo, 'enrich_product_editorial', side_effect=fake_enrich_editorial), \
+             patch.object(autonomous, '_copy_validation_problems', return_value=[]):
+            out_rec, _ = autonomous._maybe_ai_enrich(record_item, translated, candidate, ROOT / 'fluxixo_site')
+
+        self.assertEqual(ed, out_rec['_product_editorial'])
+        self.assertEqual([
+            ('gemini', None),
+            ('worker', 'https://fluxixo-autopilot.sayros2601.workers.dev'),
+        ], seen_providers)
+
+        with patch.dict(os.environ, {
+            'FLUXIXO_TEXT_PROVIDER': 'gemini',
+            'FLUXIXO_TEXT_GEMINI_API_KEY': 'fake-gem-key',
+            'FLUXIXO_TEXT_FALLBACK_FREE': '1',
+            'FLUXIXO_STRICT_COPY': '1',
+            'CLOUDFLARE_AUTOPILOT_URL': 'https://fluxixo-autopilot.sayros2601.workers.dev',
+            'AUTOPILOT_SYNC_TOKEN': 'sync-tok',
+            'FLUXIXO_AI_TRANSPORT': 'worker',
+        }, clear=False), \
+             patch.object(ai_seo, 'enrich_product_copy', return_value=(bundle, 'gemini:gemini-3.5-flash-lite:HIGH')), \
+             patch.object(ai_seo, 'enrich_product_editorial', return_value=(None, 'rejected')), \
+             patch.object(autonomous, '_copy_validation_problems', return_value=[]):
+            with self.assertRaises(GeminiDeferred) as err:
+                autonomous._maybe_ai_enrich(record_item, translated, candidate, ROOT / 'fluxixo_site')
+            self.assertEqual('editorial_copy_unavailable', err.exception.code)
+
+    def test_pre_deploy_gate_and_verify_release_enforce_editorial_blocks(self):
+        from fluxixo_ai import discovery_curator
+        sys.path.insert(0, str(TOOLS))
+        import verify_release  # noqa: E402
+
+        item = {
+            'id': 'auto-9901',
+            'name': 'Набор метрических гаечных ключей',
+            'headline': ['Точный хват', 'для крепежа'],
+            'description': 'Компактный набор метрических ключей подходит для домашнего ремонта, настройки велосипеда и работы в стеснённых местах без тяжёлого ящика.',
+            'category': 'Инструменты',
+            'sourceProductId': '9901',
+            'sourceTitle': 'Compact Metric Wrench Set Tool Kit',
+            'availableMarkets': ['US', 'RU'],
+            'imageQualityVerified': True,
+        }
+        ok_miss, errs_miss = discovery_curator.pre_deploy_catalog_gate(
+            [item], [], require_markets=True, require_editorial=True,
+        )
+        self.assertFalse(ok_miss)
+        self.assertTrue(any('missing_product_editorial' in e for e in errs_miss), errs_miss)
+
+        ok_good, errs_good = discovery_curator.pre_deploy_catalog_gate(
+            [{**item, '_product_editorial': self._sample_valid_editorial()}],
+            [], require_markets=True, require_editorial=True,
+        )
+        self.assertTrue(ok_good, errs_good)
+
+        missing_more_html = {
+            'https://www.fluxixo.shop/products/auto-1/': (
+                '<html><body><main><h1>Item</h1><section class="p-more p-guides"><div><h2>Guides</h2><ul><li><a href="/g/">G</a></li></ul></div></section></main></body></html>'
+            )
+        }
+        errs_html = verify_release.validate_product_editorial_sections(missing_more_html)
+        self.assertEqual(1, len(errs_html))
+
+        good_more_html = {
+            'https://www.fluxixo.shop/products/auto-1/': (
+                '<html><body><main><h1>Item</h1><section class="p-more">'
+                '<div><h2>A</h2><p>text</p></div><div><h2>B</h2><p>text</p></div>'
+                '<div><h2>C</h2><p>text</p></div><div><h2>D</h2><ul><li>1</li><li>2</li><li>3</li></ul></div>'
+                '</section></main></body></html>'
+            )
+        }
+        self.assertEqual([], verify_release.validate_product_editorial_sections(good_more_html))

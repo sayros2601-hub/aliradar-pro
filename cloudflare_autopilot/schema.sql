@@ -85,3 +85,10 @@ CREATE TABLE IF NOT EXISTS social_posts (
 );
 
 CREATE INDEX IF NOT EXISTS idx_social_posts_platform_day ON social_posts(platform, published_day);
+
+CREATE TABLE IF NOT EXISTS social_tokens (
+  platform TEXT PRIMARY KEY,
+  access_token TEXT NOT NULL,
+  expires_at TEXT,
+  refreshed_at TEXT NOT NULL
+);

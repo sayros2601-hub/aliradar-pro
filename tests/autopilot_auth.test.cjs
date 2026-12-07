@@ -859,3 +859,213 @@ test('scheduled cron runs social autopost when published today and credentials a
   assert.deepEqual(insertedCronActions, ['drop_1530_check', 'social_autopost']);
   assert.equal(insertedSocial[0].item_key, 'product:auto-101');
 });
+
+test('social-publish publishes cleanly to Blogger v3 and Threads with token refresh and D1 persistence', async () => {
+  const fixedNow = '2026-12-06T14:05:00Z';
+  class FixedClock extends Date {
+    constructor(...args) {
+      super(...(args.length ? args : [fixedNow]));
+    }
+  }
+
+  let refreshedThreadsCalled = 0;
+  let bloggerPosted = null;
+  let threadsCreated = null;
+  let threadsPublished = null;
+
+  const btWorker = loadWorker(async (url, init = {}) => {
+    if (url === 'https://www.fluxixo.shop/social-feed.json') {
+      return new Response(
+        JSON.stringify([
+          {
+            id: 'auto-202',
+            en_title: 'Digital Torpedo Heater',
+            en_category: 'Tools',
+            en_text: 'Compact workshop tool.\nhttps://www.fluxixo.shop/en/products/auto-202/',
+            en_page_url: 'https://www.fluxixo.shop/en/products/auto-202/',
+            image_url: 'https://www.fluxixo.shop/assets/pinterest/auto-202.jpg',
+            tags: ['Tools', 'DIY'],
+          },
+        ]),
+        { status: 200 }
+      );
+    }
+    if (url === 'https://www.fluxixo.shop/en/journal/rss.xml') {
+      return new Response('<rss><channel></channel></rss>', { status: 200 });
+    }
+    if (url === 'https://oauth2.googleapis.com/token') {
+      assert.match(init.body, /grant_type=refresh_token/);
+      assert.match(init.body, /refresh_token=g_ref_tok/);
+      return new Response(JSON.stringify({ access_token: 'g_access_minted' }), { status: 200 });
+    }
+    if (url === 'https://www.googleapis.com/blogger/v3/blogs/8124884377388005929/posts') {
+      assert.equal(init.headers?.Authorization, 'Bearer g_access_minted');
+      bloggerPosted = JSON.parse(init.body);
+      return new Response(
+        JSON.stringify({ id: 'blg_99', url: 'https://fluxixo.blogspot.com/2026/12/heater.html' }),
+        { status: 200 }
+      );
+    }
+    if (url.startsWith('https://graph.threads.net/refresh_access_token?')) {
+      refreshedThreadsCalled += 1;
+      return new Response(JSON.stringify({ access_token: 'th_refreshed_tok', expires_in: 5184000 }), {
+        status: 200,
+      });
+    }
+    if (url === 'https://graph.threads.net/v1.0/th_uid_77/threads') {
+      threadsCreated = init.body;
+      return new Response(JSON.stringify({ id: 'th_creation_1' }), { status: 200 });
+    }
+    if (url === 'https://graph.threads.net/v1.0/th_uid_77/threads_publish') {
+      threadsPublished = init.body;
+      return new Response(JSON.stringify({ id: 'th_post_2' }), { status: 200 });
+    }
+    return assert.fail(`Unexpected fetch URL: ${url}`);
+  }, FixedClock);
+
+  const socialRows = [];
+  const tokenRows = new Map([
+    [
+      'threads',
+      {
+        platform: 'threads',
+        access_token: 'th_old_tok',
+        refreshed_at: '2026-11-01T00:00:00Z',
+      },
+    ],
+  ]);
+
+  const db = {
+    prepare(sql) {
+      return {
+        sql,
+        async first() {
+          if (sql.includes('FROM social_tokens')) {
+            return tokenRows.get('threads') || null;
+          }
+          return null;
+        },
+        async all() {
+          if (sql.includes('FROM social_posts')) {
+            return { results: socialRows.map((r) => ({ ...r })) };
+          }
+          return { results: [] };
+        },
+        bind(...args) {
+          return {
+            async run() {
+              if (sql.includes('INSERT OR IGNORE INTO social_posts')) {
+                socialRows.push({
+                  platform: args[0],
+                  item_key: args[1],
+                  source_url: args[2],
+                  remote_id: args[3],
+                  remote_url: args[4],
+                  published_day: args[5],
+                });
+              } else if (sql.includes('INSERT OR REPLACE INTO social_tokens')) {
+                tokenRows.set(args[0], {
+                  platform: args[0],
+                  access_token: args[1],
+                  expires_at: args[2],
+                  refreshed_at: args[3],
+                });
+              }
+            },
+          };
+        },
+      };
+    },
+  };
+
+  const res = await btWorker.fetch(
+    post('/api/social-publish', { platforms: ['blogger', 'threads'] }),
+    {
+      AUTOPILOT_SYNC_TOKEN: syncToken,
+      SITE_ORIGIN: 'https://www.fluxixo.shop',
+      BLOGGER_BLOG_ID: '8124884377388005929',
+      BLOGGER_CLIENT_ID: 'g_cid',
+      BLOGGER_CLIENT_SECRET: 'g_csec',
+      BLOGGER_REFRESH_TOKEN: 'g_ref_tok',
+      THREADS_USER_ID: 'th_uid_77',
+      THREADS_ACCESS_TOKEN: 'th_old_tok',
+      THREADS_HANDLE: 'anot_kirpick',
+      DB: db,
+    }
+  );
+
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.ok, true);
+  assert.equal(body.results.blogger.remote_id, 'blg_99');
+  assert.equal(body.results.threads.remote_id, 'th_post_2');
+
+  assert.equal(bloggerPosted.kind, 'blogger#post');
+  assert.match(bloggerPosted.content, /utm_source=blogger&amp;utm_medium=organic/);
+  assert.equal(JSON.stringify(bloggerPosted).includes('s.click.aliexpress.com'), false);
+
+  assert.equal(refreshedThreadsCalled, 1);
+  assert.equal(tokenRows.get('threads').access_token, 'th_refreshed_tok');
+  assert.match(threadsCreated, /media_type=IMAGE/);
+  assert.match(threadsCreated, /access_token=th_refreshed_tok/);
+  assert.match(threadsPublished, /creation_id=th_creation_1/);
+  assert.equal(socialRows.length, 2);
+});
+
+test('generate-copy accepts 6-language 4-block editorial JSON while rejecting incomplete editorial or product bundles', async () => {
+  const validEditorial = {
+    ru: { who: 'Для дома.', skip: 'Не для офиса.', compare: 'Легче аналогов.', check: ['Один.', 'Два.', 'Три.'] },
+    en: { who: 'Home use.', skip: 'Not heavy.', compare: 'Lighter option.', check: ['One.', 'Two.', 'Three.'] },
+    pt: { who: 'Para casa.', skip: 'Não comercial.', compare: 'Mais leve.', check: ['Um.', 'Dois.', 'Três.'] },
+    es: { who: 'Para casa.', skip: 'No industrial.', compare: 'Más ligero.', check: ['Uno.', 'Dos.', 'Tres.'] },
+    fr: { who: 'À la maison.', skip: 'Pas pro.', compare: 'Plus léger.', check: ['Un.', 'Deux.', 'Trois.'] },
+    he: { who: 'לשימוש ביתי.', skip: 'לא לתעשייה.', compare: 'קל יותר.', check: ['אחד.', 'שתיים.', 'שלוש.'] },
+  };
+  const missingSkipEditorial = {
+    ...validEditorial,
+    en: { who: 'Home use.', compare: 'Lighter option.', check: ['One.', 'Two.', 'Three.'] },
+  };
+  const missingProductDesc = {
+    ru: { name: 'Товар', headline: ['А', 'Б'], description: 'Описание.' },
+    en: { name: 'Item', headline: ['A', 'B'] },
+    pt: { name: 'Item', headline: ['A', 'B'], description: 'Descrição.' },
+    es: { name: 'Artículo', headline: ['A', 'B'], description: 'Descripción.' },
+    fr: { name: 'Article', headline: ['A', 'B'], description: 'Description.' },
+    he: { name: 'מוצר', headline: ['א', 'ב'], description: 'תיאור.' },
+  };
+
+  let queued = JSON.stringify(validEditorial);
+  const workerLocal = loadWorker();
+  const env = {
+    AUTOPILOT_SYNC_TOKEN: syncToken,
+    AI: {
+      async run() {
+        return { response: queued };
+      },
+    },
+  };
+
+  const okRes = await workerLocal.fetch(
+    post('/api/generate-copy', { messages: [{ role: 'user', content: 'editorial' }], response_format: { type: 'json_object' } }),
+    env
+  );
+  assert.equal(okRes.status, 200);
+  const okBody = await okRes.json();
+  assert.deepEqual(JSON.parse(okBody.choices[0].message.content), validEditorial);
+
+  queued = JSON.stringify(missingSkipEditorial);
+  const badEdRes = await workerLocal.fetch(
+    post('/api/generate-copy', { messages: [{ role: 'user', content: 'editorial' }], response_format: { type: 'json_object' } }),
+    env
+  );
+  assert.equal(badEdRes.status, 502);
+  assert.match((await badEdRes.json()).error, /en: incomplete editorial blocks/);
+
+  queued = JSON.stringify(missingProductDesc);
+  const badProdRes = await workerLocal.fetch(
+    post('/api/generate-copy', { messages: [{ role: 'user', content: 'bundle' }], response_format: { type: 'json_object' } }),
+    env
+  );
+  assert.equal(badProdRes.status, 502);
+  assert.match((await badProdRes.json()).error, /en: empty name or description/);
+});

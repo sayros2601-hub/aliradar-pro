@@ -816,20 +816,46 @@ function validateAndSanitizeWorkerCopy(rawText, jsonOutput) {
 
   const localeKeys = ["ru", "en", "pt", "es", "fr", "he"];
   if (localeKeys.every((k) => parsed[k] && typeof parsed[k] === "object")) {
+    const isEditorialBundle = localeKeys.some((k) => {
+      const entry = parsed[k];
+      return (
+        entry &&
+        !entry.name &&
+        !entry.description &&
+        (typeof entry.who === "string" ||
+          typeof entry.skip === "string" ||
+          typeof entry.compare === "string" ||
+          Array.isArray(entry.check))
+      );
+    });
     const cyrRe = /[А-Яа-яЁё]/;
     const hebRe = /[א-ת]/;
     const mixedRe = /(?:[A-Za-zÀ-ÿ\u0100-\u024F\u1E00-\u1EFF][А-Яа-яЁё])|(?:[А-Яа-яЁё][A-Za-zÀ-ÿ\u0100-\u024F\u1E00-\u1EFF])/;
     const foreignDiacRe = /[\u0110\u0111\u1E00-\u1EFF]/;
     for (const lang of localeKeys) {
       const entry = parsed[lang];
-      const name = String(entry.name || "").trim();
-      const headline = Array.isArray(entry.headline)
-        ? entry.headline.map((x) => String(x || "").trim()).join(" ")
-        : String(entry.headline || "").trim();
-      const desc = String(entry.description || "").trim();
-      const full = `${name} ${headline} ${desc}`.trim();
-      if (!name || !desc) {
-        return { ok: false, error: `${lang}: empty name or description` };
+      let full = "";
+      if (isEditorialBundle) {
+        const who = String(entry.who || "").trim();
+        const skip = String(entry.skip || "").trim();
+        const compare = String(entry.compare || "").trim();
+        const checks = Array.isArray(entry.check)
+          ? entry.check.map((x) => String(x || "").trim()).filter(Boolean)
+          : [];
+        if (!who || !skip || !compare || checks.length < 3) {
+          return { ok: false, error: `${lang}: incomplete editorial blocks` };
+        }
+        full = [who, skip, compare, ...checks].join(" ").trim();
+      } else {
+        const name = String(entry.name || "").trim();
+        const headline = Array.isArray(entry.headline)
+          ? entry.headline.map((x) => String(x || "").trim()).join(" ")
+          : String(entry.headline || "").trim();
+        const desc = String(entry.description || "").trim();
+        if (!name || !desc) {
+          return { ok: false, error: `${lang}: empty name or description` };
+        }
+        full = `${name} ${headline} ${desc}`.trim();
       }
       if (/Quick buyer questions|Частые вопросы перед покупкой|product-faq/i.test(full)) {
         return { ok: false, error: `${lang}: forbidden FAQ boilerplate` };
@@ -1798,7 +1824,7 @@ async function runScheduledAction(controller, env) {
     .run();
 
   if (
-    (hasTumblrAuth(env) || hasWpcomAuth(env)) &&
+    (hasTumblrAuth(env) || hasWpcomAuth(env) || hasBloggerAuth(env) || hasThreadsAuth(env)) &&
     (alreadyPublishedToday || dropMinutes >= 16 * 60)
   ) {
     let socialReport;
@@ -2377,9 +2403,9 @@ function buildTumblrNpfPayload(cand) {
   return payload;
 }
 
-function buildWpcomPostPayload(cand, featuredMediaId = null) {
+function buildEditorialHtmlContent(cand, utmSource) {
   const cleanUrl = String(cand.source_url || "").split("?")[0];
-  const targetUrl = `${cleanUrl}?utm_source=wordpress&utm_medium=organic`;
+  const targetUrl = `${cleanUrl}?utm_source=${oauthPercentEncode(utmSource)}&utm_medium=organic`;
   const htmlParts = [];
   if (cand.image_url) {
     htmlParts.push(
@@ -2393,10 +2419,13 @@ function buildWpcomPostPayload(cand, featuredMediaId = null) {
     `<p><a href="${escapeHtml(targetUrl)}" rel="noopener">${escapeHtml(cand.cta)}</a></p>`
   );
   htmlParts.push(`<p><em>${escapeHtml(SOCIAL_AFFILIATE_NOTICE)}</em></p>`);
+  return htmlParts.join("\n");
+}
 
+function buildWpcomPostPayload(cand, featuredMediaId = null) {
   const payload = {
     title: String(cand.title || ""),
-    content: htmlParts.join("\n"),
+    content: buildEditorialHtmlContent(cand, "wordpress"),
     status: "publish",
     categories: [cand.kind === "guide" ? "Buying Guides" : "Everyday Finds"],
     tags: String(cand.tags || "fluxixo"),
@@ -2408,6 +2437,60 @@ function buildWpcomPostPayload(cand, featuredMediaId = null) {
     throw new Error(`Forbidden affiliate link leaked into WordPress.com payload for ${cand.key}`);
   }
   return payload;
+}
+
+function buildBloggerPostPayload(cand, blogId) {
+  const labels = String(cand.tags || "fluxixo")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .slice(0, 8);
+  const payload = {
+    kind: "blogger#post",
+    blog: { id: String(blogId || "").trim() },
+    title: String(cand.title || ""),
+    content: buildEditorialHtmlContent(cand, "blogger"),
+    labels,
+  };
+  if (JSON.stringify(payload).includes(FORBIDDEN_AFFILIATE_HOST)) {
+    throw new Error(`Forbidden affiliate link leaked into Blogger payload for ${cand.key}`);
+  }
+  return payload;
+}
+
+function buildThreadsPostText(cand) {
+  const cleanUrl = String(cand.source_url || "").split("?")[0];
+  const targetUrl = `${cleanUrl}?utm_source=threads&utm_medium=organic`;
+  const notice = "Affiliate disclosure: FLUXIXO may earn a commission.";
+  const title = String(cand.title || "").trim();
+  const suffix = `\n\n${targetUrl}\n${notice}`;
+  const maxBody = 495 - title.length - suffix.length - 2;
+  let summary = String(cand.summary || "").trim();
+  if (maxBody <= 20) {
+    summary = "";
+  } else if (summary.length > maxBody) {
+    const cut = summary.slice(0, maxBody - 1);
+    const spaceIdx = cut.lastIndexOf(" ");
+    summary = `${(spaceIdx > 20 ? cut.slice(0, spaceIdx) : cut).trim()}…`;
+  }
+  const text = summary ? `${title}\n\n${summary}${suffix}` : `${title}${suffix}`;
+  if (text.includes(FORBIDDEN_AFFILIATE_HOST)) {
+    throw new Error(`Forbidden affiliate link leaked into Threads post for ${cand.key}`);
+  }
+  return text.length > 500 ? text.slice(0, 500) : text;
+}
+
+function encodeFormBody(fields) {
+  return Object.entries(fields)
+    .map(([k, v]) => `${oauthPercentEncode(k)}=${oauthPercentEncode(v)}`)
+    .join("&");
+}
+
+function sleepMs(ms) {
+  if (ms > 0 && typeof setTimeout === "function") {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+  }
+  return Promise.resolve();
 }
 
 function hasTumblrAuth(env) {
@@ -2422,6 +2505,21 @@ function hasTumblrAuth(env) {
 function hasWpcomAuth(env) {
   return Boolean(
     String(env.WPCOM_SITE || "").trim() && String(env.WPCOM_ACCESS_TOKEN || "").trim()
+  );
+}
+
+function hasBloggerAuth(env) {
+  return Boolean(
+    String(env.BLOGGER_BLOG_ID || "").trim() &&
+      String(env.BLOGGER_CLIENT_ID || "").trim() &&
+      String(env.BLOGGER_CLIENT_SECRET || "").trim() &&
+      String(env.BLOGGER_REFRESH_TOKEN || "").trim()
+  );
+}
+
+function hasThreadsAuth(env) {
+  return Boolean(
+    String(env.THREADS_USER_ID || "").trim() && String(env.THREADS_ACCESS_TOKEN || "").trim()
   );
 }
 
@@ -2511,6 +2609,187 @@ async function publishToWpcom(env, cand) {
   };
 }
 
+async function mintBloggerAccessToken(env) {
+  const res = await fetch("https://oauth2.googleapis.com/token", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/x-www-form-urlencoded",
+      Accept: "application/json",
+      "User-Agent": "FLUXIXO-Autopilot/1.0",
+    },
+    body: encodeFormBody({
+      client_id: String(env.BLOGGER_CLIENT_ID || "").trim(),
+      client_secret: String(env.BLOGGER_CLIENT_SECRET || "").trim(),
+      refresh_token: String(env.BLOGGER_REFRESH_TOKEN || "").trim(),
+      grant_type: "refresh_token",
+    }),
+  });
+  const text = await res.text();
+  if (!res.ok) {
+    throw new Error(`Blogger OAuth HTTP ${res.status}: ${text.slice(0, 240)}`);
+  }
+  const parsed = JSON.parse(text);
+  if (!parsed?.access_token) {
+    throw new Error("Blogger OAuth response missing access_token");
+  }
+  return String(parsed.access_token);
+}
+
+async function publishToBlogger(env, cand) {
+  const blogId = String(env.BLOGGER_BLOG_ID || "").trim();
+  const accessToken = await mintBloggerAccessToken(env);
+  const payload = buildBloggerPostPayload(cand, blogId);
+  const res = await fetch(
+    `https://www.googleapis.com/blogger/v3/blogs/${encodeURIComponent(blogId)}/posts`,
+    {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${accessToken}`,
+        "Content-Type": "application/json; charset=utf-8",
+        Accept: "application/json",
+        "User-Agent": "FLUXIXO-Autopilot/1.0",
+      },
+      body: JSON.stringify(payload),
+    }
+  );
+  const text = await res.text();
+  if (!res.ok) {
+    throw new Error(`Blogger HTTP ${res.status}: ${text.slice(0, 240)}`);
+  }
+  const parsed = JSON.parse(text);
+  return {
+    remote_id: String(parsed?.id || ""),
+    remote_url: String(parsed?.url || ""),
+  };
+}
+
+async function resolveThreadsToken(env) {
+  let token = String(env.THREADS_ACCESS_TOKEN || "").trim();
+  let refreshedAtMs = 0;
+  try {
+    const row = await env.DB.prepare(
+      "SELECT access_token, refreshed_at FROM social_tokens WHERE platform = 'threads' LIMIT 1"
+    ).first();
+    if (row?.access_token) {
+      token = String(row.access_token).trim();
+    }
+    if (row?.refreshed_at) {
+      const parsedMs = Date.parse(String(row.refreshed_at));
+      if (!Number.isNaN(parsedMs)) refreshedAtMs = parsedMs;
+    }
+  } catch {
+    // Allow isolated tests or unmigrated DBs to fall back cleanly to env.THREADS_ACCESS_TOKEN.
+  }
+
+  const thirtyDaysMs = 30 * 24 * 60 * 60 * 1000;
+  if (token && (!refreshedAtMs || Date.now() - refreshedAtMs >= thirtyDaysMs)) {
+    try {
+      const refreshUrl = `https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=${oauthPercentEncode(token)}`;
+      const res = await fetch(refreshUrl, {
+        method: "GET",
+        headers: { Accept: "application/json", "User-Agent": "FLUXIXO-Autopilot/1.0" },
+      });
+      if (res.ok) {
+        const data = await res.json();
+        if (data?.access_token) {
+          token = String(data.access_token).trim();
+          const nowMs = Date.now();
+          const expIso = new Date(nowMs + Number(data.expires_in || 5184000) * 1000).toISOString();
+          try {
+            await env.DB.prepare(
+              "INSERT OR REPLACE INTO social_tokens (platform, access_token, expires_at, refreshed_at) VALUES (?, ?, ?, ?)"
+            )
+              .bind("threads", token, expIso, new Date(nowMs).toISOString())
+              .run();
+          } catch {
+            // Best-effort token persistence.
+          }
+        }
+      }
+    } catch {
+      // Keep using current valid token if refresh endpoint temporarily fails.
+    }
+  }
+  return token;
+}
+
+async function publishToThreads(env, cand, { delayMs = 3000 } = {}) {
+  const userId = String(env.THREADS_USER_ID || "").trim();
+  const accessToken = await resolveThreadsToken(env);
+  if (!userId || !accessToken) {
+    throw new Error("Missing Threads user ID or access token");
+  }
+  const textBody = buildThreadsPostText(cand);
+  const createFields = cand.image_url
+    ? { media_type: "IMAGE", image_url: cand.image_url, text: textBody, access_token: accessToken }
+    : { media_type: "TEXT", text: textBody, access_token: accessToken };
+  const createRes = await fetch(
+    `https://graph.threads.net/v1.0/${encodeURIComponent(userId)}/threads`,
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded",
+        Accept: "application/json",
+        "User-Agent": "FLUXIXO-Autopilot/1.0",
+      },
+      body: encodeFormBody(createFields),
+    }
+  );
+  const createText = await createRes.text();
+  if (!createRes.ok) {
+    throw new Error(`Threads create HTTP ${createRes.status}: ${createText.slice(0, 240)}`);
+  }
+  const creationId = String(JSON.parse(createText)?.id || "").trim();
+  if (!creationId) {
+    throw new Error("Threads create response missing creation ID");
+  }
+
+  await sleepMs(delayMs);
+
+  const publishEndpoint = `https://graph.threads.net/v1.0/${encodeURIComponent(userId)}/threads_publish`;
+  const publishForm = encodeFormBody({ creation_id: creationId, access_token: accessToken });
+  let pubRes = await fetch(publishEndpoint, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/x-www-form-urlencoded",
+      Accept: "application/json",
+      "User-Agent": "FLUXIXO-Autopilot/1.0",
+    },
+    body: publishForm,
+  });
+  let pubText = await pubRes.text();
+  if (!pubRes.ok && (pubRes.status === 400 || pubRes.status >= 500)) {
+    await sleepMs(delayMs);
+    pubRes = await fetch(publishEndpoint, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded",
+        Accept: "application/json",
+        "User-Agent": "FLUXIXO-Autopilot/1.0",
+      },
+      body: publishForm,
+    });
+    pubText = await pubRes.text();
+  }
+  if (!pubRes.ok) {
+    throw new Error(`Threads publish HTTP ${pubRes.status}: ${pubText.slice(0, 240)}`);
+  }
+  const pubParsed = JSON.parse(pubText);
+  const handle = String(env.THREADS_HANDLE || "anot_kirpick").replace(/^@/, "");
+  return {
+    remote_id: String(pubParsed?.id || creationId),
+    remote_url: `https://www.threads.com/@${handle}`,
+  };
+}
+
+const SOCIAL_PLATFORM_HANDLERS = new Map([
+  ["tumblr", { isEnabled: hasTumblrAuth, publish: publishToTumblr }],
+  ["wpcom", { isEnabled: hasWpcomAuth, publish: publishToWpcom }],
+  ["blogger", { isEnabled: hasBloggerAuth, publish: publishToBlogger }],
+  ["threads", { isEnabled: hasThreadsAuth, publish: publishToThreads }],
+]);
+const DEFAULT_SOCIAL_PLATFORMS = ["tumblr", "wpcom", "blogger", "threads"];
+
 async function runDailySocialAutopost(
   env,
   {
@@ -2518,41 +2797,35 @@ async function runDailySocialAutopost(
     source = "cron",
     dryRun = false,
     force = false,
-    platforms = ["tumblr", "wpcom"],
+    platforms = DEFAULT_SOCIAL_PLATFORMS,
   } = {}
 ) {
-  const wantTumblr = platforms.includes("tumblr") && hasTumblrAuth(env);
-  const wantWpcom = platforms.includes("wpcom") && hasWpcomAuth(env);
-  if (!wantTumblr && !wantWpcom) {
+  const requested = (Array.isArray(platforms) ? platforms : DEFAULT_SOCIAL_PLATFORMS).filter(
+    (p) => SOCIAL_PLATFORM_HANDLERS.has(p) && SOCIAL_PLATFORM_HANDLERS.get(p).isEnabled(env)
+  );
+  if (requested.length === 0) {
     return { ok: true, skipped: true, reason: "no_social_credentials", israel_today: israelToday };
   }
 
   const rowsRes = await env.DB.prepare(
     "SELECT platform, item_key, published_day FROM social_posts"
   ).all();
-  const postedByPlatform = { tumblr: new Set(), wpcom: new Set() };
-  const daysByPlatform = { tumblr: new Set(), wpcom: new Set() };
+  const postedByPlatform = new Map(DEFAULT_SOCIAL_PLATFORMS.map((p) => [p, new Set()]));
+  const daysByPlatform = new Map(DEFAULT_SOCIAL_PLATFORMS.map((p) => [p, new Set()]));
   for (const row of rowsRes?.results || []) {
-    if (postedByPlatform[row.platform]) {
-      postedByPlatform[row.platform].add(row.item_key);
-      daysByPlatform[row.platform].add(row.published_day);
+    if (postedByPlatform.has(row.platform)) {
+      postedByPlatform.get(row.platform).add(row.item_key);
+      daysByPlatform.get(row.platform).add(row.published_day);
     }
   }
 
   const results = {};
   const pendingPlatforms = [];
-  if (wantTumblr) {
-    if (!force && daysByPlatform.tumblr.has(israelToday)) {
-      results.tumblr = { ok: true, skipped: true, reason: "already_posted_today" };
+  for (const platform of requested) {
+    if (!force && daysByPlatform.get(platform).has(israelToday)) {
+      results[platform] = { ok: true, skipped: true, reason: "already_posted_today" };
     } else {
-      pendingPlatforms.push("tumblr");
-    }
-  }
-  if (wantWpcom) {
-    if (!force && daysByPlatform.wpcom.has(israelToday)) {
-      results.wpcom = { ok: true, skipped: true, reason: "already_posted_today" };
-    } else {
-      pendingPlatforms.push("wpcom");
+      pendingPlatforms.push(platform);
     }
   }
 
@@ -2572,7 +2845,7 @@ async function runDailySocialAutopost(
   let overallOk = true;
 
   for (const platform of pendingPlatforms) {
-    const nextCand = candidates.find((c) => !postedByPlatform[platform].has(c.key));
+    const nextCand = candidates.find((c) => !postedByPlatform.get(platform).has(c.key));
     if (!nextCand) {
       results[platform] = { ok: true, skipped: true, reason: "no_unposted_candidates" };
       continue;
@@ -2587,10 +2860,7 @@ async function runDailySocialAutopost(
       continue;
     }
     try {
-      const posted =
-        platform === "tumblr"
-          ? await publishToTumblr(env, nextCand)
-          : await publishToWpcom(env, nextCand);
+      const posted = await SOCIAL_PLATFORM_HANDLERS.get(platform).publish(env, nextCand);
       const nowIso = new Date().toISOString();
       await env.DB.prepare(
         "INSERT OR IGNORE INTO social_posts (platform, item_key, source_url, remote_id, remote_url, published_day, published_at) VALUES (?, ?, ?, ?, ?, ?, ?)"
@@ -2645,7 +2915,7 @@ async function handleSocialPublish(request, env) {
   }
   const dryRun = Boolean(body?.dry_run);
   const force = Boolean(body?.force);
-  const platforms = Array.isArray(body?.platforms) ? body.platforms : ["tumblr", "wpcom"];
+  const platforms = Array.isArray(body?.platforms) ? body.platforms : DEFAULT_SOCIAL_PLATFORMS;
   const israelToday = localDay(new Date(), DROP_TZ);
 
   let report;

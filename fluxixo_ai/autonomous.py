@@ -246,6 +246,97 @@ def _load_ai_studio_keys(ai_seo):
     return {k: raw_keys[k] for k in _AI_STUDIO_KEY_NAMES if k in raw_keys}
 
 
+def _load_worker_fallback_keys(ai_seo):
+    """Build free-provider Worker/GitHub keys from env when Gemini editorial fails or defers."""
+    if os.environ.get('FLUXIXO_OFFLINE', '').strip() == '1':
+        return {'FLUXIXO_TEXT_PROVIDER': 'worker', 'FLUXIXO_AI_TRANSPORT': 'disabled'}
+    explicit = {
+        env_name: os.environ[env_name]
+        for env_name in (
+            'CLOUDFLARE_AUTOPILOT_URL',
+            'AUTOPILOT_SYNC_TOKEN',
+            'FLUXIXO_AI_TRANSPORT',
+            'CLOUDFLARE_API_TOKEN',
+            'CLOUDFLARE_ACCOUNT_ID',
+            'GITHUB_TOKEN',
+            'GH_TOKEN',
+        )
+        if os.environ.get(env_name)
+    }
+    explicit['FLUXIXO_TEXT_PROVIDER'] = 'worker'
+    if hasattr(ai_seo, 'load_ai_keys'):
+        return ai_seo.load_ai_keys(local=False, explicit=explicit) or explicit
+    return explicit
+
+
+def _is_complete_editorial(entry):
+    """Return True iff entry holds non-empty 6-language 4-block editorial copy."""
+    if not isinstance(entry, dict):
+        return False
+    for lang in LANGS:
+        loc = entry.get(lang)
+        if not isinstance(loc, dict):
+            return False
+        if not all(isinstance(loc.get(blk), str) and loc[blk].strip() for blk in ('who', 'skip', 'compare')):
+            return False
+        checks = loc.get('check')
+        if not isinstance(checks, list) or len([c for c in checks if isinstance(c, str) and c.strip()]) < 3:
+            return False
+    return True
+
+
+def _attach_editorial(cand_record, editorial_entry):
+    """Attach validated 6-language editorial and synced Russian long-copy blocks to record."""
+    cand_record['_product_editorial'] = editorial_entry
+    ru_ed = editorial_entry.get('ru')
+    if isinstance(ru_ed, dict) and ru_ed.get('who') and ru_ed.get('check'):
+        cand_record['_ru_long'] = {
+            blk: ru_ed[blk] for blk in ('who', 'skip', 'compare', 'check') if ru_ed.get(blk)
+        }
+
+
+def _require_product_editorial(ai_seo, record_item, candidate, enriched, keys, revisions, *, require_editorial=False):
+    """Obtain complete 6-language 4-block editorial copy via Gemini with Worker fallback when enabled."""
+    ctx = {
+        'category': record_item.get('category', ''),
+        'source_title': candidate.get('title', record_item.get('sourceTitle', '')),
+    }
+    deferred_exc = None
+    if hasattr(ai_seo, 'enrich_product_editorial'):
+        try:
+            editorial_entry, _ = ai_seo.enrich_product_editorial(ctx, enriched, keys=keys, **revisions)
+            if _is_complete_editorial(editorial_entry):
+                return editorial_entry
+        except Exception as ed_exc:
+            if os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
+                from .gemini_client import GeminiDeferred
+                if isinstance(ed_exc, GeminiDeferred):
+                    deferred_exc = ed_exc
+                else:
+                    print(f'product_editorial warning ({record_item.get("id")}): {ed_exc}')
+            else:
+                print(f'product_editorial warning ({record_item.get("id")}): {ed_exc}')
+
+    if keys.get('FLUXIXO_TEXT_PROVIDER') == 'gemini' and os.environ.get('FLUXIXO_TEXT_FALLBACK_FREE') == '1':
+        worker_keys = _load_worker_fallback_keys(ai_seo)
+        if hasattr(ai_seo, 'enrich_product_editorial') and ai_seo.has_ai_provider(worker_keys):
+            try:
+                worker_ed, _ = ai_seo.enrich_product_editorial(ctx, enriched, keys=worker_keys)
+                if _is_complete_editorial(worker_ed):
+                    return worker_ed
+            except Exception as w_exc:
+                print(f'product_editorial worker fallback warning ({record_item.get("id")}): {w_exc}')
+
+    if deferred_exc is not None:
+        raise deferred_exc
+    if require_editorial:
+        if keys.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
+            from .gemini_client import GeminiDeferred
+            raise GeminiDeferred('editorial_copy_unavailable')
+        raise DailyError('editorial_copy_unavailable')
+    return None
+
+
 def _copy_validation_problems(
     record_item,
     translated,
@@ -332,33 +423,15 @@ def _maybe_ai_enrich(record_item, translated, candidate, site_root, *, catalog_c
                     ai_seo.reject_cached_copy(candidate.get('title') or record_item.get('sourceTitle', ''),
                                               copy_state, checkpoint, problems=problems)
                 if not problems:
-                    editorial_loaded = False
-                    if hasattr(ai_seo, 'enrich_product_editorial'):
-                        try:
-                            editorial_entry, ed_provider = ai_seo.enrich_product_editorial(
-                                {
-                                    'category': record_item.get('category', ''),
-                                    'source_title': candidate.get('title', record_item.get('sourceTitle', '')),
-                                },
-                                enriched,
-                                keys=keys, **revisions,
-                            )
-                            if editorial_entry:
-                                cand_record['_product_editorial'] = editorial_entry
-                                ru_ed = editorial_entry.get('ru')
-                                if isinstance(ru_ed, dict) and ru_ed.get('who') and ru_ed.get('check'):
-                                    cand_record['_ru_long'] = {
-                                        blk: ru_ed[blk] for blk in ('who', 'skip', 'compare', 'check') if ru_ed.get(blk)
-                                    }
-                                editorial_loaded = True
-                        except Exception as ed_exc:
-                            if os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
-                                from .gemini_client import GeminiDeferred
-                                if isinstance(ed_exc, GeminiDeferred):
-                                    raise
-                            print(f'product_editorial warning ({record_item.get("id")}): {ed_exc}')
-                    if not editorial_loaded and hasattr(ai_seo, 'enrich_ru_long_copy'):
-                        # Gemini's long-copy helper already makes its bounded correction attempt.
+                    strict_editorial = os.environ.get('FLUXIXO_STRICT_COPY') == '1'
+                    ed_entry = _require_product_editorial(
+                        ai_seo, record_item, candidate, enriched, keys, revisions,
+                        require_editorial=strict_editorial,
+                    )
+                    if ed_entry:
+                        _attach_editorial(cand_record, ed_entry)
+                    elif not strict_editorial and hasattr(ai_seo, 'enrich_ru_long_copy'):
+                        # Non-strict smoke path may optionally attach Russian long copy when editorial is absent.
                         attempts = 1 if keys.get('FLUXIXO_TEXT_PROVIDER') == 'gemini' else 2
                         for _lc_attempt in range(attempts):
                             try:
@@ -382,7 +455,7 @@ def _maybe_ai_enrich(record_item, translated, candidate, site_root, *, catalog_c
                 from .gemini_client import GeminiDeferred
                 if os.environ.get('FLUXIXO_TEXT_FALLBACK_FREE') == '1' and isinstance(error, GeminiDeferred):
                     try:
-                        worker_keys = {**keys, 'FLUXIXO_TEXT_PROVIDER': 'worker'}
+                        worker_keys = _load_worker_fallback_keys(ai_seo)
                         enriched, provider = ai_seo.enrich_product_copy(
                             {
                                 'category': record_item.get('category', ''),
@@ -402,6 +475,7 @@ def _maybe_ai_enrich(record_item, translated, candidate, site_root, *, catalog_c
                                 cand_record, cand_trans, site_root, catalog_corpus=catalog_corpus,
                                 copy_originality=copy_originality, reject_placeholders=True,
                             ):
+                                strict_editorial = os.environ.get('FLUXIXO_STRICT_COPY') == '1'
                                 if hasattr(ai_seo, 'enrich_product_editorial'):
                                     ed_entry, _ = ai_seo.enrich_product_editorial(
                                         {
@@ -410,19 +484,18 @@ def _maybe_ai_enrich(record_item, translated, candidate, site_root, *, catalog_c
                                         },
                                         enriched, keys=worker_keys,
                                     )
-                                    if ed_entry:
-                                        cand_record['_product_editorial'] = ed_entry
-                                        ru_ed = ed_entry.get('ru')
-                                        if isinstance(ru_ed, dict) and ru_ed.get('who') and ru_ed.get('check'):
-                                            cand_record['_ru_long'] = {
-                                                blk: ru_ed[blk] for blk in ('who', 'skip', 'compare', 'check') if ru_ed.get(blk)
-                                            }
-                                return cand_record, cand_trans
+                                    if _is_complete_editorial(ed_entry):
+                                        _attach_editorial(cand_record, ed_entry)
+                                        return cand_record, cand_trans
+                                if not strict_editorial:
+                                    return cand_record, cand_trans
                     except Exception:
                         pass
                 if isinstance(error, GeminiDeferred):
                     raise
                 raise GeminiDeferred('text_validation_unavailable') from None
+            if isinstance(error, DailyError):
+                raise
             pass
 
     if os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
@@ -2056,7 +2129,11 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
                         # Reject untranslated or duplicated copy before spending
                         # one of the day's limited image-product attempts.
                         cached_copy = pending.text(candidate['product_id']) if pending else None
-                        if cached_copy and cached_copy.get('policy') == COPY_POLICY:
+                        strict_cached_ok = (
+                            os.environ.get('FLUXIXO_STRICT_COPY') != '1'
+                            or _is_complete_editorial((cached_copy or {}).get('record', {}).get('_product_editorial'))
+                        )
+                        if cached_copy and cached_copy.get('policy') == COPY_POLICY and strict_cached_ok:
                             record_item.update(cached_copy['record'])
                             translated = cached_copy['translated']
                         else:
@@ -2206,6 +2283,7 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
             old,
             require_markets=using_default_discover,
             translations={p[0]['id']: p[1] for p in prepared},
+            require_editorial=(os.environ.get('FLUXIXO_STRICT_COPY') == '1' and review_required),
         )
         if not gate_ok:
             raise DailyError('pre_deploy_gate_failed:' + ','.join(gate_errors[:4]))
