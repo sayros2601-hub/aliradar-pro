@@ -2,6 +2,7 @@
 import copy
 from html.parser import HTMLParser
 import importlib.util
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -23,6 +24,8 @@ class CarouselParser(HTMLParser):
         self.controls_group = None
         self.slides_container = None
         self.region = None
+        self.pool_json = None
+        self.in_pool = False
         self.feed(html)
 
     def handle_starttag(self, tag, attrs):
@@ -36,6 +39,9 @@ class CarouselParser(HTMLParser):
         if 'data-carousel-slide' in attrs:
             self.current = {'attrs': attrs, 'name': '', 'description': '', 'caption': '', 'links': [], 'images': []}
             self.slides.append(self.current)
+        if tag == 'script' and 'data-carousel-pool' in attrs:
+            self.in_pool = True
+            self.pool_json = ''
         if tag == 'button':
             for name in ('prev', 'next', 'toggle'):
                 if 'data-carousel-' + name in attrs:
@@ -53,10 +59,14 @@ class CarouselParser(HTMLParser):
     def handle_endtag(self, tag):
         if tag in ('h2', 'p'):
             self.text_field = None
+        if tag == 'script' and self.in_pool:
+            self.in_pool = False
         if tag == 'article':
             self.current = None
 
     def handle_data(self, text):
+        if self.in_pool:
+            self.pool_json += text
         if self.current is not None and self.text_field:
             self.current[self.text_field] += text
 
@@ -202,6 +212,32 @@ class FeaturedCarouselTest(unittest.TestCase):
                 for attrs in page.controls.values():
                     self.assertEqual(attrs['type'], 'button')
                     self.assertTrue(attrs['aria-label'])
+
+    def test_carousel_pool_embeds_all_localized_non_drop_products(self):
+        catalog = {product['id']: product for product in self.products}
+        for lang in ('ru', 'en', 'es', 'pt', 'fr', 'he'):
+            with self.subTest(lang=lang):
+                page = self.render(lang)
+                self.assertIsNotNone(page.pool_json)
+                self.assertNotIn('\\/', page.pool_json)
+                pool = json.loads(page.pool_json)
+                self.assertGreaterEqual(len(pool), 100)
+                ids = [entry['id'] for entry in pool]
+                self.assertEqual(len(ids), len(set(ids)))
+                for entry in pool:
+                    pid = entry['id']
+                    product = catalog[pid]
+                    text = product if lang == 'ru' else self.translations['products'][pid][lang]
+                    self.assertEqual(entry['name'], text['name'])
+                    self.assertEqual(entry['caption'], ' '.join(text['headline']))
+                    self.assertEqual(entry['desc'], text['description'])
+                    self.assertTrue(entry['cat'])
+                    self.assertTrue(entry['world'])
+                    self.assertTrue(entry['tint'])
+                    self.assertTrue(entry['img'].startswith('/assets/'))
+                    detail = ('' if lang == 'ru' else '/' + lang) + '/products/' + pid + '/'
+                    self.assertEqual(entry['href'], detail)
+                    self.assertIn('s.click.aliexpress.com', entry['buy'])
 
 
 if __name__ == '__main__':

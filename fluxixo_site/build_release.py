@@ -94,6 +94,7 @@ for file in RELEASE.rglob('*.html'):
 
     text = re.sub(r'(href|src|poster)="([^"]+)"', update, text)
     text = re.sub(r'srcset="([^"]+)"', update_srcset, text)
+    text = re.sub(r'"img":"(/(?:assets/(?:thumbs|images|featured)/[^"?#]+))"', lambda m: f'"img":"{version_image_url(m.group(1))}"', text)
     file.write_text(text, encoding='utf-8')
 manifest={f.relative_to(RELEASE).as_posix():hashlib.sha256(f.read_bytes()).hexdigest() for f in RELEASE.rglob('*') if f.is_file()}
 (BASE/'release-manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')

@@ -180,3 +180,146 @@ test('swiping follows reading direction and ignores taps or vertical page scroll
   assert.equal(swipe(90, 100, false), 0);
   assert.equal(swipe(70, 60, false), 0);
 });
+
+function memoryStorage() {
+  const data = new Map();
+  return {
+    getItem(k) { return data.has(k) ? data.get(k) : null; },
+    setItem(k, v) { data.set(k, String(v)); },
+  };
+}
+
+function makePrng(seed) {
+  let state = seed >>> 0;
+  return () => {
+    state = (1664525 * state + 1013904223) >>> 0;
+    return state / 0x100000000;
+  };
+}
+
+function makePool(count = 45, worlds = 9) {
+  return Array.from({ length: count }, (_, i) => {
+    const world = `world-${i % worlds}`;
+    return {
+      id: `prod-${i + 1}`,
+      name: `Product ${i + 1}`,
+      caption: `Caption ${i + 1}`,
+      desc: `Description ${i + 1}`,
+      cat: `Category ${i % worlds}`,
+      world,
+      tint: '#f3d9c6',
+      img: `/assets/thumbs/prod-${i + 1}-800.webp`,
+      href: `/products/prod-${i + 1}/`,
+      buy: `https://s.click.aliexpress.com/e/item-${i + 1}`,
+    };
+  });
+}
+
+test('pickCarouselBatch cycles through the full pool without repeating consecutive visits and balances worlds', () => {
+  assert.equal(typeof storefront.pickCarouselBatch, 'function');
+  const pool = makePool(45, 9);
+  const localStorage = memoryStorage();
+  const sessionStorage = memoryStorage();
+  const rng = makePrng(42);
+
+  let prevIds = [];
+  const firstSixSeen = new Set();
+  const firstSevenSeen = new Set();
+
+  for (let visit = 0; visit < 60; visit++) {
+    const batch = storefront.pickCarouselBatch(pool, {
+      count: 7,
+      localStorage,
+      sessionStorage,
+      random: rng,
+    });
+    assert.equal(batch.length, 7);
+    const ids = batch.map(item => item.id);
+    assert.equal(new Set(ids).size, 7);
+    if (prevIds.length) {
+      for (const id of ids) {
+        assert.equal(prevIds.includes(id), false, `visit ${visit} repeated ${id} from previous batch`);
+      }
+      assert.notEqual(ids[0], prevIds[0]);
+    }
+    if (visit === 0) {
+      assert.ok(new Set(batch.map(item => item.world)).size >= 7);
+    }
+    if (visit < 6) ids.forEach(id => firstSixSeen.add(id));
+    if (visit < 7) ids.forEach(id => firstSevenSeen.add(id));
+    prevIds = ids;
+  }
+
+  assert.equal(firstSixSeen.size, 42);
+  assert.equal(firstSevenSeen.size, 45);
+});
+
+test('pickCarouselBatch handles storage errors, corrupted payloads, stale IDs, and small pools cleanly', () => {
+  const pool = makePool(20, 8);
+  const brokenStorage = {
+    getItem() { throw new Error('blocked'); },
+    setItem() { throw new Error('quota'); },
+  };
+  const fallbackSession = memoryStorage();
+
+  const b1 = storefront.pickCarouselBatch(pool, {
+    count: 7,
+    localStorage: brokenStorage,
+    sessionStorage: fallbackSession,
+    random: makePrng(7),
+  });
+  const b2 = storefront.pickCarouselBatch(pool, {
+    count: 7,
+    localStorage: brokenStorage,
+    sessionStorage: fallbackSession,
+    random: makePrng(7),
+  });
+  assert.equal(b1.length, 7);
+  assert.equal(b2.length, 7);
+  for (const item of b2) {
+    assert.equal(b1.some(prev => prev.id === item.id), false);
+  }
+
+  const corruptStorage = memoryStorage();
+  corruptStorage.setItem('fx_carousel_history_v1', '{not-valid-json');
+  const afterCorrupt = storefront.pickCarouselBatch(pool, {
+    count: 7,
+    localStorage: corruptStorage,
+    sessionStorage: brokenStorage,
+    random: makePrng(11),
+  });
+  assert.equal(afterCorrupt.length, 7);
+  assert.equal(new Set(afterCorrupt.map(i => i.id)).size, 7);
+
+  corruptStorage.setItem('fx_carousel_history_v1', JSON.stringify({
+    seen: ['deleted-id-1', 'prod-1', 123],
+    lastBatch: ['deleted-id-2', 'prod-1'],
+  }));
+  const afterStale = storefront.pickCarouselBatch(pool, {
+    count: 7,
+    localStorage: corruptStorage,
+    sessionStorage: brokenStorage,
+    random: makePrng(13),
+  });
+  assert.equal(afterStale.length, 7);
+  assert.equal(afterStale.some(i => i.id === 'prod-1'), false);
+
+  const totallyBlocked = storefront.pickCarouselBatch(pool, {
+    count: 7,
+    localStorage: brokenStorage,
+    sessionStorage: brokenStorage,
+    random: makePrng(17),
+  });
+  assert.equal(totallyBlocked.length, 7);
+  assert.equal(new Set(totallyBlocked.map(i => i.id)).size, 7);
+
+  assert.deepEqual(storefront.pickCarouselBatch([], { count: 7 }), []);
+  const tiny = makePool(4, 2);
+  const tinyBatch = storefront.pickCarouselBatch(tiny, {
+    count: 7,
+    localStorage: brokenStorage,
+    sessionStorage: brokenStorage,
+  });
+  assert.equal(tinyBatch.length, 4);
+  assert.equal(new Set(tinyBatch.map(i => i.id)).size, 4);
+});

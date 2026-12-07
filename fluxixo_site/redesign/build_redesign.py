@@ -747,6 +747,29 @@ class Site:
                 f'<h2 id="spotlight-title-{index}">{e(star["name"])}</h2><p class="day-caption">{e(" ".join(star["headline"]))}</p>'
                 f'<p class="t">{e(star["description"])}</p><div class="row"><a class="btn" data-go href="{self.ppath(star)}">{e(u["more"])}</a>'
                 f'{seller_link}</div></div></article>')
+        drop_ids = {p['id'] for p in drop}
+        pool_source = [p for p in items if p['id'] not in drop_ids and p.get('affiliateUrl') and not p.get('pendingLink')]
+        if len(pool_source) < len(featured):
+            pool_source = [p for p in items if p.get('affiliateUrl') and not p.get('pendingLink')] or list(featured)
+        pool_entries = []
+        for item in pool_source:
+            item_override = FEATURED_IMAGE_OVERRIDES.get(item['id'])
+            entry = {
+                'id': item['id'],
+                'name': item['name'],
+                'caption': ' '.join(item['headline']),
+                'desc': item['description'],
+                'cat': self.cat(item['world']),
+                'world': slug(item['world']),
+                'tint': item['tint'],
+                'img': item_override or img(item['image'], 800),
+                'href': self.ppath(item),
+                'buy': L.localize_affiliate_url(item['affiliateUrl'], self.lang),
+            }
+            if item_override:
+                entry['cut'] = 1
+            pool_entries.append(entry)
+        pool_json = json.dumps(pool_entries, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
         controls = (
             f'<div class="day-controls" data-carousel-controls role="group" aria-label="{e(carousel["controls"])}" hidden>'
             f'<button class="btn line" type="button" data-carousel-prev aria-label="{e(carousel["prev"])}"><span aria-hidden="true">{self.back}</span></button>'
@@ -756,7 +779,8 @@ class Site:
                f'aria-label="{e(carousel["title"])}" data-page="{PAPER}">{controls}'
                f'<div class="day-slides rv" data-carousel-slides aria-live="off">{"".join(slides)}</div>'
                f'<span class="sr-only" data-carousel-status role="status" aria-live="polite" aria-atomic="true" '
-               f'data-count-template="{e(carousel["count"])}"></span></section>')
+               f'data-count-template="{e(carousel["count"])}"></span>'
+               f'<script type="application/json" data-carousel-pool>{pool_json}</script></section>')
 
         bands = []
         total = len(self.worlds)

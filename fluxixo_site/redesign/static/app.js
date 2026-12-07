@@ -120,7 +120,130 @@ const FluxixoCarousel = (() => {
     if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.3) return 0;
     return (dx < 0 ? 1 : -1) * (rtl ? -1 : 1);
   }
-  return { createCarouselController, carouselSwipeStep };
+  function pickCarouselBatch(pool, {
+    count = 7,
+    localStorage: explicitLocal,
+    sessionStorage: explicitSession,
+    storageKey = 'fx_carousel_history_v1',
+    random = Math.random,
+  } = {}) {
+    if (!Array.isArray(pool) || !pool.length || !Number.isInteger(count) || count < 1) return [];
+    const byId = new Map();
+    for (const item of pool) {
+      if (!item || !item.id) continue;
+      const id = String(item.id);
+      if (!byId.has(id)) byId.set(id, item);
+    }
+    const total = byId.size;
+    if (!total) return [];
+    const targetCount = Math.min(count, total);
+    const allIds = [...byId.keys()];
+
+    const resolveStorage = (explicit, name) => {
+      if (explicit !== undefined) return explicit;
+      try { return typeof globalThis !== 'undefined' ? globalThis[name] : null; } catch { return null; }
+    };
+    const local = resolveStorage(explicitLocal, 'localStorage');
+    const session = resolveStorage(explicitSession, 'sessionStorage');
+
+    const readState = store => {
+      if (!store || typeof store.getItem !== 'function') return null;
+      try {
+        const raw = store.getItem(storageKey);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== 'object') return null;
+        const normalize = list => Array.isArray(list)
+          ? [...new Set(list.map(String).filter(id => byId.has(id)))]
+          : [];
+        return { seen: normalize(parsed.seen), lastBatch: normalize(parsed.lastBatch) };
+      } catch {
+        return null;
+      }
+    };
+
+    const saved = readState(local) || readState(session) || { seen: [], lastBatch: [] };
+    const seen = saved.seen;
+    const seenSet = new Set(seen);
+    const lastBatch = saved.lastBatch;
+    const lastSet = new Set(lastBatch);
+
+    const shuffle = list => {
+      const copy = list.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    };
+
+    const pickDiverse = (candidates, needed, seededWorlds = new Set()) => {
+      if (needed <= 0 || !candidates.length) return [];
+      const picked = [];
+      const used = new Set();
+      const seenWorlds = new Set(seededWorlds);
+      for (const id of candidates) {
+        if (picked.length >= needed) break;
+        const item = byId.get(id);
+        const world = (item && (item.world || item.cat)) || '';
+        if (world && !seenWorlds.has(world)) {
+          seenWorlds.add(world);
+          used.add(id);
+          picked.push(id);
+        }
+      }
+      for (const id of candidates) {
+        if (picked.length >= needed) break;
+        if (!used.has(id)) {
+          used.add(id);
+          picked.push(id);
+        }
+      }
+      return picked;
+    };
+
+    const unseenClean = allIds.filter(id => !seenSet.has(id) && !lastSet.has(id));
+    let chosenIds;
+    let nextSeen;
+
+    if (unseenClean.length >= targetCount) {
+      chosenIds = shuffle(pickDiverse(shuffle(unseenClean), targetCount));
+      nextSeen = [...new Set([...seen, ...chosenIds])];
+    } else {
+      const head = pickDiverse(shuffle(unseenClean), targetCount);
+      const headSet = new Set(head);
+      const headWorlds = new Set(
+        head.map(id => {
+          const item = byId.get(id);
+          return (item && (item.world || item.cat)) || '';
+        }).filter(Boolean)
+      );
+      const remNeeded = targetCount - head.length;
+      const freshNoLast = allIds.filter(id => !lastSet.has(id) && !headSet.has(id));
+      let tail = pickDiverse(shuffle(freshNoLast), remNeeded, headWorlds);
+      if (tail.length < remNeeded) {
+        const pickedSet = new Set([...headSet, ...tail]);
+        const fallback = pickDiverse(shuffle(allIds.filter(id => !pickedSet.has(id))), remNeeded - tail.length, headWorlds);
+        tail = tail.concat(fallback);
+      }
+      chosenIds = shuffle(head.concat(tail));
+      nextSeen = chosenIds.slice();
+    }
+
+    if (lastBatch.length && chosenIds.length > 1 && chosenIds[0] === lastBatch[0]) {
+      const altIndex = chosenIds.findIndex(id => id !== lastBatch[0]);
+      if (altIndex > 0) [chosenIds[0], chosenIds[altIndex]] = [chosenIds[altIndex], chosenIds[0]];
+    }
+
+    const serialized = JSON.stringify({ seen: nextSeen, lastBatch: chosenIds });
+    for (const store of [local, session]) {
+      if (!store || typeof store.setItem !== 'function') continue;
+      try { store.setItem(storageKey, serialized); } catch {}
+    }
+
+    return chosenIds.map(id => byId.get(id));
+  }
+  return { createCarouselController, carouselSwipeStep, pickCarouselBatch };
 })();
 const FluxixoLocale = (() => {
   const ALI_MARKET_BY_LOCALE = {
@@ -297,16 +420,82 @@ if (typeof module !== 'undefined' && module.exports) Object.assign(module.export
     const rtl = getComputedStyle(carousel).direction === 'rtl';
     const focusable = slides.map(slide => [...slide.querySelectorAll('a[href],button,input,select,textarea,[tabindex]')]
       .map(el => [el, el.getAttribute('tabindex')]));
-    // Keep the complete SSR/no-JS images, but after enhancement defer hidden
-    // sources so the shared grid position does not fetch all seven at once.
+    const carouselTitle = carousel.getAttribute('aria-label') || '';
     const sources = new Map();
-    slides.slice(1).forEach(slide => {
-      const img = slide.querySelector('img');
-      if (!img) return;
-      sources.set(img, { src: img.getAttribute('src'), srcset: img.getAttribute('srcset') });
-      img.removeAttribute('src'); img.removeAttribute('srcset');
-    });
     const images = new Map();
+    const applyBatch = (batch, activeIndex = 0) => {
+      const template = (status && status.dataset.countTemplate) || '{current} / {total}';
+      batch.forEach((item, i) => {
+        const slide = slides[i];
+        if (!slide || !item) return;
+        const position = template.replace('{current}', String(i + 1)).replace('{total}', String(slides.length));
+        slide.dataset.productId = item.id;
+        slide.setAttribute('aria-label', `${position}: ${item.name}`);
+        if (item.tint) slide.style.setProperty('--tint', item.tint);
+        else slide.style.removeProperty('--tint');
+        slide.querySelectorAll('a[data-go]').forEach(link => link.setAttribute('href', item.href));
+        const img = slide.querySelector('.day-prod img') || slide.querySelector('img');
+        if (img) {
+          sources.delete(img);
+          images.delete(img);
+          img.classList.toggle('day-cutout', Boolean(item.cut));
+          img.alt = item.name || '';
+          img.removeAttribute('srcset');
+          if (i === activeIndex) {
+            img.loading = 'eager';
+            img.setAttribute('src', item.img);
+          } else {
+            sources.set(img, { src: item.img, srcset: null });
+            img.removeAttribute('src');
+          }
+        }
+        const eye = slide.querySelector('.day-eye');
+        if (eye) {
+          const dot = eye.querySelector('b');
+          const label = `${carouselTitle ? carouselTitle + ' \u00b7 ' : ''}${item.cat || ''}`;
+          eye.textContent = '';
+          if (dot) {
+            eye.appendChild(dot);
+            eye.appendChild(document.createTextNode(' ' + label));
+          } else {
+            eye.textContent = label;
+          }
+        }
+        const h2 = slide.querySelector('h2');
+        if (h2) h2.textContent = item.name || '';
+        const caption = slide.querySelector('.day-caption');
+        if (caption) caption.textContent = item.caption || '';
+        const desc = slide.querySelector('p.t');
+        if (desc) desc.textContent = item.desc || '';
+        const buy = slide.querySelector('.row a.btn.line');
+        if (buy) {
+          buy.setAttribute('href', item.buy);
+          buy.setAttribute('data-product-id', item.id);
+          buy.setAttribute('data-world', item.world || '');
+        }
+      });
+    };
+    let pool = [];
+    const poolScript = carousel.querySelector('script[data-carousel-pool]');
+    if (poolScript && poolScript.textContent) {
+      try {
+        const parsed = JSON.parse(poolScript.textContent);
+        if (Array.isArray(parsed)) pool = parsed.filter(item => item && item.id && item.img && item.href && item.buy);
+      } catch {}
+    }
+    if (pool.length >= slides.length) {
+      const initialBatch = FluxixoCarousel.pickCarouselBatch(pool, { count: slides.length });
+      if (initialBatch.length === slides.length) applyBatch(initialBatch, 0);
+    } else {
+      // Keep the complete SSR/no-JS images, but after enhancement defer hidden
+      // sources so the shared grid position does not fetch all seven at once.
+      slides.slice(1).forEach(slide => {
+        const img = slide.querySelector('img');
+        if (!img) return;
+        sources.set(img, { src: img.getAttribute('src'), srcset: img.getAttribute('srcset') });
+        img.removeAttribute('src'); img.removeAttribute('srcset');
+      });
+    }
     let visible = false, requested = 0, displayed = 0, pointer = null, suppressClickUntil = 0;
     const readyImage = slide => {
       const img = slide.querySelector('img');
@@ -409,7 +598,16 @@ if (typeof module !== 'undefined' && module.exports) Object.assign(module.export
       if (performance.now() < suppressClickUntil) { event.preventDefault(); event.stopImmediatePropagation(); }
     }, true);
     addEventListener('pagehide', () => controller.pause('pagehide', true));
-    addEventListener('pageshow', () => controller.pause('pagehide', false));
+    addEventListener('pageshow', event => {
+      if (event && event.persisted && pool.length >= slides.length) {
+        const freshBatch = FluxixoCarousel.pickCarouselBatch(pool, { count: slides.length });
+        if (freshBatch.length === slides.length) {
+          applyBatch(freshBatch, displayed);
+          if (visible) { void readyImage(slides[displayed]); warmNext(displayed); }
+        }
+      }
+      controller.pause('pagehide', false);
+    });
   });
 
   // Wide screens: the section in the middle of the screen decides the page colour.
