@@ -1,0 +1,294 @@
+{
+  "input_key": "3df53a7b6ad4e0d81ac85e10d3dab63bc1e583c2883de2a5eced05f9890ff1e0",
+  "product_id": "1005011801782122",
+  "id": "auto-1005011801782122",
+  "source_title_sha256": "3a403a31d50ee145f5df69a4dc66b9fcef31c81640696dff25b4535ca89fcab4",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S373f833807f04aa983cd2744112b0cb9Q.png",
+      "file": "reference-32ca22aabb7dcc6c920b1f90e89282268d16a11a75e170734a0f3f28e59ae17e.png",
+      "sha256": "32ca22aabb7dcc6c920b1f90e89282268d16a11a75e170734a0f3f28e59ae17e",
+      "original_sha256": "71a0ee91529ca0e52779c12c984d5659c66e880043116d4b5d92252cada4d201"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se8507eecd4214b9fa60575a85faca730G.jpg",
+      "file": "reference-d91b8db59deb8e52e58603bff0ecff5b5db3309d05d235a993b65e191f7cfa34.png",
+      "sha256": "d91b8db59deb8e52e58603bff0ecff5b5db3309d05d235a993b65e191f7cfa34",
+      "original_sha256": "aa55cd0eff71d25194777d761c698e3519925e8d0cfe9c360926a39a67f4b3a3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S066e3f678af1476991534254838c94f5i.jpg",
+      "file": "reference-c56a960aa27335fc03169060c10adc176692747e84973f09a03e87b236896631.png",
+      "sha256": "c56a960aa27335fc03169060c10adc176692747e84973f09a03e87b236896631",
+      "original_sha256": "c00bd825df6d1655e72afe3b07efdb0f981a339fcfed5b49a7fded902a379418"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S71ebffee55db4b6a9cef486dbcf7415fH.jpg",
+      "file": "reference-543a6a559c4bbb08fe16678e4943755b41a47131a0cfa7682746476a472015bf.png",
+      "sha256": "543a6a559c4bbb08fe16678e4943755b41a47131a0cfa7682746476a472015bf",
+      "original_sha256": "9ac64dd4f67475542fe506c10ba699cbca374f6cddbc11cad19a9c150eec8ad6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6e52759cc7974754a2722b38dd7014ceH.jpg",
+      "file": "reference-e9d20211eaf516e676e9ed614a2716e55290639913add3fe35e1a594aac3b270.png",
+      "sha256": "e9d20211eaf516e676e9ed614a2716e55290639913add3fe35e1a594aac3b270",
+      "original_sha256": "7dfdaff22795e9c515a30d4669f98e8cf04f2bc34c7f5c754d1df2eef175c0ae"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S05d21c46b7b147748df57c485825bbddV.jpg",
+      "file": "reference-32f0daa3a46deab76c482aa9fe98bf0ba4562a0f745527b81b6d2a497f45a15e.png",
+      "sha256": "32f0daa3a46deab76c482aa9fe98bf0ba4562a0f745527b81b6d2a497f45a15e",
+      "original_sha256": "d4ad61262936b07f17314c13fd41dc20b7c5d2e67f64df6620557aa9d84e327d"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S373f833807f04aa983cd2744112b0cb9Q.png",
+      "file": "reference-32ca22aabb7dcc6c920b1f90e89282268d16a11a75e170734a0f3f28e59ae17e.png",
+      "sha256": "32ca22aabb7dcc6c920b1f90e89282268d16a11a75e170734a0f3f28e59ae17e",
+      "original_sha256": "71a0ee91529ca0e52779c12c984d5659c66e880043116d4b5d92252cada4d201",
+      "material_sha256": "282821ea291f5061dbe7b351e7b52ead060a4fa54c4635393f4af97cab1639c3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se8507eecd4214b9fa60575a85faca730G.jpg",
+      "file": "reference-d91b8db59deb8e52e58603bff0ecff5b5db3309d05d235a993b65e191f7cfa34.png",
+      "sha256": "d91b8db59deb8e52e58603bff0ecff5b5db3309d05d235a993b65e191f7cfa34",
+      "original_sha256": "aa55cd0eff71d25194777d761c698e3519925e8d0cfe9c360926a39a67f4b3a3",
+      "material_sha256": "e0aadab9c2d208dcf3a9de7e6fc93b9082653c3ab1af3a7284c0493f2c5d9d62"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S066e3f678af1476991534254838c94f5i.jpg",
+      "file": "reference-c56a960aa27335fc03169060c10adc176692747e84973f09a03e87b236896631.png",
+      "sha256": "c56a960aa27335fc03169060c10adc176692747e84973f09a03e87b236896631",
+      "original_sha256": "c00bd825df6d1655e72afe3b07efdb0f981a339fcfed5b49a7fded902a379418",
+      "material_sha256": "df3458da65a7e8afbdb78597a1cb055456485683090f36afe4af522e2e65d403"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S71ebffee55db4b6a9cef486dbcf7415fH.jpg",
+      "file": "reference-543a6a559c4bbb08fe16678e4943755b41a47131a0cfa7682746476a472015bf.png",
+      "sha256": "543a6a559c4bbb08fe16678e4943755b41a47131a0cfa7682746476a472015bf",
+      "original_sha256": "9ac64dd4f67475542fe506c10ba699cbca374f6cddbc11cad19a9c150eec8ad6",
+      "material_sha256": "4bf796c9e1e32f972140de866ad6e8e903d7c2f0cafaa141ade135e5096c3c78"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6e52759cc7974754a2722b38dd7014ceH.jpg",
+      "file": "reference-e9d20211eaf516e676e9ed614a2716e55290639913add3fe35e1a594aac3b270.png",
+      "sha256": "e9d20211eaf516e676e9ed614a2716e55290639913add3fe35e1a594aac3b270",
+      "original_sha256": "7dfdaff22795e9c515a30d4669f98e8cf04f2bc34c7f5c754d1df2eef175c0ae",
+      "material_sha256": "ee2f7c758857bd94d1d4c6ae964527372696554f21292fa492e94eeb78bd1d33"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S05d21c46b7b147748df57c485825bbddV.jpg",
+      "file": "reference-32f0daa3a46deab76c482aa9fe98bf0ba4562a0f745527b81b6d2a497f45a15e.png",
+      "sha256": "32f0daa3a46deab76c482aa9fe98bf0ba4562a0f745527b81b6d2a497f45a15e",
+      "original_sha256": "d4ad61262936b07f17314c13fd41dc20b7c5d2e67f64df6620557aa9d84e327d",
+      "material_sha256": "db2b2b2aa16d50028e9f2d6adf44ed684db4833a580fe5a4b03db418e9e5554c"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "d91b8db59deb8e52e58603bff0ecff5b5db3309d05d235a993b65e191f7cfa34": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "leftover background debris attached to the cutout"
+        ],
+        "reasons": [
+          "Image 3 exhibits messy background cutout artifacts and residual white debris along the bottom and right edges of the cap, failing cutout quality standards."
+        ]
+      },
+      "rejected_images": [
+        "154605d76af49563a3363e009f141eecaa6e8c107570a950eef65188a9ae2127",
+        "cb1e6f04e8e8d390ffd7789d43ef2c4a9c4123fa7a1c0c784ce6d2893545cca8"
+      ],
+      "rejected_sources": [
+        "d91b8db59deb8e52e58603bff0ecff5b5db3309d05d235a993b65e191f7cfa34",
+        "e9d20211eaf516e676e9ed614a2716e55290639913add3fe35e1a594aac3b270"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796744688.8704894,
+  "deferrals": 0,
+  "lease_owner": "60a9f30fa5a14d01b8aea3f82688219d",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796831091.8336306,
+  "source_version": "b525b5dfb5068205fed1a943d7f15a89452e9cdf442c4bfa7598c919ebe77f71",
+  "effort_versions": {
+    "b525b5dfb5068205fed1a943d7f15a89452e9cdf442c4bfa7598c919ebe77f71": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "e9d20211eaf516e676e9ed614a2716e55290639913add3fe35e1a594aac3b270",
+            "at": 1796744712.575731,
+            "code": "pending_review",
+            "image_sha256": "154605d76af49563a3363e009f141eecaa6e8c107570a950eef65188a9ae2127"
+          },
+          {
+            "source_sha256": "d91b8db59deb8e52e58603bff0ecff5b5db3309d05d235a993b65e191f7cfa34",
+            "at": 1796745000.7225935,
+            "code": "pending_review",
+            "image_sha256": "cb1e6f04e8e8d390ffd7789d43ef2c4a9c4123fa7a1c0c784ce6d2893545cca8"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "154605d76af49563a3363e009f141eecaa6e8c107570a950eef65188a9ae2127": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body cropped away leaving only inner diode pad fragment"
+        ],
+        "reasons": [
+          "Image 3 crops away the outer cap shell and power cable, leaving only a detached inner diode pad fragment instead of the complete hair growth helmet."
+        ]
+      }
+    },
+    "cb1e6f04e8e8d390ffd7789d43ef2c4a9c4123fa7a1c0c784ce6d2893545cca8": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "leftover background debris attached to the cutout"
+        ],
+        "reasons": [
+          "Image 3 exhibits messy background cutout artifacts and residual white debris along the bottom and right edges of the cap, failing cutout quality standards."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S373f833807f04aa983cd2744112b0cb9Q.png",
+    "file": "reference-32ca22aabb7dcc6c920b1f90e89282268d16a11a75e170734a0f3f28e59ae17e.png",
+    "sha256": "32ca22aabb7dcc6c920b1f90e89282268d16a11a75e170734a0f3f28e59ae17e",
+    "original_sha256": "71a0ee91529ca0e52779c12c984d5659c66e880043116d4b5d92252cada4d201"
+  },
+  "gallery_plan": {
+    "source_version": "b525b5dfb5068205fed1a943d7f15a89452e9cdf442c4bfa7598c919ebe77f71",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black baseball-style cap with inner lining featuring 96 red and infrared laser/LED diodes, control button, and attached power cable.",
+    "cutout_risks": "Black fabric exterior blends into dark backgrounds; intricate inner diode array requires precise edge definition.",
+    "role_prompts": {
+      "hero": "A professional studio product shot of a black laser hair growth baseball cap with inner red light diodes illuminated, displayed on a clean white background.",
+      "application": "A clean studio lifestyle photo of a person wearing a black laser hair growth cap with red light therapy active on the scalp, bright neutral studio lighting.",
+      "result": "A clean studio photo of a black laser hair growth cap resting on a minimalist white surface, soft studio lighting, high-end commercial style."
+    },
+    "by_sha": {
+      "32ca22aabb7dcc6c920b1f90e89282268d16a11a75e170734a0f3f28e59ae17e": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel hair loss stock photo collage with text."
+      },
+      "d91b8db59deb8e52e58603bff0ecff5b5db3309d05d235a993b65e191f7cfa34": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Infographic banner with text callouts and step-by-step annotations."
+      },
+      "c56a960aa27335fc03169060c10adc176692747e84973f09a03e87b236896631": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle infographic with comparison table and heavy text overlay."
+      },
+      "543a6a559c4bbb08fe16678e4943755b41a47131a0cfa7682746476a472015bf": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle photo with phase breakdown text overlay and marketing headers."
+      },
+      "e9d20211eaf516e676e9ed614a2716e55290639913add3fe35e1a594aac3b270": {
+        "score": 8.5,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean product studio shot on white background showing illuminated diodes clearly."
+      },
+      "32f0daa3a46deab76c482aa9fe98bf0ba4562a0f745527b81b6d2a497f45a15e": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "What's in the box promotional collage with text header."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "b525b5dfb5068205fed1a943d7f15a89452e9cdf442c4bfa7598c919ebe77f71",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 exhibits messy background cutout artifacts and residual white debris along the bottom and right edges of the cap, failing cutout quality standards."
+      ],
+      "materializations": 2
+    },
+    "at": 1796745065.2793689
+  }
+}
