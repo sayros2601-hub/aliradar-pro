@@ -1,0 +1,275 @@
+{
+  "input_key": "8dcf59702d38fa0df63cb1de2da26fc5d929800fd36a2c321c03ab4e802241d4",
+  "product_id": "1005012978318780",
+  "id": "auto-1005012978318780",
+  "source_title_sha256": "82b38e8825762fcdfe8d3ed0caa6309dfe87e1c2e19d1c7f2ca6d68cfd65ae2f",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa4b1a0b326504406ad51e0fdb4013393i.jpg",
+      "file": "reference-5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7.png",
+      "sha256": "5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7",
+      "original_sha256": "a8b89a270f265b69735bd74ea6b865b68196ca6426f2254ac79b402bc9d1387e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd4fb2647bc8748bbab2593643896dec0m.jpg",
+      "file": "reference-91efc5f7c1ddb240aecc1b8e15e9d71a1002e62cf24d608714a1f533ae4df54c.png",
+      "sha256": "91efc5f7c1ddb240aecc1b8e15e9d71a1002e62cf24d608714a1f533ae4df54c",
+      "original_sha256": "21955a116bc98fc9eb39f5b0b991ed73b5db9ba93f9d01e6369ba3bd5d27e802"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2a5769e838a14ee797f0d553767b8e4bH.jpg",
+      "file": "reference-0116593fe39b941b0c908146d7a5a8c645f630e6a10cfba7f6607a8492836b9e.png",
+      "sha256": "0116593fe39b941b0c908146d7a5a8c645f630e6a10cfba7f6607a8492836b9e",
+      "original_sha256": "c30693c0492bfa8ba6480685c7e2977188431710ef80682d7ab567b44b0a1125"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9f45494c5bb64fea824c84f010240f03L.jpg",
+      "file": "reference-a8c99b15ee8c97f8244a031227805a3d1eea1749fe6db081f093d9b4a37b8ce1.png",
+      "sha256": "a8c99b15ee8c97f8244a031227805a3d1eea1749fe6db081f093d9b4a37b8ce1",
+      "original_sha256": "6d5d53903a677bb0630d3b80f79dfdfc95821e7d77880f1baa6e3bea4c7902f9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2f1c80e349ee493a91aa856772901bfdW.jpg",
+      "file": "reference-06304c05de34cc0c26746f2a6a6b612197622903ea220f59b5fb5052987a129b.png",
+      "sha256": "06304c05de34cc0c26746f2a6a6b612197622903ea220f59b5fb5052987a129b",
+      "original_sha256": "03372d75fc1f3b6f9aea34d6bb28350a025e522e350620d16e1b05ddfa1a18ca"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S38dc4f2ebcbe48bfa4a3c55797c43893F.jpg",
+      "file": "reference-e4c7fd746890399c1c41b3914e65e95d6d8591f3b9afe48250a76ed401f85daf.png",
+      "sha256": "e4c7fd746890399c1c41b3914e65e95d6d8591f3b9afe48250a76ed401f85daf",
+      "original_sha256": "e16f88e65d53baf1e8bdf5d0586609a9b7c59c6e5fa05d964f11c1da561194b6"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa4b1a0b326504406ad51e0fdb4013393i.jpg",
+      "file": "reference-5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7.png",
+      "sha256": "5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7",
+      "original_sha256": "a8b89a270f265b69735bd74ea6b865b68196ca6426f2254ac79b402bc9d1387e",
+      "material_sha256": "0dbfdf6bb5d072285546ece983747292c4f6354934c27cf8731e3afd3b69c0c1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd4fb2647bc8748bbab2593643896dec0m.jpg",
+      "file": "reference-91efc5f7c1ddb240aecc1b8e15e9d71a1002e62cf24d608714a1f533ae4df54c.png",
+      "sha256": "91efc5f7c1ddb240aecc1b8e15e9d71a1002e62cf24d608714a1f533ae4df54c",
+      "original_sha256": "21955a116bc98fc9eb39f5b0b991ed73b5db9ba93f9d01e6369ba3bd5d27e802",
+      "material_sha256": "fca695daf4a04e32528ed1f90c65a16fc41babe81edbbe481a9f301d3635eae0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2a5769e838a14ee797f0d553767b8e4bH.jpg",
+      "file": "reference-0116593fe39b941b0c908146d7a5a8c645f630e6a10cfba7f6607a8492836b9e.png",
+      "sha256": "0116593fe39b941b0c908146d7a5a8c645f630e6a10cfba7f6607a8492836b9e",
+      "original_sha256": "c30693c0492bfa8ba6480685c7e2977188431710ef80682d7ab567b44b0a1125",
+      "material_sha256": "03656e083c0064f7e90b698d11cd2f20ff39f69eb5d9f0140cbd28440f9e89bb"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9f45494c5bb64fea824c84f010240f03L.jpg",
+      "file": "reference-a8c99b15ee8c97f8244a031227805a3d1eea1749fe6db081f093d9b4a37b8ce1.png",
+      "sha256": "a8c99b15ee8c97f8244a031227805a3d1eea1749fe6db081f093d9b4a37b8ce1",
+      "original_sha256": "6d5d53903a677bb0630d3b80f79dfdfc95821e7d77880f1baa6e3bea4c7902f9",
+      "material_sha256": "180acbf96571ebe246bceb529d72acc063349e0caa1d65af0dfa0198a451d5c3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2f1c80e349ee493a91aa856772901bfdW.jpg",
+      "file": "reference-06304c05de34cc0c26746f2a6a6b612197622903ea220f59b5fb5052987a129b.png",
+      "sha256": "06304c05de34cc0c26746f2a6a6b612197622903ea220f59b5fb5052987a129b",
+      "original_sha256": "03372d75fc1f3b6f9aea34d6bb28350a025e522e350620d16e1b05ddfa1a18ca",
+      "material_sha256": "0cc2efee25525efd41cf0525296ec4e9705a995a4d5a02a06e23cd25b15eb6dc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S38dc4f2ebcbe48bfa4a3c55797c43893F.jpg",
+      "file": "reference-e4c7fd746890399c1c41b3914e65e95d6d8591f3b9afe48250a76ed401f85daf.png",
+      "sha256": "e4c7fd746890399c1c41b3914e65e95d6d8591f3b9afe48250a76ed401f85daf",
+      "original_sha256": "e16f88e65d53baf1e8bdf5d0586609a9b7c59c6e5fa05d964f11c1da561194b6",
+      "material_sha256": "222460ad629bb475bbc1abc3be44e8b77a8c350e43de2b1fe2bd6c49808568e8"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout on the 12mm guide comb",
+          "missing kit accessories (box, oil bottle, cleaning brush, charging cable)",
+          "damaged or improperly cropped main clipper base"
+        ],
+        "reasons": [
+          "Image 3 contains a visibly broken cutout on the 12mm guard, is missing multiple essential accessories included in the product bundle shown in Image 1, and exhibits an improperly cropped main clipper base."
+        ]
+      },
+      "rejected_images": [
+        "0df33048ec2c3872d9495f141ec317ac6319a6e72c9776d311e7bb777ec1eec3"
+      ],
+      "rejected_sources": [
+        "5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7",
+        "91efc5f7c1ddb240aecc1b8e15e9d71a1002e62cf24d608714a1f533ae4df54c"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796753563.73127,
+  "deferrals": 0,
+  "lease_owner": "a1b247a1a80f45c39c0908c35da83887",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796839965.909896,
+  "source_version": "4d3bfdc8bdc631463f9dd9d0be3527a594628cb57192c03dcf173b88999f22dd",
+  "effort_versions": {
+    "4d3bfdc8bdc631463f9dd9d0be3527a594628cb57192c03dcf173b88999f22dd": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7",
+            "at": 1796753584.918952,
+            "code": "pending_review",
+            "image_sha256": "0df33048ec2c3872d9495f141ec317ac6319a6e72c9776d311e7bb777ec1eec3"
+          },
+          {
+            "source_sha256": "91efc5f7c1ddb240aecc1b8e15e9d71a1002e62cf24d608714a1f533ae4df54c",
+            "at": 1796753786.7440064,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "0df33048ec2c3872d9495f141ec317ac6319a6e72c9776d311e7bb777ec1eec3": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout on the 12mm guide comb",
+          "missing kit accessories (box, oil bottle, cleaning brush, charging cable)",
+          "damaged or improperly cropped main clipper base"
+        ],
+        "reasons": [
+          "Image 3 contains a visibly broken cutout on the 12mm guard, is missing multiple essential accessories included in the product bundle shown in Image 1, and exhibits an improperly cropped main clipper base."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa4b1a0b326504406ad51e0fdb4013393i.jpg",
+    "file": "reference-5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7.png",
+    "sha256": "5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7",
+    "original_sha256": "a8b89a270f265b69735bd74ea6b865b68196ca6426f2254ac79b402bc9d1387e"
+  },
+  "gallery_plan": {
+    "source_version": "4d3bfdc8bdc631463f9dd9d0be3527a594628cb57192c03dcf173b88999f22dd",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Set of two white cordless pet clippers with metallic blades and digital LCD battery displays. Larger body features a poodle logo and silver grip ring; smaller trimmer features a bronze power button and slim grip.",
+    "cutout_risks": "White plastic bodies against white backgrounds require precise edge masking. Fine metal blade teeth and detachable guide combs are fragile cutout elements needing care.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete white cordless pet hair trimmer set with large clipper, small paw trimmer, and black guide combs arranged cleanly on a neutral white background, dramatic soft lightin",
+      "application": "Professional studio product photo of a complete white cordless pet clipper being gently used by a professional groomer to trim the fluffy coat of a calm golden retriever, bright clean environment, full uncropped product ",
+      "result": "Professional studio product photography showing a neatly groomed, happy puppy sitting next to a pristine complete white pet grooming clipper set on a clean soft surface, commercial catalog lighting."
+    },
+    "by_sha": {
+      "5b183fe0bc8474a4e200fde73674bc9bc6888a0c775ad94d9e63d7c5c035a5b7": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white studio shot showing complete clipper set and cat, perfect for hero cutout."
+      },
+      "91efc5f7c1ddb240aecc1b8e15e9d71a1002e62cf24d608714a1f533ae4df54c": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner with marketing text overlay and graphics."
+      },
+      "0116593fe39b941b0c908146d7a5a8c645f630e6a10cfba7f6607a8492836b9e": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner with text overlay and decibel scale."
+      },
+      "a8c99b15ee8c97f8244a031227805a3d1eea1749fe6db081f093d9b4a37b8ce1": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Instructional graphic with text and hand showing blade replacement."
+      },
+      "06304c05de34cc0c26746f2a6a6b612197622903ea220f59b5fb5052987a129b": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Four-panel collage with marketing header text."
+      },
+      "e4c7fd746890399c1c41b3914e65e95d6d8591f3b9afe48250a76ed401f85daf": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Dimension spec graphic with measurement lines and text."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "4d3bfdc8bdc631463f9dd9d0be3527a594628cb57192c03dcf173b88999f22dd",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 contains a visibly broken cutout on the 12mm guard, is missing multiple essential accessories included in the product bundle shown in Image 1, and exhibits an improperly cropped main clipper base."
+      ],
+      "materializations": 2
+    },
+    "at": 1796753786.746002
+  }
+}
