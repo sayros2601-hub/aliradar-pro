@@ -1,0 +1,317 @@
+{
+  "input_key": "b392c3c6b376e1d8852dfc865410e287d991ab3a633e704156ef43f37818e197",
+  "product_id": "1005005356705977",
+  "id": "auto-1005005356705977",
+  "source_title_sha256": "6781f2bd33dffa1d4c801f327e3ffefe084f436a66a5fed12c161a54a216495a",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6c6bbba6e51f4a1083e06c5e9f79e581k.jpg",
+      "file": "reference-f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0.png",
+      "sha256": "f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0",
+      "original_sha256": "ccfbca074868a72ca9a984e8d9ab2e8553150c0db1cb35d209b8e069c02e351d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2d1c3caeac1a47419cb0a6124f2c5fceU.jpg",
+      "file": "reference-383f1c9ce9f35fb8393894f30871e4afd2c1e516391e645d48cb6474980c2bed.png",
+      "sha256": "383f1c9ce9f35fb8393894f30871e4afd2c1e516391e645d48cb6474980c2bed",
+      "original_sha256": "504c24867345db7ad0f75733841ec8f8d3b0a7884d394d7f506b0e2a14dd9d84"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scdc42bbf8a344e5690ff137743e2ca03U.jpg",
+      "file": "reference-2edb2ba50b40a3cb5e2ff0029077aebbca66bcaa4342ec54104e9bbf215ea4ba.png",
+      "sha256": "2edb2ba50b40a3cb5e2ff0029077aebbca66bcaa4342ec54104e9bbf215ea4ba",
+      "original_sha256": "76316ef3772afd15f0d22c95e70bcb47ade6e1768ae163bf43ee1dedb9619247"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6a5fcc5d5e1b401caf15d3164b2e0f74q.jpg",
+      "file": "reference-7d93bfd1ebdffe64f3b5f8f133c07c9f4f77cdb124a993327940f273fc65d77a.png",
+      "sha256": "7d93bfd1ebdffe64f3b5f8f133c07c9f4f77cdb124a993327940f273fc65d77a",
+      "original_sha256": "fced68c4e63e250906c6bba5b6789f8c9cb88d0f9ac80900f3d9e55192985bc5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab8784232e354d5ea2af8b770d0a6e61J.jpg",
+      "file": "reference-cd3d49c983b82269472d5b916189b81c352791a2373096e4b4cb4771b2d5eb37.png",
+      "sha256": "cd3d49c983b82269472d5b916189b81c352791a2373096e4b4cb4771b2d5eb37",
+      "original_sha256": "dbc28a2766d83d92893f2b52c24232548311f5f9525af59244c7df0a1bd434c7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7a348f34bac4d00a8d588f839f2cb67H.jpg",
+      "file": "reference-7e079963a16a777bf39a1ff04e9f710677beb86ccb9590cb9928187092360fe0.png",
+      "sha256": "7e079963a16a777bf39a1ff04e9f710677beb86ccb9590cb9928187092360fe0",
+      "original_sha256": "26cf37a51b306cd18f0cdaa840e15636d3a79ae358ac405cbe562ceb69f83313"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6c6bbba6e51f4a1083e06c5e9f79e581k.jpg",
+      "file": "reference-f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0.png",
+      "sha256": "f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0",
+      "original_sha256": "ccfbca074868a72ca9a984e8d9ab2e8553150c0db1cb35d209b8e069c02e351d",
+      "material_sha256": "d48fffe0b40fdd6dd2353ef972ac591c6133261c630f33c0e1cb9dc305b5e15d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2d1c3caeac1a47419cb0a6124f2c5fceU.jpg",
+      "file": "reference-383f1c9ce9f35fb8393894f30871e4afd2c1e516391e645d48cb6474980c2bed.png",
+      "sha256": "383f1c9ce9f35fb8393894f30871e4afd2c1e516391e645d48cb6474980c2bed",
+      "original_sha256": "504c24867345db7ad0f75733841ec8f8d3b0a7884d394d7f506b0e2a14dd9d84",
+      "material_sha256": "5ac3bf019422365dc4ae41462be330edd4d851f8f0aee618e727c61533d52e18"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scdc42bbf8a344e5690ff137743e2ca03U.jpg",
+      "file": "reference-2edb2ba50b40a3cb5e2ff0029077aebbca66bcaa4342ec54104e9bbf215ea4ba.png",
+      "sha256": "2edb2ba50b40a3cb5e2ff0029077aebbca66bcaa4342ec54104e9bbf215ea4ba",
+      "original_sha256": "76316ef3772afd15f0d22c95e70bcb47ade6e1768ae163bf43ee1dedb9619247",
+      "material_sha256": "29e4d0c917ecc3a67c47413428cb67711384ef960f3c92fa16049bc5b0372a31"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6a5fcc5d5e1b401caf15d3164b2e0f74q.jpg",
+      "file": "reference-7d93bfd1ebdffe64f3b5f8f133c07c9f4f77cdb124a993327940f273fc65d77a.png",
+      "sha256": "7d93bfd1ebdffe64f3b5f8f133c07c9f4f77cdb124a993327940f273fc65d77a",
+      "original_sha256": "fced68c4e63e250906c6bba5b6789f8c9cb88d0f9ac80900f3d9e55192985bc5",
+      "material_sha256": "d33267b51eec47f321d3a01baca29050ceed053fe9198f084c9f0d9f4f127d0d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab8784232e354d5ea2af8b770d0a6e61J.jpg",
+      "file": "reference-cd3d49c983b82269472d5b916189b81c352791a2373096e4b4cb4771b2d5eb37.png",
+      "sha256": "cd3d49c983b82269472d5b916189b81c352791a2373096e4b4cb4771b2d5eb37",
+      "original_sha256": "dbc28a2766d83d92893f2b52c24232548311f5f9525af59244c7df0a1bd434c7",
+      "material_sha256": "2758c80afb4a889a86a03d5aa685279c207e36882a691e1ace8f00ba6bc54e82"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7a348f34bac4d00a8d588f839f2cb67H.jpg",
+      "file": "reference-7e079963a16a777bf39a1ff04e9f710677beb86ccb9590cb9928187092360fe0.png",
+      "sha256": "7e079963a16a777bf39a1ff04e9f710677beb86ccb9590cb9928187092360fe0",
+      "original_sha256": "26cf37a51b306cd18f0cdaa840e15636d3a79ae358ac405cbe562ceb69f83313",
+      "material_sha256": "4b334dff3491a543538124d9b951897694f82d129afe280a4b074797434f2700"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product matches the requested MT-28 moisture meter variant.",
+          "All markings, buttons, and screen details are accurate and legible.",
+          "Clean cutout against the inspection background with no white halos or artifacts."
+        ]
+      },
+      "source_file": "reference-f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0.png",
+      "source_sha256": "f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6c6bbba6e51f4a1083e06c5e9f79e581k.jpg",
+      "original_sha256": "ccfbca074868a72ca9a984e8d9ab2e8553150c0db1cb35d209b8e069c02e351d",
+      "output_file": "hero-24ba930612caa15fc1eaad98581945bb26b7f234ec75027b92ec9d98808a5474.webp",
+      "image_sha256": "24ba930612caa15fc1eaad98581945bb26b7f234ec75027b92ec9d98808a5474",
+      "metrics": {
+        "fg_width": 456,
+        "fg_height": 1040,
+        "fg_max_side": 1040,
+        "fg_min_side": 456,
+        "upscale_ratio": 0.856,
+        "sharpness": 32.501,
+        "fg_mean_luma": 95.57,
+        "fg_luma_std": 51.57,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.009,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product matches the requested MT-28 moisture meter variant.",
+          "All markings, buttons, and screen details are accurate and legible.",
+          "Clean cutout against the inspection background with no white halos or artifacts."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0",
+      "source_title_sha256": "6781f2bd33dffa1d4c801f327e3ffefe084f436a66a5fed12c161a54a216495a",
+      "reviewed_at": 1796730670.9729056
+    },
+    {
+      "generation_attempts": {
+        "7d93bfd1ebdffe64f3b5f8f133c07c9f4f77cdb124a993327940f273fc65d77a": 1,
+        "383f1c9ce9f35fb8393894f30871e4afd2c1e516391e645d48cb6474980c2bed": 1
+      },
+      "rejected_sources": [
+        "383f1c9ce9f35fb8393894f30871e4afd2c1e516391e645d48cb6474980c2bed",
+        "7d93bfd1ebdffe64f3b5f8f133c07c9f4f77cdb124a993327940f273fc65d77a"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {}
+  ],
+  "created_at": 1796730625.3663015,
+  "deferrals": 0,
+  "lease_owner": "ca1c0733bdd441598cf19e9594333e39",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796817028.5524466,
+  "source_version": "a4af9a579e9ef74ab1542bff56fea712e57231b9bab2697ebcecd22a46bf91fc",
+  "effort_versions": {
+    "a4af9a579e9ef74ab1542bff56fea712e57231b9bab2697ebcecd22a46bf91fc": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0",
+            "at": 1796730640.6661265,
+            "code": "pending_review",
+            "image_sha256": "24ba930612caa15fc1eaad98581945bb26b7f234ec75027b92ec9d98808a5474"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "7d93bfd1ebdffe64f3b5f8f133c07c9f4f77cdb124a993327940f273fc65d77a",
+            "at": 1796730671.202839,
+            "code": "duplicate_frame"
+          },
+          {
+            "source_sha256": "383f1c9ce9f35fb8393894f30871e4afd2c1e516391e645d48cb6474980c2bed",
+            "at": 1796730684.8835354,
+            "code": "duplicate_frame"
+          }
+        ],
+        "last_code": "duplicate_frame"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "24ba930612caa15fc1eaad98581945bb26b7f234ec75027b92ec9d98808a5474": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product matches the requested MT-28 moisture meter variant.",
+          "All markings, buttons, and screen details are accurate and legible.",
+          "Clean cutout against the inspection background with no white halos or artifacts."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6c6bbba6e51f4a1083e06c5e9f79e581k.jpg",
+    "file": "reference-f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0.png",
+    "sha256": "f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0",
+    "original_sha256": "ccfbca074868a72ca9a984e8d9ab2e8553150c0db1cb35d209b8e069c02e351d"
+  },
+  "gallery_plan": {
+    "source_version": "a4af9a579e9ef74ab1542bff56fea712e57231b9bab2697ebcecd22a46bf91fc",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Dark gray handheld pinless moisture meter with green backlit LCD display, green power button, three function buttons, green side grip strips, and white R&D logo at the bottom.",
+    "cutout_risks": "Low risk dark matte housing, ensure clean edge extraction around the green aura glow on image 0.",
+    "role_prompts": {
+      "hero": "A professional dark gray pinless wood moisture meter with a vibrant green backlit LCD screen and green control buttons, standing upright on a clean white studio backdrop, studio lighting, sharp focus, 8k resolution.",
+      "application": "A professional dark gray pinless wood moisture meter being held against a wooden wall plank in a well-lit workshop, showing a clear green digital reading on screen, realistic studio photo.",
+      "result": "A professional dark gray pinless wood moisture meter resting flat on a workbench next to a pile of dry lumber, display glowing bright green showing moisture percentage, clean studio lighting."
+    },
+    "by_sha": {
+      "f12d6e04fcda6aae12c17032d846ae453b5ab10e1e1584a99dc4ec01c6c59ae0": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean frontal view of the moisture meter on a white studio background with green glow, perfect hero shot."
+      },
+      "383f1c9ce9f35fb8393894f30871e4afd2c1e516391e645d48cb6474980c2bed": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional image with text overlay and callout box."
+      },
+      "2edb2ba50b40a3cb5e2ff0029077aebbca66bcaa4342ec54104e9bbf215ea4ba": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional close-up image with text overlay."
+      },
+      "7d93bfd1ebdffe64f3b5f8f133c07c9f4f77cdb124a993327940f273fc65d77a": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional angle view with text overlay and blue background."
+      },
+      "cd3d49c983b82269472d5b916189b81c352791a2373096e4b4cb4771b2d5eb37": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional image with multilingual text callouts."
+      },
+      "7e079963a16a777bf39a1ff04e9f710677beb86ccb9590cb9928187092360fe0": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Product shown with packaging box on promotional background."
+      }
+    }
+  },
+  "reason": "duplicate_frame",
+  "terminal": {
+    "code": "duplicate_frame",
+    "source_version": "a4af9a579e9ef74ab1542bff56fea712e57231b9bab2697ebcecd22a46bf91fc",
+    "details": {
+      "role": "application",
+      "failed_checks": [],
+      "reasons": [],
+      "materializations": 2
+    },
+    "at": 1796730692.3956425
+  }
+}

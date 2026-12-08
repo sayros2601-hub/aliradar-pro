@@ -1,0 +1,271 @@
+{
+  "input_key": "7ddc217f43e9aab7569b35a90ea30f276762f517f5490a448fb0681bfe717240",
+  "product_id": "1005012897873858",
+  "id": "auto-1005012897873858",
+  "source_title_sha256": "0500d8449aae87800a1109a61a435697fbc260ead74fc0d6ab883d26ad0aa150",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se1b6c4676750447da4c6e78267ac5963c.jpg",
+      "file": "reference-f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae.png",
+      "sha256": "f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae",
+      "original_sha256": "1229d5c0d34718e8b8730c4cbc93d45ec4e0364f30d31c803c19c3a289e2859b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S499a2e0c17db4c72a75f135109affd88v.jpg",
+      "file": "reference-6315bdbb7869307591885a8b8ddb593945a236ec043187deb2e1a27bfccc747e.png",
+      "sha256": "6315bdbb7869307591885a8b8ddb593945a236ec043187deb2e1a27bfccc747e",
+      "original_sha256": "48768c7307bb81079783f47d8c9f68e8ae4747deffd23e84659bc9d8ca171d25"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S95ab4b4471874744ada1b25860a7b202Y.jpg",
+      "file": "reference-565a938a715a72465b3d4c5135c3f5d7302113da4df2dd7993c7a90994a6bf12.png",
+      "sha256": "565a938a715a72465b3d4c5135c3f5d7302113da4df2dd7993c7a90994a6bf12",
+      "original_sha256": "a34229d6cf60b753d64831bb20b9d58ecb0b13b986f91f7e1f479de4b46b513a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se3ea52eb2ac8437096d5f707feac12503.jpg",
+      "file": "reference-5482cad6dea573ee2ca3725d1520e2d8554148fb75c254cbb7706a92f3cfa803.png",
+      "sha256": "5482cad6dea573ee2ca3725d1520e2d8554148fb75c254cbb7706a92f3cfa803",
+      "original_sha256": "5cfc57e91f95aca0e50d89227c85e38f745dc67d0d69686e892db466f7508064"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S334b2b42dc2946468a2100307a448d20E.jpg",
+      "file": "reference-1863b9bb83142509ee8593d8867d19556a4e662f7643cdda0a79797af54ad89e.png",
+      "sha256": "1863b9bb83142509ee8593d8867d19556a4e662f7643cdda0a79797af54ad89e",
+      "original_sha256": "a24531fdbc7e40232bcb3341123e439e46b9683602e3087bd4d0f70268042b27"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se1b6c4676750447da4c6e78267ac5963c.jpg",
+      "file": "reference-f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae.png",
+      "sha256": "f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae",
+      "original_sha256": "1229d5c0d34718e8b8730c4cbc93d45ec4e0364f30d31c803c19c3a289e2859b",
+      "material_sha256": "d5a1d2417a33fd4a8ead99508e093c0b428f31a679f51295dd3fed5013e76223"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S499a2e0c17db4c72a75f135109affd88v.jpg",
+      "file": "reference-6315bdbb7869307591885a8b8ddb593945a236ec043187deb2e1a27bfccc747e.png",
+      "sha256": "6315bdbb7869307591885a8b8ddb593945a236ec043187deb2e1a27bfccc747e",
+      "original_sha256": "48768c7307bb81079783f47d8c9f68e8ae4747deffd23e84659bc9d8ca171d25",
+      "material_sha256": "542b3ea2665c148ea1881d611212ab8a374b296af0138ddaf29f2b6a7dc0c0e3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S95ab4b4471874744ada1b25860a7b202Y.jpg",
+      "file": "reference-565a938a715a72465b3d4c5135c3f5d7302113da4df2dd7993c7a90994a6bf12.png",
+      "sha256": "565a938a715a72465b3d4c5135c3f5d7302113da4df2dd7993c7a90994a6bf12",
+      "original_sha256": "a34229d6cf60b753d64831bb20b9d58ecb0b13b986f91f7e1f479de4b46b513a",
+      "material_sha256": "cdabef71360a6300fb5c3fc1cff8b5bebf6501735d4209fe9ff9662a0034742b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se3ea52eb2ac8437096d5f707feac12503.jpg",
+      "file": "reference-5482cad6dea573ee2ca3725d1520e2d8554148fb75c254cbb7706a92f3cfa803.png",
+      "sha256": "5482cad6dea573ee2ca3725d1520e2d8554148fb75c254cbb7706a92f3cfa803",
+      "original_sha256": "5cfc57e91f95aca0e50d89227c85e38f745dc67d0d69686e892db466f7508064",
+      "material_sha256": "c00cc610d1f8869aca704638c412e3fb3ead9a391d97f1c20123a58f786a9e8a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S334b2b42dc2946468a2100307a448d20E.jpg",
+      "file": "reference-1863b9bb83142509ee8593d8867d19556a4e662f7643cdda0a79797af54ad89e.png",
+      "sha256": "1863b9bb83142509ee8593d8867d19556a4e662f7643cdda0a79797af54ad89e",
+      "original_sha256": "a24531fdbc7e40232bcb3341123e439e46b9683602e3087bd4d0f70268042b27",
+      "material_sha256": "78f9dfdabac37a37fe7ed9bd122bf1e49fb06f82adf79c100dc4e130feaf7dd2"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as earlier frames."
+        ],
+        "reasons": [
+          "Image 3 repeats the same camera angle and pose as previous frames, violating the distinct pose requirement."
+        ]
+      },
+      "rejected_images": [
+        "83c3d9cfd56f56c355f0b08f519007fe30679a38f1249416557ac33c617e4815",
+        "3361e834a2c73b3268f132bb0ff031858a5f5e669eefb9f3f82d8229d3652d18"
+      ],
+      "rejected_sources": [
+        "565a938a715a72465b3d4c5135c3f5d7302113da4df2dd7993c7a90994a6bf12",
+        "f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796729611.3836768,
+  "deferrals": 0,
+  "lease_owner": "8d44b66653be4f2e9738372b1f819234",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796816013.1397717,
+  "source_version": "ea1d4220a5fe277cf829586e529353403b64544d8bf864fb4525d6cea66ec47b",
+  "effort_versions": {
+    "ea1d4220a5fe277cf829586e529353403b64544d8bf864fb4525d6cea66ec47b": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "565a938a715a72465b3d4c5135c3f5d7302113da4df2dd7993c7a90994a6bf12",
+            "at": 1796729620.097964,
+            "code": "pending_review",
+            "image_sha256": "83c3d9cfd56f56c355f0b08f519007fe30679a38f1249416557ac33c617e4815"
+          },
+          {
+            "source_sha256": "f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae",
+            "at": 1796729905.924103,
+            "code": "pending_review",
+            "image_sha256": "3361e834a2c73b3268f132bb0ff031858a5f5e669eefb9f3f82d8229d3652d18"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "83c3d9cfd56f56c355f0b08f519007fe30679a38f1249416557ac33c617e4815": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 2."
+        ],
+        "reasons": [
+          "Image 3 repeats the same camera angle, silhouette, and pose as Image 2, violating the distinctness requirement."
+        ]
+      }
+    },
+    "3361e834a2c73b3268f132bb0ff031858a5f5e669eefb9f3f82d8229d3652d18": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as earlier frames."
+        ],
+        "reasons": [
+          "Image 3 repeats the same camera angle and pose as previous frames, violating the distinct pose requirement."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se1b6c4676750447da4c6e78267ac5963c.jpg",
+    "file": "reference-f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae.png",
+    "sha256": "f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae",
+    "original_sha256": "1229d5c0d34718e8b8730c4cbc93d45ec4e0364f30d31c803c19c3a289e2859b"
+  },
+  "gallery_plan": {
+    "source_version": "ea1d4220a5fe277cf829586e529353403b64544d8bf864fb4525d6cea66ec47b",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black rectangular handheld OTDR tester housed in a rugged orange protective rubber bumper casing, featuring a front color LCD touchscreen, top/side interface ports with protective orange flip-covers, and rear specification labels.",
+    "cutout_risks": "Orange rubber protective bumpers contrast well against white studio backgrounds, but black central housing edges and dark screen bezel require precise masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photograph of the NK6200 OTDR fiber detector shown from the front angle, displaying its full rectangular black body with orange protective rubber corners and an active touchscreen interface on",
+      "application": "Studio product shot of the complete NK6200 OTDR fiber detector angled to showcase its top interface ports with open orange protective covers and fiber optic connectors on a clean white background.",
+      "result": "Studio product photograph of the complete NK6200 OTDR fiber detector showing the rear panel with warning labels and mounting bracket on a clean white studio background."
+    },
+    "by_sha": {
+      "f9a6c70ba843f71ebf8e4e3d585dbf864db84c6ba7d25e4850c9e286db3518ae": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear view of device interface ports and open connector flaps against white studio background."
+      },
+      "6315bdbb7869307591885a8b8ddb593945a236ec043187deb2e1a27bfccc747e": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Rear view showing product specifications label and kickstand on white studio background."
+      },
+      "565a938a715a72465b3d4c5135c3f5d7302113da4df2dd7993c7a90994a6bf12": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean, professional front-facing hero shot displaying the functional touchscreen UI on a white studio background."
+      },
+      "5482cad6dea573ee2ca3725d1520e2d8554148fb75c254cbb7706a92f3cfa803": {
+        "score": 6.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Angled technical view showing side ports with feature callout indicators on clean background."
+      },
+      "1863b9bb83142509ee8593d8867d19556a4e662f7643cdda0a79797af54ad89e": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Isolates only the side edge/bumper profile of the housing without showing the main body."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "ea1d4220a5fe277cf829586e529353403b64544d8bf864fb4525d6cea66ec47b",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 repeats the same camera angle and pose as previous frames, violating the distinct pose requirement."
+      ],
+      "materializations": 2
+    },
+    "at": 1796729928.1846895
+  }
+}

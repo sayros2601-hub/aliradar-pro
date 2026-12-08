@@ -1,0 +1,272 @@
+{
+  "input_key": "c43feeaeabf4cf7c76a98eb884653bd70daab34f0ac930dfd0b34dcac65ca04b",
+  "product_id": "1005008615229654",
+  "id": "auto-1005008615229654",
+  "source_title_sha256": "d5ca1f1cf7af42b9ad52c5456e4eba80dc8a6d20dc01f940657b25d728bbb263",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S96fbba9972e34502aae45426d1ea4d96v.jpg",
+      "file": "reference-ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382.png",
+      "sha256": "ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382",
+      "original_sha256": "1184d35367b0568f30b6e3fa32aaf86ef637677ed374813aecdfe4f075df7830"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3eb9e170cf774d0b83f8df361c85a334y.jpg",
+      "file": "reference-0988bbdc48830b903bd83ffda139c2d07b7573e64cfc8c3f3bc50d28f83a3739.png",
+      "sha256": "0988bbdc48830b903bd83ffda139c2d07b7573e64cfc8c3f3bc50d28f83a3739",
+      "original_sha256": "ac353e31a73d2aa7220c2d707ef0c6e455fe251125424f31b863bf79e89188fc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1b8d981103e948f69563b72aa201eb6f0.jpg",
+      "file": "reference-ddd0851bd421aa8293337cdac44e9bd533c432b642757aab35fca50a2c054608.png",
+      "sha256": "ddd0851bd421aa8293337cdac44e9bd533c432b642757aab35fca50a2c054608",
+      "original_sha256": "f298f814357bc579fbcf6d23786de828ca98cf6fa48ff2525bd237d370ccb13f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf80c1dc12baf4c6aa09d2e9c0e1e16c7g.jpg",
+      "file": "reference-65da92c11a26bc4bda7d899adb0bc3e0f2db311dbea997859bf5b584f82ae90d.png",
+      "sha256": "65da92c11a26bc4bda7d899adb0bc3e0f2db311dbea997859bf5b584f82ae90d",
+      "original_sha256": "4400872db611512b12849d117a6f92716da33538e80b226b2768b7e2c2a01a89"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5545513cc46c4212be3f6cf065a852601.jpg",
+      "file": "reference-f000a3d9579d19766f725eaa3bf6456b529ae71d74912be789c91d113143df06.png",
+      "sha256": "f000a3d9579d19766f725eaa3bf6456b529ae71d74912be789c91d113143df06",
+      "original_sha256": "63e354659d6e7fbec7ca4a5becf1793de845d6c0f1a383f883a7d11e11d51a2b"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S96fbba9972e34502aae45426d1ea4d96v.jpg",
+      "file": "reference-ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382.png",
+      "sha256": "ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382",
+      "original_sha256": "1184d35367b0568f30b6e3fa32aaf86ef637677ed374813aecdfe4f075df7830",
+      "material_sha256": "d2abc9af340eebc621e4fdc4cb2f2f48d06c7938d774bca5e126993515872e87"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3eb9e170cf774d0b83f8df361c85a334y.jpg",
+      "file": "reference-0988bbdc48830b903bd83ffda139c2d07b7573e64cfc8c3f3bc50d28f83a3739.png",
+      "sha256": "0988bbdc48830b903bd83ffda139c2d07b7573e64cfc8c3f3bc50d28f83a3739",
+      "original_sha256": "ac353e31a73d2aa7220c2d707ef0c6e455fe251125424f31b863bf79e89188fc",
+      "material_sha256": "69141c80835e0f0c25a9821617522cfd239ee9ebc2c52261ec293ce18c0d5ca9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1b8d981103e948f69563b72aa201eb6f0.jpg",
+      "file": "reference-ddd0851bd421aa8293337cdac44e9bd533c432b642757aab35fca50a2c054608.png",
+      "sha256": "ddd0851bd421aa8293337cdac44e9bd533c432b642757aab35fca50a2c054608",
+      "original_sha256": "f298f814357bc579fbcf6d23786de828ca98cf6fa48ff2525bd237d370ccb13f",
+      "material_sha256": "e90733638fef110b0f922acad20d14ccc57b8c79a68e636d07e43381e1e09acd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf80c1dc12baf4c6aa09d2e9c0e1e16c7g.jpg",
+      "file": "reference-65da92c11a26bc4bda7d899adb0bc3e0f2db311dbea997859bf5b584f82ae90d.png",
+      "sha256": "65da92c11a26bc4bda7d899adb0bc3e0f2db311dbea997859bf5b584f82ae90d",
+      "original_sha256": "4400872db611512b12849d117a6f92716da33538e80b226b2768b7e2c2a01a89",
+      "material_sha256": "59d0def5cfec6a23b509e9aa5f917091b7c3bc9388a91b782482c2862e78d097"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5545513cc46c4212be3f6cf065a852601.jpg",
+      "file": "reference-f000a3d9579d19766f725eaa3bf6456b529ae71d74912be789c91d113143df06.png",
+      "sha256": "f000a3d9579d19766f725eaa3bf6456b529ae71d74912be789c91d113143df06",
+      "original_sha256": "63e354659d6e7fbec7ca4a5becf1793de845d6c0f1a383f883a7d11e11d51a2b",
+      "material_sha256": "a9d3315e8f3c95d6b48246b8c27c35088e9ea70f3948b2466e31f0464b5b723d"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle and silhouette as Image 2 with the hand removed, failing to provide a distinct new product story."
+        ],
+        "reasons": [
+          "Image 3 is a cutout duplicate of the device in Image 2, violating the distinctness rule and previous issue instructions."
+        ]
+      },
+      "rejected_images": [
+        "f178745ba07e92fb9573646c5e5a7bdbb81fdf7f86b9fff0c59cf27d375f5060",
+        "48e1e703d86ebf603d835c761c74ed7de5b3a54ab7a72b6bea01cc8c496532c0"
+      ],
+      "rejected_sources": [
+        "ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382",
+        "f000a3d9579d19766f725eaa3bf6456b529ae71d74912be789c91d113143df06"
+      ],
+      "feedback": "Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796730278.9038327,
+  "deferrals": 0,
+  "lease_owner": "9c3d1d7294d248d08a4e92f28c3237c9",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796816680.4427543,
+  "source_version": "0fbbe764c7c1bef9538ca2751b096bb4f873515641bde9a9bd5207b3270ecf30",
+  "effort_versions": {
+    "0fbbe764c7c1bef9538ca2751b096bb4f873515641bde9a9bd5207b3270ecf30": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382",
+            "at": 1796730297.0689614,
+            "code": "pending_review",
+            "image_sha256": "f178745ba07e92fb9573646c5e5a7bdbb81fdf7f86b9fff0c59cf27d375f5060"
+          },
+          {
+            "source_sha256": "f000a3d9579d19766f725eaa3bf6456b529ae71d74912be789c91d113143df06",
+            "at": 1796730547.9736001,
+            "code": "pending_review",
+            "image_sha256": "48e1e703d86ebf603d835c761c74ed7de5b3a54ab7a72b6bea01cc8c496532c0"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "f178745ba07e92fb9573646c5e5a7bdbb81fdf7f86b9fff0c59cf27d375f5060": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 1."
+        ],
+        "reasons": [
+          "Image 3 fails the distinctness check by repeating the identical camera angle, silhouette, and pose of the product from Image 1."
+        ]
+      }
+    },
+    "48e1e703d86ebf603d835c761c74ed7de5b3a54ab7a72b6bea01cc8c496532c0": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle and silhouette as Image 2 with the hand removed, failing to provide a distinct new product story."
+        ],
+        "reasons": [
+          "Image 3 is a cutout duplicate of the device in Image 2, violating the distinctness rule and previous issue instructions."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S96fbba9972e34502aae45426d1ea4d96v.jpg",
+    "file": "reference-ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382.png",
+    "sha256": "ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382",
+    "original_sha256": "1184d35367b0568f30b6e3fa32aaf86ef637677ed374813aecdfe4f075df7830"
+  },
+  "gallery_plan": {
+    "source_version": "0fbbe764c7c1bef9538ca2751b096bb4f873515641bde9a9bd5207b3270ecf30",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Handheld digital anemometer featuring a charcoal-grey body, vibrant orange rubber protective border and keypad buttons, central red power button, and clear LCD screen. Linked via black coiled cable to a separate cylindrical fan probe.",
+    "cutout_risks": "Coiled cable and separate fan probe create complex negative space and entanglement risks during background removal. Fine details around rubber button labels require precise edge work.",
+    "role_prompts": {
+      "hero": "Professional studio product photo of the complete BENETECH digital anemometer with main meter unit, orange protective border, coiled cable, and separate fan probe laid out clearly on a pure white background, crisp lighti",
+      "application": "A technician's hand holding the complete BENETECH digital anemometer unit displaying active readings on the LCD screen, clean modern workshop environment backdrop, professional lighting, sharp focus.",
+      "result": "Studio tabletop shot of the digital anemometer main meter and attached fan probe resting upright on a sleek grey surface, screen brightly lit showing measurement metrics, high-end catalog style product presentation."
+    },
+    "by_sha": {
+      "ae5dbad1224ca2075fe07d49e9ca01d2b72a0eff747d724697e3e22696618382": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Complete product set including main meter, separate fan probe, and coiled cable neatly laid out on a clean white background."
+      },
+      "0988bbdc48830b903bd83ffda139c2d07b7573e64cfc8c3f3bc50d28f83a3739": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Technical diagram with numbered callout pointers and a descriptive text legend at the bottom."
+      },
+      "ddd0851bd421aa8293337cdac44e9bd533c432b642757aab35fca50a2c054608": {
+        "score": 6.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Shows the meter alongside its detached orange rubber protective holster casing."
+      },
+      "65da92c11a26bc4bda7d899adb0bc3e0f2db311dbea997859bf5b584f82ae90d": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Heavily cropped close-up shot focusing solely on the LCD display screen, cutting off the device body."
+      },
+      "f000a3d9579d19766f725eaa3bf6456b529ae71d74912be789c91d113143df06": {
+        "score": 8.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear handheld shot demonstrating the device in use against a clean white backdrop."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "0fbbe764c7c1bef9538ca2751b096bb4f873515641bde9a9bd5207b3270ecf30",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "role",
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 is a cutout duplicate of the device in Image 2, violating the distinctness rule and previous issue instructions."
+      ],
+      "materializations": 2
+    },
+    "at": 1796730583.2061336
+  }
+}
