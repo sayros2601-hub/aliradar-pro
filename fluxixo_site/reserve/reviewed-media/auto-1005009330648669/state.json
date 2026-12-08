@@ -1,0 +1,296 @@
+{
+  "input_key": "01525732da01579dffb5d926e1f67512a95b31e278535a5dd9326fa969daf806",
+  "product_id": "1005009330648669",
+  "id": "auto-1005009330648669",
+  "source_title_sha256": "b1de50722e268ad5f661d5d63384d0578469ab8d858e1cd0548c8038f2aa865f",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S90b4fddb48d945598d44f1b9a821f4a5q.png",
+      "file": "reference-1a735410289ff8cff443473dc7504003cac4864ec7a20c302e31b655d0cd9562.png",
+      "sha256": "1a735410289ff8cff443473dc7504003cac4864ec7a20c302e31b655d0cd9562",
+      "original_sha256": "6168a328722a9f7de1ba9cb1f8c7824e1f5fdf0e842580df32be73954c86d732"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S166b80cfee5e4886b432778266873acdf.jpg",
+      "file": "reference-02f3e3094da8c90d193a94a2996de7e6c6508641aae60d37baf6cf30eebd3d2f.png",
+      "sha256": "02f3e3094da8c90d193a94a2996de7e6c6508641aae60d37baf6cf30eebd3d2f",
+      "original_sha256": "d096d8d0587e6b87ff8840526372e3db048b0ca7d39792ae01eca8f8fe63bdad"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4846b66d7bd24f8e82170386b023ff36j.jpg",
+      "file": "reference-ae97ea999c6d2601c9ebe379fd40bc9154127336eda9ead04f3e37303f330d5d.png",
+      "sha256": "ae97ea999c6d2601c9ebe379fd40bc9154127336eda9ead04f3e37303f330d5d",
+      "original_sha256": "b78edc476b62668c3c49cf83681423a8d964a39d4f340deebdc878ff305cb786"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se3ae7a9584094622980fa731314c587dw.jpg",
+      "file": "reference-94be81428d284a26deae461cb2ea1603896e04322525c0c283a7d4dc0cff994a.png",
+      "sha256": "94be81428d284a26deae461cb2ea1603896e04322525c0c283a7d4dc0cff994a",
+      "original_sha256": "36b63165524ff2abf22148f1d56f0d942367306ea508ba0424446b47d34a8647"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S33c8f7a73e5d4891a9a3d5973b783ff85.jpg",
+      "file": "reference-35cbc2370fa0393589e9840dffb40660e2d68a5921f573774f7cf63ae98e8c94.png",
+      "sha256": "35cbc2370fa0393589e9840dffb40660e2d68a5921f573774f7cf63ae98e8c94",
+      "original_sha256": "e3b516ed80ae76069b2ebf57e6c58f901f5004d88ee2d8883d3f6930c8fffc3b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S71ef2774c53943cbad38dc16cdab9079k.jpg",
+      "file": "reference-b88f0538221f88ed380eaa462d3b9659951cc3c5533d05fbef82a92b0dfa5c10.png",
+      "sha256": "b88f0538221f88ed380eaa462d3b9659951cc3c5533d05fbef82a92b0dfa5c10",
+      "original_sha256": "24f8cb5df2bf1f53033936ae6b3ad8aec611299789d1fb42ebfb488f5d73ae42"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S90b4fddb48d945598d44f1b9a821f4a5q.png",
+      "file": "reference-1a735410289ff8cff443473dc7504003cac4864ec7a20c302e31b655d0cd9562.png",
+      "sha256": "1a735410289ff8cff443473dc7504003cac4864ec7a20c302e31b655d0cd9562",
+      "original_sha256": "6168a328722a9f7de1ba9cb1f8c7824e1f5fdf0e842580df32be73954c86d732",
+      "material_sha256": "a45d02d57b84edf9b9044c41c1e0b57ee1c8a50c2342c96f4c29dd0442e7169e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S166b80cfee5e4886b432778266873acdf.jpg",
+      "file": "reference-02f3e3094da8c90d193a94a2996de7e6c6508641aae60d37baf6cf30eebd3d2f.png",
+      "sha256": "02f3e3094da8c90d193a94a2996de7e6c6508641aae60d37baf6cf30eebd3d2f",
+      "original_sha256": "d096d8d0587e6b87ff8840526372e3db048b0ca7d39792ae01eca8f8fe63bdad",
+      "material_sha256": "b639495dee8f90f361df00951bc357d7f4b015eb69d9756b0e983671e4b3e25b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4846b66d7bd24f8e82170386b023ff36j.jpg",
+      "file": "reference-ae97ea999c6d2601c9ebe379fd40bc9154127336eda9ead04f3e37303f330d5d.png",
+      "sha256": "ae97ea999c6d2601c9ebe379fd40bc9154127336eda9ead04f3e37303f330d5d",
+      "original_sha256": "b78edc476b62668c3c49cf83681423a8d964a39d4f340deebdc878ff305cb786",
+      "material_sha256": "0f72bcdcdfe064e360d1abb382fb1d2dd7db3080d1e737e78534d1e73791ec33"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se3ae7a9584094622980fa731314c587dw.jpg",
+      "file": "reference-94be81428d284a26deae461cb2ea1603896e04322525c0c283a7d4dc0cff994a.png",
+      "sha256": "94be81428d284a26deae461cb2ea1603896e04322525c0c283a7d4dc0cff994a",
+      "original_sha256": "36b63165524ff2abf22148f1d56f0d942367306ea508ba0424446b47d34a8647",
+      "material_sha256": "8fb3c7753ad36f458c37ae0c3ccb04f372e5c49113b1395aafffd57a1276a143"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S33c8f7a73e5d4891a9a3d5973b783ff85.jpg",
+      "file": "reference-35cbc2370fa0393589e9840dffb40660e2d68a5921f573774f7cf63ae98e8c94.png",
+      "sha256": "35cbc2370fa0393589e9840dffb40660e2d68a5921f573774f7cf63ae98e8c94",
+      "original_sha256": "e3b516ed80ae76069b2ebf57e6c58f901f5004d88ee2d8883d3f6930c8fffc3b",
+      "material_sha256": "f1a6dd3dfc8735a2fcb115b7cc9012149665cfb5251e62f17c5f0a41963a23c1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S71ef2774c53943cbad38dc16cdab9079k.jpg",
+      "file": "reference-b88f0538221f88ed380eaa462d3b9659951cc3c5533d05fbef82a92b0dfa5c10.png",
+      "sha256": "b88f0538221f88ed380eaa462d3b9659951cc3c5533d05fbef82a92b0dfa5c10",
+      "original_sha256": "24f8cb5df2bf1f53033936ae6b3ad8aec611299789d1fb42ebfb488f5d73ae42",
+      "material_sha256": "957ea4a0a43ca363da0e9d19f18c15b426d0086b7d81475dfcd831790744a1e7"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "94be81428d284a26deae461cb2ea1603896e04322525c0c283a7d4dc0cff994a": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout on the spray nozzle component with jagged edges"
+        ],
+        "reasons": [
+          "Image 3 exhibits a visibly broken and jagged cutout defect on the top-right spray nozzle component."
+        ]
+      },
+      "rejected_images": [
+        "3ae3df74c64c59a4ff934274ce75bede5bbefed349c9b1a7d7409861a6414b5c",
+        "ce82f07bdbedc67a1bfe07e998e5315060807c73ad9c506d2804f3485c24db76"
+      ],
+      "rejected_sources": [
+        "02f3e3094da8c90d193a94a2996de7e6c6508641aae60d37baf6cf30eebd3d2f",
+        "94be81428d284a26deae461cb2ea1603896e04322525c0c283a7d4dc0cff994a"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796737284.3630338,
+  "deferrals": 0,
+  "lease_owner": "221a22022a4f458cade32f82a9f75e05",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796823687.1412678,
+  "source_version": "870f7a46cd610254f9e09d6055194f20b876356ad7d5002885e92e821fe5d27e",
+  "effort_versions": {
+    "870f7a46cd610254f9e09d6055194f20b876356ad7d5002885e92e821fe5d27e": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "02f3e3094da8c90d193a94a2996de7e6c6508641aae60d37baf6cf30eebd3d2f",
+            "at": 1796737304.9154158,
+            "code": "pending_review",
+            "image_sha256": "3ae3df74c64c59a4ff934274ce75bede5bbefed349c9b1a7d7409861a6414b5c"
+          },
+          {
+            "source_sha256": "94be81428d284a26deae461cb2ea1603896e04322525c0c283a7d4dc0cff994a",
+            "at": 1796737383.1332169,
+            "code": "pending_review",
+            "image_sha256": "ce82f07bdbedc67a1bfe07e998e5315060807c73ad9c506d2804f3485c24db76"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "3ae3df74c64c59a4ff934274ce75bede5bbefed349c9b1a7d7409861a6414b5c": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "missing integral stand and wheeled base",
+          "floating disconnected head and feature icon elements"
+        ],
+        "reasons": [
+          "Image 3 crops away the integral floor stand and vertical pole present in the product variant, resulting in an incomplete product representation.",
+          "Contains floating, disembodied elements including a person's head and small icon cutouts."
+        ]
+      }
+    },
+    "ce82f07bdbedc67a1bfe07e998e5315060807c73ad9c506d2804f3485c24db76": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout on the spray nozzle component with jagged edges"
+        ],
+        "reasons": [
+          "Image 3 exhibits a visibly broken and jagged cutout defect on the top-right spray nozzle component."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S90b4fddb48d945598d44f1b9a821f4a5q.png",
+    "file": "reference-1a735410289ff8cff443473dc7504003cac4864ec7a20c302e31b655d0cd9562.png",
+    "sha256": "1a735410289ff8cff443473dc7504003cac4864ec7a20c302e31b655d0cd9562",
+    "original_sha256": "6168a328722a9f7de1ba9cb1f8c7824e1f5fdf0e842580df32be73954c86d732"
+  },
+  "gallery_plan": {
+    "source_version": "870f7a46cd610254f9e09d6055194f20b876356ad7d5002885e92e821fe5d27e",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "3-in-1 nano ionic facial steamer and 8X LED magnifying lamp on a 5-caster wheeled stand; white ABS plastic main housing with digital LCD control panel, dual adjustable steam pipes, flexible magnifying lamp arm, and clear water tank.",
+    "cutout_risks": "White plastic housing blends into pure white backgrounds; slender dual steam pipes, flexible lamp arm, and thin power cords risk detachment or clipping during background removal.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete white 3-in-1 nano ionic facial steamer with dual steam nozzles, digital control panel, and 8X LED magnifying lamp on a wheeled stand, isolated on a clean seamless lig",
+      "application": "Professional commercial photography of a holistic spa treatment, a serene client receiving a facial with steam from a complete white 3-in-1 nano ionic facial steamer with LED magnifying lamp, clean modern salon interior ",
+      "result": "Professional salon result photography, radiant glowing skin of a spa client after a professional facial treatment, clean aesthetic clinic background, soft warm lighting, high-end skincare catalog style, sharp focus"
+    },
+    "by_sha": {
+      "1a735410289ff8cff443473dc7504003cac4864ec7a20c302e31b655d0cd9562": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional collage with text overlays and background graphics."
+      },
+      "02f3e3094da8c90d193a94a2996de7e6c6508641aae60d37baf6cf30eebd3d2f": {
+        "score": 5.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Shows application on client in a salon setting despite minor text overlays."
+      },
+      "ae97ea999c6d2601c9ebe379fd40bc9154127336eda9ead04f3e37303f330d5d": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Technical breakdown diagram with multiple callout boxes."
+      },
+      "94be81428d284a26deae461cb2ea1603896e04322525c0c283a7d4dc0cff994a": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up of control panel with explanatory text overlays."
+      },
+      "35cbc2370fa0393589e9840dffb40660e2d68a5921f573774f7cf63ae98e8c94": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner combining facial treatment with text graphics."
+      },
+      "b88f0538221f88ed380eaa462d3b9659951cc3c5533d05fbef82a92b0dfa5c10": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Dimension schematic showing product size with measurement annotations."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "870f7a46cd610254f9e09d6055194f20b876356ad7d5002885e92e821fe5d27e",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 exhibits a visibly broken and jagged cutout defect on the top-right spray nozzle component."
+      ],
+      "materializations": 2
+    },
+    "at": 1796737406.252727
+  }
+}

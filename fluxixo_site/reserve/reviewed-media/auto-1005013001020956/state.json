@@ -1,0 +1,284 @@
+{
+  "input_key": "4bf39aac8acef7fddc36578d04f25f3654e9c12bba0705e91bdbf8f42ef91e5e",
+  "product_id": "1005013001020956",
+  "id": "auto-1005013001020956",
+  "source_title_sha256": "f5df6768f608ac4da9d9acee2903e41040c49b1e0dbd6b7e7e9401e60bb91ce1",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6bd070728759423b85d922e4a8df3ae94.jpg",
+      "file": "reference-ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b.png",
+      "sha256": "ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b",
+      "original_sha256": "eaef956b305930cb7d0681a63720c044b9c5743f91cb7d2c4586510975b77161"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9318cc8fc1194384b2d5e8b7a68ffc6ex.jpg",
+      "file": "reference-a64330945e69dbd0f6feb959c4fe7dc2e4fb3ddf09944c1e4bb7d9ff27dbe9ca.png",
+      "sha256": "a64330945e69dbd0f6feb959c4fe7dc2e4fb3ddf09944c1e4bb7d9ff27dbe9ca",
+      "original_sha256": "e756007a47b4cfaff95bf04207ece7b623ee974fe9de23cb3e1d917be40d26b2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8d905439528f497788d2b669f7fcf2865.jpg",
+      "file": "reference-398b4e0b9e7c57224e671a1cf0b50617edf24ba374f2ed0c5fe4864d80f31bf8.png",
+      "sha256": "398b4e0b9e7c57224e671a1cf0b50617edf24ba374f2ed0c5fe4864d80f31bf8",
+      "original_sha256": "461640f133f16aad8984c451aa67d13600fe4b7e5198905937d8e1c3d2c539cb"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sded0ede62fe74e61a29f1365a02a3e6dp.jpg",
+      "file": "reference-f951c55e47e59816da5419071265cf77ecfa1d2e9caab07fed901e44def0b3dc.png",
+      "sha256": "f951c55e47e59816da5419071265cf77ecfa1d2e9caab07fed901e44def0b3dc",
+      "original_sha256": "08adecea2299e10f49eda413878e423032ff4b7c9c882b64b6fd50ff7325ecd6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc012c9224b448319e9e55789311221cu.jpg",
+      "file": "reference-891f7e0af9c1f3bbfde6b2ab5e2cdd737416520e8dcac443ef3e8624bc9431c5.png",
+      "sha256": "891f7e0af9c1f3bbfde6b2ab5e2cdd737416520e8dcac443ef3e8624bc9431c5",
+      "original_sha256": "bb73a46b9398d5963a5b347a9525f435e6c9493d34dc738519f25a9ba5464766"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6bd070728759423b85d922e4a8df3ae94.jpg",
+      "file": "reference-ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b.png",
+      "sha256": "ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b",
+      "original_sha256": "eaef956b305930cb7d0681a63720c044b9c5743f91cb7d2c4586510975b77161",
+      "material_sha256": "81d8ea3b68f1e5fa570c541bd81d62cba78863acdce68c8cb31ade1587a69b6d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9318cc8fc1194384b2d5e8b7a68ffc6ex.jpg",
+      "file": "reference-a64330945e69dbd0f6feb959c4fe7dc2e4fb3ddf09944c1e4bb7d9ff27dbe9ca.png",
+      "sha256": "a64330945e69dbd0f6feb959c4fe7dc2e4fb3ddf09944c1e4bb7d9ff27dbe9ca",
+      "original_sha256": "e756007a47b4cfaff95bf04207ece7b623ee974fe9de23cb3e1d917be40d26b2",
+      "material_sha256": "81a6eb02307bcd8c19b5b4107a7c76d2580aef4de9ed4bef2261a39af7431261"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8d905439528f497788d2b669f7fcf2865.jpg",
+      "file": "reference-398b4e0b9e7c57224e671a1cf0b50617edf24ba374f2ed0c5fe4864d80f31bf8.png",
+      "sha256": "398b4e0b9e7c57224e671a1cf0b50617edf24ba374f2ed0c5fe4864d80f31bf8",
+      "original_sha256": "461640f133f16aad8984c451aa67d13600fe4b7e5198905937d8e1c3d2c539cb",
+      "material_sha256": "2687f661b6ef20af62594e798ddacf2ea8baed276cd40402d0a99fcd1879aad7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sded0ede62fe74e61a29f1365a02a3e6dp.jpg",
+      "file": "reference-f951c55e47e59816da5419071265cf77ecfa1d2e9caab07fed901e44def0b3dc.png",
+      "sha256": "f951c55e47e59816da5419071265cf77ecfa1d2e9caab07fed901e44def0b3dc",
+      "original_sha256": "08adecea2299e10f49eda413878e423032ff4b7c9c882b64b6fd50ff7325ecd6",
+      "material_sha256": "620e0c55e0407c761a2b1dc6594b82acba3074d337011c6fe3c91b13a624185e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc012c9224b448319e9e55789311221cu.jpg",
+      "file": "reference-891f7e0af9c1f3bbfde6b2ab5e2cdd737416520e8dcac443ef3e8624bc9431c5.png",
+      "sha256": "891f7e0af9c1f3bbfde6b2ab5e2cdd737416520e8dcac443ef3e8624bc9431c5",
+      "original_sha256": "bb73a46b9398d5963a5b347a9525f435e6c9493d34dc738519f25a9ba5464766",
+      "material_sha256": "217f78bfef57a6a0441b4ccf67348dd9a890cb463028d2d2f1b6405fe7c03e99"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": true,
+        "completeness": true,
+        "color": false,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Variant mismatch between Image 1 (blue car, grey tent) and Image 2/3 (black car, black tent)",
+          "Image 3 repeats the exact same camera angle, silhouette and pose as Image 2",
+          "Dirty grass and floor shadow smudges remain attached below the base under the tires in Image 3"
+        ],
+        "reasons": [
+          "Image 1 shows a blue car with a grey tent, whereas Image 2 and 3 show a black car with a black tent, violating the variant fixed in Image 1.",
+          "Image 3 duplicates the exact same pose and camera angle as Image 2.",
+          "Image 3 has poor background cutout quality with grass and shadow debris remaining attached below the tires."
+        ]
+      },
+      "rejected_images": [
+        "4fcae2a285bf3415c60775782f8cfb3ce860845a58af75f2fd3febca0303fa92",
+        "320931ef776adec32ec14ef42d23f4347b18296ecfd78d267d5f104bd53897a0"
+      ],
+      "rejected_sources": [
+        "a64330945e69dbd0f6feb959c4fe7dc2e4fb3ddf09944c1e4bb7d9ff27dbe9ca",
+        "ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Keep the original product color and materials without recoloring. Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796737815.3177779,
+  "deferrals": 0,
+  "lease_owner": "2d54e3ddb511450eb164999fe5dd27d2",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796824222.2153244,
+  "source_version": "e33a5102480ed750e851398c8e948b89f07738163f1e261a02778cf9e5d8c794",
+  "effort_versions": {
+    "e33a5102480ed750e851398c8e948b89f07738163f1e261a02778cf9e5d8c794": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b",
+            "at": 1796737840.2846026,
+            "code": "pending_review",
+            "image_sha256": "4fcae2a285bf3415c60775782f8cfb3ce860845a58af75f2fd3febca0303fa92"
+          },
+          {
+            "source_sha256": "a64330945e69dbd0f6feb959c4fe7dc2e4fb3ddf09944c1e4bb7d9ff27dbe9ca",
+            "at": 1796737872.555798,
+            "code": "pending_review",
+            "image_sha256": "320931ef776adec32ec14ef42d23f4347b18296ecfd78d267d5f104bd53897a0"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "4fcae2a285bf3415c60775782f8cfb3ce860845a58af75f2fd3febca0303fa92": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "dirty ground shadow smudges attached below the car and ladder base",
+          "Image 3 repeats the same camera angle and silhouette as Image 1"
+        ],
+        "reasons": [
+          "Image 3 has residual ground shadow smudges attached below the vehicle and ladder base on the inspection backdrop, and it fails the distinctness check by repeating the exact same camera angle and silhouette as Image 1."
+        ]
+      }
+    },
+    "320931ef776adec32ec14ef42d23f4347b18296ecfd78d267d5f104bd53897a0": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": true,
+        "completeness": true,
+        "color": false,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Variant mismatch between Image 1 (blue car, grey tent) and Image 2/3 (black car, black tent)",
+          "Image 3 repeats the exact same camera angle, silhouette and pose as Image 2",
+          "Dirty grass and floor shadow smudges remain attached below the base under the tires in Image 3"
+        ],
+        "reasons": [
+          "Image 1 shows a blue car with a grey tent, whereas Image 2 and 3 show a black car with a black tent, violating the variant fixed in Image 1.",
+          "Image 3 duplicates the exact same pose and camera angle as Image 2.",
+          "Image 3 has poor background cutout quality with grass and shadow debris remaining attached below the tires."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6bd070728759423b85d922e4a8df3ae94.jpg",
+    "file": "reference-ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b.png",
+    "sha256": "ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b",
+    "original_sha256": "eaef956b305930cb7d0681a63720c044b9c5743f91cb7d2c4586510975b77161"
+  },
+  "gallery_plan": {
+    "source_version": "e33a5102480ed750e851398c8e948b89f07738163f1e261a02778cf9e5d8c794",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black aluminum hard shell roof top tent with triangular pop-up design, dark grey canvas walls, orange accent piping, integrated windows, and mounting brackets.",
+    "cutout_risks": "Dark grey/black shell against complex outdoor backgrounds or dark shadows can blend edges; fine webbing straps and ladder parts require careful masking.",
+    "role_prompts": {
+      "hero": "A professional studio product shot of a black aluminum hard shell roof top tent fully deployed, isolated on a clean neutral light grey background, high detail, studio lighting.",
+      "application": "A professional studio product shot of a black aluminum hard shell roof top tent in a semi-open setup with visible mounting accessories, on a clean neutral background.",
+      "result": "A professional studio product shot of a black aluminum hard shell roof top tent fully closed and packed down into its hard shell case, clean neutral studio backdrop."
+    },
+    "by_sha": {
+      "ee290255e7fe5a3efe437f75340af9833ceaf59c42e8474892a2cd534373285b": {
+        "score": 5.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear outdoor lifestyle view of roof tent deployed on vehicle in desert."
+      },
+      "a64330945e69dbd0f6feb959c4fe7dc2e4fb3ddf09944c1e4bb7d9ff27dbe9ca": {
+        "score": 4.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Good side profile view of tent mounted on black SUV in nature."
+      },
+      "398b4e0b9e7c57224e671a1cf0b50617edf24ba374f2ed0c5fe4864d80f31bf8": {
+        "score": 4.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Shows tent set up on ground/patio surface, clear alternative view."
+      },
+      "f951c55e47e59816da5419071265cf77ecfa1d2e9caab07fed901e44def0b3dc": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Redundant vehicle setup photo, lower priority than primary hero."
+      },
+      "891f7e0af9c1f3bbfde6b2ab5e2cdd737416520e8dcac443ef3e8624bc9431c5": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promo collage with text overlays and accessory comparison panels."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "e33a5102480ed750e851398c8e948b89f07738163f1e261a02778cf9e5d8c794",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "identity",
+        "color",
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 1 shows a blue car with a grey tent, whereas Image 2 and 3 show a black car with a black tent, violating the variant fixed in Image 1.",
+        "Image 3 duplicates the exact same pose and camera angle as Image 2.",
+        "Image 3 has poor background cutout quality with grass and shadow debris remaining attached below the tires."
+      ],
+      "materializations": 2
+    },
+    "at": 1796737903.8330164
+  }
+}

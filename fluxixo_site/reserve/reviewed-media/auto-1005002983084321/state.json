@@ -1,0 +1,399 @@
+{
+  "input_key": "9a27cd6f924a194bac786401b8a129a16afd3d818d01695b034cdb939adcd7f6",
+  "product_id": "1005002983084321",
+  "id": "auto-1005002983084321",
+  "source_title_sha256": "97d1768332f93a22e6121d34adfbeec7b5f75b0a73ac5b4c04d522a98d15101d",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se567df8dd8294603873c5e80700982171.jpg",
+      "file": "reference-17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617.png",
+      "sha256": "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617",
+      "original_sha256": "39ca3460287bce36ba505e5f45ed943dc52ed3c57c2f0dd8bb866cf3a6bbad08"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hc54f873b339c4331bab775bb55c73072p.jpg",
+      "file": "reference-5aa6ce4855b2439e7c1e8fe582b906dc3655180dd92f75af995d775e30d11b7f.png",
+      "sha256": "5aa6ce4855b2439e7c1e8fe582b906dc3655180dd92f75af995d775e30d11b7f",
+      "original_sha256": "05a72c82cd23d3bfc3538783985288c0931932d6cb10936cb332e9b30c4134a2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H77826df4d59b4eadae7977d415792472F.jpg",
+      "file": "reference-5ffe682c45d61dec40b279ba06b0dcec57d5bcaa64c3198a23ef3a157128ab3a.png",
+      "sha256": "5ffe682c45d61dec40b279ba06b0dcec57d5bcaa64c3198a23ef3a157128ab3a",
+      "original_sha256": "b41eb6f0c662cdc5dc0a3d7f310ddad974bc35a9f584003ce01642357fa28169"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H22b1d5dd55fe4b998d1c768b29430bc9l.jpg",
+      "file": "reference-291aafa986ceeeac4fbe03ee101be1c6d57527ba415844680b0a191b91686fe4.png",
+      "sha256": "291aafa986ceeeac4fbe03ee101be1c6d57527ba415844680b0a191b91686fe4",
+      "original_sha256": "0bc3d4a53db241e7dbef1440c3af2153f1a9f763bf0830b952ccc9fc4bad75f4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H809d076f9a224add9b960586d1ec9bcbe.jpg",
+      "file": "reference-8ada8ee5f84b48d1e8275ee51ffd7e11db9e0fb54c6464a3578d86136b4419f5.png",
+      "sha256": "8ada8ee5f84b48d1e8275ee51ffd7e11db9e0fb54c6464a3578d86136b4419f5",
+      "original_sha256": "41e161af93ac162713feca2c3c518d3a7dafe67de11967d82f13bdffc69c4ff5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H3f5deb0c0ecc4414b23a097f5eb973ec8.jpg",
+      "file": "reference-69d18d97d3e243aafe976350011a815d531a4893fa9efde241a0e937ba08087a.png",
+      "sha256": "69d18d97d3e243aafe976350011a815d531a4893fa9efde241a0e937ba08087a",
+      "original_sha256": "76586ab475b92de373571a5c68fa7b25f2692faa79bddeb6e892b381b38585e6"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se567df8dd8294603873c5e80700982171.jpg",
+      "file": "reference-17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617.png",
+      "sha256": "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617",
+      "original_sha256": "39ca3460287bce36ba505e5f45ed943dc52ed3c57c2f0dd8bb866cf3a6bbad08",
+      "material_sha256": "0800bd25b4ac5a1d80caf9727afe63162103bcfeee18c28c0f1bab17cac8cc69"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hc54f873b339c4331bab775bb55c73072p.jpg",
+      "file": "reference-5aa6ce4855b2439e7c1e8fe582b906dc3655180dd92f75af995d775e30d11b7f.png",
+      "sha256": "5aa6ce4855b2439e7c1e8fe582b906dc3655180dd92f75af995d775e30d11b7f",
+      "original_sha256": "05a72c82cd23d3bfc3538783985288c0931932d6cb10936cb332e9b30c4134a2",
+      "material_sha256": "b894c447290d49c0b062a77cd4446d52fee828803829bbf7c8c043a85bb7e2ea"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H77826df4d59b4eadae7977d415792472F.jpg",
+      "file": "reference-5ffe682c45d61dec40b279ba06b0dcec57d5bcaa64c3198a23ef3a157128ab3a.png",
+      "sha256": "5ffe682c45d61dec40b279ba06b0dcec57d5bcaa64c3198a23ef3a157128ab3a",
+      "original_sha256": "b41eb6f0c662cdc5dc0a3d7f310ddad974bc35a9f584003ce01642357fa28169",
+      "material_sha256": "bfd50dba7f44eeb5edc1ee54fe086592fc654db8a6ad26376e50d0a220cea203"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H22b1d5dd55fe4b998d1c768b29430bc9l.jpg",
+      "file": "reference-291aafa986ceeeac4fbe03ee101be1c6d57527ba415844680b0a191b91686fe4.png",
+      "sha256": "291aafa986ceeeac4fbe03ee101be1c6d57527ba415844680b0a191b91686fe4",
+      "original_sha256": "0bc3d4a53db241e7dbef1440c3af2153f1a9f763bf0830b952ccc9fc4bad75f4",
+      "material_sha256": "40f0d219fae15deb23f321f136872cbd75fbdafcacee66fe8c9edf2583cad52a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H809d076f9a224add9b960586d1ec9bcbe.jpg",
+      "file": "reference-8ada8ee5f84b48d1e8275ee51ffd7e11db9e0fb54c6464a3578d86136b4419f5.png",
+      "sha256": "8ada8ee5f84b48d1e8275ee51ffd7e11db9e0fb54c6464a3578d86136b4419f5",
+      "original_sha256": "41e161af93ac162713feca2c3c518d3a7dafe67de11967d82f13bdffc69c4ff5",
+      "material_sha256": "37e971d8cc2ddb08bc6a7587297e5ff3f2e9eccd31ef91c35a36be58ee9ee154"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H3f5deb0c0ecc4414b23a097f5eb973ec8.jpg",
+      "file": "reference-69d18d97d3e243aafe976350011a815d531a4893fa9efde241a0e937ba08087a.png",
+      "sha256": "69d18d97d3e243aafe976350011a815d531a4893fa9efde241a0e937ba08087a",
+      "original_sha256": "76586ab475b92de373571a5c68fa7b25f2692faa79bddeb6e892b381b38585e6",
+      "material_sha256": "1ceed8e295f82e53afb196bb92cce416186ebbdb72a2621ff0a84cd5b4aaed2a"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Image 3 accurately matches the product, variant, and pose reference, maintaining correct proportions, color, and clean cutout quality on the pastel blue background with no defects."
+        ]
+      },
+      "rejected_images": [
+        "d1a38443f6ed70fdeda80efb39296816fc61d04d3112ada32e9dcb56a24fd929"
+      ],
+      "rejected_sources": [
+        "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-291aafa986ceeeac4fbe03ee101be1c6d57527ba415844680b0a191b91686fe4.png",
+      "source_sha256": "291aafa986ceeeac4fbe03ee101be1c6d57527ba415844680b0a191b91686fe4",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/H22b1d5dd55fe4b998d1c768b29430bc9l.jpg",
+      "original_sha256": "0bc3d4a53db241e7dbef1440c3af2153f1a9f763bf0830b952ccc9fc4bad75f4",
+      "output_file": "hero-57c46102eecfcdb8d9490831b9ab5e533e46953b455e00e5e5659bb529b100d6.webp",
+      "image_sha256": "57c46102eecfcdb8d9490831b9ab5e533e46953b455e00e5e5659bb529b100d6",
+      "metrics": {
+        "fg_width": 888,
+        "fg_height": 362,
+        "fg_max_side": 888,
+        "fg_min_side": 362,
+        "upscale_ratio": 1.002,
+        "sharpness": 8.046,
+        "fg_mean_luma": 52.69,
+        "fg_luma_std": 51.87,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.0,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Image 3 accurately matches the product, variant, and pose reference, maintaining correct proportions, color, and clean cutout quality on the pastel blue background with no defects."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617",
+      "source_title_sha256": "97d1768332f93a22e6121d34adfbeec7b5f75b0a73ac5b4c04d522a98d15101d",
+      "reviewed_at": 1796738506.50653
+    },
+    {
+      "generation_attempts": {
+        "69d18d97d3e243aafe976350011a815d531a4893fa9efde241a0e937ba08087a": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "The brand logo on the device is misspelled as 'BIOSTER' instead of 'BOOSTER'",
+          "The carry case accessory included in the product reference is missing"
+        ],
+        "reasons": [
+          "The product markings feature an incorrect spelling of the brand name ('BIOSTER')",
+          "The carry case shown in the reference image has been omitted"
+        ]
+      },
+      "rejected_images": [
+        "d1a38443f6ed70fdeda80efb39296816fc61d04d3112ada32e9dcb56a24fd929",
+        "dc8b088e755dbed370a8757df54be493df02d1245fcaf3af5a5d74d120cb19d9"
+      ],
+      "rejected_sources": [
+        "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617",
+        "69d18d97d3e243aafe976350011a815d531a4893fa9efde241a0e937ba08087a"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding."
+    },
+    {}
+  ],
+  "created_at": 1796738419.2814438,
+  "deferrals": 0,
+  "lease_owner": "d944a2550c434d3e9f42522482c5abe9",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796824821.651281,
+  "source_version": "fcf2f2543ee6a56f246a871484916382dbdc2a9b52da0c644a82544a29c7b9b6",
+  "effort_versions": {
+    "fcf2f2543ee6a56f246a871484916382dbdc2a9b52da0c644a82544a29c7b9b6": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617",
+            "at": 1796738448.093332,
+            "code": "pending_review",
+            "image_sha256": "d1a38443f6ed70fdeda80efb39296816fc61d04d3112ada32e9dcb56a24fd929"
+          },
+          {
+            "source_sha256": "291aafa986ceeeac4fbe03ee101be1c6d57527ba415844680b0a191b91686fe4",
+            "at": 1796738479.7516487,
+            "code": "pending_review",
+            "image_sha256": "57c46102eecfcdb8d9490831b9ab5e533e46953b455e00e5e5659bb529b100d6"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617",
+            "at": 1796738506.700804,
+            "code": "pending_review",
+            "image_sha256": "d1a38443f6ed70fdeda80efb39296816fc61d04d3112ada32e9dcb56a24fd929"
+          },
+          {
+            "source_sha256": "69d18d97d3e243aafe976350011a815d531a4893fa9efde241a0e937ba08087a",
+            "at": 1796738520.3686194,
+            "code": "pending_review",
+            "image_sha256": "dc8b088e755dbed370a8757df54be493df02d1245fcaf3af5a5d74d120cb19d9"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "d1a38443f6ed70fdeda80efb39296816fc61d04d3112ada32e9dcb56a24fd929": {
+      "opportunities": 2,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "multiple massage head attachments shown in the original product variant are missing"
+        ],
+        "reasons": [
+          "Image 3 omits several accessory attachments that are part of the product bundle in Image 1, resulting in a completeness failure."
+        ]
+      }
+    },
+    "57c46102eecfcdb8d9490831b9ab5e533e46953b455e00e5e5659bb529b100d6": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Image 3 accurately matches the product, variant, and pose reference, maintaining correct proportions, color, and clean cutout quality on the pastel blue background with no defects."
+        ]
+      }
+    },
+    "dc8b088e755dbed370a8757df54be493df02d1245fcaf3af5a5d74d120cb19d9": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "The brand logo on the device is misspelled as 'BIOSTER' instead of 'BOOSTER'",
+          "The carry case accessory included in the product reference is missing"
+        ],
+        "reasons": [
+          "The product markings feature an incorrect spelling of the brand name ('BIOSTER')",
+          "The carry case shown in the reference image has been omitted"
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se567df8dd8294603873c5e80700982171.jpg",
+    "file": "reference-17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617.png",
+    "sha256": "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617",
+    "original_sha256": "39ca3460287bce36ba505e5f45ed943dc52ed3c57c2f0dd8bb866cf3a6bbad08"
+  },
+  "gallery_plan": {
+    "source_version": "fcf2f2543ee6a56f246a871484916382dbdc2a9b52da0c644a82544a29c7b9b6",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "T-shaped dark gray matte plastic massage gun body with a silver accent strip and BOOSTER logo plate along the upper housing, black cylindrical handle grip, round ball attachment installed.",
+    "cutout_risks": "Dark gray matte housing against dark backgrounds requires careful edge definition; rounded ball head and interchangeable attachments need precise separation.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of the complete dark gray BOOSTER U1 massage gun with spherical attachment, presented upright on a pristine white background, sharp lighting, uncropped.",
+      "application": "Dynamic studio shot of the dark gray BOOSTER U1 massage gun against a clean neutral background, showing the complete uncropped device and ergonomic handle.",
+      "result": "E-commerce product shot of the complete dark gray BOOSTER U1 massage gun laid out with its multi-functional attachments on a clean minimal studio surface, uncropped."
+    },
+    "by_sha": {
+      "17b4881d9b3c21b174e66ce87dce9c4c7dc85debe45aea1799268a2821be2617": {
+        "score": 7.5,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Primary studio shot showing complete massage gun and all attachments on clean white background."
+      },
+      "5aa6ce4855b2439e7c1e8fe582b906dc3655180dd92f75af995d775e30d11b7f": {
+        "score": 2.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Internal mechanism cutaway graphic, cropped body, text overlay."
+      },
+      "5ffe682c45d61dec40b279ba06b0dcec57d5bcaa64c3198a23ef3a157128ab3a": {
+        "score": 2.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Extreme close-up of control interface, cropped body, heavy text overlays."
+      },
+      "291aafa986ceeeac4fbe03ee101be1c6d57527ba415844680b0a191b91686fe4": {
+        "score": 7.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Full product view from an alternate angle on dark studio background."
+      },
+      "8ada8ee5f84b48d1e8275ee51ffd7e11db9e0fb54c6464a3578d86136b4419f5": {
+        "score": 2.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Cropped handle base displaying battery percentage, text overlay."
+      },
+      "69d18d97d3e243aafe976350011a815d531a4893fa9efde241a0e937ba08087a": {
+        "score": 2.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Motor internal component rendering, cropped, text overlay."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "fcf2f2543ee6a56f246a871484916382dbdc2a9b52da0c644a82544a29c7b9b6",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "identity",
+        "completeness",
+        "markings"
+      ],
+      "reasons": [
+        "The product markings feature an incorrect spelling of the brand name ('BIOSTER')",
+        "The carry case shown in the reference image has been omitted"
+      ],
+      "materializations": 2
+    },
+    "at": 1796738536.2590475
+  }
+}

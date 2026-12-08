@@ -1,0 +1,252 @@
+{
+  "input_key": "862e093518bc7a015ef43b98c7c4169113fde00617e37666dca09e422e08db24",
+  "product_id": "1005013651265153",
+  "id": "auto-1005013651265153",
+  "source_title_sha256": "ca9b18ef0d856aeebefda75414a56f42b9cdeee639de714c6e424d43eede3f07",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdfc71b0fea574b7ca62019e184f68490u.jpg",
+      "file": "reference-201b91487abb0ff4d0a88748e4229c6d61164bd2301eeae1558a786c889e1e83.png",
+      "sha256": "201b91487abb0ff4d0a88748e4229c6d61164bd2301eeae1558a786c889e1e83",
+      "original_sha256": "5a3e8c1d59abf6dbf0d81f1c0ac71a1bfa20169060f61159cdfbcf125af3974f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S46d8d6980c1041e4a842e82ea1870a0fL.jpg",
+      "file": "reference-e1dba044451baa34edf5b4054fe51b5550cd03ada5a26ca8451f4d7fb53b6e63.png",
+      "sha256": "e1dba044451baa34edf5b4054fe51b5550cd03ada5a26ca8451f4d7fb53b6e63",
+      "original_sha256": "82a59363115ee3fed64b29b14b92758987209dd2698e1d904004c809d81bf8b4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7e8cd331585c465ea28728aeaae1ec3a2.jpg",
+      "file": "reference-303884f58b9ea266e6321a9d801afb7d5377e8f44fb381328da6b3ea01939909.png",
+      "sha256": "303884f58b9ea266e6321a9d801afb7d5377e8f44fb381328da6b3ea01939909",
+      "original_sha256": "7acadd42ae6a8b6b49851deac0543507725397ac0144fe389269c68197ef3553"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb7785e6d093d46ebbc4e116dcd173e18j.jpg",
+      "file": "reference-a53cee39fed4d3e48d2846be77a1f1cb5300b86fd1389e64c2fbcd96c21d6b77.png",
+      "sha256": "a53cee39fed4d3e48d2846be77a1f1cb5300b86fd1389e64c2fbcd96c21d6b77",
+      "original_sha256": "9a24467404e4c49a0ffe91ab877a38241a18ff99f2bf42608d49002db59e9c5c"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdfc71b0fea574b7ca62019e184f68490u.jpg",
+      "file": "reference-201b91487abb0ff4d0a88748e4229c6d61164bd2301eeae1558a786c889e1e83.png",
+      "sha256": "201b91487abb0ff4d0a88748e4229c6d61164bd2301eeae1558a786c889e1e83",
+      "original_sha256": "5a3e8c1d59abf6dbf0d81f1c0ac71a1bfa20169060f61159cdfbcf125af3974f",
+      "material_sha256": "3d6e8f590d68009ab74762c3f6a78e1a7b56655ad7fc2206b1dc44f0c65aa1cd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S46d8d6980c1041e4a842e82ea1870a0fL.jpg",
+      "file": "reference-e1dba044451baa34edf5b4054fe51b5550cd03ada5a26ca8451f4d7fb53b6e63.png",
+      "sha256": "e1dba044451baa34edf5b4054fe51b5550cd03ada5a26ca8451f4d7fb53b6e63",
+      "original_sha256": "82a59363115ee3fed64b29b14b92758987209dd2698e1d904004c809d81bf8b4",
+      "material_sha256": "89fc6418724155d27070bc4c55c83645d8909acfcf3af0f4d5b9ef401218529a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7e8cd331585c465ea28728aeaae1ec3a2.jpg",
+      "file": "reference-303884f58b9ea266e6321a9d801afb7d5377e8f44fb381328da6b3ea01939909.png",
+      "sha256": "303884f58b9ea266e6321a9d801afb7d5377e8f44fb381328da6b3ea01939909",
+      "original_sha256": "7acadd42ae6a8b6b49851deac0543507725397ac0144fe389269c68197ef3553",
+      "material_sha256": "3393c36037197de0b476851c00599beb72a00086173bc06ddc13e363f7dfc868"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb7785e6d093d46ebbc4e116dcd173e18j.jpg",
+      "file": "reference-a53cee39fed4d3e48d2846be77a1f1cb5300b86fd1389e64c2fbcd96c21d6b77.png",
+      "sha256": "a53cee39fed4d3e48d2846be77a1f1cb5300b86fd1389e64c2fbcd96c21d6b77",
+      "original_sha256": "9a24467404e4c49a0ffe91ab877a38241a18ff99f2bf42608d49002db59e9c5c",
+      "material_sha256": "aac8e32a14c1c9f4628a09738594e3620fb11f00bb6b0e5fb508bc9016eb67bd"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "303884f58b9ea266e6321a9d801afb7d5377e8f44fb381328da6b3ea01939909": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with half of the product body missing"
+        ],
+        "reasons": [
+          "The final frame (Image 3) features a severely broken cutout where a large vertical portion of the main product body is cropped away and missing."
+        ]
+      },
+      "rejected_images": [
+        "99b72190d4cf764cad7bb5cf4ba5af496e46b4429d2c8b8b7a0c38dc12389360",
+        "bd0c57b40dfcac2b7583b7fe50b960c3c45d47dc56651bf7377df7fc15665d49"
+      ],
+      "rejected_sources": [
+        "303884f58b9ea266e6321a9d801afb7d5377e8f44fb381328da6b3ea01939909",
+        "a53cee39fed4d3e48d2846be77a1f1cb5300b86fd1389e64c2fbcd96c21d6b77"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796737571.3602767,
+  "deferrals": 0,
+  "lease_owner": "906800f16a0b41e4a172f5ca4c10c3d0",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796823973.001871,
+  "source_version": "c881d9e00106f242107b9a888f73dad276124cf9cb7a526851ff1e2cf8b63082",
+  "effort_versions": {
+    "c881d9e00106f242107b9a888f73dad276124cf9cb7a526851ff1e2cf8b63082": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "a53cee39fed4d3e48d2846be77a1f1cb5300b86fd1389e64c2fbcd96c21d6b77",
+            "at": 1796737584.2527444,
+            "code": "pending_review",
+            "image_sha256": "99b72190d4cf764cad7bb5cf4ba5af496e46b4429d2c8b8b7a0c38dc12389360"
+          },
+          {
+            "source_sha256": "303884f58b9ea266e6321a9d801afb7d5377e8f44fb381328da6b3ea01939909",
+            "at": 1796737600.235348,
+            "code": "pending_review",
+            "image_sha256": "bd0c57b40dfcac2b7583b7fe50b960c3c45d47dc56651bf7377df7fc15665d49"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "99b72190d4cf764cad7bb5cf4ba5af496e46b4429d2c8b8b7a0c38dc12389360": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the same camera angle, silhouette, and pose as Image 2."
+        ],
+        "reasons": [
+          "Image 3 repeats the exact same pose and camera angle as Image 2, failing the distinctness check."
+        ]
+      }
+    },
+    "bd0c57b40dfcac2b7583b7fe50b960c3c45d47dc56651bf7377df7fc15665d49": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with half of the product body missing"
+        ],
+        "reasons": [
+          "The final frame (Image 3) features a severely broken cutout where a large vertical portion of the main product body is cropped away and missing."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdfc71b0fea574b7ca62019e184f68490u.jpg",
+    "file": "reference-201b91487abb0ff4d0a88748e4229c6d61164bd2301eeae1558a786c889e1e83.png",
+    "sha256": "201b91487abb0ff4d0a88748e4229c6d61164bd2301eeae1558a786c889e1e83",
+    "original_sha256": "5a3e8c1d59abf6dbf0d81f1c0ac71a1bfa20169060f61159cdfbcf125af3974f"
+  },
+  "gallery_plan": {
+    "source_version": "c881d9e00106f242107b9a888f73dad276124cf9cb7a526851ff1e2cf8b63082",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "White ergonomic plastic handle housing dual faceted metallic chrome roller balls at top, vertical LED indicator lights 1-4, round 'EMS' button, and power button below.",
+    "cutout_risks": "White body housing against white studio backgrounds may lack contrast; reflective chrome roller balls require careful edge definition.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of the complete uncropped white EMS face roller device with faceted chrome roller balls on a clean white background, soft ambient lighting, high-end beauty device commercial shot.",
+      "application": "Close-up commercial lifestyle shot of a model's face receiving a luxury facial lifting massage using the complete uncropped white EMS face roller device with chrome balls, soft warm studio lighting, elegant spa aesthetic",
+      "result": "Clean beauty product shot showing the complete uncropped white EMS face roller device standing upright on a minimalist white marble vanity tray with dewy skincare products in the background, soft morning light."
+    },
+    "by_sha": {
+      "201b91487abb0ff4d0a88748e4229c6d61164bd2301eeae1558a786c889e1e83": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains promotional Chinese text overlays and graphic callouts."
+      },
+      "e1dba044451baa34edf5b4054fe51b5550cd03ada5a26ca8451f4d7fb53b6e63": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Features spec text overlays and split-color light effect graphic."
+      },
+      "303884f58b9ea266e6321a9d801afb7d5377e8f44fb381328da6b3ea01939909": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Usage image cluttered with promotional text callouts and wave graphics."
+      },
+      "a53cee39fed4d3e48d2846be77a1f1cb5300b86fd1389e64c2fbcd96c21d6b77": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean, uncropped product shot on white background, ideal hero asset."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "c881d9e00106f242107b9a888f73dad276124cf9cb7a526851ff1e2cf8b63082",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "The final frame (Image 3) features a severely broken cutout where a large vertical portion of the main product body is cropped away and missing."
+      ],
+      "materializations": 2
+    },
+    "at": 1796737630.1588383
+  }
+}
