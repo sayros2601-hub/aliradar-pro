@@ -1,0 +1,273 @@
+{
+  "input_key": "adefd95e5cca94d42d9fc456b5ac277a18fa60dbfa396577773adc66e52e218d",
+  "product_id": "1005008083814454",
+  "id": "auto-1005008083814454",
+  "source_title_sha256": "9a907dd9cfb5574d7375530eb41cdbed330b2e0f70ea02d794fced518c2efe09",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb30c4c595b1f4d018e1776904b3150c71.jpg",
+      "file": "reference-1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857.png",
+      "sha256": "1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857",
+      "original_sha256": "ccf72e64ff246f79502daa220b81c8a2cd81c34af0bae23bd605707626e27f25"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb1ea95f258a44102adb72a03a4d4f20dC.jpg",
+      "file": "reference-4844be35138d5d99f2ea124554dea9a8e140e3a27145a899afb07378879aaaa0.png",
+      "sha256": "4844be35138d5d99f2ea124554dea9a8e140e3a27145a899afb07378879aaaa0",
+      "original_sha256": "21cbdc52a6160d3385c9f93719ba8c4871837055f54c396b35bda575b293f4e5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb70980a621574c0a85bc394fb123bf73V.jpg",
+      "file": "reference-6a98057c15199b3de79b30c044e71d5324e2b6a1a3b59ebae09b1b0d50962f25.png",
+      "sha256": "6a98057c15199b3de79b30c044e71d5324e2b6a1a3b59ebae09b1b0d50962f25",
+      "original_sha256": "c17c3d2504ddd36f326f71a512a6a6075fd5b2cc89c7850fe63edf5bd85d2887"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S32583c06deae46e7a34337b842a98eb3r.jpg",
+      "file": "reference-c4ecb679155b209dd47e7bf14d78583d7cc92cfcc5ce7dbc5dcd76a8f8fc29d5.png",
+      "sha256": "c4ecb679155b209dd47e7bf14d78583d7cc92cfcc5ce7dbc5dcd76a8f8fc29d5",
+      "original_sha256": "d1c291eeecc21cc4efe941923c7f26df079454a45ef98b6085dbbc3179bb7f1a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sef4de15eead24e2faa957cfc76d8c28dh.jpg",
+      "file": "reference-5383ba925adfea6aa17538a865b13b9d9b0ade6fecf62eee7bb4471b90132639.png",
+      "sha256": "5383ba925adfea6aa17538a865b13b9d9b0ade6fecf62eee7bb4471b90132639",
+      "original_sha256": "088e9a8dfb5d30b4780689b150282256e6f285a72c4117978764337562880c8d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S993311f97ee4493a80bc2290816308e4B.jpg",
+      "file": "reference-5d04088dd73fc61a148430abe056acede8f376a15f4c2b4b6697936499a8e658.png",
+      "sha256": "5d04088dd73fc61a148430abe056acede8f376a15f4c2b4b6697936499a8e658",
+      "original_sha256": "9d867e86481a89821991a394ef8dad6c15a9266383898e8ffd2b5e49fcd240b5"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb30c4c595b1f4d018e1776904b3150c71.jpg",
+      "file": "reference-1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857.png",
+      "sha256": "1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857",
+      "original_sha256": "ccf72e64ff246f79502daa220b81c8a2cd81c34af0bae23bd605707626e27f25",
+      "material_sha256": "2d841df97a9e3e762dc989457d2b636d8a86ff5431f6d554053941bf9abd049d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb1ea95f258a44102adb72a03a4d4f20dC.jpg",
+      "file": "reference-4844be35138d5d99f2ea124554dea9a8e140e3a27145a899afb07378879aaaa0.png",
+      "sha256": "4844be35138d5d99f2ea124554dea9a8e140e3a27145a899afb07378879aaaa0",
+      "original_sha256": "21cbdc52a6160d3385c9f93719ba8c4871837055f54c396b35bda575b293f4e5",
+      "material_sha256": "356adff80b09bc1685f43bb2efa4f14c74d94f707629bfb2fed1d5e140b2e7ca"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb70980a621574c0a85bc394fb123bf73V.jpg",
+      "file": "reference-6a98057c15199b3de79b30c044e71d5324e2b6a1a3b59ebae09b1b0d50962f25.png",
+      "sha256": "6a98057c15199b3de79b30c044e71d5324e2b6a1a3b59ebae09b1b0d50962f25",
+      "original_sha256": "c17c3d2504ddd36f326f71a512a6a6075fd5b2cc89c7850fe63edf5bd85d2887",
+      "material_sha256": "2a022ad69ed813a1b2cdfbde41eaba679c41b2c2b5ae7fa8a6288b41834e0c6c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S32583c06deae46e7a34337b842a98eb3r.jpg",
+      "file": "reference-c4ecb679155b209dd47e7bf14d78583d7cc92cfcc5ce7dbc5dcd76a8f8fc29d5.png",
+      "sha256": "c4ecb679155b209dd47e7bf14d78583d7cc92cfcc5ce7dbc5dcd76a8f8fc29d5",
+      "original_sha256": "d1c291eeecc21cc4efe941923c7f26df079454a45ef98b6085dbbc3179bb7f1a",
+      "material_sha256": "335e552b0616b96bd765f06c8c95e53780df35253ff88ba4547d1938640859d8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sef4de15eead24e2faa957cfc76d8c28dh.jpg",
+      "file": "reference-5383ba925adfea6aa17538a865b13b9d9b0ade6fecf62eee7bb4471b90132639.png",
+      "sha256": "5383ba925adfea6aa17538a865b13b9d9b0ade6fecf62eee7bb4471b90132639",
+      "original_sha256": "088e9a8dfb5d30b4780689b150282256e6f285a72c4117978764337562880c8d",
+      "material_sha256": "fed5caa772f700de959ccceff7f0a0702cef39a8d2b95533e6dc426143610ff2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S993311f97ee4493a80bc2290816308e4B.jpg",
+      "file": "reference-5d04088dd73fc61a148430abe056acede8f376a15f4c2b4b6697936499a8e658.png",
+      "sha256": "5d04088dd73fc61a148430abe056acede8f376a15f4c2b4b6697936499a8e658",
+      "original_sha256": "9d867e86481a89821991a394ef8dad6c15a9266383898e8ffd2b5e49fcd240b5",
+      "material_sha256": "29bfbca1a9c165f46812b8c73cc83f1c7fcb143c1f234f913b97ce74d9390703"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with a section of the feeder body erased to the left of the bowl, leaving an unintended hole showing the background"
+        ],
+        "reasons": [
+          "A solid plastic face of the feeder casing next to the bowl was mistakenly cut out, creating an erroneous hole through the product body that shows the background."
+        ]
+      },
+      "rejected_images": [
+        "1a5e4d66065c439efffd163489797136781a781f7de00a366c8807240496eb08"
+      ],
+      "rejected_sources": [
+        "1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857",
+        "5d04088dd73fc61a148430abe056acede8f376a15f4c2b4b6697936499a8e658"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796831164.9704113,
+  "deferrals": 0,
+  "lease_owner": "cb15b1a8d9184dd986d983a82ae4acca",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796917569.4549322,
+  "source_version": "9d4df02a31a3558fa9e7ee1e241bb1796e524f4615f3033ec23c735d31fb407d",
+  "effort_versions": {
+    "9d4df02a31a3558fa9e7ee1e241bb1796e524f4615f3033ec23c735d31fb407d": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "5d04088dd73fc61a148430abe056acede8f376a15f4c2b4b6697936499a8e658",
+            "at": 1796831290.1225507,
+            "code": "pending_review",
+            "image_sha256": "1a5e4d66065c439efffd163489797136781a781f7de00a366c8807240496eb08"
+          },
+          {
+            "source_sha256": "1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857",
+            "at": 1796831424.265019,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "1a5e4d66065c439efffd163489797136781a781f7de00a366c8807240496eb08": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with a section of the feeder body erased to the left of the bowl, leaving an unintended hole showing the background"
+        ],
+        "reasons": [
+          "A solid plastic face of the feeder casing next to the bowl was mistakenly cut out, creating an erroneous hole through the product body that shows the background."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb30c4c595b1f4d018e1776904b3150c71.jpg",
+    "file": "reference-1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857.png",
+    "sha256": "1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857",
+    "original_sha256": "ccf72e64ff246f79502daa220b81c8a2cd81c34af0bae23bd605707626e27f25"
+  },
+  "gallery_plan": {
+    "source_version": "9d4df02a31a3558fa9e7ee1e241bb1796e524f4615f3033ec23c735d31fb407d",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Low-profile matte white plastic pet feeder, tapered rectangular base, recessed oval bowl with transparent sliding door, printed black dog/cat outline logo with 'Microchip Pet Feeder', small red indicator LED, two circular white RFID tags.",
+    "cutout_risks": "White plastic chassis blending into pure white background; delicate thin lanyards on RFID tags; semi-transparent acrylic sliding bowl lid requires soft edge alpha preservation.",
+    "role_prompts": {
+      "hero": "Eye-level studio hero shot of the complete white microchip pet feeder on a neutral warm grey matte surface, transparent bowl cover slightly open revealing dry pet kibble, crisp studio key lighting, subtle contact shadow,",
+      "application": "Slight high-angle studio shot of the complete white microchip pet feeder placed on a light oak floor setting, an inquisitive domestic cat wearing an RFID collar medallion approaching the bowl, lid smoothly retracted, gen",
+      "result": "Low-angle studio product shot of the complete white microchip pet feeder sealed shut with pet food securely contained under the clear lid, paired with two circular white RFID tags resting neatly beside it on a pristine l"
+    },
+    "by_sha": {
+      "1a825d3777e2c48f1b72c7bb57eea5737eee4ac20650c13c85391059fd99b857": {
+        "score": 4.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Large promotional header text overlay across the top of the image."
+      },
+      "4844be35138d5d99f2ea124554dea9a8e140e3a27145a899afb07378879aaaa0": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feeder body cropped along the bottom and side, covered in diagram graphics and descriptive text."
+      },
+      "6a98057c15199b3de79b30c044e71d5324e2b6a1a3b59ebae09b1b0d50962f25": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Poor quality composite image showing the pet feeder floating unnaturally above the floor."
+      },
+      "c4ecb679155b209dd47e7bf14d78583d7cc92cfcc5ce7dbc5dcd76a8f8fc29d5": {
+        "score": 1.5,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional comparison poster with multiple partial views, split compositions, and heavy text blocks."
+      },
+      "5383ba925adfea6aa17538a865b13b9d9b0ade6fecf62eee7bb4471b90132639": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature icon poster showing sleeping pets without the actual product displayed."
+      },
+      "5d04088dd73fc61a148430abe056acede8f376a15f4c2b4b6697936499a8e658": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean, uncropped product on a seamless white studio background with accessories, ideal for cutout isolation."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "9d4df02a31a3558fa9e7ee1e241bb1796e524f4615f3033ec23c735d31fb407d",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "A solid plastic face of the feeder casing next to the bowl was mistakenly cut out, creating an erroneous hole through the product body that shows the background."
+      ],
+      "materializations": 2
+    },
+    "at": 1796831435.940036
+  }
+}
