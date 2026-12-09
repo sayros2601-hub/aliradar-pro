@@ -57,6 +57,17 @@ def _effective_waiting_retry_minutes():
         return WAITING_RETRY_MINUTES
 
 
+def _effective_prepare_start_minutes():
+    raw = os.environ.get('FLUXIXO_PREPARE_START_MINUTES')
+    if not raw or not raw.strip():
+        return PREPARE_START_MINUTES
+    try:
+        val = int(raw.strip())
+        return val if 360 <= val <= 900 else PREPARE_START_MINUTES
+    except ValueError:
+        return PREPARE_START_MINUTES
+
+
 class ScheduleError(Exception):
     pass
 
@@ -205,7 +216,7 @@ def plan(ledger, state, *, now=None, manual_count=None):
     rest_day = _effective_rest_weekday()
     if manual_count is None and rest_day is not None and local.weekday() == rest_day:
         return answer('skip', 'weekly_rest_day')
-    if ((manual_count is None and local_minutes < PREPARE_START_MINUTES)
+    if ((manual_count is None and local_minutes < _effective_prepare_start_minutes())
             or local.hour >= WINDOW_CLOSE_HOUR):
         return answer('skip', 'outside_daily_window')
     if entry:

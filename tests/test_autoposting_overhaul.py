@@ -744,3 +744,249 @@ class AutopostingOverhaulTests(unittest.TestCase):
             )
         }
         self.assertEqual([], verify_release.validate_product_editorial_sections(good_more_html))
+
+    def test_numeric_units_handles_thousands_separators_without_false_zeros(self):
+        self.assertEqual({'5000mah'}, ai_seo._numeric_units('Batterie de 5 000 mAh et 5\u00a0000mAh et 5,000 mAh'))
+        self.assertEqual({'32mm', '3.2mm'}, ai_seo._numeric_units('Llave de 8 a 32 mm y puntas de 3,2 mm'))
+
+    def test_check_texts_allows_technical_terms_full_hd_power_bank_while_catching_english_prose(self):
+        import check_texts
+        problems_ok = []
+        check_texts.check_string('Поддержка Full HD и встроенный Power Bank через MicroSD.', 'ru', 'ru.test', problems_ok)
+        check_texts.check_string('תמיכה בתקן Qi2 ורזולוציית Full HD מלאה.', 'he', 'he.test', problems_ok)
+        self.assertEqual([], problems_ok)
+
+        problems_bad = []
+        check_texts.check_string('Поддержка wireless waterproof camera для дома.', 'ru', 'ru.bad', problems_bad)
+        self.assertTrue(any('Latin words left untranslated' in p for p in problems_bad), problems_bad)
+
+    def test_require_product_editorial_propagates_gemini_copy_stopped_after_worker_fallback_fails(self):
+        import os
+        from unittest.mock import patch
+        from fluxixo_ai import autonomous
+        from fluxixo_ai.copy_revisions import GeminiCopyStopped
+
+        ed = self._sample_valid_editorial()
+        record_item = {'id': 'auto-90002', 'category': 'Техника', 'sourceTitle': 'Solar Emergency Radio'}
+        candidate = {'product_id': '90002', 'title': 'Solar Emergency Radio'}
+        keys = {'FLUXIXO_TEXT_PROVIDER': 'gemini', 'FLUXIXO_TEXT_GEMINI_API_KEY': 'k'}
+
+        def both_stop(_ctx, _enriched, keys=None, **_kw):
+            if (keys or {}).get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
+                raise GeminiCopyStopped('copy_lint_failed', 'a' * 64)
+            return None, 'rejected'
+
+        with patch.dict(os.environ, {
+            'FLUXIXO_TEXT_PROVIDER': 'gemini',
+            'FLUXIXO_TEXT_FALLBACK_FREE': '1',
+            'CLOUDFLARE_AUTOPILOT_URL': 'https://fluxixo-autopilot.sayros2601.workers.dev',
+            'AUTOPILOT_SYNC_TOKEN': 'sync-tok',
+            'FLUXIXO_AI_TRANSPORT': 'worker',
+        }, clear=False), patch.object(ai_seo, 'enrich_product_editorial', side_effect=both_stop):
+            with self.assertRaises(GeminiCopyStopped) as caught:
+                autonomous._require_product_editorial(
+                    ai_seo, record_item, candidate, {}, keys, {}, require_editorial=True,
+                )
+            self.assertEqual('copy_lint_failed', caught.exception.reason)
+
+        def worker_rescues(_ctx, _enriched, keys=None, **_kw):
+            if (keys or {}).get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
+                raise GeminiCopyStopped('copy_lint_failed', 'a' * 64)
+            return ed, 'cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast'
+
+        with patch.dict(os.environ, {
+            'FLUXIXO_TEXT_PROVIDER': 'gemini',
+            'FLUXIXO_TEXT_FALLBACK_FREE': '1',
+            'CLOUDFLARE_AUTOPILOT_URL': 'https://fluxixo-autopilot.sayros2601.workers.dev',
+            'AUTOPILOT_SYNC_TOKEN': 'sync-tok',
+            'FLUXIXO_AI_TRANSPORT': 'worker',
+        }, clear=False), patch.object(ai_seo, 'enrich_product_editorial', side_effect=worker_rescues):
+            rescued = autonomous._require_product_editorial(
+                ai_seo, record_item, candidate, {}, keys, {}, require_editorial=True,
+            )
+            self.assertEqual(ed, rescued)
+
+    def test_pending_defer_enforces_exponential_backoff_on_editorial_failures(self):
+        import sqlite3
+        import tempfile
+        from fluxixo_ai.pending_products import PendingProducts
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / 'pending.sqlite3'
+            q = PendingProducts(db_path)
+            q.put({'product_id': '777', 'title': 'Solar Radio'}, now=1000)
+            q.claim(now=1001)
+            q.claim(now=2000)  # attempts == 2 -> backoff == 1800s
+            q.defer('777', 'editorial_copy_unavailable', retry_at=2300, now=2001)
+            with sqlite3.connect(db_path) as db:
+                next_attempt = db.execute('SELECT next_attempt FROM pending WHERE product_id=?', ('777',)).fetchone()[0]
+            self.assertGreaterEqual(next_attempt, 2001 + 1800)
+
+    def test_media_first_skips_copy_enrichment_when_media_stops_and_runs_after_media_ok(self):
+        import json as json_mod
+        import os
+        import tempfile
+        from unittest.mock import patch
+        from fluxixo_ai import autonomous
+        from fluxixo_ai.reviewed_media import MediaStopped
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            site = root / 'fluxixo_site'
+            dist = site / 'dist'
+            reserve = site / 'reserve'
+            for p in (dist / 'js', site / 'tools', reserve, root / 'data'):
+                p.mkdir(parents=True)
+            ids = ('find-064-book-light', 'find-065-spice-grinder', 'find-067-pill-organizer')
+            old = [{'id': item, 'name': item, 'affiliateUrl': f'https://s.click.aliexpress.com/e/{item}'} for item in ids]
+            (dist / 'js/catalog.js').write_text('window.MIRA_CATALOG = ' + json_mod.dumps({'products': old}) + ';', encoding='utf-8')
+            (site / 'tools/i18n_data.json').write_text('{"products": {}}', encoding='utf-8')
+            live_ledger = json_mod.loads((ROOT / 'data/fluxixo_daily_ledger.json').read_text(encoding='utf-8'))
+            seed_ledger = {'version': live_ledger['version'], 'days': {'2026-11-10': live_ledger['days']['2026-11-10']}, 'validation_runs': {}}
+            ledger_path = root / 'data/fluxixo_daily_ledger.json'
+            ledger_path.write_text(json_mod.dumps(seed_ledger), encoding='utf-8')
+
+            bad_task, good_task = autonomous.SEEDS[0], autonomous.SEEDS[1]
+            bad = {
+                'product_id': '111', 'title': bad_task['query'],
+                'detail_url': 'https://www.aliexpress.com/item/111.html',
+                'image_url': 'https://ae01.alicdn.com/kf/111.jpg',
+                'affiliate_url': 'https://s.click.aliexpress.com/e/111',
+                'model_key': None, 'task': bad_task,
+            }
+            good = {
+                'product_id': '222', 'title': good_task['query'],
+                'detail_url': 'https://www.aliexpress.com/item/222.html',
+                'image_url': 'https://ae01.alicdn.com/kf/222.jpg',
+                'affiliate_url': 'https://s.click.aliexpress.com/e/222',
+                'model_key': None, 'task': good_task,
+            }
+            copy_calls = []
+
+            def fake_enrich(rec, trans, cand, *_a, **_kw):
+                copy_calls.append(cand['product_id'])
+                rec['_product_editorial'] = self._sample_valid_editorial()
+                return rec, trans
+
+            def fake_media(cand, internal_id, stage, **_kw):
+                if cand['product_id'] == '111':
+                    raise MediaStopped('review_rejected', 'b' * 64)
+                img = stage / f'{internal_id}.webp'
+                orig = stage / f'{internal_id}-orig.png'
+                ident = stage / f'{internal_id}-ident.png'
+                rev = stage / f'{internal_id}-rev.png'
+                for fp in (img, orig, ident, rev):
+                    Image.new('RGBA', (64, 64), (10, 20, 30, 255)).save(fp, 'PNG')
+                return {
+                    'image': str(img), 'original': str(orig), 'views': [],
+                    'identity_source': str(ident), 'review_sources': [str(rev)],
+                    'source_sha256': 'c' * 64, 'pixel_sha256': 'd' * 64,
+                    'media_review': {
+                        'frames': [{'source_asset': f'assets/originals/{internal_id}-rev.png'}],
+                        'identity_source_asset': f'assets/originals/{internal_id}-ident.png',
+                    },
+                    'image_quality_verified': True,
+                }
+
+            with patch.dict(os.environ, {
+                'FLUXIXO_REVIEW_REQUIRED': '1',
+                'FLUXIXO_STRICT_COPY': '1',
+                'FLUXIXO_MEDIA_FIRST': '1',
+                'FLUXIXO_AI_TRANSPORT': 'disabled',
+            }, clear=False), \
+                 patch('fluxixo_ai.reviewed_media.verify_review_bindings', return_value=True), \
+                 patch.object(autonomous, '_copy_validation_problems', return_value=[]), \
+                 patch.object(autonomous, '_maybe_ai_enrich', side_effect=fake_enrich):
+                out = autonomous.accumulate(
+                    count=1, site_root=site, dist=dist, reserve_dir=reserve,
+                    ledger_path=ledger_path, now=datetime(2026, 12, 9, 14, 0, tzinfo=timezone.utc),
+                    enforce_unique_copy=True,
+                    discover_fn=lambda *_: [bad, good], media_fn=fake_media,
+                )
+            self.assertEqual(1, out['added'])
+            self.assertEqual(['222'], copy_calls)
+            saved_catalog = json_mod.loads((dist / 'js/catalog.js').read_text(encoding='utf-8').split('=', 1)[1].strip().removesuffix(';'))
+            self.assertEqual('222', saved_catalog['products'][0]['sourceProductId'])
+
+    def test_hybrid_local_first_escalates_to_flux2_on_rejected_feedback_retry(self):
+        import random
+        import tempfile
+        from io import BytesIO
+
+        def make_clean(idx):
+            im = Image.new('RGBA', (900, 900), (255, 255, 255, 255))
+            d = ImageDraw.Draw(im)
+            d.rectangle((220 + idx * 20, 220, 660, 680), fill=(30 + idx * 25, 60, 120, 255))
+            buf = BytesIO()
+            im.save(buf, 'PNG')
+            return buf.getvalue()
+
+        def ok_cutout(seed_val):
+            im = Image.new('RGBA', (1254, 1254), (0, 0, 0, 0))
+            d = ImageDraw.Draw(im)
+            rng = random.Random(seed_val)
+            for _ in range(900):
+                x = rng.randrange(220, 960)
+                y = rng.randrange(220, 960)
+                d.rectangle((x, y, x + 42, y + 42), fill=(rng.randrange(50, 220), rng.randrange(40, 200), rng.randrange(40, 210), 255))
+            return im
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            assets = {f'https://ae01.alicdn.com/kf/p{i}.png': make_clean(i) for i in range(4)}
+            gen_calls = []
+            rev_calls = {'n': 0}
+
+            def fake_comp(_raw, **_kw):
+                return ok_cutout(10 + rev_calls['n'])
+
+            def fake_gen(**kw):
+                gen_calls.append((kw.get('role'), kw.get('model'), kw.get('feedback')))
+                return ok_cutout(900 + len(gen_calls))
+
+            def fake_review(_src, _out, **kw):
+                rev_calls['n'] += 1
+                if rev_calls['n'] == 1:
+                    return {
+                        'accepted': False, 'identity': True, 'shape': False, 'completeness': True,
+                        'color': True, 'markings': True, 'role': True, 'quality': False, 'distinct': True,
+                        'material_defects': ['broken_frame'], 'reasons': ['Broken frame edge'],
+                    }
+                return {
+                    'accepted': True, 'identity': True, 'shape': True, 'completeness': True,
+                    'color': True, 'markings': True, 'role': True, 'quality': True, 'distinct': True,
+                    'material_defects': [], 'reasons': [],
+                }
+
+            prep = reviewed_media.ReviewedMediaPreparer(
+                root / 'cache',
+                source_loader=assets.__getitem__,
+                reviewer=fake_review,
+                compositor=fake_comp,
+                generator=fake_gen,
+                generation_budget=lambda *a: True,
+                hybrid_mode=True,
+                local_first=True,
+            )
+            stage = root / 'stage'
+            stage.mkdir()
+            prep.prepare(
+                {'product_id': 'lf1', 'title': 'White Box',
+                 'image_url': next(iter(assets)), 'image_urls': list(assets)},
+                'auto-lf1', stage,
+            )
+            self.assertEqual(1, len(gen_calls))
+            self.assertEqual('hero', gen_calls[0][0])
+            self.assertIn('shape', gen_calls[0][2])
+
+    def test_daily_schedule_prepare_start_minutes_env_override(self):
+        import os
+        from unittest.mock import patch
+        ledger = {'version': 1, 'days': {}, 'validation_runs': {}}
+        state = {'version': 1, 'days': {}}
+        at_1130_ist = datetime(2026, 12, 9, 9, 30, tzinfo=timezone.utc)  # 11:30 Asia/Jerusalem (UTC+2)
+        default_plan = daily_schedule.plan(ledger, state, now=at_1130_ist)
+        self.assertEqual(('skip', 'outside_daily_window'), (default_plan['action'], default_plan['reason']))
+        with patch.dict(os.environ, {'FLUXIXO_PREPARE_START_MINUTES': '690'}, clear=False):
+            early_plan = daily_schedule.plan(ledger, state, now=at_1130_ist)
+        self.assertEqual(('prepare', 1, 'daily_batch_due'), (early_plan['action'], early_plan['add_count'], early_plan['reason']))

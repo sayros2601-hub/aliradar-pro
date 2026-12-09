@@ -578,7 +578,9 @@ def complete_json(system_prompt, user_prompt, keys=None, transport=_post_json):
 
 
 def _numeric_units(text):
-    cleaned = re.sub(r'(?<=[a-z])(?=\d)', ' ', str(text or '').lower())
+    cleaned = re.sub(r'(?<=\d)[\s\u00a0\u202f](?=\d{3}(?!\d))', '', str(text or '').lower())
+    cleaned = re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '', cleaned)
+    cleaned = re.sub(r'(?<=[a-z])(?=\d)', ' ', cleaned)
     matches = re.findall(
         r'\b(\d+(?:[.,]\d+)?)\s?(w|v|mah|wh|gb|tb|mbps|ghz|mhz|ml|l|mm|cm|m|kg|g|oz|db|lm|k)(?=\b|ac\b|dc\b)'
         r'|\b(\d+(?:[.,]\d+)?)a\b'
@@ -926,6 +928,13 @@ def _gemini_claim_problems(source_title, proposed_copy, fields, *, keys, transpo
         'if all factual claims in that field are supported. accepted must be true only when every check is true '
         'and unsupported_claims is empty. Explain each unsupported claim briefly.'
     )
+    if 'check' in fields:
+        system += (
+            ' For "check" items (buyer pre-order verification reminders), instructing the buyer to verify plug type, '
+            'local mains voltage compatibility, dimensions, package contents, or variant selection on the seller page '
+            'is an advisory check reminder rather than a factual claim about the product — accept it unless it asserts '
+            'a specific unverified specification as fact.'
+        )
     verdict, _ = complete_json(system, json.dumps({
         'task': 'verify_source_claims', 'source_title': source_title,
         'proposed_copy': proposed_copy, 'required_fields': list(fields),
@@ -1086,14 +1095,17 @@ def enrich_product_editorial(product_context, enriched_bundle, keys=None, transp
     guides_block = '\n'.join(f'- {NATIVE_STYLE_GUIDES[lang]}' for lang in LANGS)
     system_prompt = (
         'You are the senior 6-language catalog editor for FLUXIXO. Return strict JSON with keys: '
-        'ru, en, pt, es, fr, he. Each locale maps to {"who": string (16..55 words, 110..450 chars), '
-        '"skip": string (16..50 words, 100..420 chars), "compare": string (16..50 words, 100..420 chars), '
-        '"check": [string (8..32 words, 45..240 chars), string, string] (exactly 3 declarative strings; no questions, no buyer reviews or ratings)}.\n'
+        'ru, en, pt, es, fr, he. Each locale maps to {"who": string (18..50 words, 120..440 chars), '
+        '"skip": string (18..48 words, 110..410 chars), "compare": string (18..48 words, 110..410 chars), '
+        '"check": [string (9..28 words, 50..235 chars), string, string] (exactly 3 declarative strings; no questions, '
+        'no buyer reviews or ratings; advise checking plug/voltage/dimensions/contents generally without inventing '
+        'concrete numbers like 230V unless stated in source_title)}.\n'
         'Hard factual & localization rules:\n'
         '1) Ground every detail ONLY in source_title — never invent dimensions, specs, materials, ratings, prices, shipping speed, or FAQ blocks;\n'
         '2) who = concrete realistic buyers/scenarios; skip = who should pass and honest limits; '
         'compare = objective trade-off vs common alternatives; check = 3 practical buyer verification steps ending with periods;\n'
-        '3) Follow each locale standard strictly with zero cross-language/register leaks:\n' + guides_block
+        '3) Follow each locale standard strictly with zero cross-language/register leaks '
+        '(for es-MX use bocina/computadora/celular/lentes, never Spain words altavoz/ordenador/móvil/gafas):\n' + guides_block
     )
     payload = {
         'source_title': source_title if is_gemini else _sanitize_for_prompt(source_title),
@@ -1121,15 +1133,12 @@ def enrich_product_editorial(product_context, enriched_bundle, keys=None, transp
             request = {**payload, 'validation_errors': problems[:8]} if problems else payload
             cand_raw, prov = complete_json(system_prompt, json.dumps(request, ensure_ascii=False), keys=resolved, transport=transport)
             return _normalize_editorial_copy(cand_raw), prov
-        try:
-            cand, provider = run_bounded_copy(
-                source_title, scope='editorial', state=copy_state, checkpoint=checkpoint, generate=generate,
-                validate=lambda candidate: validate_product_editorial(candidate, grounding_text=source_title),
-                review=lambda candidate: _gemini_claim_problems(source_title, candidate, ('who', 'skip', 'compare', 'check'),
-                                                                keys=resolved, transport=transport),
-            )
-        except GeminiCopyStopped:
-            return None, 'rejected'
+        cand, provider = run_bounded_copy(
+            source_title, scope='editorial', state=copy_state, checkpoint=checkpoint, generate=generate,
+            validate=lambda candidate: validate_product_editorial(candidate, grounding_text=source_title),
+            review=lambda candidate: _gemini_claim_problems(source_title, candidate, ('who', 'skip', 'compare', 'check'),
+                                                            keys=resolved, transport=transport),
+        )
         return _normalize_editorial(cand), provider
 
     prompt = json.dumps(payload, ensure_ascii=False)

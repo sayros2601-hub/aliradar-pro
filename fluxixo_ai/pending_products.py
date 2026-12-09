@@ -166,8 +166,12 @@ class PendingProducts:
         safe_reason = re.sub(r'[^a-z0-9_-]', '_', str(reason).lower())[:100]
         with self._db() as db:
             row = db.execute('SELECT attempts FROM pending WHERE product_id=?', (str(product_id),)).fetchone()
-            backoff = min(86400, 900 * 2 ** min(7, max(0, (row[0] if row else 1) - 1)))
-            when = max(now + 60, float(retry_at) if retry_at is not None else now + backoff)
+            attempts = row[0] if row else 1
+            backoff = min(86400, 900 * 2 ** min(7, max(0, attempts - 1)))
+            if safe_reason in ('editorial_copy_unavailable', 'gemini_claim_review_invalid') and attempts >= 2:
+                when = max(now + 60, now + backoff, float(retry_at) if retry_at is not None else 0.0)
+            else:
+                when = max(now + 60, float(retry_at) if retry_at is not None else now + backoff)
             db.execute('''UPDATE pending SET lease_until=0,next_attempt=?,reason=?,updated=? WHERE product_id=?
                 AND NOT EXISTS (SELECT 1 FROM pending_terminals t WHERE t.product_id=pending.product_id)''',
                        (when, safe_reason, now, str(product_id)))

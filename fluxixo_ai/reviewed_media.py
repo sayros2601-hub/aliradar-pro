@@ -1417,13 +1417,14 @@ class ReviewedMediaPreparer:
 
                             if self.hybrid_mode and self.local_first:
                                 # GitHub-first local neural cutout priority: cut clean photos locally first,
-                                # and when only promo/collage photos remain for secondary angles, synthesize
-                                # clean studio angles from the highest-scoring clean product photo via FLUX.2.
+                                # and escalate to FLUX.2 studio generation when promo/collage photos are used,
+                                # local quality checks reject the cutout, or a prior local cutout failed review.
                                 canvas = None
-                                need_gen = False
-                                if src_is_promo_or_reject:
-                                    need_gen = True
-                                else:
+                                need_gen = bool(
+                                    src_is_promo_or_reject
+                                    or (slot.get('feedback') and effort['materializations'] >= 2)
+                                )
+                                if not need_gen:
                                     primary_model = 'birefnet-general-lite' if effort['materializations'] >= 2 else 'isnet-general-use'
                                     canvas = _run_local_compositor(raw, m_name=primary_model)
                                     if _cutout_needs_regeneration(raw, canvas, is_white_body=gallery_white_body):
@@ -1466,6 +1467,13 @@ class ReviewedMediaPreparer:
                                             generated = True
                                         except Exception:
                                             pass
+                                if canvas is None and not src_is_promo_or_reject and slot.get('feedback'):
+                                    try:
+                                        fallback_cut = _run_local_compositor(raw, m_name='birefnet-general-lite')
+                                        if not _cutout_needs_regeneration(raw, fallback_cut, is_white_body=gallery_white_body):
+                                            canvas = fallback_cut
+                                    except Exception:
+                                        pass
                                 if canvas is None:
                                     raise ValueError('technical_quality')
                             elif self.hybrid_mode:

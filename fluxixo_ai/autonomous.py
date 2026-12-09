@@ -297,16 +297,21 @@ def _attach_editorial(cand_record, editorial_entry):
 
 def _require_product_editorial(ai_seo, record_item, candidate, enriched, keys, revisions, *, require_editorial=False):
     """Obtain complete 6-language 4-block editorial copy via Gemini with Worker fallback when enabled."""
+    from .copy_revisions import GeminiCopyStopped
+
     ctx = {
         'category': record_item.get('category', ''),
         'source_title': candidate.get('title', record_item.get('sourceTitle', '')),
     }
     deferred_exc = None
+    stopped_exc = None
     if hasattr(ai_seo, 'enrich_product_editorial'):
         try:
             editorial_entry, _ = ai_seo.enrich_product_editorial(ctx, enriched, keys=keys, **revisions)
             if _is_complete_editorial(editorial_entry):
                 return editorial_entry
+        except GeminiCopyStopped as stop_exc:
+            stopped_exc = stop_exc
         except Exception as ed_exc:
             if os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
                 from .gemini_client import GeminiDeferred
@@ -329,6 +334,8 @@ def _require_product_editorial(ai_seo, record_item, candidate, enriched, keys, r
 
     if deferred_exc is not None:
         raise deferred_exc
+    if stopped_exc is not None and require_editorial:
+        raise stopped_exc
     if require_editorial:
         if keys.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
             from .gemini_client import GeminiDeferred
@@ -1980,6 +1987,7 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
         _strict_copy_enabled()
         if enforce_unique_copy is None else bool(enforce_unique_copy)
     )
+    media_first = bool(review_required and os.environ.get('FLUXIXO_MEDIA_FIRST', '').strip() == '1')
     old = catalog['products']
     pending = None
     if review_required:
@@ -2124,51 +2132,60 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
                     record_item['availableMarkets'] = list(candidate['availableMarkets'])
                 if review_required:
                     print(f'[prepare] candidate={pid} attempt={attempts}/{MAX_ATTEMPTS} prepared={len(prepared)}/{needed}', flush=True)
-                try:
-                    if strict_copy:
-                        # Reject untranslated or duplicated copy before spending
-                        # one of the day's limited image-product attempts.
-                        cached_copy = pending.text(candidate['product_id']) if pending else None
-                        strict_cached_ok = (
-                            os.environ.get('FLUXIXO_STRICT_COPY') != '1'
-                            or _is_complete_editorial((cached_copy or {}).get('record', {}).get('_product_editorial'))
-                        )
-                        if cached_copy and cached_copy.get('policy') == COPY_POLICY and strict_cached_ok:
-                            record_item.update(cached_copy['record'])
-                            translated = cached_copy['translated']
-                        else:
-                            record_item, translated = enrich_candidate(record_item, translated, candidate)
-                        problems = _copy_validation_problems(record_item, translated, site_root,
-                                                             catalog_corpus=catalog_corpus, reject_placeholders=True)
-                        reason = 'copy_validation_failed'
-                        if not problems and os.environ.get('FLUXIXO_WEB_CHECK_PROVIDER', '').strip().lower() in ('tavily_keyless', 'tavily_free'):
-                            problems = _bind_external_originality(record_item, translated, site_root)
-                            reason = 'copy_external_overlap'
-                        if problems:
-                            if review_required:
-                                print(f'[prepare] candidate={pid} copy_rejected reason={reason} count={len(problems)}', flush=True)
-                            if pending:
-                                pid = candidate['product_id']
-                                pending.save_text(pid, None)
-                                if os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
-                                    from .copy_revisions import reject_cached_copy
-                                    journal = pending.copy_state(pid)
-                                    reject_cached_copy(candidate['title'], journal,
-                                                       lambda: pending.save_copy_state(pid, journal), reason=reason, problems=problems)
-                                pending.defer(pid, reason, now=now_ts())
-                            if queue_claim:
-                                queue_store.release_claim(queue_claim['claim_id'], owner, catalog_unchanged=True, now=instant)
-                            continue
+                def _run_strict_copy(rec_item, trans, cand):
+                    cached_copy = pending.text(cand['product_id']) if pending else None
+                    strict_cached_ok = (
+                        os.environ.get('FLUXIXO_STRICT_COPY') != '1'
+                        or _is_complete_editorial((cached_copy or {}).get('record', {}).get('_product_editorial'))
+                    )
+                    if cached_copy and cached_copy.get('policy') == COPY_POLICY and strict_cached_ok:
+                        rec_item.update(cached_copy['record'])
+                        trans = cached_copy['translated']
+                    else:
+                        rec_item, trans = enrich_candidate(rec_item, trans, cand)
+                    problems = _copy_validation_problems(
+                        rec_item, trans, site_root,
+                        catalog_corpus=catalog_corpus, reject_placeholders=True,
+                    )
+                    reason = 'copy_validation_failed'
+                    if not problems and os.environ.get('FLUXIXO_WEB_CHECK_PROVIDER', '').strip().lower() in ('tavily_keyless', 'tavily_free'):
+                        problems = _bind_external_originality(rec_item, trans, site_root)
+                        reason = 'copy_external_overlap'
+                    if problems:
+                        if review_required:
+                            print(f'[prepare] candidate={pid} copy_rejected reason={reason} count={len(problems)}', flush=True)
                         if pending:
-                            pending.save_text(candidate['product_id'], {
-                                'policy': COPY_POLICY,
-                                'record': {
-                                    k: record_item[k]
-                                    for k in ('name', 'headline', 'description', 'details', '_ru_long', '_product_editorial')
-                                    if k in record_item
-                                },
-                                'translated': translated,
-                            })
+                            curr_pid = cand['product_id']
+                            pending.save_text(curr_pid, None)
+                            if os.environ.get('FLUXIXO_TEXT_PROVIDER') == 'gemini':
+                                from .copy_revisions import reject_cached_copy
+                                journal = pending.copy_state(curr_pid)
+                                reject_cached_copy(
+                                    cand['title'], journal,
+                                    lambda: pending.save_copy_state(curr_pid, journal),
+                                    reason=reason, problems=problems,
+                                )
+                            pending.defer(curr_pid, reason, now=now_ts())
+                        if queue_claim:
+                            queue_store.release_claim(queue_claim['claim_id'], owner, catalog_unchanged=True, now=instant)
+                        return rec_item, trans, False
+                    if pending:
+                        pending.save_text(cand['product_id'], {
+                            'policy': COPY_POLICY,
+                            'record': {
+                                k: rec_item[k]
+                                for k in ('name', 'headline', 'description', 'details', '_ru_long', '_product_editorial')
+                                if k in rec_item
+                            },
+                            'translated': trans,
+                        })
+                    return rec_item, trans, True
+
+                try:
+                    if strict_copy and not media_first:
+                        record_item, translated, copy_ok = _run_strict_copy(record_item, translated, candidate)
+                        if not copy_ok:
+                            continue
                         if review_required:
                             print(f'[prepare] candidate={pid} copy_verified -> media_review', flush=True)
                     media_attempts += 1
@@ -2226,7 +2243,13 @@ def accumulate(*, count, site_root, dist, reserve_dir, ledger_path, now=None,
                         record_item['sourceQueueRequestId'] = queue_claim['request_id']
                         record_item['sourceQueueClaimId'] = queue_claim['claim_id']
                         record_item['sourceQueueOwner'] = owner
-                    if not strict_copy:
+                    if strict_copy and media_first:
+                        if review_required:
+                            print(f'[prepare] candidate={pid} media_verified -> copy_review', flush=True)
+                        record_item, translated, copy_ok = _run_strict_copy(record_item, translated, candidate)
+                        if not copy_ok:
+                            continue
+                    elif not strict_copy:
                         record_item, translated = enrich_candidate(record_item, translated, candidate)
                     used_hashes.update((media['source_sha256'], media['pixel_sha256']))
                     for kind_name, cand_hashes in cand_perceptual.items():

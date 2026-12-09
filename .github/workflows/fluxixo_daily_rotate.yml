@@ -2,8 +2,12 @@ name: FLUXIXO daily update (15:30 Israel, 1 product/day, 7 days/week)
 
 on:
   schedule:
-    # Israel schedule (Asia/Jerusalem, UTC+2 winter / UTC+3 summer): prepare from 13:30, publish at 15:30.
+    # Israel schedule (Asia/Jerusalem, UTC+2 winter / UTC+3 summer): prepare from 11:30, publish at 15:30.
     # GitHub Actions runs primary daily schedule; Cloudflare Worker triggers provide redundant retries.
+    - cron: '30 8 * * *'
+    - cron: '0 9 * * *'
+    - cron: '30 9 * * *'
+    - cron: '0 10 * * *'
     - cron: '30 10 * * *'
     - cron: '0 11 * * *'
     - cron: '30 11 * * *'
@@ -51,6 +55,8 @@ jobs:
       FLUXIXO_DURABLE_CHECKPOINT: git
       FLUXIXO_REST_WEEKDAY: 'none'
       FLUXIXO_WAITING_RETRY_MINUTES: '10'
+      FLUXIXO_PREPARE_START_MINUTES: '690'
+      FLUXIXO_MEDIA_FIRST: '1'
       FLUXIXO_REVIEW_FALLBACK_FREE: '1'
       FLUXIXO_TEXT_FALLBACK_FREE: '1'
       FLUXIXO_FREE_SEARCH_DAILY_LIMIT: '60'
