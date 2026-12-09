@@ -17,6 +17,8 @@ if str(TOOLS) not in sys.path:
 import rss_feeds  # noqa: E402
 import tumblr_autopost  # noqa: E402
 import wpcom_autopost  # noqa: E402
+import blogger_autopost  # noqa: E402
+import threads_autopost  # noqa: E402
 
 
 CONTENT_TAG = f'{{{rss_feeds.CONTENT_NS}}}encoded'
@@ -169,6 +171,57 @@ class MultilingualRssAndSocialFeedTests(unittest.TestCase):
             'https://public-api.wordpress.com/rest/v1.1/sites/phenomenal-kilomint.wordpress.com/posts/new',
         )
         self.assertEqual(captured['auth'], 'Bearer wp_tok_123')
+
+    def test_blogger_and_threads_payloads_and_mocked_publish_are_affiliate_safe(self):
+        candidates = tumblr_autopost.collect_candidates(DIST, {'posted': {}})
+        self.assertGreaterEqual(len(candidates), 20)
+        cand = candidates[0]
+
+        blogger_payload = blogger_autopost.build_post_payload(cand, blog_id='8124884377388005929')
+        self.assertEqual(blogger_payload['kind'], 'blogger#post')
+        self.assertEqual(blogger_payload['blog']['id'], '8124884377388005929')
+        self.assertIn('utm_source=blogger&amp;utm_medium=organic', blogger_payload['content'])
+        self.assertNotIn('s.click.aliexpress.com', json.dumps(blogger_payload))
+
+        b_calls = {}
+
+        def fake_blogger_post(endpoint, body, headers):
+            b_calls['endpoint'] = endpoint
+            b_calls['auth'] = headers['Authorization']
+            return {'id': '7771', 'url': 'https://fluxixo.blogspot.com/2026/12/test.html'}
+
+        b_resp = blogger_autopost.post_to_blogger(
+            blogger_payload,
+            {'blog_id': '8124884377388005929', 'client_id': 'cid', 'client_secret': 'csec', 'refresh_token': 'rtok'},
+            access_token='ya29_test',
+            requester=fake_blogger_post,
+        )
+        self.assertEqual(b_resp['id'], '7771')
+        self.assertEqual(b_calls['endpoint'], 'https://www.googleapis.com/blogger/v3/blogs/8124884377388005929/posts')
+        self.assertEqual(b_calls['auth'], 'Bearer ya29_test')
+
+        t_text = threads_autopost.build_post_text(cand)
+        self.assertLessEqual(len(t_text), 500)
+        self.assertIn('utm_source=threads&utm_medium=organic', t_text)
+        self.assertNotIn('s.click.aliexpress.com', t_text)
+
+        t_calls = []
+
+        def fake_threads_form(url, fields):
+            t_calls.append((url, fields))
+            if url.endswith('/threads'):
+                return {'id': 'cr_123'}
+            return {'id': 'pub_456'}
+
+        t_resp = threads_autopost.post_to_threads(
+            cand,
+            {'user_id': '999000', 'access_token': 'th_tok', 'handle': 'anot_kirpick'},
+            requester=fake_threads_form,
+        )
+        self.assertEqual(t_resp['id'], 'pub_456')
+        self.assertEqual(len(t_calls), 2)
+        self.assertEqual(t_calls[0][1]['media_type'], 'IMAGE')
+        self.assertEqual(t_calls[1][1]['creation_id'], 'cr_123')
 
 
 if __name__ == '__main__':
