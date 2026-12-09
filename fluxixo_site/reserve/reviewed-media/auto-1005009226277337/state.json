@@ -1,0 +1,382 @@
+{
+  "input_key": "53d07720b724949a507298b57a279f0bf03a16e51931a818219451b55365aca7",
+  "product_id": "1005009226277337",
+  "id": "auto-1005009226277337",
+  "source_title_sha256": "c8f01f78de364fe13d3d942ed680f38483ae0bd38e76efb733bf77678e6d5861",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se29f1f850a5a4716bd8e87eca3e1833fJ.jpg",
+      "file": "reference-e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d.png",
+      "sha256": "e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d",
+      "original_sha256": "2ef4b16cc43b573c46c15d50851142e2e7d188ec2871e22adaa3c2b38da095cf"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H3cbeaa3520ad46a6a9a761d570938236k.jpg",
+      "file": "reference-80f5559698bb1d657f4a37529741c1810a6e912033ffcb8b7d04d06ea68e2cd3.png",
+      "sha256": "80f5559698bb1d657f4a37529741c1810a6e912033ffcb8b7d04d06ea68e2cd3",
+      "original_sha256": "979361692f2dc01e2eebf5197bc2c858e1f57e100fd9f097808543626e48188d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H2872fec15934418aa91ee9afed0b630aO.jpg",
+      "file": "reference-b9919b39d99eb516d096252909ab9ebb7c56d095f6b56fb75b2787e5ea61ae3c.png",
+      "sha256": "b9919b39d99eb516d096252909ab9ebb7c56d095f6b56fb75b2787e5ea61ae3c",
+      "original_sha256": "878d87a866686736c2ba181214a848b3b8c5dbbe6781f1ea2f96dd5e45d97255"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hdabc8437c2294134b4ecc61fc21f104aq.jpg",
+      "file": "reference-b7cc373d380d045ec49aa7d1eb23c2edde8c1557c8d0282dddf5b1b5b6a120d8.png",
+      "sha256": "b7cc373d380d045ec49aa7d1eb23c2edde8c1557c8d0282dddf5b1b5b6a120d8",
+      "original_sha256": "a625da09d48b20773a3109f8908901f29cbc6a7860369e8572989ab76e96c20f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H2ee4041bb7d045619960eae3642ccd788.jpg",
+      "file": "reference-80865eeaf83ae8b48e147eb2a7828ad59c839c3de51d19aa3681a2bf792710a0.png",
+      "sha256": "80865eeaf83ae8b48e147eb2a7828ad59c839c3de51d19aa3681a2bf792710a0",
+      "original_sha256": "ff308c121d4fb49e42bd2570d6d8a8c56b4436d5d74fec2f0bc9b743aef37ed8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H4b6e915ac40e49c08b8eba8c87639ffbS.jpg",
+      "file": "reference-ed5ed4d1df99a16659616c9dfb0321a4b9c73e908cf759aa1c2cda19c485f87f.png",
+      "sha256": "ed5ed4d1df99a16659616c9dfb0321a4b9c73e908cf759aa1c2cda19c485f87f",
+      "original_sha256": "ddb1c126ecd9b34e8622c6df128c286a4e945aae62c588694f025427d8ca8d34"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se29f1f850a5a4716bd8e87eca3e1833fJ.jpg",
+      "file": "reference-e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d.png",
+      "sha256": "e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d",
+      "original_sha256": "2ef4b16cc43b573c46c15d50851142e2e7d188ec2871e22adaa3c2b38da095cf",
+      "material_sha256": "b54fc5d6b07193bd82c988e2a34bcec1b2c100b909eeb285569859e7db56e21c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H3cbeaa3520ad46a6a9a761d570938236k.jpg",
+      "file": "reference-80f5559698bb1d657f4a37529741c1810a6e912033ffcb8b7d04d06ea68e2cd3.png",
+      "sha256": "80f5559698bb1d657f4a37529741c1810a6e912033ffcb8b7d04d06ea68e2cd3",
+      "original_sha256": "979361692f2dc01e2eebf5197bc2c858e1f57e100fd9f097808543626e48188d",
+      "material_sha256": "e08a6e460ac18a75aca85c0437d76d6b97ab54add06335b5ce5003b4e6dd8aa3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H2872fec15934418aa91ee9afed0b630aO.jpg",
+      "file": "reference-b9919b39d99eb516d096252909ab9ebb7c56d095f6b56fb75b2787e5ea61ae3c.png",
+      "sha256": "b9919b39d99eb516d096252909ab9ebb7c56d095f6b56fb75b2787e5ea61ae3c",
+      "original_sha256": "878d87a866686736c2ba181214a848b3b8c5dbbe6781f1ea2f96dd5e45d97255",
+      "material_sha256": "8e1a18aa452c85953bfc509a8974a05c69cc9aad47ed5d5920dc06e6ec3be575"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Hdabc8437c2294134b4ecc61fc21f104aq.jpg",
+      "file": "reference-b7cc373d380d045ec49aa7d1eb23c2edde8c1557c8d0282dddf5b1b5b6a120d8.png",
+      "sha256": "b7cc373d380d045ec49aa7d1eb23c2edde8c1557c8d0282dddf5b1b5b6a120d8",
+      "original_sha256": "a625da09d48b20773a3109f8908901f29cbc6a7860369e8572989ab76e96c20f",
+      "material_sha256": "bbb9a6dcde2edcd5c8497c61ecbb5d3c97c5d7c4fad2839476324e1b5f8bcec7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H2ee4041bb7d045619960eae3642ccd788.jpg",
+      "file": "reference-80865eeaf83ae8b48e147eb2a7828ad59c839c3de51d19aa3681a2bf792710a0.png",
+      "sha256": "80865eeaf83ae8b48e147eb2a7828ad59c839c3de51d19aa3681a2bf792710a0",
+      "original_sha256": "ff308c121d4fb49e42bd2570d6d8a8c56b4436d5d74fec2f0bc9b743aef37ed8",
+      "material_sha256": "d860101c7c79a06d9097c6328c7e11a171d371bee4c180ed792f7870528d15f6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H4b6e915ac40e49c08b8eba8c87639ffbS.jpg",
+      "file": "reference-ed5ed4d1df99a16659616c9dfb0321a4b9c73e908cf759aa1c2cda19c485f87f.png",
+      "sha256": "ed5ed4d1df99a16659616c9dfb0321a4b9c73e908cf759aa1c2cda19c485f87f",
+      "original_sha256": "ddb1c126ecd9b34e8622c6df128c286a4e945aae62c588694f025427d8ca8d34",
+      "material_sha256": "ede73f7c056c3e2e9e6c49535acccdb5bcb897a176a79aebe8e5c1e1f083cb75"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d.png",
+      "source_sha256": "e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Se29f1f850a5a4716bd8e87eca3e1833fJ.jpg",
+      "original_sha256": "2ef4b16cc43b573c46c15d50851142e2e7d188ec2871e22adaa3c2b38da095cf",
+      "output_file": "hero-bb0a1b6ad7a36bb2eb44c2cc635e5a56854671ae32e74c6ca0a0f95150a2cc48.webp",
+      "image_sha256": "bb0a1b6ad7a36bb2eb44c2cc635e5a56854671ae32e74c6ca0a0f95150a2cc48",
+      "metrics": {
+        "fg_width": 1019,
+        "fg_height": 872,
+        "fg_max_side": 1019,
+        "fg_min_side": 872,
+        "upscale_ratio": 0.873,
+        "sharpness": 10.041,
+        "fg_mean_luma": 157.88,
+        "fg_luma_std": 66.77,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.0,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d",
+      "source_title_sha256": "c8f01f78de364fe13d3d942ed680f38483ae0bd38e76efb733bf77678e6d5861",
+      "reviewed_at": 1796842562.341972
+    },
+    {
+      "generation_attempts": {
+        "b7cc373d380d045ec49aa7d1eb23c2edde8c1557c8d0282dddf5b1b5b6a120d8": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Severe cutout failure with the front, top, and bottom of the dryer erased, leaving detached and floating fragments",
+          "Product variant does not match the primary reference product"
+        ],
+        "reasons": [
+          "The cutout is severely broken, erasing the majority of the enclosure's frame and leaving a floating rectangular interior crop next to a disconnected side panel.",
+          "The internal structure and model shown do not match the primary reference product variant."
+        ]
+      },
+      "rejected_images": [
+        "78da9da4cc27d3a5228b21862aea1ee3eebb058c21e75a4f70e6dbf4266dff96",
+        "ade3e8c38f71258cb3ebfa21512737b5d584ba04faa482a3ff215e54b2d4b875"
+      ],
+      "rejected_sources": [
+        "80f5559698bb1d657f4a37529741c1810a6e912033ffcb8b7d04d06ea68e2cd3",
+        "b7cc373d380d045ec49aa7d1eb23c2edde8c1557c8d0282dddf5b1b5b6a120d8"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
+    },
+    {}
+  ],
+  "created_at": 1796842430.4314342,
+  "deferrals": 0,
+  "lease_owner": "d27f2d4ccf844316a0dd9fd0b476ea43",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796928832.6076791,
+  "source_version": "b1410336b9001e5bbeb9d3419daa72dcb7c14e839de9517d4d1ae42228628d30",
+  "effort_versions": {
+    "b1410336b9001e5bbeb9d3419daa72dcb7c14e839de9517d4d1ae42228628d30": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d",
+            "at": 1796842455.3566868,
+            "code": "pending_review",
+            "image_sha256": "bb0a1b6ad7a36bb2eb44c2cc635e5a56854671ae32e74c6ca0a0f95150a2cc48"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "80f5559698bb1d657f4a37529741c1810a6e912033ffcb8b7d04d06ea68e2cd3",
+            "at": 1796842562.4545927,
+            "code": "pending_review",
+            "image_sha256": "78da9da4cc27d3a5228b21862aea1ee3eebb058c21e75a4f70e6dbf4266dff96"
+          },
+          {
+            "source_sha256": "b7cc373d380d045ec49aa7d1eb23c2edde8c1557c8d0282dddf5b1b5b6a120d8",
+            "at": 1796842669.6881325,
+            "code": "pending_review",
+            "image_sha256": "ade3e8c38f71258cb3ebfa21512737b5d584ba04faa482a3ff215e54b2d4b875"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "bb0a1b6ad7a36bb2eb44c2cc635e5a56854671ae32e74c6ca0a0f95150a2cc48": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "78da9da4cc27d3a5228b21862aea1ee3eebb058c21e75a4f70e6dbf4266dff96": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": false,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body cropped away or erased leaving only floating detached fragments"
+        ],
+        "reasons": [
+          "The main product body has been completely removed during cutout processing, leaving only detached floating fragments of the cat and internal fan."
+        ]
+      }
+    },
+    "ade3e8c38f71258cb3ebfa21512737b5d584ba04faa482a3ff215e54b2d4b875": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Severe cutout failure with the front, top, and bottom of the dryer erased, leaving detached and floating fragments",
+          "Product variant does not match the primary reference product"
+        ],
+        "reasons": [
+          "The cutout is severely broken, erasing the majority of the enclosure's frame and leaving a floating rectangular interior crop next to a disconnected side panel.",
+          "The internal structure and model shown do not match the primary reference product variant."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se29f1f850a5a4716bd8e87eca3e1833fJ.jpg",
+    "file": "reference-e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d.png",
+    "sha256": "e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d",
+    "original_sha256": "2ef4b16cc43b573c46c15d50851142e2e7d188ec2871e22adaa3c2b38da095cf"
+  },
+  "gallery_plan": {
+    "source_version": "b1410336b9001e5bbeb9d3419daa72dcb7c14e839de9517d4d1ae42228628d30",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Square white folding pet drying box with black-framed transparent front glass door, top digital touch control panel, internal circular ventilation fan grille, and sleek minimalist housing.",
+    "cutout_risks": "White plastic housing against pure white backgrounds requires precise edge contrast; glass door reflections and transparent panels need careful edge matte extraction.",
+    "role_prompts": {
+      "hero": "Studio product shot of a complete white folding pet drying box with black-framed transparent front door and top touch panel, centered on a clean white seamless background, professional studio lighting, 8k, uncropped.",
+      "application": "Studio shot of a complete white folding pet drying box placed on a clean neutral floor, with a cute fluffy white cat resting comfortably inside behind the transparent glass door, soft studio lighting.",
+      "result": "Studio shot of a complete white folding pet drying box with its transparent front door open, featuring a freshly groomed, extremely fluffy and dry cute cat sitting proudly next to it on a pristine white backdrop."
+    },
+    "by_sha": {
+      "e7b38412f99729d33f3e24018ee2195f6a34b9f0198108f0335d663e94f3df1d": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Shows the complete white pet drying box on a wooden floor; cluttered background but serves as primary variant reference."
+      },
+      "80f5559698bb1d657f4a37529741c1810a6e912033ffcb8b7d04d06ea68e2cd3": {
+        "score": 7.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Shows a cat inside the drying box, demonstrating product usage application."
+      },
+      "b9919b39d99eb516d096252909ab9ebb7c56d095f6b56fb75b2787e5ea61ae3c": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel promotional collage with dimension callouts and pet capacity guides."
+      },
+      "b7cc373d380d045ec49aa7d1eb23c2edde8c1557c8d0282dddf5b1b5b6a120d8": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional specification sheet banner with multiple text blocks and product specs."
+      },
+      "80865eeaf83ae8b48e147eb2a7828ad59c839c3de51d19aa3681a2bf792710a0": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up of isolated touch control panel only; main product body is cut off."
+      },
+      "ed5ed4d1df99a16659616c9dfb0321a4b9c73e908cf759aa1c2cda19c485f87f": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature icon grid graphic with bilingual text callouts."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "b1410336b9001e5bbeb9d3419daa72dcb7c14e839de9517d4d1ae42228628d30",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "identity",
+        "shape",
+        "completeness",
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "The cutout is severely broken, erasing the majority of the enclosure's frame and leaving a floating rectangular interior crop next to a disconnected side panel.",
+        "The internal structure and model shown do not match the primary reference product variant."
+      ],
+      "materializations": 2
+    },
+    "at": 1796842789.8437974
+  }
+}
