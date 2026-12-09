@@ -1,0 +1,303 @@
+{
+  "input_key": "c734d4ef37565cab1c8574d5bcc726ae840edd189706c1f4ad42ec0e6cca0eb9",
+  "product_id": "1005008759222568",
+  "id": "auto-1005008759222568",
+  "source_title_sha256": "60a8a60dbf304a4b2c508081af58099c5172095f80006c9835b40fddc8501d40",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sae3708353925430989271fbe02afcb7dZ.jpg",
+      "file": "reference-ae4c6ce524468c556c03c59b8a1bb28c7ae1bfcd3244a00b6effcf19a3eff727.png",
+      "sha256": "ae4c6ce524468c556c03c59b8a1bb28c7ae1bfcd3244a00b6effcf19a3eff727",
+      "original_sha256": "ec51e47562368e3f03a8ec54e400a87a2eaa6ead2e2460f858ccdd3fa124f41f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0f9ffa312cb54c3c894d2851325f1a4bk.jpg",
+      "file": "reference-b8a21317429aff6cefeb16a846417d15ccef316fcdb3f212fb452bbdfbf3ea69.png",
+      "sha256": "b8a21317429aff6cefeb16a846417d15ccef316fcdb3f212fb452bbdfbf3ea69",
+      "original_sha256": "d78b11fa21a59a09f297769b48e33f242155ad0529497f58c0f679075bac0630"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S891a629138a54304a4ce3e8c605c3a03Z.jpg",
+      "file": "reference-48c1c117854603b76d65e1f20c3a4faebd064b38ef16cadc18cfcbe5f87271d2.png",
+      "sha256": "48c1c117854603b76d65e1f20c3a4faebd064b38ef16cadc18cfcbe5f87271d2",
+      "original_sha256": "b121c58555bff4d32db11c9a88020706eb1b471cb722d8241cf50e232ac5f107"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S56ba8664dfac43a4bc906d60f43bb577e.jpg",
+      "file": "reference-0dd954d47d3e52fd63a1fa41246a3bc3ca8f055d6d16be9ab56322e435c60699.png",
+      "sha256": "0dd954d47d3e52fd63a1fa41246a3bc3ca8f055d6d16be9ab56322e435c60699",
+      "original_sha256": "7ed70b27ca7560e248ea8be1e0388d369c20a03676f3519c561dab942ed42aa9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S69f12384f4e841058ba8656a025a4786V.jpg",
+      "file": "reference-20807cceab00e66036334b9a53fb83f15407891427a53224433c797e818ba9b0.png",
+      "sha256": "20807cceab00e66036334b9a53fb83f15407891427a53224433c797e818ba9b0",
+      "original_sha256": "297413938ff86255b6fe2a1d00eac202f62099de7fb6e8e2d696e701a9525225"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S82452e0234c94155819841690dc7f21cN.jpg",
+      "file": "reference-f7f2b96226bbb355a40a6c33e0b90dcd23ff49598e2a3d6077fdf8ebc8d29c7b.png",
+      "sha256": "f7f2b96226bbb355a40a6c33e0b90dcd23ff49598e2a3d6077fdf8ebc8d29c7b",
+      "original_sha256": "573c01d8a089f034645a237f9ff2ca2e3c6f4939c5d1b304cdd7df2301c39975"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sae3708353925430989271fbe02afcb7dZ.jpg",
+      "file": "reference-ae4c6ce524468c556c03c59b8a1bb28c7ae1bfcd3244a00b6effcf19a3eff727.png",
+      "sha256": "ae4c6ce524468c556c03c59b8a1bb28c7ae1bfcd3244a00b6effcf19a3eff727",
+      "original_sha256": "ec51e47562368e3f03a8ec54e400a87a2eaa6ead2e2460f858ccdd3fa124f41f",
+      "material_sha256": "65dd6f32f7ba11da09accaba459fdb7d85cfe9eeb62e0308bda1cbe543e1616f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0f9ffa312cb54c3c894d2851325f1a4bk.jpg",
+      "file": "reference-b8a21317429aff6cefeb16a846417d15ccef316fcdb3f212fb452bbdfbf3ea69.png",
+      "sha256": "b8a21317429aff6cefeb16a846417d15ccef316fcdb3f212fb452bbdfbf3ea69",
+      "original_sha256": "d78b11fa21a59a09f297769b48e33f242155ad0529497f58c0f679075bac0630",
+      "material_sha256": "fee0c8e733427e62be99214b67b452085decd91320abee151890e5d765dab667"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S891a629138a54304a4ce3e8c605c3a03Z.jpg",
+      "file": "reference-48c1c117854603b76d65e1f20c3a4faebd064b38ef16cadc18cfcbe5f87271d2.png",
+      "sha256": "48c1c117854603b76d65e1f20c3a4faebd064b38ef16cadc18cfcbe5f87271d2",
+      "original_sha256": "b121c58555bff4d32db11c9a88020706eb1b471cb722d8241cf50e232ac5f107",
+      "material_sha256": "66ed68acc26f0f15f60fa70d4ff7d852bf2c73ca4d897e46573919524c7006a1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S56ba8664dfac43a4bc906d60f43bb577e.jpg",
+      "file": "reference-0dd954d47d3e52fd63a1fa41246a3bc3ca8f055d6d16be9ab56322e435c60699.png",
+      "sha256": "0dd954d47d3e52fd63a1fa41246a3bc3ca8f055d6d16be9ab56322e435c60699",
+      "original_sha256": "7ed70b27ca7560e248ea8be1e0388d369c20a03676f3519c561dab942ed42aa9",
+      "material_sha256": "b478a4c2a520b766793c81112e554927a6eb3083c3af3c1a63f674555f3c198c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S69f12384f4e841058ba8656a025a4786V.jpg",
+      "file": "reference-20807cceab00e66036334b9a53fb83f15407891427a53224433c797e818ba9b0.png",
+      "sha256": "20807cceab00e66036334b9a53fb83f15407891427a53224433c797e818ba9b0",
+      "original_sha256": "297413938ff86255b6fe2a1d00eac202f62099de7fb6e8e2d696e701a9525225",
+      "material_sha256": "26b68b0dd9b5b8d794b4d404e8653805e5a5990f85a9fc18576edae85a2fb361"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S82452e0234c94155819841690dc7f21cN.jpg",
+      "file": "reference-f7f2b96226bbb355a40a6c33e0b90dcd23ff49598e2a3d6077fdf8ebc8d29c7b.png",
+      "sha256": "f7f2b96226bbb355a40a6c33e0b90dcd23ff49598e2a3d6077fdf8ebc8d29c7b",
+      "original_sha256": "573c01d8a089f034645a237f9ff2ca2e3c6f4939c5d1b304cdd7df2301c39975",
+      "material_sha256": "04d3ef6ef7004afcd8704b49a3ccd4891337dd6cb975190fb6200b31ad8e2b55"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Supporting frames (Images 2 and 3) show a single-probe dock with different branding, conflicting with the dual-probe WENMEICE product variant established in Image 1.",
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 2."
+        ],
+        "reasons": [
+          "The supporting images depict a different product variant (single probe instead of dual probe).",
+          "Image 3 fails distinctiveness by duplicating the exact pose and angle of Image 2 with only a background change."
+        ]
+      },
+      "rejected_images": [
+        "8ed79738abbdd492a4ac8c9270a26a213beefd8623782df05762abc6788cfada",
+        "5f7f15505f79aaff42483d28f87bdcf7f63c9ed54599253cabe35a9617f34b04"
+      ],
+      "rejected_sources": [
+        "0dd954d47d3e52fd63a1fa41246a3bc3ca8f055d6d16be9ab56322e435c60699",
+        "20807cceab00e66036334b9a53fb83f15407891427a53224433c797e818ba9b0"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796827595.9477966,
+  "deferrals": 0,
+  "lease_owner": "3aea188ab9f9413aabe6efc0e427cb99",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796914001.8977485,
+  "source_version": "3cd8bd4df964a88480809af30daa3fba522320295c878e3884dc9f09f56c3675",
+  "effort_versions": {
+    "3cd8bd4df964a88480809af30daa3fba522320295c878e3884dc9f09f56c3675": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "20807cceab00e66036334b9a53fb83f15407891427a53224433c797e818ba9b0",
+            "at": 1796827880.7894454,
+            "code": "pending_review",
+            "image_sha256": "8ed79738abbdd492a4ac8c9270a26a213beefd8623782df05762abc6788cfada"
+          },
+          {
+            "source_sha256": "0dd954d47d3e52fd63a1fa41246a3bc3ca8f055d6d16be9ab56322e435c60699",
+            "at": 1796827972.6169398,
+            "code": "pending_review",
+            "image_sha256": "5f7f15505f79aaff42483d28f87bdcf7f63c9ed54599253cabe35a9617f34b04"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "8ed79738abbdd492a4ac8c9270a26a213beefd8623782df05762abc6788cfada": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "Missing the wooden charging dock and second probe established as part of the product variant in Image 1."
+        ],
+        "reasons": [
+          "Image 3 shows only a single probe, whereas Image 1 establishes the product variant as a dual-probe thermometer complete with a wooden charging dock. The final frame omits essential parts of the product set."
+        ]
+      }
+    },
+    "5f7f15505f79aaff42483d28f87bdcf7f63c9ed54599253cabe35a9617f34b04": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Supporting frames (Images 2 and 3) show a single-probe dock with different branding, conflicting with the dual-probe WENMEICE product variant established in Image 1.",
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 2."
+        ],
+        "reasons": [
+          "The supporting images depict a different product variant (single probe instead of dual probe).",
+          "Image 3 fails distinctiveness by duplicating the exact pose and angle of Image 2 with only a background change."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sae3708353925430989271fbe02afcb7dZ.jpg",
+    "file": "reference-ae4c6ce524468c556c03c59b8a1bb28c7ae1bfcd3244a00b6effcf19a3eff727.png",
+    "sha256": "ae4c6ce524468c556c03c59b8a1bb28c7ae1bfcd3244a00b6effcf19a3eff727",
+    "original_sha256": "ec51e47562368e3f03a8ec54e400a87a2eaa6ead2e2460f858ccdd3fa124f41f"
+  },
+  "gallery_plan": {
+    "source_version": "3cd8bd4df964a88480809af30daa3fba522320295c878e3884dc9f09f56c3675",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Wireless Bluetooth meat thermometer with dual probes, black handles, stainless steel shafts, and a compact design",
+    "cutout_risks": "No specific risks noted, but care should be taken around the probe tips and handles",
+    "role_prompts": {
+      "hero": "Full view of the thermometer and probes on a clean studio background",
+      "application": "The thermometer in use with a smartphone app, showing temperature readings",
+      "result": "Close-up of the thermometer probes inserted into meat on a grill or in an oven"
+    },
+    "by_sha": {
+      "ae4c6ce524468c556c03c59b8a1bb28c7ae1bfcd3244a00b6effcf19a3eff727": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Collage with multiple elements and text overlays"
+      },
+      "b8a21317429aff6cefeb16a846417d15ccef316fcdb3f212fb452bbdfbf3ea69": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle image with text overlay and not focused on the product"
+      },
+      "48c1c117854603b76d65e1f20c3a4faebd064b38ef16cadc18cfcbe5f87271d2": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle image with text overlay, not a clear product showcase"
+      },
+      "0dd954d47d3e52fd63a1fa41246a3bc3ca8f055d6d16be9ab56322e435c60699": {
+        "score": 7.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Product in use with a laptop and charging dock"
+      },
+      "20807cceab00e66036334b9a53fb83f15407891427a53224433c797e818ba9b0": {
+        "score": 8.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear view of the thermometer probe"
+      },
+      "f7f2b96226bbb355a40a6c33e0b90dcd23ff49598e2a3d6077fdf8ebc8d29c7b": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Product in use with a grill and smartphone app"
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "3cd8bd4df964a88480809af30daa3fba522320295c878e3884dc9f09f56c3675",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "identity",
+        "shape",
+        "completeness",
+        "markings",
+        "role",
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "The supporting images depict a different product variant (single probe instead of dual probe).",
+        "Image 3 fails distinctiveness by duplicating the exact pose and angle of Image 2 with only a background change."
+      ],
+      "materializations": 2
+    },
+    "at": 1796827993.2928476
+  }
+}
