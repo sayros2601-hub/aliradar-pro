@@ -1,0 +1,410 @@
+{
+  "input_key": "8540e277a759b2da87e572b86b81bbf566a24b47a51575d9c06259257f380d61",
+  "product_id": "1005012717439497",
+  "id": "auto-1005012717439497",
+  "source_title_sha256": "0de58ea6517ac0b05cd3251f3a3816f9020defcf8c8fd59fdac8d1fc6a0a9c87",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S78089c2ff7d046b7979bd0c0e75e122fZ.jpg",
+      "file": "reference-f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902.png",
+      "sha256": "f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902",
+      "original_sha256": "45542d2eadfdcdc3729a74df54a1a713e0f71e0ddef4c9797bec5dfcb469cbea"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb67453ea03114912ba8d179e21447871u.jpg",
+      "file": "reference-a877a28a01ff4f7cb272a278cf6e4c3facaf167c1b1c649e327233c35518c3ae.png",
+      "sha256": "a877a28a01ff4f7cb272a278cf6e4c3facaf167c1b1c649e327233c35518c3ae",
+      "original_sha256": "c35c30a817e416e65afe3bb2b54882d1c5e251d3ec9bc4e1277bcf6c8eab8d6e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S66e6309124644c5d9096c98178fdc575Q.jpg",
+      "file": "reference-29d626784523af528832793f3c71ef5aba84d24db67e70fa6853bb0b2407bc0c.png",
+      "sha256": "29d626784523af528832793f3c71ef5aba84d24db67e70fa6853bb0b2407bc0c",
+      "original_sha256": "8333e3d8867128687e295b1f4b8fa921fe2eb65446faa975d16e660489b7cf5b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S24648200bd3146978d306146c2569790H.jpg",
+      "file": "reference-01b0e60be487991e548e194ae581c60ccb4dac173ca4bdedc1fa122536b7cbd3.png",
+      "sha256": "01b0e60be487991e548e194ae581c60ccb4dac173ca4bdedc1fa122536b7cbd3",
+      "original_sha256": "4bfb3f30b0587d5a7e39c6bcdeca12f2a0351dc7b84c48888883da4ab7288d3e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se86e99c420b1423baaa597dc761cef2eP.jpg",
+      "file": "reference-615ba08cbc0d876e2725be3437ff91572fd85dde8c03b8273f95c36abce02f62.png",
+      "sha256": "615ba08cbc0d876e2725be3437ff91572fd85dde8c03b8273f95c36abce02f62",
+      "original_sha256": "cc17c76759ebf48aa0ca7baa67c486e9d3921dd4c52da73429203e74d49e2ff8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sde3680bbd54f4e6f9aaa7dad27b38f6cc.jpg",
+      "file": "reference-eee2ff38710a01c47efe981ccd2005a0437c874431e644254278034ca3c2c700.png",
+      "sha256": "eee2ff38710a01c47efe981ccd2005a0437c874431e644254278034ca3c2c700",
+      "original_sha256": "34441e3d90ba7e74080785a548be4c74131bc3087ece9ec9a2ea4713ed76c67b"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S78089c2ff7d046b7979bd0c0e75e122fZ.jpg",
+      "file": "reference-f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902.png",
+      "sha256": "f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902",
+      "original_sha256": "45542d2eadfdcdc3729a74df54a1a713e0f71e0ddef4c9797bec5dfcb469cbea",
+      "material_sha256": "7e408432a168621aea4525f90a2c085b4d18a1200be7aad60bb96258b3de43df"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb67453ea03114912ba8d179e21447871u.jpg",
+      "file": "reference-a877a28a01ff4f7cb272a278cf6e4c3facaf167c1b1c649e327233c35518c3ae.png",
+      "sha256": "a877a28a01ff4f7cb272a278cf6e4c3facaf167c1b1c649e327233c35518c3ae",
+      "original_sha256": "c35c30a817e416e65afe3bb2b54882d1c5e251d3ec9bc4e1277bcf6c8eab8d6e",
+      "material_sha256": "5b7a7616c3994c13a120fa12cbcaaf69c890a119bbe4641bce23112c089a4bd6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S66e6309124644c5d9096c98178fdc575Q.jpg",
+      "file": "reference-29d626784523af528832793f3c71ef5aba84d24db67e70fa6853bb0b2407bc0c.png",
+      "sha256": "29d626784523af528832793f3c71ef5aba84d24db67e70fa6853bb0b2407bc0c",
+      "original_sha256": "8333e3d8867128687e295b1f4b8fa921fe2eb65446faa975d16e660489b7cf5b",
+      "material_sha256": "ea2f5f9f1e4ac6253a935e69afc812ccba6a867debf4b7a111afb97d3a4607e7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S24648200bd3146978d306146c2569790H.jpg",
+      "file": "reference-01b0e60be487991e548e194ae581c60ccb4dac173ca4bdedc1fa122536b7cbd3.png",
+      "sha256": "01b0e60be487991e548e194ae581c60ccb4dac173ca4bdedc1fa122536b7cbd3",
+      "original_sha256": "4bfb3f30b0587d5a7e39c6bcdeca12f2a0351dc7b84c48888883da4ab7288d3e",
+      "material_sha256": "715dff67c5e8d33baa824f9b245c2376587f629fe1a570b6bd1fbc696cffccfb"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se86e99c420b1423baaa597dc761cef2eP.jpg",
+      "file": "reference-615ba08cbc0d876e2725be3437ff91572fd85dde8c03b8273f95c36abce02f62.png",
+      "sha256": "615ba08cbc0d876e2725be3437ff91572fd85dde8c03b8273f95c36abce02f62",
+      "original_sha256": "cc17c76759ebf48aa0ca7baa67c486e9d3921dd4c52da73429203e74d49e2ff8",
+      "material_sha256": "3641ccb66ddd55222f0a168089eb22262229adc9a1b6069d75be61118524e9c8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sde3680bbd54f4e6f9aaa7dad27b38f6cc.jpg",
+      "file": "reference-eee2ff38710a01c47efe981ccd2005a0437c874431e644254278034ca3c2c700.png",
+      "sha256": "eee2ff38710a01c47efe981ccd2005a0437c874431e644254278034ca3c2c700",
+      "original_sha256": "34441e3d90ba7e74080785a548be4c74131bc3087ece9ec9a2ea4713ed76c67b",
+      "material_sha256": "5d54a0a741903e4b437008237944549d12edd3b89215f7624807068f6209ba31"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "rejected_images": [
+        "e37132f9ed118cb6f17828e41177771c4450b1e152a6265f1b0b6f1c4c712a67"
+      ],
+      "rejected_sources": [
+        "f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-eee2ff38710a01c47efe981ccd2005a0437c874431e644254278034ca3c2c700.png",
+      "source_sha256": "eee2ff38710a01c47efe981ccd2005a0437c874431e644254278034ca3c2c700",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sde3680bbd54f4e6f9aaa7dad27b38f6cc.jpg",
+      "original_sha256": "34441e3d90ba7e74080785a548be4c74131bc3087ece9ec9a2ea4713ed76c67b",
+      "output_file": "hero-fc217e0e22ba62deef5812fcfb00fbe6153c50025ec171699054452773a53d78.webp",
+      "image_sha256": "fc217e0e22ba62deef5812fcfb00fbe6153c50025ec171699054452773a53d78",
+      "metrics": {
+        "fg_width": 1040,
+        "fg_height": 666,
+        "fg_max_side": 1040,
+        "fg_min_side": 666,
+        "upscale_ratio": 0.856,
+        "sharpness": 14.554,
+        "fg_mean_luma": 111.28,
+        "fg_luma_std": 75.91,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.023,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902",
+      "source_title_sha256": "0de58ea6517ac0b05cd3251f3a3816f9020defcf8c8fd59fdac8d1fc6a0a9c87",
+      "reviewed_at": 1796816667.6066751
+    },
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Visibly broken cutout of the washing bowl component in Image 3 where the object is sliced in half."
+        ],
+        "reasons": [
+          "Image 3 features a visibly broken cutout resulting in a half-erased washing bowl component, failing quality and completeness checks."
+        ]
+      },
+      "rejected_images": [
+        "bbb10cca50f5c6dfb5a4d078deb975fd5e089ea5ba0b379972e529ac022aec07",
+        "72d927eb5d401ac849dbc575c01fcedb74adeab1736397a8ec746b84dfac8e2f"
+      ],
+      "rejected_sources": [
+        "01b0e60be487991e548e194ae581c60ccb4dac173ca4bdedc1fa122536b7cbd3",
+        "a877a28a01ff4f7cb272a278cf6e4c3facaf167c1b1c649e327233c35518c3ae"
+      ],
+      "feedback": "Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts."
+    },
+    {}
+  ],
+  "created_at": 1796816469.829346,
+  "deferrals": 0,
+  "lease_owner": "98afb0d468e34593b32a05babef309b1",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796902873.2592216,
+  "source_version": "2b69dcff8f4543b8e4860a4ac437cf4f10d204084539295d250cb05418b16d04",
+  "effort_versions": {
+    "2b69dcff8f4543b8e4860a4ac437cf4f10d204084539295d250cb05418b16d04": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902",
+            "at": 1796816501.0408406,
+            "code": "pending_review",
+            "image_sha256": "e37132f9ed118cb6f17828e41177771c4450b1e152a6265f1b0b6f1c4c712a67"
+          },
+          {
+            "source_sha256": "eee2ff38710a01c47efe981ccd2005a0437c874431e644254278034ca3c2c700",
+            "at": 1796816579.474519,
+            "code": "pending_review",
+            "image_sha256": "fc217e0e22ba62deef5812fcfb00fbe6153c50025ec171699054452773a53d78"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "a877a28a01ff4f7cb272a278cf6e4c3facaf167c1b1c649e327233c35518c3ae",
+            "at": 1796816668.031825,
+            "code": "pending_review",
+            "image_sha256": "bbb10cca50f5c6dfb5a4d078deb975fd5e089ea5ba0b379972e529ac022aec07"
+          },
+          {
+            "source_sha256": "01b0e60be487991e548e194ae581c60ccb4dac173ca4bdedc1fa122536b7cbd3",
+            "at": 1796816699.9901922,
+            "code": "pending_review",
+            "image_sha256": "72d927eb5d401ac849dbc575c01fcedb74adeab1736397a8ec746b84dfac8e2f"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "e37132f9ed118cb6f17828e41177771c4450b1e152a6265f1b0b6f1c4c712a67": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body cropped away or erased leaving only fragments",
+          "visibly broken cutout"
+        ],
+        "reasons": [
+          "The cutout is severely broken with the majority of the pet feeder body, control screen, and buttons erased.",
+          "Incomplete product cannot serve as a hero image."
+        ]
+      }
+    },
+    "fc217e0e22ba62deef5812fcfb00fbe6153c50025ec171699054452773a53d78": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "bbb10cca50f5c6dfb5a4d078deb975fd5e089ea5ba0b379972e529ac022aec07": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the same pose and silhouette as Image 2",
+          "Dirty studio floor shadow smudges remain attached below the base on the inspection backdrop"
+        ],
+        "reasons": [
+          "Image 3 repeats the exact camera angle, pose, and silhouette of Image 2.",
+          "Residual studio floor shadows are baked into the cutout and visible on the pastel blue inspection backdrop."
+        ]
+      }
+    },
+    "72d927eb5d401ac849dbc575c01fcedb74adeab1736397a8ec746b84dfac8e2f": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Visibly broken cutout of the washing bowl component in Image 3 where the object is sliced in half."
+        ],
+        "reasons": [
+          "Image 3 features a visibly broken cutout resulting in a half-erased washing bowl component, failing quality and completeness checks."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S78089c2ff7d046b7979bd0c0e75e122fZ.jpg",
+    "file": "reference-f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902.png",
+    "sha256": "f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902",
+    "original_sha256": "45542d2eadfdcdc3729a74df54a1a713e0f71e0ddef4c9797bec5dfcb469cbea"
+  },
+  "gallery_plan": {
+    "source_version": "2b69dcff8f4543b8e4860a4ac437cf4f10d204084539295d250cb05418b16d04",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Matte black cylindrical 2L automatic pet feeder with digital LCD screen, control buttons panel on front, detachable food bowl at base, and top lid.",
+    "cutout_risks": "Dark black housing against dark backgrounds could have low contrast; transparent food chamber sections require careful edge blending.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of the matte black 2L automatic pet feeder standing upright on a pristine neutral white background, crystal clear lighting highlighting the digital control panel and detachable bow",
+      "application": "Studio product shot of the black automatic pet feeder dispensing dry kibble into its bowl on a clean light gray surface, studio lighting, highly detailed food texture, 8k commercial photography.",
+      "result": "Commercial studio shot of a happy cat eating kibble from the clean bowl of the black automatic pet feeder on a soft minimalist background, warm professional lighting, photorealistic."
+    },
+    "by_sha": {
+      "f004f36c12f520cc9a78c49388cc725b3def4806c44a19ab5faa1a8d0a70a902": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Lifestyle shot featuring kittens and app graphic, full product visible."
+      },
+      "a877a28a01ff4f7cb272a278cf6e4c3facaf167c1b1c649e327233c35518c3ae": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Cat eating from feeder with meal schedule text overlay."
+      },
+      "29d626784523af528832793f3c71ef5aba84d24db67e70fa6853bb0b2407bc0c": {
+        "score": 6.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean product presentation on solid background with feature callouts."
+      },
+      "01b0e60be487991e548e194ae581c60ccb4dac173ca4bdedc1fa122536b7cbd3": {
+        "score": 5.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Demonstrates cleaning and washing of removable parts in sink."
+      },
+      "615ba08cbc0d876e2725be3437ff91572fd85dde8c03b8273f95c36abce02f62": {
+        "score": 4.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Internal mechanism cutaway and functional insets."
+      },
+      "eee2ff38710a01c47efe981ccd2005a0437c874431e644254278034ca3c2c700": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear lifestyle view with dog and context icons."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "2b69dcff8f4543b8e4860a4ac437cf4f10d204084539295d250cb05418b16d04",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 features a visibly broken cutout resulting in a half-erased washing bowl component, failing quality and completeness checks."
+      ],
+      "materializations": 2
+    },
+    "at": 1796816720.1515093
+  }
+}
