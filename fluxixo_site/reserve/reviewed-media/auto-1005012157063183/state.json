@@ -1,0 +1,273 @@
+{
+  "input_key": "6e18b06998484b976e3d2f1670bffb11a296d134be0d68fb0197a299030c25ce",
+  "product_id": "1005012157063183",
+  "id": "auto-1005012157063183",
+  "source_title_sha256": "cc20a7d2319a80e49641ea1f52f4a7e6f274d0d37ab0cdda723d21d85ab86f6e",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S01a696c971b446ee8f719fd364bde59dt.jpg",
+      "file": "reference-1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67.png",
+      "sha256": "1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67",
+      "original_sha256": "868e2b7f1e62bc46462482c34213fc72fb77254f89ed000ebc2cd0eeae5c1031"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8520bad1ffe3411e8892d8e4f7a12961C.jpg",
+      "file": "reference-7c8ba42d8439b7df9c43ec59e6b609001f802112ba5a36a2c492935c288f7297.png",
+      "sha256": "7c8ba42d8439b7df9c43ec59e6b609001f802112ba5a36a2c492935c288f7297",
+      "original_sha256": "3395e5459a5d18be81bfff2ecb07c191f7d89b87a30cb9cb8ac4df3e8f935556"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2fac7fab4a0a4b6784eb27192e551f184.jpg",
+      "file": "reference-803ed503f693fdb3c944024fa4fe8fdbb6086ed53b3c1421f23b99b3c1d470e6.png",
+      "sha256": "803ed503f693fdb3c944024fa4fe8fdbb6086ed53b3c1421f23b99b3c1d470e6",
+      "original_sha256": "6b4c77c9c691045550130545ecef1ab336b6f14713acde4c3617696051ea4041"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S76f83b4795bf4d0e81a2a6b226f4529bW.jpg",
+      "file": "reference-cdb7999c4118cd0c41ed8746a570f70da09e24d2a91ccc64e0794912d38ba331.png",
+      "sha256": "cdb7999c4118cd0c41ed8746a570f70da09e24d2a91ccc64e0794912d38ba331",
+      "original_sha256": "26d83eb1e8237aff5b69fc8c8598bfcc4d7849c6d81064aeab86dd90d5e0c10d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2568f4dc86b742159f2b2346d74364a6x.jpg",
+      "file": "reference-dbde211f825c712c842c143654ecb334c7b2b44ea7edf5bedc06f096b6cdec17.png",
+      "sha256": "dbde211f825c712c842c143654ecb334c7b2b44ea7edf5bedc06f096b6cdec17",
+      "original_sha256": "eea842cbbc347d35da28be3137636fb312a007b78138e7bedaa5ab8d2860517f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S261f37cd43cc4455b30f03f9c9e91ef8z.jpg",
+      "file": "reference-a62a5f98819f7b231a6881875776d3fd6196408290e10cc58c85bdd724c5868b.png",
+      "sha256": "a62a5f98819f7b231a6881875776d3fd6196408290e10cc58c85bdd724c5868b",
+      "original_sha256": "330c33fcb7384829cf18076eb0e31dc863cc120f6601b7ac3d870876a3cc9965"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S01a696c971b446ee8f719fd364bde59dt.jpg",
+      "file": "reference-1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67.png",
+      "sha256": "1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67",
+      "original_sha256": "868e2b7f1e62bc46462482c34213fc72fb77254f89ed000ebc2cd0eeae5c1031",
+      "material_sha256": "24f3edae98c5a5470769867c31018ddbeb2cdc647ed9d89980e1c095b32bc87e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8520bad1ffe3411e8892d8e4f7a12961C.jpg",
+      "file": "reference-7c8ba42d8439b7df9c43ec59e6b609001f802112ba5a36a2c492935c288f7297.png",
+      "sha256": "7c8ba42d8439b7df9c43ec59e6b609001f802112ba5a36a2c492935c288f7297",
+      "original_sha256": "3395e5459a5d18be81bfff2ecb07c191f7d89b87a30cb9cb8ac4df3e8f935556",
+      "material_sha256": "040989497aeb798499f2f3729c177a6efaf56ea74411bd3d7a14b7443b0ae770"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2fac7fab4a0a4b6784eb27192e551f184.jpg",
+      "file": "reference-803ed503f693fdb3c944024fa4fe8fdbb6086ed53b3c1421f23b99b3c1d470e6.png",
+      "sha256": "803ed503f693fdb3c944024fa4fe8fdbb6086ed53b3c1421f23b99b3c1d470e6",
+      "original_sha256": "6b4c77c9c691045550130545ecef1ab336b6f14713acde4c3617696051ea4041",
+      "material_sha256": "c2c70f7e242baed29f57daaace641f021a34f480d2233edf9268a002b368fe36"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S76f83b4795bf4d0e81a2a6b226f4529bW.jpg",
+      "file": "reference-cdb7999c4118cd0c41ed8746a570f70da09e24d2a91ccc64e0794912d38ba331.png",
+      "sha256": "cdb7999c4118cd0c41ed8746a570f70da09e24d2a91ccc64e0794912d38ba331",
+      "original_sha256": "26d83eb1e8237aff5b69fc8c8598bfcc4d7849c6d81064aeab86dd90d5e0c10d",
+      "material_sha256": "a572dc52105b2466cd6a008556d740327aac963ceac245890c5a6dd56f689745"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2568f4dc86b742159f2b2346d74364a6x.jpg",
+      "file": "reference-dbde211f825c712c842c143654ecb334c7b2b44ea7edf5bedc06f096b6cdec17.png",
+      "sha256": "dbde211f825c712c842c143654ecb334c7b2b44ea7edf5bedc06f096b6cdec17",
+      "original_sha256": "eea842cbbc347d35da28be3137636fb312a007b78138e7bedaa5ab8d2860517f",
+      "material_sha256": "b42b9f2790c1f46ad757a3b0e58f8fabcd74808ddf3d765d43e15a621910d767"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S261f37cd43cc4455b30f03f9c9e91ef8z.jpg",
+      "file": "reference-a62a5f98819f7b231a6881875776d3fd6196408290e10cc58c85bdd724c5868b.png",
+      "sha256": "a62a5f98819f7b231a6881875776d3fd6196408290e10cc58c85bdd724c5868b",
+      "original_sha256": "330c33fcb7384829cf18076eb0e31dc863cc120f6601b7ac3d870876a3cc9965",
+      "material_sha256": "f5daae5f633671cb208c7834f255fb7caf00aedd70ff6613fd158fe73a0c11c0"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout",
+          "distorted product geometry and missing parts in composite view"
+        ],
+        "reasons": [
+          "Image 3 reveals a severely broken, warped, and distorted cutout of the product and accessories on the inspection background."
+        ]
+      },
+      "rejected_images": [
+        "4404329f05b8c038589c0268d5c905f1028958fad53e5269aeb13a9035c172c4"
+      ],
+      "rejected_sources": [
+        "1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67",
+        "dbde211f825c712c842c143654ecb334c7b2b44ea7edf5bedc06f096b6cdec17"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796820009.8439143,
+  "deferrals": 0,
+  "lease_owner": "4383d5ec17364f03bdfe7c80febb469d",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796906413.2790773,
+  "source_version": "7ea81292cad45d6297f3c6eb9f060412c6e1053c4af0f59ea1395147fe52cc02",
+  "effort_versions": {
+    "7ea81292cad45d6297f3c6eb9f060412c6e1053c4af0f59ea1395147fe52cc02": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67",
+            "at": 1796820023.7031403,
+            "code": "pending_review",
+            "image_sha256": "4404329f05b8c038589c0268d5c905f1028958fad53e5269aeb13a9035c172c4"
+          },
+          {
+            "source_sha256": "dbde211f825c712c842c143654ecb334c7b2b44ea7edf5bedc06f096b6cdec17",
+            "at": 1796820095.58724,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "4404329f05b8c038589c0268d5c905f1028958fad53e5269aeb13a9035c172c4": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout",
+          "distorted product geometry and missing parts in composite view"
+        ],
+        "reasons": [
+          "Image 3 reveals a severely broken, warped, and distorted cutout of the product and accessories on the inspection background."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S01a696c971b446ee8f719fd364bde59dt.jpg",
+    "file": "reference-1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67.png",
+    "sha256": "1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67",
+    "original_sha256": "868e2b7f1e62bc46462482c34213fc72fb77254f89ed000ebc2cd0eeae5c1031"
+  },
+  "gallery_plan": {
+    "source_version": "7ea81292cad45d6297f3c6eb9f060412c6e1053c4af0f59ea1395147fe52cc02",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Ergonomic white plastic handheld IPL device with rose-gold metallic trim, circular control button, digital LCD screen displaying metrics, and gold-tinted flash window at the tip.",
+    "cutout_risks": "White plastic housing can blend into white studio backgrounds; transparent ice-cooling plate and metallic accents require precise edge definition.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a white and rose-gold IPL hair removal device standing upright on a pristine white surface, clean soft lighting, sharp focus, full uncropped product view.",
+      "application": "A clean commercial shot of a white and rose-gold IPL hair removal device held near skin in a well-lit vanity setting, showcasing the ergonomic shape and digital display, full uncropped product view.",
+      "result": "A flat lay studio shot of the white and rose-gold IPL hair removal device alongside safety sunglasses and a razor on a clean white surface, professional lighting, full uncropped product."
+    },
+    "by_sha": {
+      "1080cc4380647b2b98f6f0be003eaee6d61010f7109087967faf311eb35f3d67": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear white studio background showing the uncropped device along with bundled accessories like razor and sunglasses."
+      },
+      "7c8ba42d8439b7df9c43ec59e6b609001f802112ba5a36a2c492935c288f7297": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Technical promo graphic featuring internal circuit graphics and heavy text overlays."
+      },
+      "803ed503f693fdb3c944024fa4fe8fdbb6086ed53b3c1421f23b99b3c1d470e6": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Product specification callout diagram with multiple angles and text annotations."
+      },
+      "cdb7999c4118cd0c41ed8746a570f70da09e24d2a91ccc64e0794912d38ba331": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Infographic showing hair roots and treatment timeline weeks with text overlays."
+      },
+      "dbde211f825c712c842c143654ecb334c7b2b44ea7edf5bedc06f096b6cdec17": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Split-screen lifestyle promo collage with text banners and multiple operational mode callouts."
+      },
+      "a62a5f98819f7b231a6881875776d3fd6196408290e10cc58c85bdd724c5868b": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Spec poster featuring body part usage guides, skin tone charts, and hair color compatibility grids."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "7ea81292cad45d6297f3c6eb9f060412c6e1053c4af0f59ea1395147fe52cc02",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 reveals a severely broken, warped, and distorted cutout of the product and accessories on the inspection background."
+      ],
+      "materializations": 2
+    },
+    "at": 1796820095.591287
+  }
+}

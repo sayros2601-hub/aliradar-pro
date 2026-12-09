@@ -1,0 +1,207 @@
+{
+  "input_key": "88737d89ff21f0007f82b9df6331badfeede0d02d2564ad5b0ea5ff47aa6f4da",
+  "product_id": "1005013127785751",
+  "id": "auto-1005013127785751",
+  "source_title_sha256": "58473dfc01ed6c32cbaa2e00e7a274368f9198719d13b789ee5b10d9516e8ee9",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S34b07b3c19ff41c98a4550588922317bc.png",
+      "file": "reference-ff85feb3d65a5ed0368ca5553eeb7ab4dbb339ee94ab0a0032f3b1fcd64a7a79.png",
+      "sha256": "ff85feb3d65a5ed0368ca5553eeb7ab4dbb339ee94ab0a0032f3b1fcd64a7a79",
+      "original_sha256": "fbd9dfc24aa6359d81621eed3b9ac01aebf9883b11d8210d727ea5b4f2646408"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab3152aebd2349c7bd757df0ee38716fO.png",
+      "file": "reference-dfc0d686385c7f45aa9495c70a6d8c03ec7f82b2e4d4e76771519e695fd8da30.png",
+      "sha256": "dfc0d686385c7f45aa9495c70a6d8c03ec7f82b2e4d4e76771519e695fd8da30",
+      "original_sha256": "a139101fc19c4bfa0c4333c839d638677d442c7ea211cb0b58df208d760c560d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d357ca11ef3484a9eccbbd4414b35f0t.png",
+      "file": "reference-0622d62079cf79ea5b07275a7f71d892375077a23ec55abb096885f15e9330f5.png",
+      "sha256": "0622d62079cf79ea5b07275a7f71d892375077a23ec55abb096885f15e9330f5",
+      "original_sha256": "fe16a26b7f74f0f45d37edad989e895aefd81430486d7047909dc04f1da392cf"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4c467d25cf2249a49351a52168c87ceb2.png",
+      "file": "reference-49ecff9623f4bc1b47c4c21c8d7e0b6d5930883c0807331df56f0730fd8fc4ab.png",
+      "sha256": "49ecff9623f4bc1b47c4c21c8d7e0b6d5930883c0807331df56f0730fd8fc4ab",
+      "original_sha256": "9d31aee0c882da64fc6ffc942717b0a03917741b224e2753b8826971080bef9a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S08b117e50e8747d2bb9bfe74a408602dn.png",
+      "file": "reference-b3fbf5b727890447355c4e9d6652e38224c3ae9d0c1929372ba6c97871f5e941.png",
+      "sha256": "b3fbf5b727890447355c4e9d6652e38224c3ae9d0c1929372ba6c97871f5e941",
+      "original_sha256": "122fda4f18cd167d65ddc0a91bb70c6d7a51f634664b4bea6cde71bd6c01a7e4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S66444903740141d28f46799e8cddb53bz.png",
+      "file": "reference-da87dfc7f7c370c4ef3768cc302e06c42478b9f9c712c8834b148a7ab7b968f2.png",
+      "sha256": "da87dfc7f7c370c4ef3768cc302e06c42478b9f9c712c8834b148a7ab7b968f2",
+      "original_sha256": "5d83a41904b7d5302ee810779a81a9c7012a6c2e4c71dc0fae66dffc9a274858"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S34b07b3c19ff41c98a4550588922317bc.png",
+      "file": "reference-ff85feb3d65a5ed0368ca5553eeb7ab4dbb339ee94ab0a0032f3b1fcd64a7a79.png",
+      "sha256": "ff85feb3d65a5ed0368ca5553eeb7ab4dbb339ee94ab0a0032f3b1fcd64a7a79",
+      "original_sha256": "fbd9dfc24aa6359d81621eed3b9ac01aebf9883b11d8210d727ea5b4f2646408",
+      "material_sha256": "fe9a36069dec61780fa450ab5095d3bdcd27df24f989a04cfb9191e47479b044"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab3152aebd2349c7bd757df0ee38716fO.png",
+      "file": "reference-dfc0d686385c7f45aa9495c70a6d8c03ec7f82b2e4d4e76771519e695fd8da30.png",
+      "sha256": "dfc0d686385c7f45aa9495c70a6d8c03ec7f82b2e4d4e76771519e695fd8da30",
+      "original_sha256": "a139101fc19c4bfa0c4333c839d638677d442c7ea211cb0b58df208d760c560d",
+      "material_sha256": "748454b52bcb87876743332400fa952dc6417f1ce8767cb285e729a72f314896"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d357ca11ef3484a9eccbbd4414b35f0t.png",
+      "file": "reference-0622d62079cf79ea5b07275a7f71d892375077a23ec55abb096885f15e9330f5.png",
+      "sha256": "0622d62079cf79ea5b07275a7f71d892375077a23ec55abb096885f15e9330f5",
+      "original_sha256": "fe16a26b7f74f0f45d37edad989e895aefd81430486d7047909dc04f1da392cf",
+      "material_sha256": "f73bb7e5c21d29533b3389b6165505c29462e5a16a25c1c521af721e2cff819f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4c467d25cf2249a49351a52168c87ceb2.png",
+      "file": "reference-49ecff9623f4bc1b47c4c21c8d7e0b6d5930883c0807331df56f0730fd8fc4ab.png",
+      "sha256": "49ecff9623f4bc1b47c4c21c8d7e0b6d5930883c0807331df56f0730fd8fc4ab",
+      "original_sha256": "9d31aee0c882da64fc6ffc942717b0a03917741b224e2753b8826971080bef9a",
+      "material_sha256": "4a1c9bb76380f5f27b17e98cd8d624cec9e8ec1cbc7bcb667331b4ea2021e617"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S08b117e50e8747d2bb9bfe74a408602dn.png",
+      "file": "reference-b3fbf5b727890447355c4e9d6652e38224c3ae9d0c1929372ba6c97871f5e941.png",
+      "sha256": "b3fbf5b727890447355c4e9d6652e38224c3ae9d0c1929372ba6c97871f5e941",
+      "original_sha256": "122fda4f18cd167d65ddc0a91bb70c6d7a51f634664b4bea6cde71bd6c01a7e4",
+      "material_sha256": "452ea983568e131e5fc087f87590b5dfa41c367f711c9169d6c1bf51f90068aa"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S66444903740141d28f46799e8cddb53bz.png",
+      "file": "reference-da87dfc7f7c370c4ef3768cc302e06c42478b9f9c712c8834b148a7ab7b968f2.png",
+      "sha256": "da87dfc7f7c370c4ef3768cc302e06c42478b9f9c712c8834b148a7ab7b968f2",
+      "original_sha256": "5d83a41904b7d5302ee810779a81a9c7012a6c2e4c71dc0fae66dffc9a274858",
+      "material_sha256": "9f3c8a5c0b9bebb055eb12e88004e80af9f40244c7c405b20dfb517d5dec81b4"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1796820409.1029348,
+  "deferrals": 0,
+  "lease_owner": "16e7bce54beb44a3873093cecf260f77",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796906813.1133351,
+  "source_version": "b78c7f3b685cded431e7b9f70b13d01bbe2a2d60d3bcefb6812d9b01188bf365",
+  "effort_versions": {
+    "b78c7f3b685cded431e7b9f70b13d01bbe2a2d60d3bcefb6812d9b01188bf365": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S34b07b3c19ff41c98a4550588922317bc.png",
+    "file": "reference-ff85feb3d65a5ed0368ca5553eeb7ab4dbb339ee94ab0a0032f3b1fcd64a7a79.png",
+    "sha256": "ff85feb3d65a5ed0368ca5553eeb7ab4dbb339ee94ab0a0032f3b1fcd64a7a79",
+    "original_sha256": "fbd9dfc24aa6359d81621eed3b9ac01aebf9883b11d8210d727ea5b4f2646408"
+  },
+  "gallery_plan": {
+    "source_version": "b78c7f3b685cded431e7b9f70b13d01bbe2a2d60d3bcefb6812d9b01188bf365",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black flexible silicone LED face and neck mask set with gold curved line patterns, eye/nose/mouth cutouts, adjustable head straps, and a wired handheld remote controller.",
+    "cutout_risks": "Black silicone mask and cables against dark backgrounds risk low contrast; intricate strap slots and thin wire require precise edge detection.",
+    "role_prompts": {
+      "hero": "A pristine studio photo of the complete black flexible silicone LED face mask and neck mask set with gold accents, neatly displayed flat on a clean white background with its wired controller.",
+      "application": "A clean studio lifestyle photo of a model wearing the complete black silicone LED face and neck therapy mask set, posing against a soft neutral background.",
+      "result": "A close-up studio shot of the black silicone LED face mask illuminated with vibrant red, blue, and white photon therapy lights on a clean white surface."
+    },
+    "by_sha": {
+      "ff85feb3d65a5ed0368ca5553eeb7ab4dbb339ee94ab0a0032f3b1fcd64a7a79": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Marketing promo image with large title text, feature callouts, and icon banners."
+      },
+      "dfc0d686385c7f45aa9495c70a6d8c03ec7f82b2e4d4e76771519e695fd8da30": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Infographic banner with text overlays, structural callouts, and bottom icon panels."
+      },
+      "0622d62079cf79ea5b07275a7f71d892375077a23ec55abb096885f15e9330f5": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature breakdown infographic with text labels, inset photos, and multi-part layout graphics."
+      },
+      "49ecff9623f4bc1b47c4c21c8d7e0b6d5930883c0807331df56f0730fd8fc4ab": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional feature banner with text overlays, hand close-ups, and icon callouts."
+      },
+      "b3fbf5b727890447355c4e9d6652e38224c3ae9d0c1929372ba6c97871f5e941": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Step-by-step usage guide infographic with numbered panels, text instructions, and lifestyle insets."
+      },
+      "da87dfc7f7c370c4ef3768cc302e06c42478b9f9c712c8834b148a7ab7b968f2": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Product feature infographic highlighting 3 light modes with explanatory text and inset model photos."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "b78c7f3b685cded431e7b9f70b13d01bbe2a2d60d3bcefb6812d9b01188bf365",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Marketing promo image with large title text, feature callouts, and icon banners.",
+        "Infographic banner with text overlays, structural callouts, and bottom icon panels.",
+        "Feature breakdown infographic with text labels, inset photos, and multi-part layout graphics.",
+        "Promotional feature banner with text overlays, hand close-ups, and icon callouts.",
+        "Step-by-step usage guide infographic with numbered panels, text instructions, and lifestyle insets."
+      ]
+    },
+    "at": 1796820424.906096
+  }
+}
