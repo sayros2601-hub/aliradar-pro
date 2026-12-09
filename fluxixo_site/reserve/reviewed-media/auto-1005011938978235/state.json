@@ -1,0 +1,298 @@
+{
+  "input_key": "4255a769c70e18caee024e740171597f8a1174b4b50d06c6182cbc6b8d2422af",
+  "product_id": "1005011938978235",
+  "id": "auto-1005011938978235",
+  "source_title_sha256": "def33413c679a70f5974a80f201fc90b6a12ff0a9dca35f5ea478023a79ed41c",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S09503617d5d349c0a627dc12126fdc631.jpg",
+      "file": "reference-98f8ee52f25e1d505ee65107fa556950fec3edb99b7eb63c05f1e5cd79491896.png",
+      "sha256": "98f8ee52f25e1d505ee65107fa556950fec3edb99b7eb63c05f1e5cd79491896",
+      "original_sha256": "2a58eb707ce03549d5f796dd196a78ac12d971bbd8b393aab776df7fdb0bc4f0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sebf4053f54754a1c84070318b6ee7f662.jpg",
+      "file": "reference-e7fe321d70635377c1aeebe4d75bba28402a92a1aa9112187ccdf4cf697d60a8.png",
+      "sha256": "e7fe321d70635377c1aeebe4d75bba28402a92a1aa9112187ccdf4cf697d60a8",
+      "original_sha256": "3bfcfacb3adaeff3f1a470e3592c057665d818544f6c44ec5bdcf4e2b92a6123"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1c15eadfb5884948a7941b9abb3f5db64.jpg",
+      "file": "reference-e61c8fd15f7d16d228d6b61d2ff7ce19530a52496af0a3b9748146921c3ebc44.png",
+      "sha256": "e61c8fd15f7d16d228d6b61d2ff7ce19530a52496af0a3b9748146921c3ebc44",
+      "original_sha256": "20e0dca669324baec1d23e36854292049ca8fa746123ae845712d13dec84c5fd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S36d4aeec7c30494c887b213d23f46fb0d.jpg",
+      "file": "reference-5bbe95889e2d9014247be98079669d60c9657adafcd75f0d86716b6534206ec0.png",
+      "sha256": "5bbe95889e2d9014247be98079669d60c9657adafcd75f0d86716b6534206ec0",
+      "original_sha256": "066665373abba27bd9309e320b2fdaa81dc999a958560bea3b4ec3ef7e7bb201"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S13aec298be734582b85892a003f78167w.jpg",
+      "file": "reference-d730c063e9de48f797de62952487d6e68743606cda3b004085f8036e5069294c.png",
+      "sha256": "d730c063e9de48f797de62952487d6e68743606cda3b004085f8036e5069294c",
+      "original_sha256": "ae229fc81911b8ff5b2163e848429d5c75556a022d956ef37592999865070388"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb08cd76977c04a1891afa3f9543fa15bu.jpg",
+      "file": "reference-552920fd60b0068b7bced2052fa13ab3e165bb2cca81c05b1d67f9a14e628800.png",
+      "sha256": "552920fd60b0068b7bced2052fa13ab3e165bb2cca81c05b1d67f9a14e628800",
+      "original_sha256": "99bc87c9c16fa6a15770109db2f1737d27acb5aa786d407f906adbb2569a14f3"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S09503617d5d349c0a627dc12126fdc631.jpg",
+      "file": "reference-98f8ee52f25e1d505ee65107fa556950fec3edb99b7eb63c05f1e5cd79491896.png",
+      "sha256": "98f8ee52f25e1d505ee65107fa556950fec3edb99b7eb63c05f1e5cd79491896",
+      "original_sha256": "2a58eb707ce03549d5f796dd196a78ac12d971bbd8b393aab776df7fdb0bc4f0",
+      "material_sha256": "00e8e31263fc69cd24f52d5003e9cd35e871e668d0f853f187141902f74fd404"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sebf4053f54754a1c84070318b6ee7f662.jpg",
+      "file": "reference-e7fe321d70635377c1aeebe4d75bba28402a92a1aa9112187ccdf4cf697d60a8.png",
+      "sha256": "e7fe321d70635377c1aeebe4d75bba28402a92a1aa9112187ccdf4cf697d60a8",
+      "original_sha256": "3bfcfacb3adaeff3f1a470e3592c057665d818544f6c44ec5bdcf4e2b92a6123",
+      "material_sha256": "86746497a778c1014f9fb43c72863589b7e3c0ea180ab69208f934714a2ba198"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1c15eadfb5884948a7941b9abb3f5db64.jpg",
+      "file": "reference-e61c8fd15f7d16d228d6b61d2ff7ce19530a52496af0a3b9748146921c3ebc44.png",
+      "sha256": "e61c8fd15f7d16d228d6b61d2ff7ce19530a52496af0a3b9748146921c3ebc44",
+      "original_sha256": "20e0dca669324baec1d23e36854292049ca8fa746123ae845712d13dec84c5fd",
+      "material_sha256": "27cc7edca57afae65ca3f89a2e68fc772bf0ce404ae455d4d705257172ff83b7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S36d4aeec7c30494c887b213d23f46fb0d.jpg",
+      "file": "reference-5bbe95889e2d9014247be98079669d60c9657adafcd75f0d86716b6534206ec0.png",
+      "sha256": "5bbe95889e2d9014247be98079669d60c9657adafcd75f0d86716b6534206ec0",
+      "original_sha256": "066665373abba27bd9309e320b2fdaa81dc999a958560bea3b4ec3ef7e7bb201",
+      "material_sha256": "39386d103b6f59862d295cc3874d263c8fdc68d116fa59d1cf1c134ad60e7c11"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S13aec298be734582b85892a003f78167w.jpg",
+      "file": "reference-d730c063e9de48f797de62952487d6e68743606cda3b004085f8036e5069294c.png",
+      "sha256": "d730c063e9de48f797de62952487d6e68743606cda3b004085f8036e5069294c",
+      "original_sha256": "ae229fc81911b8ff5b2163e848429d5c75556a022d956ef37592999865070388",
+      "material_sha256": "a94f5001824b79fb4aaa2079eec649c5f5ff8e048ff75a5e5936c44564aa22e8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb08cd76977c04a1891afa3f9543fa15bu.jpg",
+      "file": "reference-552920fd60b0068b7bced2052fa13ab3e165bb2cca81c05b1d67f9a14e628800.png",
+      "sha256": "552920fd60b0068b7bced2052fa13ab3e165bb2cca81c05b1d67f9a14e628800",
+      "original_sha256": "99bc87c9c16fa6a15770109db2f1737d27acb5aa786d407f906adbb2569a14f3",
+      "material_sha256": "0baf01d1dd6a706cf46c5d2e24243a690c5ead393ba26351f755d064ada28161"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "The white impact/projector screen at the back of the tent has been accidentally erased during background cutout, leaving the simulator hollow and see-through."
+        ],
+        "reasons": [
+          "An essential component of the golf simulator tent—the rear projection and impact screen—was keyed out as background.",
+          "Erasing the screen fundamentally alters the product structure and removes its primary functional feature."
+        ]
+      },
+      "rejected_images": [
+        "657e2d086ef0bfd2a894ad6a7d22a328e8ac16e3c8bc893b76f2a10ef5587738",
+        "1030c6c95e2927156fef3d17bee38a96ae87a13a99b710e907eb4f42eeeda98f"
+      ],
+      "rejected_sources": [
+        "5bbe95889e2d9014247be98079669d60c9657adafcd75f0d86716b6534206ec0",
+        "e7fe321d70635377c1aeebe4d75bba28402a92a1aa9112187ccdf4cf697d60a8"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796834778.3314877,
+  "deferrals": 0,
+  "lease_owner": "1899977f094943abaada7564c16bcf7c",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796921180.4664633,
+  "source_version": "4def14f8af361ac469e502cf2b4762dca87d2401140b717092520751a2e2df24",
+  "effort_versions": {
+    "4def14f8af361ac469e502cf2b4762dca87d2401140b717092520751a2e2df24": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "e7fe321d70635377c1aeebe4d75bba28402a92a1aa9112187ccdf4cf697d60a8",
+            "at": 1796834821.6027794,
+            "code": "pending_review",
+            "image_sha256": "657e2d086ef0bfd2a894ad6a7d22a328e8ac16e3c8bc893b76f2a10ef5587738"
+          },
+          {
+            "source_sha256": "5bbe95889e2d9014247be98079669d60c9657adafcd75f0d86716b6534206ec0",
+            "at": 1796834962.8997848,
+            "code": "pending_review",
+            "image_sha256": "1030c6c95e2927156fef3d17bee38a96ae87a13a99b710e907eb4f42eeeda98f"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "657e2d086ef0bfd2a894ad6a7d22a328e8ac16e3c8bc893b76f2a10ef5587738": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": false,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Main product (inflatable golf simulator tent) is completely erased and missing, leaving only a floating golfer and projector."
+        ],
+        "reasons": [
+          "The product being sold is the inflatable golf simulator tent, but it has been cut out entirely from the hero image.",
+          "Only the person and projector remain visible, failing identity, completeness, and role requirements."
+        ]
+      }
+    },
+    "1030c6c95e2927156fef3d17bee38a96ae87a13a99b710e907eb4f42eeeda98f": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "The white impact/projector screen at the back of the tent has been accidentally erased during background cutout, leaving the simulator hollow and see-through."
+        ],
+        "reasons": [
+          "An essential component of the golf simulator tent—the rear projection and impact screen—was keyed out as background.",
+          "Erasing the screen fundamentally alters the product structure and removes its primary functional feature."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S09503617d5d349c0a627dc12126fdc631.jpg",
+    "file": "reference-98f8ee52f25e1d505ee65107fa556950fec3edb99b7eb63c05f1e5cd79491896.png",
+    "sha256": "98f8ee52f25e1d505ee65107fa556950fec3edb99b7eb63c05f1e5cd79491896",
+    "original_sha256": "2a58eb707ce03549d5f796dd196a78ac12d971bbd8b393aab776df7fdb0bc4f0"
+  },
+  "gallery_plan": {
+    "source_version": "4def14f8af361ac469e502cf2b4762dca87d2401140b717092520751a2e2df24",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "13FT portable inflatable golf simulator tent featuring heavy-duty black waterproof fabric structure, large white internal projection screen backdrop, side ventilation windows with covers, and D-ring anchor points.",
+    "cutout_risks": "Dark black inflatable structure against white background requires precise edge definition; glossy fabric reflections need careful alpha matte masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete 13FT black inflatable golf simulator tent with white projection screen inside, set on pristine green artificial turf, isolated on clean white background, ultra-detail",
+      "application": "A golfer practicing swings inside a fully inflated 13FT black golf simulator tent outdoors on lush green grass during a bright sunny day, wide angle showing the entire structure.",
+      "result": "An immersive indoor golf setup showing a realistic virtual golf course projected onto the white screen inside the 13FT black inflatable tent enclosure, crisp display, professional lighting."
+    },
+    "by_sha": {
+      "98f8ee52f25e1d505ee65107fa556950fec3edb99b7eb63c05f1e5cd79491896": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Shows friends enjoying an evening lifestyle setup with the golf simulator tent in a backyard."
+      },
+      "e7fe321d70635377c1aeebe4d75bba28402a92a1aa9112187ccdf4cf697d60a8": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot of the complete golf simulator tent on green turf with clear product presentation."
+      },
+      "e61c8fd15f7d16d228d6b61d2ff7ce19530a52496af0a3b9748146921c3ebc44": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel collage with text labels."
+      },
+      "5bbe95889e2d9014247be98079669d60c9657adafcd75f0d86716b6534206ec0": {
+        "score": 7.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear standalone product setup outdoors on a blue tarp showing the complete structure."
+      },
+      "d730c063e9de48f797de62952487d6e68743606cda3b004085f8036e5069294c": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Spec graphic detailing dimensions and accessories with text overlay."
+      },
+      "552920fd60b0068b7bced2052fa13ab3e165bb2cca81c05b1d67f9a14e628800": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature callout graphic with text banners and inset close-ups."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "4def14f8af361ac469e502cf2b4762dca87d2401140b717092520751a2e2df24",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "An essential component of the golf simulator tent—the rear projection and impact screen—was keyed out as background.",
+        "Erasing the screen fundamentally alters the product structure and removes its primary functional feature."
+      ],
+      "materializations": 2
+    },
+    "at": 1796835168.604717
+  }
+}
