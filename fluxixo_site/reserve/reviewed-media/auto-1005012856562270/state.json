@@ -1,0 +1,428 @@
+{
+  "input_key": "240105e7bab24530d7ee5791d358e72b0c26d78cf8cd603bc90e62f0d730d74c",
+  "product_id": "1005012856562270",
+  "id": "auto-1005012856562270",
+  "source_title_sha256": "854c085c246bfeb9420f4c0bcd1a0b0f660d077d91732da92fbab49e093a1123",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S252748e2245e41c1af9c689b1a8c8baal.jpg",
+      "file": "reference-ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133.png",
+      "sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+      "original_sha256": "b8622be975cdd272bd815cbbe6c01a4b574db7c9c1047ef9a3b9bbd29351a010"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa3233f1e4d4140e188d2ab2fb39c614dD.jpg",
+      "file": "reference-02fc6a2717f074e093ba396fdc4a05d3c29126585e8fc859d97aff041410e657.png",
+      "sha256": "02fc6a2717f074e093ba396fdc4a05d3c29126585e8fc859d97aff041410e657",
+      "original_sha256": "b8280be6794720224865f911609cc58beae2735bbb87e8f88a2a0321fefc35a1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ba996bb438a45728f4fcff5b46e4d89r.jpg",
+      "file": "reference-18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c.png",
+      "sha256": "18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c",
+      "original_sha256": "ee56d276e8d3e3f89b08037121e8d934305cf5f1466e62b56796a4689545fa60"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S519740bc25f94dcbb98a58b7dcd03707x.jpg",
+      "file": "reference-7e3553b0781a157e94081b735551b4c439fa3072d52cd94307ead9677b27e71b.png",
+      "sha256": "7e3553b0781a157e94081b735551b4c439fa3072d52cd94307ead9677b27e71b",
+      "original_sha256": "90de24d6edec29709a8d218fd105aaf64bfe16ff279131a170e0be5004a8226d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S718afdf2f1564e96bee1b0fcbbfcfcdfq.jpg",
+      "file": "reference-3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c.png",
+      "sha256": "3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c",
+      "original_sha256": "dc218dc5fda737868b50c80c62fe506a1c85226cb3d0d1fa251feaae1580ad74"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S252748e2245e41c1af9c689b1a8c8baal.jpg",
+      "file": "reference-ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133.png",
+      "sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+      "original_sha256": "b8622be975cdd272bd815cbbe6c01a4b574db7c9c1047ef9a3b9bbd29351a010",
+      "material_sha256": "7a75c9a60b096326a4620c89b07a18d23bb03f6bd4cd74abb9a235ab7266b62d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa3233f1e4d4140e188d2ab2fb39c614dD.jpg",
+      "file": "reference-02fc6a2717f074e093ba396fdc4a05d3c29126585e8fc859d97aff041410e657.png",
+      "sha256": "02fc6a2717f074e093ba396fdc4a05d3c29126585e8fc859d97aff041410e657",
+      "original_sha256": "b8280be6794720224865f911609cc58beae2735bbb87e8f88a2a0321fefc35a1",
+      "material_sha256": "7cd4718e6bdb89776b462d1000e8194aa384c7dd14b0fe7ee6ce90879d6bf2c5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ba996bb438a45728f4fcff5b46e4d89r.jpg",
+      "file": "reference-18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c.png",
+      "sha256": "18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c",
+      "original_sha256": "ee56d276e8d3e3f89b08037121e8d934305cf5f1466e62b56796a4689545fa60",
+      "material_sha256": "bb3c2df8d0b5fcc52d86183f0e929ed8baf8356b28132d807eaedffad25aec51"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S519740bc25f94dcbb98a58b7dcd03707x.jpg",
+      "file": "reference-7e3553b0781a157e94081b735551b4c439fa3072d52cd94307ead9677b27e71b.png",
+      "sha256": "7e3553b0781a157e94081b735551b4c439fa3072d52cd94307ead9677b27e71b",
+      "original_sha256": "90de24d6edec29709a8d218fd105aaf64bfe16ff279131a170e0be5004a8226d",
+      "material_sha256": "b0fb6efd9979e1a57d68e74f0eefc3cf71ba21c29b4bbcbef8dc12fef4c0c123"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S718afdf2f1564e96bee1b0fcbbfcfcdfq.jpg",
+      "file": "reference-3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c.png",
+      "sha256": "3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c",
+      "original_sha256": "dc218dc5fda737868b50c80c62fe506a1c85226cb3d0d1fa251feaae1580ad74",
+      "material_sha256": "ce04b6d821f2814d00468594d1e829e752805b63d30427fa5a384c03f0070b89"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the requested off-road hard shell rooftop tent variant.",
+          "Image 1 shows the tent deployed with the ladder and person.",
+          "Image 2 provides the supporting pose reference showing the hard shell closed on the vehicle roof.",
+          "Image 3 serves as a clean hero cutout on the pastel blue backdrop without any cutout flaws or defects."
+        ]
+      },
+      "source_file": "reference-18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c.png",
+      "source_sha256": "18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ba996bb438a45728f4fcff5b46e4d89r.jpg",
+      "original_sha256": "ee56d276e8d3e3f89b08037121e8d934305cf5f1466e62b56796a4689545fa60",
+      "output_file": "hero-e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f.webp",
+      "image_sha256": "e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f",
+      "metrics": {
+        "fg_width": 791,
+        "fg_height": 429,
+        "fg_max_side": 791,
+        "fg_min_side": 429,
+        "upscale_ratio": 1.125,
+        "sharpness": 15.843,
+        "fg_mean_luma": 77.86,
+        "fg_luma_std": 48.25,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.023,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the requested off-road hard shell rooftop tent variant.",
+          "Image 1 shows the tent deployed with the ladder and person.",
+          "Image 2 provides the supporting pose reference showing the hard shell closed on the vehicle roof.",
+          "Image 3 serves as a clean hero cutout on the pastel blue backdrop without any cutout flaws or defects."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+      "source_title_sha256": "854c085c246bfeb9420f4c0bcd1a0b0f660d077d91732da92fbab49e093a1123",
+      "reviewed_at": 1796911809.3034596
+    },
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c.png",
+      "source_sha256": "3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S718afdf2f1564e96bee1b0fcbbfcfcdfq.jpg",
+      "original_sha256": "dc218dc5fda737868b50c80c62fe506a1c85226cb3d0d1fa251feaae1580ad74",
+      "output_file": "application-e1c237ce9852ec4265f9db88868147d8a08fb6b72bc407e619cac2fcabccd359.webp",
+      "image_sha256": "e1c237ce9852ec4265f9db88868147d8a08fb6b72bc407e619cac2fcabccd359",
+      "metrics": {
+        "fg_width": 780,
+        "fg_height": 662,
+        "fg_max_side": 780,
+        "fg_min_side": 662,
+        "upscale_ratio": 1.141,
+        "sharpness": 22.472,
+        "fg_mean_luma": 95.01,
+        "fg_luma_std": 75.59,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.03,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [
+        "e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f"
+      ],
+      "identity_source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+      "source_title_sha256": "854c085c246bfeb9420f4c0bcd1a0b0f660d077d91732da92fbab49e093a1123",
+      "reviewed_at": 1796911848.398318
+    },
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133.png",
+      "source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S252748e2245e41c1af9c689b1a8c8baal.jpg",
+      "original_sha256": "b8622be975cdd272bd815cbbe6c01a4b574db7c9c1047ef9a3b9bbd29351a010",
+      "output_file": "result-d665eb35167fc130754781969d21737ce4a06dde1ed69011bac14897e2c8e492.webp",
+      "image_sha256": "d665eb35167fc130754781969d21737ce4a06dde1ed69011bac14897e2c8e492",
+      "metrics": {
+        "fg_width": 800,
+        "fg_height": 641,
+        "fg_max_side": 800,
+        "fg_min_side": 641,
+        "upscale_ratio": 1.113,
+        "sharpness": 19.389,
+        "fg_mean_luma": 86.67,
+        "fg_luma_std": 68.6,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.08,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [
+        "e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f",
+        "e1c237ce9852ec4265f9db88868147d8a08fb6b72bc407e619cac2fcabccd359"
+      ],
+      "identity_source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+      "source_title_sha256": "854c085c246bfeb9420f4c0bcd1a0b0f660d077d91732da92fbab49e093a1123",
+      "reviewed_at": 1796911854.7486377
+    }
+  ],
+  "created_at": 1796911787.6549277,
+  "deferrals": 0,
+  "lease_owner": "8e6500d923224397af55d224009d3181",
+  "lease_until": 0,
+  "status": "ready",
+  "next_attempt": 0,
+  "source_refresh_after": 1796998189.7202983,
+  "source_version": "a6668e243e0f4b5a0624dd61192790a472b2b623de91ed95db7a17d95f30115a",
+  "effort_versions": {
+    "a6668e243e0f4b5a0624dd61192790a472b2b623de91ed95db7a17d95f30115a": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c",
+            "at": 1796911799.158332,
+            "code": "pending_review",
+            "image_sha256": "e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c",
+            "at": 1796911809.4125814,
+            "code": "pending_review",
+            "image_sha256": "e1c237ce9852ec4265f9db88868147d8a08fb6b72bc407e619cac2fcabccd359"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+            "at": 1796911848.5108788,
+            "code": "pending_review",
+            "image_sha256": "d665eb35167fc130754781969d21737ce4a06dde1ed69011bac14897e2c8e492"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      }
+    ]
+  },
+  "review_attempts": {
+    "e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the requested off-road hard shell rooftop tent variant.",
+          "Image 1 shows the tent deployed with the ladder and person.",
+          "Image 2 provides the supporting pose reference showing the hard shell closed on the vehicle roof.",
+          "Image 3 serves as a clean hero cutout on the pastel blue backdrop without any cutout flaws or defects."
+        ]
+      }
+    },
+    "e1c237ce9852ec4265f9db88868147d8a08fb6b72bc407e619cac2fcabccd359": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "d665eb35167fc130754781969d21737ce4a06dde1ed69011bac14897e2c8e492": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S252748e2245e41c1af9c689b1a8c8baal.jpg",
+    "file": "reference-ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133.png",
+    "sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+    "original_sha256": "b8622be975cdd272bd815cbbe6c01a4b574db7c9c1047ef9a3b9bbd29351a010"
+  },
+  "gallery_plan": {
+    "source_version": "a6668e243e0f4b5a0624dd61192790a472b2b623de91ed95db7a17d95f30115a",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black hard-shell rooftop tent with dark durable fabric walls, waterproof awnings, and an extendable aluminum ladder with orange accent rungs, designed for vehicle roof mounting.",
+    "cutout_risks": "Dark black shell and fabric can blend into dark environments; thin guy lines, fabric folds, and ladder details require precise masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a black hard-shell rooftop tent mounted on clean crossbars, fully closed and streamlined, isolated on a pristine light grey studio background, commercial lighting, 8k.",
+      "application": "Outdoor lifestyle shot of a black hard-shell rooftop tent fully deployed on an off-road vehicle roof, with open fabric windows and extended ladder, clean neutral natural backdrop, photorealistic.",
+      "result": "Detailed product shot of the black hard-shell rooftop tent open with comfortable interior setup visible through mesh windows, clean studio backdrop, commercial catalog photography."
+    },
+    "by_sha": {
+      "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133": {
+        "score": 7.5,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear lifestyle view showing the deployed rooftop tent and ladder mounted on the vehicle."
+      },
+      "02fc6a2717f074e093ba396fdc4a05d3c29126585e8fc859d97aff041410e657": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Rear three-quarter perspective of the vehicle with the rooftop tent deployed."
+      },
+      "18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c": {
+        "score": 8.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear side profile of the closed hard shell rooftop tent mounted securely on the vehicle."
+      },
+      "7e3553b0781a157e94081b735551b4c439fa3072d52cd94307ead9677b27e71b": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Front three-quarter view showing the vehicle and partial rooftop tent deployment."
+      },
+      "3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c": {
+        "score": 8.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clean side profile view showing full tent extension and ladder on the vehicle."
+      }
+    }
+  },
+  "reason": ""
+}

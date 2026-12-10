@@ -1,0 +1,442 @@
+{
+  "input_key": "b73f4da39e521f3a9cec8ad2ec857c9c56a36821036fe07e4276583127c601a7",
+  "product_id": "1005012217739783",
+  "id": "auto-1005012217739783",
+  "source_title_sha256": "6e0dbecfa96293f22aa446506366899f1f5bcc8c20371c2cecbe0103c40cb0d9",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6baf297cf0654f35bee09a8c89bee6e3R.jpg",
+      "file": "reference-8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1.png",
+      "sha256": "8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1",
+      "original_sha256": "e96430a2506782216b5fd0a13b1cfee9c8e043d6d16805ade8244d868ca7ac21"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S16aff0fdb16c4bb58f2f02ebac65724aj.jpg",
+      "file": "reference-834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0.png",
+      "sha256": "834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0",
+      "original_sha256": "0a05b77cd109f5697835f3154b5d6baf54fcdbe1a0d5603c65c704d3cc684628"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S417c29611bee43408923197274ce7436Y.jpg",
+      "file": "reference-61b02affc6e27ba3efcba43cdcbb210de537db17829028654ab0bb366b9acab3.png",
+      "sha256": "61b02affc6e27ba3efcba43cdcbb210de537db17829028654ab0bb366b9acab3",
+      "original_sha256": "9da9c9e0ac05301640edb1cc61dcf3adca48479936736d09a8e3f0495bb2d290"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa637f100625d4eefb21057e14e5713f0o.jpg",
+      "file": "reference-9c6d37ad56172f6b1ec538d479ed0492cb721eb3ef579ed635384900e554876a.png",
+      "sha256": "9c6d37ad56172f6b1ec538d479ed0492cb721eb3ef579ed635384900e554876a",
+      "original_sha256": "094446d32d1fbc61216f7fb4247ec07af35a27cacc991a2e37acdaf6e013aab7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Seaf3e336e290434083a413260e0298ec0.jpg",
+      "file": "reference-28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac.png",
+      "sha256": "28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac",
+      "original_sha256": "8bfa811e9482508c97b0acfddb50af64552084a531518f223dc8c2c691e6e0f9"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6baf297cf0654f35bee09a8c89bee6e3R.jpg",
+      "file": "reference-8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1.png",
+      "sha256": "8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1",
+      "original_sha256": "e96430a2506782216b5fd0a13b1cfee9c8e043d6d16805ade8244d868ca7ac21",
+      "material_sha256": "afd28e4c1645b723e2fde593157641a8918d2cf0ef3a617e4a3393cdaad53602"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S16aff0fdb16c4bb58f2f02ebac65724aj.jpg",
+      "file": "reference-834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0.png",
+      "sha256": "834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0",
+      "original_sha256": "0a05b77cd109f5697835f3154b5d6baf54fcdbe1a0d5603c65c704d3cc684628",
+      "material_sha256": "1aa7d25195ec84f96bd46752e7474a04831947baf645cd739a86506603fe3ef5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S417c29611bee43408923197274ce7436Y.jpg",
+      "file": "reference-61b02affc6e27ba3efcba43cdcbb210de537db17829028654ab0bb366b9acab3.png",
+      "sha256": "61b02affc6e27ba3efcba43cdcbb210de537db17829028654ab0bb366b9acab3",
+      "original_sha256": "9da9c9e0ac05301640edb1cc61dcf3adca48479936736d09a8e3f0495bb2d290",
+      "material_sha256": "0ab31fa53061375631210440ffc6aa78abe228b478f2820e2fb961fab0bd7e66"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa637f100625d4eefb21057e14e5713f0o.jpg",
+      "file": "reference-9c6d37ad56172f6b1ec538d479ed0492cb721eb3ef579ed635384900e554876a.png",
+      "sha256": "9c6d37ad56172f6b1ec538d479ed0492cb721eb3ef579ed635384900e554876a",
+      "original_sha256": "094446d32d1fbc61216f7fb4247ec07af35a27cacc991a2e37acdaf6e013aab7",
+      "material_sha256": "216c8e10506114b3863796dfece9986e8b4af3c1c691ea0b6c11712850b7a51d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Seaf3e336e290434083a413260e0298ec0.jpg",
+      "file": "reference-28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac.png",
+      "sha256": "28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac",
+      "original_sha256": "8bfa811e9482508c97b0acfddb50af64552084a531518f223dc8c2c691e6e0f9",
+      "material_sha256": "55f32abb98eec2c1ceeb72b93e5bca92b900eb76e0776856686e8866cf1859e3"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product images accurately depict the adjustable dumbbell set and stand matching the title and variant.",
+          "Cutout quality in Image 3 is clean without unwanted halos or residual background artifacts.",
+          "Image 3 provides a distinct view of the dumbbells separated from the stand, ensuring clear product presentation."
+        ]
+      },
+      "source_file": "reference-8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1.png",
+      "source_sha256": "8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S6baf297cf0654f35bee09a8c89bee6e3R.jpg",
+      "original_sha256": "e96430a2506782216b5fd0a13b1cfee9c8e043d6d16805ade8244d868ca7ac21",
+      "output_file": "hero-3d886fa9c14673cd61e8405614438821baff5406dd46c2ca9fcb20667cc87d9b.webp",
+      "image_sha256": "3d886fa9c14673cd61e8405614438821baff5406dd46c2ca9fcb20667cc87d9b",
+      "metrics": {
+        "fg_width": 921,
+        "fg_height": 379,
+        "fg_max_side": 921,
+        "fg_min_side": 379,
+        "upscale_ratio": 0.966,
+        "sharpness": 18.92,
+        "fg_mean_luma": 59.07,
+        "fg_luma_std": 54.13,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.008,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product images accurately depict the adjustable dumbbell set and stand matching the title and variant.",
+          "Cutout quality in Image 3 is clean without unwanted halos or residual background artifacts.",
+          "Image 3 provides a distinct view of the dumbbells separated from the stand, ensuring clear product presentation."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1",
+      "source_title_sha256": "6e0dbecfa96293f22aa446506366899f1f5bcc8c20371c2cecbe0103c40cb0d9",
+      "reviewed_at": 1796911679.131762
+    },
+    {
+      "generation_attempts": {
+        "834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The adjustable dumbbell set and stand are accurately represented with clean cutouts, correct proportions, and no background artifacts or defects."
+        ]
+      },
+      "rejected_images": [
+        "35dbccc6f55f87cfb0d146bcecc9f0416a6764e5b4362b682c0825fcf437e6cf"
+      ],
+      "rejected_sources": [
+        "28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0.png",
+      "source_sha256": "834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S16aff0fdb16c4bb58f2f02ebac65724aj.jpg",
+      "original_sha256": "0a05b77cd109f5697835f3154b5d6baf54fcdbe1a0d5603c65c704d3cc684628",
+      "output_file": "application-0d318904e1e93d2bec31ce732b14631bf1c18229a6c394323f1b3be823866c76.webp",
+      "image_sha256": "0d318904e1e93d2bec31ce732b14631bf1c18229a6c394323f1b3be823866c76",
+      "metrics": {
+        "fg_width": 890,
+        "fg_height": 766,
+        "fg_max_side": 890,
+        "fg_min_side": 766,
+        "upscale_ratio": 1.0,
+        "sharpness": 22.694,
+        "fg_mean_luma": 93.47,
+        "fg_luma_std": 66.4,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.04,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The adjustable dumbbell set and stand are accurately represented with clean cutouts, correct proportions, and no background artifacts or defects."
+        ]
+      },
+      "prior_image_sha256": [
+        "3d886fa9c14673cd61e8405614438821baff5406dd46c2ca9fcb20667cc87d9b"
+      ],
+      "identity_source_sha256": "8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1",
+      "source_title_sha256": "6e0dbecfa96293f22aa446506366899f1f5bcc8c20371c2cecbe0103c40cb0d9",
+      "reviewed_at": 1796911712.306359
+    },
+    {
+      "generation_attempts": {
+        "61b02affc6e27ba3efcba43cdcbb210de537db17829028654ab0bb366b9acab3": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "leftover background debris visible in the cutout between the dumbbell cradles"
+        ],
+        "reasons": [
+          "Image 3 exhibits a cutout defect where unmasked background debris remains trapped between the two dumbbell cradles."
+        ]
+      },
+      "rejected_images": [
+        "35dbccc6f55f87cfb0d146bcecc9f0416a6764e5b4362b682c0825fcf437e6cf"
+      ],
+      "rejected_sources": [
+        "28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac",
+        "61b02affc6e27ba3efcba43cdcbb210de537db17829028654ab0bb366b9acab3"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    }
+  ],
+  "created_at": 1796911656.4885268,
+  "deferrals": 0,
+  "lease_owner": "98cfb11af5444b3ba1258ac7ebacf345",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796998058.666889,
+  "source_version": "cedf3b0ba1a1981c62deffb085e3df4d7bcb3f20e26cbd325ee23777da57e394",
+  "effort_versions": {
+    "cedf3b0ba1a1981c62deffb085e3df4d7bcb3f20e26cbd325ee23777da57e394": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1",
+            "at": 1796911670.7619848,
+            "code": "pending_review",
+            "image_sha256": "3d886fa9c14673cd61e8405614438821baff5406dd46c2ca9fcb20667cc87d9b"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac",
+            "at": 1796911679.2778256,
+            "code": "pending_review",
+            "image_sha256": "35dbccc6f55f87cfb0d146bcecc9f0416a6764e5b4362b682c0825fcf437e6cf"
+          },
+          {
+            "source_sha256": "834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0",
+            "at": 1796911695.1387274,
+            "code": "pending_review",
+            "image_sha256": "0d318904e1e93d2bec31ce732b14631bf1c18229a6c394323f1b3be823866c76"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac",
+            "at": 1796911712.4478674,
+            "code": "pending_review",
+            "image_sha256": "35dbccc6f55f87cfb0d146bcecc9f0416a6764e5b4362b682c0825fcf437e6cf"
+          },
+          {
+            "source_sha256": "61b02affc6e27ba3efcba43cdcbb210de537db17829028654ab0bb366b9acab3",
+            "at": 1796911726.097241,
+            "code": "duplicate_frame"
+          }
+        ],
+        "last_code": "duplicate_frame"
+      }
+    ]
+  },
+  "review_attempts": {
+    "3d886fa9c14673cd61e8405614438821baff5406dd46c2ca9fcb20667cc87d9b": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product images accurately depict the adjustable dumbbell set and stand matching the title and variant.",
+          "Cutout quality in Image 3 is clean without unwanted halos or residual background artifacts.",
+          "Image 3 provides a distinct view of the dumbbells separated from the stand, ensuring clear product presentation."
+        ]
+      }
+    },
+    "35dbccc6f55f87cfb0d146bcecc9f0416a6764e5b4362b682c0825fcf437e6cf": {
+      "opportunities": 2,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "leftover background debris visible in the cutout between the dumbbell cradles"
+        ],
+        "reasons": [
+          "Image 3 exhibits a cutout defect where unmasked background debris remains trapped between the two dumbbell cradles."
+        ]
+      }
+    },
+    "0d318904e1e93d2bec31ce732b14631bf1c18229a6c394323f1b3be823866c76": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The adjustable dumbbell set and stand are accurately represented with clean cutouts, correct proportions, and no background artifacts or defects."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6baf297cf0654f35bee09a8c89bee6e3R.jpg",
+    "file": "reference-8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1.png",
+    "sha256": "8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1",
+    "original_sha256": "e96430a2506782216b5fd0a13b1cfee9c8e043d6d16805ade8244d868ca7ac21"
+  },
+  "gallery_plan": {
+    "source_version": "cedf3b0ba1a1981c62deffb085e3df4d7bcb3f20e26cbd325ee23777da57e394",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Adjustable dumbbell set with dark black cast-iron weight plates, chrome steel knurled handles, dial adjustment mechanism, resting in black cradles on a heavy-duty grey metal H-frame stand.",
+    "cutout_risks": "Dark black weight plates and cradles against dark backgrounds can blend; precise edge detection needed around the metal stand base and dumbbell adjustment mechanism.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete 36KG adjustable dumbbell set with its heavy-duty grey stand on a clean white background, perfect lighting, crisp edges, uncropped.",
+      "application": "Commercial gym lifestyle shot of the adjustable dumbbells resting on their stand, showcasing the chrome handles and weight plates clearly, studio lighting, clean background.",
+      "result": "Close-up studio shot of a single adjustable dumbbell showing the locking mechanism and weight selection dial, resting on its base cradle, solid neutral background, highly detailed."
+    },
+    "by_sha": {
+      "8260f65edc92ca0b86f27d395b9d3403150bd2974f3c1da81ea53a60f46d33e1": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Complete adjustable dumbbell set with stand on wooden floor, clean lifestyle shot."
+      },
+      "834f56ffc975c7c4fe1abffebe7735b3b4d493daa4c267c698cd3128cc8867a0": {
+        "score": 3.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Shows only the stand without the dumbbells, missing main product components."
+      },
+      "61b02affc6e27ba3efcba43cdcbb210de537db17829028654ab0bb366b9acab3": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner with text overlay and marketing graphics."
+      },
+      "9c6d37ad56172f6b1ec538d479ed0492cb721eb3ef579ed635384900e554876a": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Composite multi-panel studio graphic showing multiple views."
+      },
+      "28696b18f21435f678b16910c044e887186c54501599d775b7a48642b9f522ac": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Two adjustable dumbbells in cradles on wooden floor, clear detail."
+      }
+    }
+  },
+  "reason": "duplicate_frame",
+  "terminal": {
+    "code": "duplicate_frame",
+    "source_version": "cedf3b0ba1a1981c62deffb085e3df4d7bcb3f20e26cbd325ee23777da57e394",
+    "details": {
+      "role": "result",
+      "failed_checks": [
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 exhibits a cutout defect where unmasked background debris remains trapped between the two dumbbell cradles."
+      ],
+      "materializations": 2
+    },
+    "at": 1796911734.3723712
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "input_key": "26a9dbd463c43c6b53e48edf61bda2d437181e0eb02d6b26eaae2911fc307ee0",
+  "product_id": "1005010626233530",
+  "id": "auto-1005010626233530",
+  "source_title_sha256": "84d8952accaa65e65a63d86bd35de0a5ca055d43e24a39f0698617a7779377ff",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7e181615e780453292adf5eeae7a3bd9y.jpg",
+      "file": "reference-e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2.png",
+      "sha256": "e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2",
+      "original_sha256": "cf0e954840ecf68ae973bb575fab0b4f069a65581ecd4d8067eb201db41e1350"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7236cb8abd7949c999b44f1508916410n.jpg",
+      "file": "reference-6218fd396b47c1f17b0be227cdc8b87dda8a6258315362567d9608b1fa127e1b.png",
+      "sha256": "6218fd396b47c1f17b0be227cdc8b87dda8a6258315362567d9608b1fa127e1b",
+      "original_sha256": "70c21d32b3833ad873d1dd5a17404531a383baa38f2c3f29d51fc66970404dac"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4813a60d39d240aea6e22b7c18ca2a0et.jpg",
+      "file": "reference-0231992c2eccc23a847934c74896752d48943fa6d24183c2bca8a660d61ebe2a.png",
+      "sha256": "0231992c2eccc23a847934c74896752d48943fa6d24183c2bca8a660d61ebe2a",
+      "original_sha256": "d296bde495259f230ead4f9421d5896b40b6fa06446243157009baef77fe6d8e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9fd091c0b5ba40d8b7618f7da420d0c11.jpg",
+      "file": "reference-39c2c6b959277abaed152aa77b258c6403b0b459d18d3044fc984d6d54a863b1.png",
+      "sha256": "39c2c6b959277abaed152aa77b258c6403b0b459d18d3044fc984d6d54a863b1",
+      "original_sha256": "cbd789971875e2ba73ff243c820dcb3ab6f42300672ab33d9bfa0cf925725bf9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb0d74df4f7e140f6bd4ed423b7664744v.jpg",
+      "file": "reference-d6daee4b4a7a0c81335b63870856b81e31332355c98fd8a085448917a90bfb79.png",
+      "sha256": "d6daee4b4a7a0c81335b63870856b81e31332355c98fd8a085448917a90bfb79",
+      "original_sha256": "0ef6bde12fc6f143010227eafacff449736f956390b0f37023f4bf276aeb1a3a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scc1284097fa04a929ed0e6918759311df.jpg",
+      "file": "reference-b7a9a238e37c3b47ddf6a7cedaea4729640823b5d27eb33c9d66a05a2e6d5e96.png",
+      "sha256": "b7a9a238e37c3b47ddf6a7cedaea4729640823b5d27eb33c9d66a05a2e6d5e96",
+      "original_sha256": "7d0ed4712e65f66bd1fddb35309db7d4fa812cd36adfb5fa9be532c6e5698127"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7e181615e780453292adf5eeae7a3bd9y.jpg",
+      "file": "reference-e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2.png",
+      "sha256": "e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2",
+      "original_sha256": "cf0e954840ecf68ae973bb575fab0b4f069a65581ecd4d8067eb201db41e1350",
+      "material_sha256": "fc912bd74d4f4439e8b2bc9c33be2b5ae75103510e6df4e787f7176eb30d1017"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7236cb8abd7949c999b44f1508916410n.jpg",
+      "file": "reference-6218fd396b47c1f17b0be227cdc8b87dda8a6258315362567d9608b1fa127e1b.png",
+      "sha256": "6218fd396b47c1f17b0be227cdc8b87dda8a6258315362567d9608b1fa127e1b",
+      "original_sha256": "70c21d32b3833ad873d1dd5a17404531a383baa38f2c3f29d51fc66970404dac",
+      "material_sha256": "f167a7c2e9c0b5994f6ebbdcedce45965ca73bad866277a26a6a37c619422a32"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4813a60d39d240aea6e22b7c18ca2a0et.jpg",
+      "file": "reference-0231992c2eccc23a847934c74896752d48943fa6d24183c2bca8a660d61ebe2a.png",
+      "sha256": "0231992c2eccc23a847934c74896752d48943fa6d24183c2bca8a660d61ebe2a",
+      "original_sha256": "d296bde495259f230ead4f9421d5896b40b6fa06446243157009baef77fe6d8e",
+      "material_sha256": "27689883469d1b13a526a895f9aedc8bfbc10c9d1e1d97ac6b3635056bcf1171"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9fd091c0b5ba40d8b7618f7da420d0c11.jpg",
+      "file": "reference-39c2c6b959277abaed152aa77b258c6403b0b459d18d3044fc984d6d54a863b1.png",
+      "sha256": "39c2c6b959277abaed152aa77b258c6403b0b459d18d3044fc984d6d54a863b1",
+      "original_sha256": "cbd789971875e2ba73ff243c820dcb3ab6f42300672ab33d9bfa0cf925725bf9",
+      "material_sha256": "43337284a49572acb5e8985b8f97cdb210a0593f6df433d8ee3b31f44e91209c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb0d74df4f7e140f6bd4ed423b7664744v.jpg",
+      "file": "reference-d6daee4b4a7a0c81335b63870856b81e31332355c98fd8a085448917a90bfb79.png",
+      "sha256": "d6daee4b4a7a0c81335b63870856b81e31332355c98fd8a085448917a90bfb79",
+      "original_sha256": "0ef6bde12fc6f143010227eafacff449736f956390b0f37023f4bf276aeb1a3a",
+      "material_sha256": "82a8a5d7b33fa2944a86a26e7e943f5a6784cb42d25218515b11840b7aee15e2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scc1284097fa04a929ed0e6918759311df.jpg",
+      "file": "reference-b7a9a238e37c3b47ddf6a7cedaea4729640823b5d27eb33c9d66a05a2e6d5e96.png",
+      "sha256": "b7a9a238e37c3b47ddf6a7cedaea4729640823b5d27eb33c9d66a05a2e6d5e96",
+      "original_sha256": "7d0ed4712e65f66bd1fddb35309db7d4fa812cd36adfb5fa9be532c6e5698127",
+      "material_sha256": "d1e6e5f80fc63f2538d07ee363103c259f26f55616491a263ddb295002fc9beb"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as earlier accepted frames."
+        ],
+        "reasons": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as earlier frames, violating the distinctness requirement."
+        ]
+      },
+      "rejected_images": [
+        "ecf1f6318909c045e5bfcc86182bcd5912c4841dca9cc3a5dbd5ef6df1830856"
+      ],
+      "rejected_sources": [
+        "d6daee4b4a7a0c81335b63870856b81e31332355c98fd8a085448917a90bfb79",
+        "e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796911486.3610134,
+  "deferrals": 0,
+  "lease_owner": "087e0d7422844a2f8df4217fa90c2757",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796997889.4486449,
+  "source_version": "86c926aaf92a4d7fa6facd8dd5f3a2ee12a1c4f58dffab467dcbd9312f5349f8",
+  "effort_versions": {
+    "86c926aaf92a4d7fa6facd8dd5f3a2ee12a1c4f58dffab467dcbd9312f5349f8": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2",
+            "at": 1796911499.5183997,
+            "code": "pending_review",
+            "image_sha256": "ecf1f6318909c045e5bfcc86182bcd5912c4841dca9cc3a5dbd5ef6df1830856"
+          },
+          {
+            "source_sha256": "d6daee4b4a7a0c81335b63870856b81e31332355c98fd8a085448917a90bfb79",
+            "at": 1796911579.629889,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "ecf1f6318909c045e5bfcc86182bcd5912c4841dca9cc3a5dbd5ef6df1830856": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as earlier accepted frames."
+        ],
+        "reasons": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as earlier frames, violating the distinctness requirement."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7e181615e780453292adf5eeae7a3bd9y.jpg",
+    "file": "reference-e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2.png",
+    "sha256": "e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2",
+    "original_sha256": "cf0e954840ecf68ae973bb575fab0b4f069a65581ecd4d8067eb201db41e1350"
+  },
+  "gallery_plan": {
+    "source_version": "86c926aaf92a4d7fa6facd8dd5f3a2ee12a1c4f58dffab467dcbd9312f5349f8",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Luxury 4D massage chair featuring a dark charcoal-grey outer housing, black premium leather upholstery, gold-accented side panels, attached touchscreen control tablet on left armrest, and integrated footrest massage unit.",
+    "cutout_risks": "Attached touchscreen tablet arm, thin gold trim lines, and dark textured leather surfaces requiring careful edge definition against white backgrounds.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of the complete luxury dark grey 4D massage chair with gold accents and attached touchscreen controller, angled view on a pristine white seamless background, ultra-detailed texture",
+      "application": "A wellness scene showing the complete dark grey luxury massage chair in a modern executive office setting, fully upright, professional soft lighting, clean environment, no text or overlays.",
+      "result": "High-end commercial product shot of the complete dark grey massage chair in zero-gravity reclined position on a clean neutral studio floor, premium lighting highlighting leather and gold trim."
+    },
+    "by_sha": {
+      "e662ef35a618497d0307bac68b312ca45f61f6c629aab4816a9a5f16c547f1d2": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot of primary variant, perfect for hero role."
+      },
+      "6218fd396b47c1f17b0be227cdc8b87dda8a6258315362567d9608b1fa127e1b": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Diagrammatic feature overlay with English text, unsuitable for clean cutout."
+      },
+      "0231992c2eccc23a847934c74896752d48943fa6d24183c2bca8a660d61ebe2a": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature spec banner with text overlay, unsuitable for cutout."
+      },
+      "39c2c6b959277abaed152aa77b258c6403b0b459d18d3044fc984d6d54a863b1": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature diagram with text callouts and graphics, not a clean product photo."
+      },
+      "d6daee4b4a7a0c81335b63870856b81e31332355c98fd8a085448917a90bfb79": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Lifestyle scene showing multiple chairs including a different color variant."
+      },
+      "b7a9a238e37c3b47ddf6a7cedaea4729640823b5d27eb33c9d66a05a2e6d5e96": {
+        "score": 3.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Studio shot of a different color variant (white housing) compared to primary dark variant."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "86c926aaf92a4d7fa6facd8dd5f3a2ee12a1c4f58dffab467dcbd9312f5349f8",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 repeats the exact same camera angle, silhouette, and pose as earlier frames, violating the distinctness requirement."
+      ],
+      "materializations": 2
+    },
+    "at": 1796911579.6318343
+  }
+}
