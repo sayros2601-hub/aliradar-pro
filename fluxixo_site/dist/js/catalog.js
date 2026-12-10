@@ -5,6 +5,189 @@ window.MIRA_CATALOG = {
   "tagline": "Находки с другой стороны",
   "products": [
     {
+      "id": "auto-1005012856562270",
+      "name": "Тент на крышу для путешествий по бездорожью",
+      "headline": [
+        "Легкий тент",
+        "4 человека"
+      ],
+      "description": "Тент на крышу для путешествий по бездорожью предназначен для установки на крышу автомобиля и обеспечивает комфортное и безопасное место для отдыха. Он рассчитан на 4 человека и имеет жесткий верхний слой, который защищает от непогоды. Перед покупкой необходимо проверить совместимость тента с вашим автомобилем и убедиться, что он соответствует вашим потребностям.",
+      "category": "На природе",
+      "image": "assets/images/auto-1005012856562270.webp",
+      "original": "assets/originals/auto-1005012856562270.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c3nn0VAv",
+      "sourceUrl": "https://www.aliexpress.com/item/1005012856562270.html",
+      "sourceProductId": "1005012856562270",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005012856562270.html",
+      "sourceTitle": "Off Road Ultra Light Hard Shell Rooftop Tent, 4 Person Foldable Vehicle Camping Shelter",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/S9ba996bb438a45728f4fcff5b46e4d89r.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "IL",
+      "sourceTask": "ai_rare_rooftop_shelter",
+      "demo": false,
+      "theme": "blue",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Тент на крышу для путешествий по бездорожью предназначен для установки на крышу автомобиля и обеспечивает комфортное и безопасное место для отдыха. Он рассчитан на 4 человека и имеет жесткий верхний слой, который защищает от непогоды. Перед покупкой необходимо проверить совместимость тента с вашим автомобилем и убедиться, что он соответствует вашим потребностям.",
+      "facts": [],
+      "availableMarkets": [
+        "RU",
+        "MX",
+        "IL"
+      ],
+      "presearchStatus": {
+        "checked": false,
+        "status": "not_run",
+        "saturated": false
+      },
+      "sourceShopId": "1105763782",
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005012856562270",
+        "source_title_sha256": "854c085c246bfeb9420f4c0bcd1a0b0f660d077d91732da92fbab49e093a1123",
+        "identity_source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+        "identity_source_asset": "assets/originals/auto-1005012856562270-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "18f9c9ae2c1cd5145f85f349899c7d71b8d7ac9f3232b335617d4ddd7b270d3c",
+            "image_sha256": "e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S9ba996bb438a45728f4fcff5b46e4d89r.jpg",
+            "source_asset": "assets/originals/auto-1005012856562270-review-1.png",
+            "output_asset": "assets/images/auto-1005012856562270.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "The product accurately matches the requested off-road hard shell rooftop tent variant.",
+                "Image 1 shows the tent deployed with the ladder and person.",
+                "Image 2 provides the supporting pose reference showing the hard shell closed on the vehicle roof.",
+                "Image 3 serves as a clean hero cutout on the pastel blue backdrop without any cutout flaws or defects."
+              ]
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "3423706587ea5fd1c54a8c04fc1670c8fd6f904f24477f688c0bfea3a213b83c",
+            "image_sha256": "e1c237ce9852ec4265f9db88868147d8a08fb6b72bc407e619cac2fcabccd359",
+            "prior_image_sha256": [
+              "e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f"
+            ],
+            "identity_source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S718afdf2f1564e96bee1b0fcbbfcfcdfq.jpg",
+            "source_asset": "assets/originals/auto-1005012856562270-review-2.png",
+            "output_asset": "assets/images/auto-1005012856562270-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+            "image_sha256": "d665eb35167fc130754781969d21737ce4a06dde1ed69011bac14897e2c8e492",
+            "prior_image_sha256": [
+              "e9a1a71f96bea7a31d474c6bf441ea63517b1f8385bca47f0c687f056f25c68f",
+              "e1c237ce9852ec4265f9db88868147d8a08fb6b72bc407e619cac2fcabccd359"
+            ],
+            "identity_source_sha256": "ae17300001b1ae709ed0c50ea60dc7922499504756aae20e570a1750a94eb133",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S252748e2245e41c1af9c689b1a8c8baal.jpg",
+            "source_asset": "assets/originals/auto-1005012856562270-review-3.png",
+            "output_asset": "assets/images/auto-1005012856562270-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005012856562270-v2.webp",
+        "assets/images/auto-1005012856562270-v3.webp"
+      ],
+      "sourceImageSha256": "ee56d276e8d3e3f89b08037121e8d934305cf5f1466e62b56796a4689545fa60",
+      "sourcePixelSha256": "bd1a4f335f663b91d147af4bd9c00752f5229e339596090699f65e1bca57a47f",
+      "imageDhash": "51375b593b1b934f",
+      "imageAhash": "9080210989c9ebff",
+      "imageAspect": "1.84",
+      "sourceImageDhash": "496b515b1b9b4eb0",
+      "sourceImageAhash": "2521800081e3ffff",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 791,
+        "fg_height": 429,
+        "fg_max_side": 791,
+        "fg_min_side": 429,
+        "upscale_ratio": 1.125,
+        "sharpness": 15.843,
+        "fg_mean_luma": 77.86,
+        "fg_luma_std": 48.25,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.023,
+        "reasons": []
+      },
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "96653e1e4d6deee4ea2382390c0bc6af3ae24bdd73d62b7d85383ebc35324b40",
+            "checked_at": 1796911924.8765018
+          },
+          "en": {
+            "sha256": "bfe68b19c1f42f2e0d07e8015f57eddbdb2e9cd6b1e6fc71ebecd78861137069",
+            "checked_at": 1796911927.3434248
+          },
+          "pt": {
+            "sha256": "6849bfe01aebbea8ff6162d40f90c0560d4b195e335336261fe1bd5670b8fd35",
+            "checked_at": 1796911928.1757338
+          },
+          "es": {
+            "sha256": "5e60961fd1c9d786b0b02bd5f62da746f8f67c088cdf3831c6bd62c1f05c2860",
+            "checked_at": 1796911930.6991587
+          },
+          "fr": {
+            "sha256": "1f21dfc6f9e4588908f1ad7495d608076f903752814446ff932292790c816714",
+            "checked_at": 1796911932.1068273
+          },
+          "he": {
+            "sha256": "dae7bf1a32dcfa2ab73264511d6a431a750d3a18839c62c94b8ca50b3b1edf88",
+            "checked_at": 1796911934.8857608
+          }
+        }
+      }
+    },
+    {
       "id": "auto-1005010745936074",
       "name": "Ультразвуковой скрабер для глубокой чистки лица",
       "headline": [

@@ -8274,5 +8274,67 @@
         "השוו בתיאור המוכר ב־AliExpress אילו מצבי עבודה מוצגים על הצג הדיגיטלי וכיצד מנקים את הלהב בלי להרטיב את הגוף."
       ]
     }
+  },
+  "auto-1005012856562270": {
+    "ru": {
+      "who": "Автолюбители и искатели приключений на бездорожье, которым необходима складная четырехместная палатка на крышу автомобиля с жестким корпусом для комфортного кемпинга и ночевок на природе.",
+      "skip": "Тем, у кого нет подходящего автомобиля для установки багажных систем на крышу, либо тем, кто ищет традиционные наземные кемпинговые палатки для пеших походов.",
+      "compare": "В отличие от стандартных мягких тентов и палаток для земли, эта модель с жестким корпусом быстрее раскладывается и лучше защищает от непогоды на бездорожье.",
+      "check": [
+        "Убедитесь в совместимости габаритов жесткого корпуса с вашим автомобильным багажником.",
+        "Проверьте комплект поставки складной палатки и наличие всех крепежных элементов.",
+        "Ознакомьтесь с инструкцией по установке кемпингового укрытия на крышу машины."
+      ]
+    },
+    "en": {
+      "who": "Overlanding enthusiasts and outdoor adventurers needing a spacious four-person vehicle shelter featuring a durable hard shell design for cross-country road trips.",
+      "skip": "Campers who prefer ground-level setups, backpackers traveling on foot, or motorists whose vehicles lack compatible roof rack weight capacities.",
+      "compare": "Unlike traditional fabric ground tents or soft-shell vehicle covers, this hard-top shelter offers rapid deployment and enhanced protection against harsh weather elements.",
+      "check": [
+        "Verify vehicle roof rack compatibility and weight limits before attempting installation.",
+        "Check the complete package contents to ensure all mounting hardware is included.",
+        "Review dimensions and folding mechanisms to confirm proper fit on your automobile."
+      ]
+    },
+    "pt": {
+      "who": "Aventureiros e entusiastas de off-road que buscam uma barraca de teto rígida e leve para quatro pessoas, ideal para acampamentos e viagens de carro.",
+      "skip": "Quem prefere acampar no chão tradicionalmente, viaja a pé ou possui veículos sem suporte adequado para bagageiros de teto pesados.",
+      "compare": "Diferente de tendas de lona flexíveis ou abrigos de solo comuns, este modelo com estrutura rígida proporciona montagem ágil e maior durabilidade na estrada.",
+      "check": [
+        "Confirme se o bagageiro do seu carro suporta o peso e as dimensões da barraca.",
+        "Verifique todos os itens incluídos no pacote de montagem e fixação veicular.",
+        "Analise as instruções de dobramento para garantir uma instalação segura no veículo."
+      ]
+    },
+    "es": {
+      "who": "Aventureros y entusiastas del off-road que buscan un refugio rígido y ligero para cuatro personas, ideal para acampar sobre tu vehículo durante trayectos largos.",
+      "skip": "Quienes prefieren acampar directamente en el suelo, viajan a pie o tienen automóviles sin sistemas de portaequipajes compatibles con este peso.",
+      "compare": "A diferencia de las casas de campaña tradicionales de tela o lonas flexibles, este modelo con cubierta rígida ofrece mayor protección y despliegue rápido.",
+      "check": [
+        "Verifica la compatibilidad de las dimensiones con el sistema de carga de tu auto.",
+        "Revisa los elementos incluidos en el empaque para asegurar una instalación correcta.",
+        "Confirma las especificaciones de peso y el mecanismo de plegado antes de salir."
+      ]
+    },
+    "fr": {
+      "who": "Passionnés d’aventure et de hors-piste recherchant un abri de toit rigide et ultra léger pour quatre personnes, parfait pour camper confortablement sur un véhicule.",
+      "skip": "Campeurs préférant les tentes de sol traditionnelles, randonneurs pédestres ou automobilistes dont la voiture n’est pas équipée de barres de toit compatibles.",
+      "compare": "Contrairement aux tentes souples classiques ou aux abris au sol, ce modèle à coque rigide assure un déploiement rapide et une protection accrue en vadrouille.",
+      "check": [
+        "Vérifiez la compatibilité des barres de toit et la capacité de charge de votre véhicule.",
+        "Examinez le contenu complet du colis pour vous assurer de la présence des fixations.",
+        "Consultez les dimensions pliées pour confirmer l’ajustement correct sur votre voiture."
+      ]
+    },
+    "he": {
+      "who": "חובבי טיולי שטח וקמפינג המחפשים אוהל גג קשיח וקל משקל המותאם לארבעה אנשים ומספק פתרון לינה נוח ומהיר על גבי הרכב.",
+      "skip": "מטיילים המעדיפים אוהלי קרקע מסורתיים, תרמילאים ההולכים ברגל, או בעלי כלי רכב חסרי מסילות גג המתאימות לנשיאת משקל מסוג זה.",
+      "compare": "בניגוד לאוהלי בד רגילים או כיסויים גמישים לקרקע, דגם זה בעל המעטפת הקשיחה מבטיח פתיחה מהירה והגנה משופרת מפני פגעי מזג האוויר בדרכים.",
+      "check": [
+        "בדקו את התאמת מידות האוהל למערכת נשאי הגג של הרכב שלכם.",
+        "ודאו שכל אביזרי ההתקנה והחיבור הנדרשים כלולים בערכת המשלוח המקורית.",
+        "השוו את נתוני המשקל והקיפול כדי לוודא התאמה מלאה לרכב."
+      ]
+    }
   }
 }
