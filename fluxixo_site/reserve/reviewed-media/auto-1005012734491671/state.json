@@ -1,0 +1,296 @@
+{
+  "input_key": "5467aaab77db12b4dfb2d0d9c24029a90ce8c4fa885e6ff8ca63c3d9a97bd361",
+  "product_id": "1005012734491671",
+  "id": "auto-1005012734491671",
+  "source_title_sha256": "9342a09ac96c1ea923f26ac2a96c9f094f2697ab29a503d552c7649b6d01617f",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1d7496c039f54a4a8ddc695bbd7446840.png",
+      "file": "reference-57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f.png",
+      "sha256": "57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f",
+      "original_sha256": "3c46c9b7610102f97f731edb9591de528ccdd4fbff7f02516242c6126137bade"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd4553ac8cd154cf5854be5605aa2de8b0.jpg",
+      "file": "reference-11a12d988ea7e1fd97f7643a59ec39828c6b5bda74b13b9fa197bf3209e4de9a.png",
+      "sha256": "11a12d988ea7e1fd97f7643a59ec39828c6b5bda74b13b9fa197bf3209e4de9a",
+      "original_sha256": "f57ca597b94fd5eb7df8710c4b86b979209e603a9d6e80918cdec59c65b17a20"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sac68f506d297406abf5513ca4c3abf12O.jpg",
+      "file": "reference-fd295730fd3775f7a29d90fd075178c1523a214c0e46617b3fa02914c7078e2a.png",
+      "sha256": "fd295730fd3775f7a29d90fd075178c1523a214c0e46617b3fa02914c7078e2a",
+      "original_sha256": "dc771366329d746f7af7021d57346ef235a7d0bb36d8f202ea5226557234dbbd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S30d5452229c34044a25d756f7de14b9fU.jpg",
+      "file": "reference-4fab47cb7691394fbbfc8787b6bde7e89af3c12482c509c6edeb76e1f2f58063.png",
+      "sha256": "4fab47cb7691394fbbfc8787b6bde7e89af3c12482c509c6edeb76e1f2f58063",
+      "original_sha256": "988f0ed5f30191c6490e7cfafb14703172a06e99de1db8256f23ef1125770d7b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9bfaf12f5084f06bdd4e6ebe867f632Y.jpg",
+      "file": "reference-945af245e8649ccf445e2012f263a4fb8385c2869fce25a46eb311e0e5facb0e.png",
+      "sha256": "945af245e8649ccf445e2012f263a4fb8385c2869fce25a46eb311e0e5facb0e",
+      "original_sha256": "1ae4531bddca29ee45d59fa2412166160d80ddefbcc2e620608e16e8c4493971"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7738c6a919e54f02a5d538412711b554n.jpg",
+      "file": "reference-6e8cdc27a6bdc8c446433c560ad32da59d74ab17781b759f45edd10e6b6af0ee.png",
+      "sha256": "6e8cdc27a6bdc8c446433c560ad32da59d74ab17781b759f45edd10e6b6af0ee",
+      "original_sha256": "6f4289c3c602cbb525117cfe0135f52dfc2beab04942e0bd3acb1ff19a91a845"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1d7496c039f54a4a8ddc695bbd7446840.png",
+      "file": "reference-57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f.png",
+      "sha256": "57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f",
+      "original_sha256": "3c46c9b7610102f97f731edb9591de528ccdd4fbff7f02516242c6126137bade",
+      "material_sha256": "a289b29e7660654b533c10f87e3daae55d90c6c66d2c4062fbc78fcefbdcfe23"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd4553ac8cd154cf5854be5605aa2de8b0.jpg",
+      "file": "reference-11a12d988ea7e1fd97f7643a59ec39828c6b5bda74b13b9fa197bf3209e4de9a.png",
+      "sha256": "11a12d988ea7e1fd97f7643a59ec39828c6b5bda74b13b9fa197bf3209e4de9a",
+      "original_sha256": "f57ca597b94fd5eb7df8710c4b86b979209e603a9d6e80918cdec59c65b17a20",
+      "material_sha256": "8edef1b56eb14b97c1a54b5cd6d22350f173235146964802a6816a3ae1baa68b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sac68f506d297406abf5513ca4c3abf12O.jpg",
+      "file": "reference-fd295730fd3775f7a29d90fd075178c1523a214c0e46617b3fa02914c7078e2a.png",
+      "sha256": "fd295730fd3775f7a29d90fd075178c1523a214c0e46617b3fa02914c7078e2a",
+      "original_sha256": "dc771366329d746f7af7021d57346ef235a7d0bb36d8f202ea5226557234dbbd",
+      "material_sha256": "305deeec558fc856b5f9d67d2ebdd1509b57f57e9a87cfceab5e3fa608244ce1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S30d5452229c34044a25d756f7de14b9fU.jpg",
+      "file": "reference-4fab47cb7691394fbbfc8787b6bde7e89af3c12482c509c6edeb76e1f2f58063.png",
+      "sha256": "4fab47cb7691394fbbfc8787b6bde7e89af3c12482c509c6edeb76e1f2f58063",
+      "original_sha256": "988f0ed5f30191c6490e7cfafb14703172a06e99de1db8256f23ef1125770d7b",
+      "material_sha256": "dd93609750a27ce93e5f0ae0fac2161f0a08dcd107e023900daca6bccc881ce1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9bfaf12f5084f06bdd4e6ebe867f632Y.jpg",
+      "file": "reference-945af245e8649ccf445e2012f263a4fb8385c2869fce25a46eb311e0e5facb0e.png",
+      "sha256": "945af245e8649ccf445e2012f263a4fb8385c2869fce25a46eb311e0e5facb0e",
+      "original_sha256": "1ae4531bddca29ee45d59fa2412166160d80ddefbcc2e620608e16e8c4493971",
+      "material_sha256": "1b424de7ea999a9ee00a58eb5d2c1736ac5f0a5a40d35790d21612add6dc89e5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7738c6a919e54f02a5d538412711b554n.jpg",
+      "file": "reference-6e8cdc27a6bdc8c446433c560ad32da59d74ab17781b759f45edd10e6b6af0ee.png",
+      "sha256": "6e8cdc27a6bdc8c446433c560ad32da59d74ab17781b759f45edd10e6b6af0ee",
+      "original_sha256": "6f4289c3c602cbb525117cfe0135f52dfc2beab04942e0bd3acb1ff19a91a845",
+      "material_sha256": "26b5422284b6f4c0f38b8ea562f00e15b065559136cca811c2be96a103b8a5db"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "fd295730fd3775f7a29d90fd075178c1523a214c0e46617b3fa02914c7078e2a": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the same camera angle, silhouette or pose as Image 2."
+        ],
+        "reasons": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as the earlier accepted frame (Image 2), failing the distinct frame requirement."
+        ]
+      },
+      "rejected_images": [
+        "9821252124a72ee6eb166bf4c5fb72c314b72340c16b3e9236827f37aa2a2d76",
+        "38d6144b578db3e297631655917e2cab7e4e3523d21631a8064a28888a6e3419"
+      ],
+      "rejected_sources": [
+        "57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f",
+        "fd295730fd3775f7a29d90fd075178c1523a214c0e46617b3fa02914c7078e2a"
+      ],
+      "feedback": "Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796902430.587801,
+  "deferrals": 0,
+  "lease_owner": "617af001abc349df9516478f0c53e242",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796988832.8051403,
+  "source_version": "cca88b30711ac8908f19e747742fa67c802659218060989af3dabc42bcdda080",
+  "effort_versions": {
+    "cca88b30711ac8908f19e747742fa67c802659218060989af3dabc42bcdda080": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f",
+            "at": 1796902458.0578551,
+            "code": "pending_review",
+            "image_sha256": "9821252124a72ee6eb166bf4c5fb72c314b72340c16b3e9236827f37aa2a2d76"
+          },
+          {
+            "source_sha256": "fd295730fd3775f7a29d90fd075178c1523a214c0e46617b3fa02914c7078e2a",
+            "at": 1796902525.8646572,
+            "code": "pending_review",
+            "image_sha256": "38d6144b578db3e297631655917e2cab7e4e3523d21631a8064a28888a6e3419"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "9821252124a72ee6eb166bf4c5fb72c314b72340c16b3e9236827f37aa2a2d76": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Contains seller promotional text and certification logos",
+          "Image 3 repeats the identical camera angle, silhouette, and pose as earlier frames"
+        ],
+        "reasons": [
+          "Images 1 and 2 contain seller promotional text, watermarks, and external certificates/logos.",
+          "Image 3 repeats the same product pose and angle as Image 1 and 2 without providing a distinct perspective or functional detail."
+        ]
+      }
+    },
+    "38d6144b578db3e297631655917e2cab7e4e3523d21631a8064a28888a6e3419": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the same camera angle, silhouette or pose as Image 2."
+        ],
+        "reasons": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as the earlier accepted frame (Image 2), failing the distinct frame requirement."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1d7496c039f54a4a8ddc695bbd7446840.png",
+    "file": "reference-57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f.png",
+    "sha256": "57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f",
+    "original_sha256": "3c46c9b7610102f97f731edb9591de528ccdd4fbff7f02516242c6126137bade"
+  },
+  "gallery_plan": {
+    "source_version": "cca88b30711ac8908f19e747742fa67c802659218060989af3dabc42bcdda080",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Desktop CNC router machine with white powder-coated metal frame, vibrant blue accent panels and gantry housing, silver aluminum T-slot work table, black flexible cable drag chain, and spindle motor assembly.",
+    "cutout_risks": "White frame components against pure white background require precise edge detection; thin cable chain and lamp arm need careful masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete desktop CNC router machine with white and blue metal frame, silver table, and gantry spindle, isolated on a clean white background, commercial lighting.",
+      "application": "Studio shot of the complete desktop CNC router machine with white and blue frame actively carving a PVC wood panel on its silver table, clean lighting, white background.",
+      "result": "Studio product shot of the complete desktop CNC router machine with white and blue frame and finished precision aluminum carved part on the table, clean lighting, white background."
+    },
+    "by_sha": {
+      "57d1663652d9b8f449201f6795a7b056e507cf14a50284e9272c538977476a1f": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white studio background and complete product view, slight text overlays."
+      },
+      "11a12d988ea7e1fd97f7643a59ec39828c6b5bda74b13b9fa197bf3209e4de9a": {
+        "score": 6.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Redundant angle very similar to image 0 with text overlays."
+      },
+      "fd295730fd3775f7a29d90fd075178c1523a214c0e46617b3fa02914c7078e2a": {
+        "score": 6.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Shows machine with accessory tub on bed, white studio background with text overlays."
+      },
+      "4fab47cb7691394fbbfc8787b6bde7e89af3c12482c509c6edeb76e1f2f58063": {
+        "score": 6.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Redundant front angle with text overlays."
+      },
+      "945af245e8649ccf445e2012f263a4fb8385c2869fce25a46eb311e0e5facb0e": {
+        "score": 6.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Clear front-angled view of the CNC router with white studio background and text overlays."
+      },
+      "6e8cdc27a6bdc8c446433c560ad32da59d74ab17781b759f45edd10e6b6af0ee": {
+        "score": 5.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Redundant angle with slightly different text overlay."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "cca88b30711ac8908f19e747742fa67c802659218060989af3dabc42bcdda080",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 repeats the exact same camera angle, silhouette, and pose as the earlier accepted frame (Image 2), failing the distinct frame requirement."
+      ],
+      "materializations": 2
+    },
+    "at": 1796902544.3734915
+  }
+}

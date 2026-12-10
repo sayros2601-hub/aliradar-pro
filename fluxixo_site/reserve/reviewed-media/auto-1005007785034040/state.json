@@ -1,0 +1,275 @@
+{
+  "input_key": "8ed94c1e00b0e624a4c445bea94b4e6dc8995db19804994b998e9b6409dfe317",
+  "product_id": "1005007785034040",
+  "id": "auto-1005007785034040",
+  "source_title_sha256": "fa6d67d51db7a07055389ef39e41ad38cf0d12577a30b1ccb7bb7dbea606a58c",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2c1145950b02480d8398146ea583c64fz.jpg",
+      "file": "reference-12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a.png",
+      "sha256": "12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a",
+      "original_sha256": "9b116dbe6975473422f7d9e28cf44d6943787f9ccb96622ed8fbec24b5b53c51"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S99c30a0207c044ceaba86edc56adb39fA.jpg",
+      "file": "reference-18d9c069ed931b768ed3f8a8992a6d08ed8002893ef6fb1c0648ea50f5be3141.png",
+      "sha256": "18d9c069ed931b768ed3f8a8992a6d08ed8002893ef6fb1c0648ea50f5be3141",
+      "original_sha256": "dde52cba256c946897b739512cb90810716e3e8e14b0129ce4f4b9cfef2d9024"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S51ec5b061b6d44148756406004cc2dcem.jpg",
+      "file": "reference-e37a4f0beced2b20b1da01558a26c8261f8436ffc5c23d26f180fa05b2a00720.png",
+      "sha256": "e37a4f0beced2b20b1da01558a26c8261f8436ffc5c23d26f180fa05b2a00720",
+      "original_sha256": "d82c06cb80e6594b0df62caf65074d73a66608133e7fc89c07199611cb9a8752"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Safa45ce191a6446185be1db07f7432f2k.jpg",
+      "file": "reference-7b581d0ffaf1c829675d7c4531a588c4a95157f1843b8d0ec93671214eae4a21.png",
+      "sha256": "7b581d0ffaf1c829675d7c4531a588c4a95157f1843b8d0ec93671214eae4a21",
+      "original_sha256": "846070444cef20cd9f6b5431dbb3ea6ec2fa1b3466aee23b8367402345885611"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1efe0dfcb6cd41a1b8247f393d9f40bea.jpg",
+      "file": "reference-9c7dfe716129c6bc5ef160e2e96af71eee5a4d6f0af24358860d5577e5155e88.png",
+      "sha256": "9c7dfe716129c6bc5ef160e2e96af71eee5a4d6f0af24358860d5577e5155e88",
+      "original_sha256": "daa036bf639138f6beea311428a99198a37a6a9b507798cbbf07505df6836e83"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scbff8705cdeb4f9da7f9e366beb299911.jpg",
+      "file": "reference-5361e5abf2827391a1f48a467ac9c1bcc157590890090274af354e8bb047f80c.png",
+      "sha256": "5361e5abf2827391a1f48a467ac9c1bcc157590890090274af354e8bb047f80c",
+      "original_sha256": "e65b11e5356693be2650972bc4f5891fb8433609d8d61ca8d2b01598664a72ea"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2c1145950b02480d8398146ea583c64fz.jpg",
+      "file": "reference-12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a.png",
+      "sha256": "12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a",
+      "original_sha256": "9b116dbe6975473422f7d9e28cf44d6943787f9ccb96622ed8fbec24b5b53c51",
+      "material_sha256": "25e2455a067cb17a144aa5b1ff5d2d721f9888938607a59df459deb8159b071b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S99c30a0207c044ceaba86edc56adb39fA.jpg",
+      "file": "reference-18d9c069ed931b768ed3f8a8992a6d08ed8002893ef6fb1c0648ea50f5be3141.png",
+      "sha256": "18d9c069ed931b768ed3f8a8992a6d08ed8002893ef6fb1c0648ea50f5be3141",
+      "original_sha256": "dde52cba256c946897b739512cb90810716e3e8e14b0129ce4f4b9cfef2d9024",
+      "material_sha256": "482bbc72ed7bff688acddbe4ba5c93de8e30d2db275719e564d8f0a59086fdda"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S51ec5b061b6d44148756406004cc2dcem.jpg",
+      "file": "reference-e37a4f0beced2b20b1da01558a26c8261f8436ffc5c23d26f180fa05b2a00720.png",
+      "sha256": "e37a4f0beced2b20b1da01558a26c8261f8436ffc5c23d26f180fa05b2a00720",
+      "original_sha256": "d82c06cb80e6594b0df62caf65074d73a66608133e7fc89c07199611cb9a8752",
+      "material_sha256": "be811317b6a05796dbede135ae25362993042c721148a50c2d312c97fe35f496"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Safa45ce191a6446185be1db07f7432f2k.jpg",
+      "file": "reference-7b581d0ffaf1c829675d7c4531a588c4a95157f1843b8d0ec93671214eae4a21.png",
+      "sha256": "7b581d0ffaf1c829675d7c4531a588c4a95157f1843b8d0ec93671214eae4a21",
+      "original_sha256": "846070444cef20cd9f6b5431dbb3ea6ec2fa1b3466aee23b8367402345885611",
+      "material_sha256": "c2411e520f493f96ab74da598031cae74c807288cbc61ddbd8dc80b1c8593812"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1efe0dfcb6cd41a1b8247f393d9f40bea.jpg",
+      "file": "reference-9c7dfe716129c6bc5ef160e2e96af71eee5a4d6f0af24358860d5577e5155e88.png",
+      "sha256": "9c7dfe716129c6bc5ef160e2e96af71eee5a4d6f0af24358860d5577e5155e88",
+      "original_sha256": "daa036bf639138f6beea311428a99198a37a6a9b507798cbbf07505df6836e83",
+      "material_sha256": "8022a966592265e8c2533f7114591b18f4e312db4fe8de3d31ac2e756dc0dc93"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scbff8705cdeb4f9da7f9e366beb299911.jpg",
+      "file": "reference-5361e5abf2827391a1f48a467ac9c1bcc157590890090274af354e8bb047f80c.png",
+      "sha256": "5361e5abf2827391a1f48a467ac9c1bcc157590890090274af354e8bb047f80c",
+      "original_sha256": "e65b11e5356693be2650972bc4f5891fb8433609d8d61ca8d2b01598664a72ea",
+      "material_sha256": "c835e9108b4a743d9157be015a41d64f29b98f4abcf6a2ebf7c13b2a0aee108a"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 2.",
+          "Dirty grey studio floor shadow smudges remain attached below the base in Image 3."
+        ],
+        "reasons": [
+          "Image 3 fails distinctness by duplicating the camera angle, silhouette, and pose of Image 2.",
+          "Image 3 contains residual floor shadow smudges attached below the base."
+        ]
+      },
+      "rejected_images": [
+        "75107a7eeac6cddd8bd9f5323ba70ea4487ea5a8dde1d930c7f4c55971caa32b"
+      ],
+      "rejected_sources": [
+        "12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a",
+        "e37a4f0beced2b20b1da01558a26c8261f8436ffc5c23d26f180fa05b2a00720"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796903003.3960147,
+  "deferrals": 0,
+  "lease_owner": "d8e292d033ec4bdc87820252ffc617b0",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796989404.676039,
+  "source_version": "f2f0f088bddffc188ed1f75e670afcb54011ea93a34bc623e92178b4d734c00d",
+  "effort_versions": {
+    "f2f0f088bddffc188ed1f75e670afcb54011ea93a34bc623e92178b4d734c00d": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "e37a4f0beced2b20b1da01558a26c8261f8436ffc5c23d26f180fa05b2a00720",
+            "at": 1796903027.0396872,
+            "code": "pending_review",
+            "image_sha256": "75107a7eeac6cddd8bd9f5323ba70ea4487ea5a8dde1d930c7f4c55971caa32b"
+          },
+          {
+            "source_sha256": "12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a",
+            "at": 1796903035.8204703,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "75107a7eeac6cddd8bd9f5323ba70ea4487ea5a8dde1d930c7f4c55971caa32b": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 2.",
+          "Dirty grey studio floor shadow smudges remain attached below the base in Image 3."
+        ],
+        "reasons": [
+          "Image 3 fails distinctness by duplicating the camera angle, silhouette, and pose of Image 2.",
+          "Image 3 contains residual floor shadow smudges attached below the base."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2c1145950b02480d8398146ea583c64fz.jpg",
+    "file": "reference-12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a.png",
+    "sha256": "12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a",
+    "original_sha256": "9b116dbe6975473422f7d9e28cf44d6943787f9ccb96622ed8fbec24b5b53c51"
+  },
+  "gallery_plan": {
+    "source_version": "f2f0f088bddffc188ed1f75e670afcb54011ea93a34bc623e92178b4d734c00d",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Compact white plastic ultrasonic dental scaler unit with rounded housing, dark circular digital control panel labeled 'VET-2', connected grey silicone hose, and matching white slim dental handpiece with metal tip.",
+    "cutout_risks": "White plastic housing blends into pure white backgrounds; thin grey silicone cables, fine metal scaler tips, and small buttons require careful edge isolation.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a dental ultrasonic scaler with a rounded white plastic housing, dark circular control panel, and connected white handpiece, cleanly isolated on a pure white background.",
+      "application": "Professional studio shot of the dental ultrasonic scaler unit showing its rear panel with water connection valve and power port on a clean white background.",
+      "result": "Professional studio macro photography of the dental ultrasonic scaler handpiece with a fine metal scaling tip and LED light ring, set on a clean white background."
+    },
+    "by_sha": {
+      "12d7d819174be8c49fb223926ab364c75a7361213d34e25bf7a2b45dd058358a": {
+        "score": 7.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Primary product reference showing main unit and handpiece clearly, despite text overlay and small insets."
+      },
+      "18d9c069ed931b768ed3f8a8992a6d08ed8002893ef6fb1c0648ea50f5be3141": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Comparison graphic featuring multiple models and extensive text overlays."
+      },
+      "e37a4f0beced2b20b1da01558a26c8261f8436ffc5c23d26f180fa05b2a00720": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear studio shot showing the rear connection ports and water valve of the scaler unit."
+      },
+      "7b581d0ffaf1c829675d7c4531a588c4a95157f1843b8d0ec93671214eae4a21": {
+        "score": 4.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Accessories flatlay with text callout labels pointing to each item."
+      },
+      "9c7dfe716129c6bc5ef160e2e96af71eee5a4d6f0af24358860d5577e5155e88": {
+        "score": 5.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Flatlay arrangement of kit parts and accessories rather than main product focus."
+      },
+      "5361e5abf2827391a1f48a467ac9c1bcc157590890090274af354e8bb047f80c": {
+        "score": 4.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Product packed inside cardboard shipping box with foam insert."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "f2f0f088bddffc188ed1f75e670afcb54011ea93a34bc623e92178b4d734c00d",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 fails distinctness by duplicating the camera angle, silhouette, and pose of Image 2.",
+        "Image 3 contains residual floor shadow smudges attached below the base."
+      ],
+      "materializations": 2
+    },
+    "at": 1796903035.8219798
+  }
+}

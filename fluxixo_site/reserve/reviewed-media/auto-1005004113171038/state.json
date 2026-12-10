@@ -1,0 +1,207 @@
+{
+  "input_key": "cb89a5eb49f1a003f8a31abc508d9425dab652192200993d4dc026f529c257d7",
+  "product_id": "1005004113171038",
+  "id": "auto-1005004113171038",
+  "source_title_sha256": "9edca632e04a5499a9c320471b92a7c222ea938cd840702abf8506c106fcd26b",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S93d0948d701e42969dcd4e8e21c44171i.jpg",
+      "file": "reference-d7ad49e4746f413d4f9e03a7218760b173fc02ca69c39523aa0eecfaecf2e025.png",
+      "sha256": "d7ad49e4746f413d4f9e03a7218760b173fc02ca69c39523aa0eecfaecf2e025",
+      "original_sha256": "d6982b27aed026a064bcecb39b7db11ff5414098230635af3ca3a5bbc2f387e6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sace69fb23f1b44aba19c8a1ecd8a2fdeq.jpg",
+      "file": "reference-be54f0ec4f9952090a1cef15a1a5050699f5c12e68e823399aec8f41f7ac9705.png",
+      "sha256": "be54f0ec4f9952090a1cef15a1a5050699f5c12e68e823399aec8f41f7ac9705",
+      "original_sha256": "2b4c071f6bbf7b7b26a6b33e14b19b2f284762f5affc210d5b9a4c7770aed177"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf6dfda5c1746466fb1918a7711ab6118r.jpg",
+      "file": "reference-d54014706dee73128297ad64d958ad7dc19df824e8b851c349d29b0c995396b0.png",
+      "sha256": "d54014706dee73128297ad64d958ad7dc19df824e8b851c349d29b0c995396b0",
+      "original_sha256": "91161fb53e78863c66a1eeb32846d33545ef59a41fea69de596f0baf99ee3bdf"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4df9ad3132347a3bf7b05ea2fb4b82bv.jpg",
+      "file": "reference-78d7047043348a6c3b3a4064d073f7f8dc98416b58ef4ca0d367b5fb371488e9.png",
+      "sha256": "78d7047043348a6c3b3a4064d073f7f8dc98416b58ef4ca0d367b5fb371488e9",
+      "original_sha256": "b7b76e6a2e00463282f71888b1cf802c917800f4f1c3d880a3d825c4abf72fe3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S847603f79e9f40c08f5a81d935cfe7d4U.jpg",
+      "file": "reference-c8d68c42a0efd3409e68bf98dd584ab740e1f976ac2a7710e6e06f606132a209.png",
+      "sha256": "c8d68c42a0efd3409e68bf98dd584ab740e1f976ac2a7710e6e06f606132a209",
+      "original_sha256": "d7fc8f710363f02f58c0a873f3a0c655afdb62c68388212f0f5c866663d94691"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf024329b75940bfb5418e36c7590992y.jpg",
+      "file": "reference-5e104ebd334f901e86d29f456f2bdb30d259abff43a55ec92836299c467dee84.png",
+      "sha256": "5e104ebd334f901e86d29f456f2bdb30d259abff43a55ec92836299c467dee84",
+      "original_sha256": "6e756bf22e9f9ee0bd5ae143d1b7566c4817c5251fd359f363a60396370af0d9"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S93d0948d701e42969dcd4e8e21c44171i.jpg",
+      "file": "reference-d7ad49e4746f413d4f9e03a7218760b173fc02ca69c39523aa0eecfaecf2e025.png",
+      "sha256": "d7ad49e4746f413d4f9e03a7218760b173fc02ca69c39523aa0eecfaecf2e025",
+      "original_sha256": "d6982b27aed026a064bcecb39b7db11ff5414098230635af3ca3a5bbc2f387e6",
+      "material_sha256": "800c38645fe9fba07475b5eb3bdd9db3d350d1573670ae46ae8e7472e6c8300f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sace69fb23f1b44aba19c8a1ecd8a2fdeq.jpg",
+      "file": "reference-be54f0ec4f9952090a1cef15a1a5050699f5c12e68e823399aec8f41f7ac9705.png",
+      "sha256": "be54f0ec4f9952090a1cef15a1a5050699f5c12e68e823399aec8f41f7ac9705",
+      "original_sha256": "2b4c071f6bbf7b7b26a6b33e14b19b2f284762f5affc210d5b9a4c7770aed177",
+      "material_sha256": "47942da3d3f5ac3c727b91b3a06d2fec4df2b08282b115a5ba7c60969c72cde9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf6dfda5c1746466fb1918a7711ab6118r.jpg",
+      "file": "reference-d54014706dee73128297ad64d958ad7dc19df824e8b851c349d29b0c995396b0.png",
+      "sha256": "d54014706dee73128297ad64d958ad7dc19df824e8b851c349d29b0c995396b0",
+      "original_sha256": "91161fb53e78863c66a1eeb32846d33545ef59a41fea69de596f0baf99ee3bdf",
+      "material_sha256": "d17724ae030a27252e0438394c32b7092d67365358c2b64e434e64f876c00b64"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4df9ad3132347a3bf7b05ea2fb4b82bv.jpg",
+      "file": "reference-78d7047043348a6c3b3a4064d073f7f8dc98416b58ef4ca0d367b5fb371488e9.png",
+      "sha256": "78d7047043348a6c3b3a4064d073f7f8dc98416b58ef4ca0d367b5fb371488e9",
+      "original_sha256": "b7b76e6a2e00463282f71888b1cf802c917800f4f1c3d880a3d825c4abf72fe3",
+      "material_sha256": "1acb0241ae9958ab5ea854f689019cbedfc707693399bf0be31329c0e4d77ef1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S847603f79e9f40c08f5a81d935cfe7d4U.jpg",
+      "file": "reference-c8d68c42a0efd3409e68bf98dd584ab740e1f976ac2a7710e6e06f606132a209.png",
+      "sha256": "c8d68c42a0efd3409e68bf98dd584ab740e1f976ac2a7710e6e06f606132a209",
+      "original_sha256": "d7fc8f710363f02f58c0a873f3a0c655afdb62c68388212f0f5c866663d94691",
+      "material_sha256": "4c47b802bcf0edb37c7b3185165eecdb8c899738c94e6cde843697ea9d8a1b46"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf024329b75940bfb5418e36c7590992y.jpg",
+      "file": "reference-5e104ebd334f901e86d29f456f2bdb30d259abff43a55ec92836299c467dee84.png",
+      "sha256": "5e104ebd334f901e86d29f456f2bdb30d259abff43a55ec92836299c467dee84",
+      "original_sha256": "6e756bf22e9f9ee0bd5ae143d1b7566c4817c5251fd359f363a60396370af0d9",
+      "material_sha256": "5e7d463d7d257bddc40a52323898fb4d25bdec7ee42001ba44af6cede56669e5"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1796903233.3943794,
+  "deferrals": 0,
+  "lease_owner": "2750f44b69b644a8b1174e93cd2d465e",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796989636.8152149,
+  "source_version": "3dd36216f25e131b3d439d706c9e455fa5af1ce472c8338b86a5647d854c2d3b",
+  "effort_versions": {
+    "3dd36216f25e131b3d439d706c9e455fa5af1ce472c8338b86a5647d854c2d3b": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S93d0948d701e42969dcd4e8e21c44171i.jpg",
+    "file": "reference-d7ad49e4746f413d4f9e03a7218760b173fc02ca69c39523aa0eecfaecf2e025.png",
+    "sha256": "d7ad49e4746f413d4f9e03a7218760b173fc02ca69c39523aa0eecfaecf2e025",
+    "original_sha256": "d6982b27aed026a064bcecb39b7db11ff5414098230635af3ca3a5bbc2f387e6"
+  },
+  "gallery_plan": {
+    "source_version": "3dd36216f25e131b3d439d706c9e455fa5af1ce472c8338b86a5647d854c2d3b",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Elongated capsule-shaped window cleaning robot with glossy white plastic main housing, black central spine with round 'PuRuiKai' logo, top LED status indicator panel, bottom power cable port, and grey fleece cleaning pads at both ends.",
+    "cutout_risks": "White plastic housing blends into pure white backgrounds; fluffy grey cleaning pads at edges require precise feathering to avoid jagged cutouts.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of an uncropped white window cleaning robot standing upright on a clean light grey gradient background, crisp studio lighting, high detail on plastic housing and grey cleaning pads",
+      "application": "Professional studio lifestyle photography of an uncropped white window cleaning robot magnetically attached to a clean glass window in a modern bright living room, natural daylight, crisp focus, commercial product shot.",
+      "result": "Professional studio photography of a sparkling clean crystal clear glass window reflecting soft indoor lighting, showing streak-free perfection, clean minimalist composition, commercial product showcase."
+    },
+    "by_sha": {
+      "d7ad49e4746f413d4f9e03a7218760b173fc02ca69c39523aa0eecfaecf2e025": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Black Friday promotional banner with heavy text overlays, flags, and promotional discount codes."
+      },
+      "be54f0ec4f9952090a1cef15a1a5050699f5c12e68e823399aec8f41f7ac9705": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle composite image featuring a prominent green text callout banner and remote control graphic."
+      },
+      "d54014706dee73128297ad64d958ad7dc19df824e8b851c349d29b0c995396b0": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle promotional image with a green feature callout banner at the top."
+      },
+      "78d7047043348a6c3b3a4064d073f7f8dc98416b58ef4ca0d367b5fb371488e9": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Split-screen comparison collage graphic with text overlays and lightening bolt symbol."
+      },
+      "c8d68c42a0efd3409e68bf98dd584ab740e1f976ac2a7710e6e06f606132a209": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Specification and dimension graphic containing measurement lines, text labels, and phone size comparison."
+      },
+      "5e104ebd334f901e86d29f456f2bdb30d259abff43a55ec92836299c467dee84": {
+        "score": 1.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Plug type accessories instruction guide filled with explanatory text and multiple power cable options."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "3dd36216f25e131b3d439d706c9e455fa5af1ce472c8338b86a5647d854c2d3b",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Black Friday promotional banner with heavy text overlays, flags, and promotional discount codes.",
+        "Lifestyle composite image featuring a prominent green text callout banner and remote control graphic.",
+        "Lifestyle promotional image with a green feature callout banner at the top.",
+        "Split-screen comparison collage graphic with text overlays and lightening bolt symbol.",
+        "Specification and dimension graphic containing measurement lines, text labels, and phone size comparison."
+      ]
+    },
+    "at": 1796903246.9124298
+  }
+}

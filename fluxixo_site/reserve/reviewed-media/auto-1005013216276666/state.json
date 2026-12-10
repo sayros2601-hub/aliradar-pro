@@ -1,0 +1,276 @@
+{
+  "input_key": "27f344f971e5c54e68af7ffe389e97d3b3afee81e139bb13b2f41e0f57260f91",
+  "product_id": "1005013216276666",
+  "id": "auto-1005013216276666",
+  "source_title_sha256": "b99a75eb3268db6674474244023003ea904019327e20bf360af3417789c7325e",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S68a7e53e235e4b039baaf52e0aeee5762.jpg",
+      "file": "reference-342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82.png",
+      "sha256": "342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82",
+      "original_sha256": "1b30d5450225af309153c8ed29fcc173747ee25e8ba9cc3d05c069c8c6129e70"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb569e4688b244fe6b7f056c227c5548ce.jpg",
+      "file": "reference-8787795e6647a51d24e5da5a5203ddc34f699ffecf8fdeb8a438e391f8fcafc7.png",
+      "sha256": "8787795e6647a51d24e5da5a5203ddc34f699ffecf8fdeb8a438e391f8fcafc7",
+      "original_sha256": "e01d7d5704908da90c17b088a4d7b7af29b66d395b7f2eb99c858b8690543b1f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb475b80bec6b46fd89398ece224e7b20b.jpg",
+      "file": "reference-69766650ee6abb49093194fc64358fdab64748635079a496e96516c7ee4844d6.png",
+      "sha256": "69766650ee6abb49093194fc64358fdab64748635079a496e96516c7ee4844d6",
+      "original_sha256": "d1faebdb883c3437faa3291e52ec94e211e5937acbb3d5cf1cbe9dd84a7db624"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4c6b7af8a7c4d8e9ac087f48b8b9c8dZ.jpg",
+      "file": "reference-480f3ab01c0904053885e1b80c26e9324461cb3a559ddf5aadcc9dcef2d931c6.png",
+      "sha256": "480f3ab01c0904053885e1b80c26e9324461cb3a559ddf5aadcc9dcef2d931c6",
+      "original_sha256": "2994f045d85570677fe05a9d16d1eb9d4619b7d15d4ea86bdb3791764d25ce9f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S553e1a4c589f44afbdd2902b2971bc31H.jpg",
+      "file": "reference-e95205c4ce299e781544f9900a6a37bef16cc0953100c8ae910553df45006981.png",
+      "sha256": "e95205c4ce299e781544f9900a6a37bef16cc0953100c8ae910553df45006981",
+      "original_sha256": "7564aea60e33135faab36e238ba4f741293a284bde52584ce371784ea33a16bb"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S68a7e53e235e4b039baaf52e0aeee5762.jpg",
+      "file": "reference-342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82.png",
+      "sha256": "342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82",
+      "original_sha256": "1b30d5450225af309153c8ed29fcc173747ee25e8ba9cc3d05c069c8c6129e70",
+      "material_sha256": "bd75d950640c35b3d7564528fd649da69f767945e0a355671f1c175534d807d5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb569e4688b244fe6b7f056c227c5548ce.jpg",
+      "file": "reference-8787795e6647a51d24e5da5a5203ddc34f699ffecf8fdeb8a438e391f8fcafc7.png",
+      "sha256": "8787795e6647a51d24e5da5a5203ddc34f699ffecf8fdeb8a438e391f8fcafc7",
+      "original_sha256": "e01d7d5704908da90c17b088a4d7b7af29b66d395b7f2eb99c858b8690543b1f",
+      "material_sha256": "c2a3d37001efcbf3383bcdbc3bc122ebe5902da5b04582665c6d8af453523e1f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb475b80bec6b46fd89398ece224e7b20b.jpg",
+      "file": "reference-69766650ee6abb49093194fc64358fdab64748635079a496e96516c7ee4844d6.png",
+      "sha256": "69766650ee6abb49093194fc64358fdab64748635079a496e96516c7ee4844d6",
+      "original_sha256": "d1faebdb883c3437faa3291e52ec94e211e5937acbb3d5cf1cbe9dd84a7db624",
+      "material_sha256": "b8c17bb791a983a8f3a55940f803cbc1af4dcfd496a921b3fc068d6f5e2147b8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4c6b7af8a7c4d8e9ac087f48b8b9c8dZ.jpg",
+      "file": "reference-480f3ab01c0904053885e1b80c26e9324461cb3a559ddf5aadcc9dcef2d931c6.png",
+      "sha256": "480f3ab01c0904053885e1b80c26e9324461cb3a559ddf5aadcc9dcef2d931c6",
+      "original_sha256": "2994f045d85570677fe05a9d16d1eb9d4619b7d15d4ea86bdb3791764d25ce9f",
+      "material_sha256": "6ad344d308d253e1acb9b0c2d0155090f4cdb96e7adabbd27f835e58efce750d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S553e1a4c589f44afbdd2902b2971bc31H.jpg",
+      "file": "reference-e95205c4ce299e781544f9900a6a37bef16cc0953100c8ae910553df45006981.png",
+      "sha256": "e95205c4ce299e781544f9900a6a37bef16cc0953100c8ae910553df45006981",
+      "original_sha256": "7564aea60e33135faab36e238ba4f741293a284bde52584ce371784ea33a16bb",
+      "material_sha256": "eb6fb37daf22e4d252f814d3cb49a80834bb57f5ea3147dc8a2c9b101f0e6e08"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 1",
+          "Image 3 features visible cutout imperfections and a vendor watermark on the inspection backdrop"
+        ],
+        "reasons": [
+          "Image 3 fails distinctness by repeating the identical camera angle and pose of Image 1.",
+          "Image 3 contains cutout artifacts and a superimposed website watermark."
+        ]
+      },
+      "rejected_images": [
+        "984c45bfc1f397fd3b6ca1a194b0a836ae51f8e31493152443ed9d76fc289c0d",
+        "f476a1a73ee4b659861647ad2c5481686ef2c53ac36d807a6672c6a3358bdebd"
+      ],
+      "rejected_sources": [
+        "342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82",
+        "8787795e6647a51d24e5da5a5203ddc34f699ffecf8fdeb8a438e391f8fcafc7"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796903283.0557628,
+  "deferrals": 0,
+  "lease_owner": "b5cca2decd334e17b69c1449f7f469a7",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796989685.9023397,
+  "source_version": "c4118c263c2cade63903498def46dc8a3631e6e7992005228720482fe50cf127",
+  "effort_versions": {
+    "c4118c263c2cade63903498def46dc8a3631e6e7992005228720482fe50cf127": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82",
+            "at": 1796903294.4359143,
+            "code": "pending_review",
+            "image_sha256": "984c45bfc1f397fd3b6ca1a194b0a836ae51f8e31493152443ed9d76fc289c0d"
+          },
+          {
+            "source_sha256": "8787795e6647a51d24e5da5a5203ddc34f699ffecf8fdeb8a438e391f8fcafc7",
+            "at": 1796903556.6251547,
+            "code": "pending_review",
+            "image_sha256": "f476a1a73ee4b659861647ad2c5481686ef2c53ac36d807a6672c6a3358bdebd"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "984c45bfc1f397fd3b6ca1a194b0a836ae51f8e31493152443ed9d76fc289c0d": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, pose, and silhouette as the preceding frames without providing a distinct perspective or functional view."
+        ],
+        "reasons": [
+          "Image 3 violates distinctness requirements by duplicating the identical camera angle and silhouette shown in earlier frames."
+        ]
+      }
+    },
+    "f476a1a73ee4b659861647ad2c5481686ef2c53ac36d807a6672c6a3358bdebd": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 1",
+          "Image 3 features visible cutout imperfections and a vendor watermark on the inspection backdrop"
+        ],
+        "reasons": [
+          "Image 3 fails distinctness by repeating the identical camera angle and pose of Image 1.",
+          "Image 3 contains cutout artifacts and a superimposed website watermark."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S68a7e53e235e4b039baaf52e0aeee5762.jpg",
+    "file": "reference-342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82.png",
+    "sha256": "342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82",
+    "original_sha256": "1b30d5450225af309153c8ed29fcc173747ee25e8ba9cc3d05c069c8c6129e70"
+  },
+  "gallery_plan": {
+    "source_version": "c4118c263c2cade63903498def46dc8a3631e6e7992005228720482fe50cf127",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Compact green and black desktop scroll saw with aluminum work table, yellow miter gauge, vertical saw blade, flexible dust blower tube, and black switch on side.",
+    "cutout_risks": "Thin vertical saw blade, flexible clear dust tube loop, and small mechanical gaps between green housing and metal table require careful edge masking.",
+    "role_prompts": {
+      "hero": "Studio product photography of the complete green and black mini desktop scroll saw on a pristine white background, front-three-quarter view, crisp lighting, sharp focus.",
+      "application": "Studio photography of the complete green and black desktop scroll saw cutting a thin wooden plank on its aluminum table, clean white background, professional workshop lighting.",
+      "result": "Studio shot of the complete green and black mini desktop scroll saw next to intricate precision wooden puzzle pieces and miniature model parts, clean neutral background."
+    },
+    "by_sha": {
+      "342c1ef54bca853ccf73cc57d272d7646cf842e481eb3277ad4d3976d94a3f82": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white background primary reference with logo overlay, good angle and full product visibility."
+      },
+      "8787795e6647a51d24e5da5a5203ddc34f699ffecf8fdeb8a438e391f8fcafc7": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Wood grain background showing the saw clearly with watermark text overlay."
+      },
+      "69766650ee6abb49093194fc64358fdab64748635079a496e96516c7ee4844d6": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Shows the saw in use with a wood piece on top, studio lighting style with watermark."
+      },
+      "480f3ab01c0904053885e1b80c26e9324461cb3a559ddf5aadcc9dcef2d931c6": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Shows underside base of the saw rather than standard operating view; low utility for marketing."
+      },
+      "e95205c4ce299e781544f9900a6a37bef16cc0953100c8ae910553df45006981": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Multi-panel promotional collage showcasing wooden crafts and text instead of the tool itself."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "c4118c263c2cade63903498def46dc8a3631e6e7992005228720482fe50cf127",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 fails distinctness by repeating the identical camera angle and pose of Image 1.",
+        "Image 3 contains cutout artifacts and a superimposed website watermark."
+      ],
+      "materializations": 2
+    },
+    "at": 1796903581.2741444
+  }
+}

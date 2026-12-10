@@ -1,0 +1,292 @@
+{
+  "input_key": "f76c1b55dc0544d10016828908e6d4b2a6efdd98ebb7519eaf000314e1097f55",
+  "product_id": "1005012393559594",
+  "id": "auto-1005012393559594",
+  "source_title_sha256": "28522047e17c207d1533ee59550865e5c9740c352091d723d995b92002e23836",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf7accd2eb7f46c6bfb388d86454868dE.jpg",
+      "file": "reference-243d7cefaec18888ac88c88b4f37652bad6d8816b4f580a2c6fd12db6b878464.png",
+      "sha256": "243d7cefaec18888ac88c88b4f37652bad6d8816b4f580a2c6fd12db6b878464",
+      "original_sha256": "f68fa73f764ce0607ea125910327a7bb5d254f4d9c49307dd8f59345a494860d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S568cfce2b800472097f1b41154eab0c8v.jpg",
+      "file": "reference-8d974a27221e40b6adb727c3f70fe7206e4a7b6f23a1f199f909000757d0bd67.png",
+      "sha256": "8d974a27221e40b6adb727c3f70fe7206e4a7b6f23a1f199f909000757d0bd67",
+      "original_sha256": "80eb2a9537c00dbad1140e5551254a8325aa26a6f3bb9f3d0645cd07c9b5fb8f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S82c2c130f450401eaac5e8c88ccb5c6bs.jpg",
+      "file": "reference-24e1d410f967bf5fb97a1fb8854d79a7b77af2b371bde3f06f7a4a228aa3337c.png",
+      "sha256": "24e1d410f967bf5fb97a1fb8854d79a7b77af2b371bde3f06f7a4a228aa3337c",
+      "original_sha256": "73739b503a0b3f8acd4afced4492bf09b27d892f883010fdbbcdb513449936fc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf5aaf581b7aa44f5b48641bac1e8244bL.jpg",
+      "file": "reference-2549518fb4a8f2d5bbfb139f48910408df114378e3de25a95f38d733654554e8.png",
+      "sha256": "2549518fb4a8f2d5bbfb139f48910408df114378e3de25a95f38d733654554e8",
+      "original_sha256": "1078671544d91be2b19a4ddfd450387ba793eba70b95506653d53495150a8f14"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb1d9de9a487644f3a93096ace6c53dba4.jpg",
+      "file": "reference-50fdb0638540523e858a615d7d52a2b4a488093a3bd0b151e892a4e2bf53ec9f.png",
+      "sha256": "50fdb0638540523e858a615d7d52a2b4a488093a3bd0b151e892a4e2bf53ec9f",
+      "original_sha256": "bdccb7da7b99e552a24b244e92ca3367f6defb954a59694114c1e8071b661f66"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0cddf4b483de47e2b708f7adb6a5e29cA.jpg",
+      "file": "reference-0c2e2cf1da1593e832f2b467702545b62a9444b174b218d04669c618add7aacd.png",
+      "sha256": "0c2e2cf1da1593e832f2b467702545b62a9444b174b218d04669c618add7aacd",
+      "original_sha256": "4673a6b6e1d7210984780934f4d9fa9b50744b3586deb908bd923062b34c1383"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf7accd2eb7f46c6bfb388d86454868dE.jpg",
+      "file": "reference-243d7cefaec18888ac88c88b4f37652bad6d8816b4f580a2c6fd12db6b878464.png",
+      "sha256": "243d7cefaec18888ac88c88b4f37652bad6d8816b4f580a2c6fd12db6b878464",
+      "original_sha256": "f68fa73f764ce0607ea125910327a7bb5d254f4d9c49307dd8f59345a494860d",
+      "material_sha256": "0b89936a0f9944dd8de06bea7df764060cd80bab9d5815a190817421bff4234f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S568cfce2b800472097f1b41154eab0c8v.jpg",
+      "file": "reference-8d974a27221e40b6adb727c3f70fe7206e4a7b6f23a1f199f909000757d0bd67.png",
+      "sha256": "8d974a27221e40b6adb727c3f70fe7206e4a7b6f23a1f199f909000757d0bd67",
+      "original_sha256": "80eb2a9537c00dbad1140e5551254a8325aa26a6f3bb9f3d0645cd07c9b5fb8f",
+      "material_sha256": "1f5662a46856f91d95df554357853ecd216c0af5a0a686b75defe052f87a7625"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S82c2c130f450401eaac5e8c88ccb5c6bs.jpg",
+      "file": "reference-24e1d410f967bf5fb97a1fb8854d79a7b77af2b371bde3f06f7a4a228aa3337c.png",
+      "sha256": "24e1d410f967bf5fb97a1fb8854d79a7b77af2b371bde3f06f7a4a228aa3337c",
+      "original_sha256": "73739b503a0b3f8acd4afced4492bf09b27d892f883010fdbbcdb513449936fc",
+      "material_sha256": "e2dba6a38c7d9bd26aba45dbb6af2069ac385552f7463322a1490e94d5434f31"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf5aaf581b7aa44f5b48641bac1e8244bL.jpg",
+      "file": "reference-2549518fb4a8f2d5bbfb139f48910408df114378e3de25a95f38d733654554e8.png",
+      "sha256": "2549518fb4a8f2d5bbfb139f48910408df114378e3de25a95f38d733654554e8",
+      "original_sha256": "1078671544d91be2b19a4ddfd450387ba793eba70b95506653d53495150a8f14",
+      "material_sha256": "7e98e226fa3735b578ed3c658a9bf682a4e9828862cc1b34a37458c087aa939d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb1d9de9a487644f3a93096ace6c53dba4.jpg",
+      "file": "reference-50fdb0638540523e858a615d7d52a2b4a488093a3bd0b151e892a4e2bf53ec9f.png",
+      "sha256": "50fdb0638540523e858a615d7d52a2b4a488093a3bd0b151e892a4e2bf53ec9f",
+      "original_sha256": "bdccb7da7b99e552a24b244e92ca3367f6defb954a59694114c1e8071b661f66",
+      "material_sha256": "abc8547c635ec405636ee80830fa9e105d2968ec7a8814b188a561b7b0e31366"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0cddf4b483de47e2b708f7adb6a5e29cA.jpg",
+      "file": "reference-0c2e2cf1da1593e832f2b467702545b62a9444b174b218d04669c618add7aacd.png",
+      "sha256": "0c2e2cf1da1593e832f2b467702545b62a9444b174b218d04669c618add7aacd",
+      "original_sha256": "4673a6b6e1d7210984780934f4d9fa9b50744b3586deb908bd923062b34c1383",
+      "material_sha256": "6862c8960ad57a9cc83e510e39c72625ce1a33231b6aa830a67049e5be7849e2"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "leftover background grass debris attached to the cone bases"
+        ],
+        "reasons": [
+          "Image 3 contains leftover background grass debris attached to the square bases of the blue cones from the outdoor scene."
+        ]
+      },
+      "rejected_images": [
+        "16a74c8ee7231acde3a7407f907cfb4b314a4204fd690e50dfe54ce7a8c2e504",
+        "f81b216073fd3ddbd14c57c949b8f64da415410a064e40661fe6c05158a2002c"
+      ],
+      "rejected_sources": [
+        "50fdb0638540523e858a615d7d52a2b4a488093a3bd0b151e892a4e2bf53ec9f",
+        "8d974a27221e40b6adb727c3f70fe7206e4a7b6f23a1f199f909000757d0bd67"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796902955.2442682,
+  "deferrals": 0,
+  "lease_owner": "4baaa18bc86e4b9c8d528ec04df1198a",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796989361.7035332,
+  "source_version": "a21903d20e52e937b41a08af29921ef8f60afba44970f4224fe84a0d591a892d",
+  "effort_versions": {
+    "a21903d20e52e937b41a08af29921ef8f60afba44970f4224fe84a0d591a892d": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "8d974a27221e40b6adb727c3f70fe7206e4a7b6f23a1f199f909000757d0bd67",
+            "at": 1796902972.3302574,
+            "code": "pending_review",
+            "image_sha256": "16a74c8ee7231acde3a7407f907cfb4b314a4204fd690e50dfe54ce7a8c2e504"
+          },
+          {
+            "source_sha256": "50fdb0638540523e858a615d7d52a2b4a488093a3bd0b151e892a4e2bf53ec9f",
+            "at": 1796902981.3082166,
+            "code": "pending_review",
+            "image_sha256": "f81b216073fd3ddbd14c57c949b8f64da415410a064e40661fe6c05158a2002c"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "16a74c8ee7231acde3a7407f907cfb4b314a4204fd690e50dfe54ce7a8c2e504": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "visibly broken cutout on the base of the front-right cone in Image 3"
+        ],
+        "reasons": [
+          "Image 3 reveals a visibly broken cutout with jagged, mangled missing sections at the base of the front-right blue cone."
+        ]
+      }
+    },
+    "f81b216073fd3ddbd14c57c949b8f64da415410a064e40661fe6c05158a2002c": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "leftover background grass debris attached to the cone bases"
+        ],
+        "reasons": [
+          "Image 3 contains leftover background grass debris attached to the square bases of the blue cones from the outdoor scene."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf7accd2eb7f46c6bfb388d86454868dE.jpg",
+    "file": "reference-243d7cefaec18888ac88c88b4f37652bad6d8816b4f580a2c6fd12db6b878464.png",
+    "sha256": "243d7cefaec18888ac88c88b4f37652bad6d8816b4f580a2c6fd12db6b878464",
+    "original_sha256": "f68fa73f764ce0607ea125910327a7bb5d254f4d9c49307dd8f59345a494860d"
+  },
+  "gallery_plan": {
+    "source_version": "a21903d20e52e937b41a08af29921ef8f60afba44970f4224fe84a0d591a892d",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Dog agility set featuring bright blue plastic hollow cones with square bases and multiple circular height-adjustment holes, paired with straight yellow tubular jumping poles and a black mesh storage bag.",
+    "cutout_risks": "Hollow circular holes inside blue cones and thin yellow poles may cause cutout background bleed-through or fragmentation if edge contrast is low.",
+    "role_prompts": {
+      "hero": "Professional studio product photo of a complete dog agility set, featuring multiple vibrant blue cones and yellow jumping bars arranged neatly on a clean pure white background.",
+      "application": "Action shot in a bright green sunny backyard showing a dog jumping gracefully over a yellow bar supported by blue agility cones.",
+      "result": "Lifestyle scene in a lush green backyard with a happy family and dog successfully playing and training with the complete dog agility hurdle course."
+    },
+    "by_sha": {
+      "243d7cefaec18888ac88c88b4f37652bad6d8816b4f580a2c6fd12db6b878464": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Includes a small inset photo collage panel at the bottom corner."
+      },
+      "8d974a27221e40b6adb727c3f70fe7206e4a7b6f23a1f199f909000757d0bd67": {
+        "score": 8.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear lifestyle view showing the complete dog agility hurdle cone set on grass."
+      },
+      "24e1d410f967bf5fb97a1fb8854d79a7b77af2b371bde3f06f7a4a228aa3337c": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Demonstrates family and dog interacting with the agility set outdoors."
+      },
+      "2549518fb4a8f2d5bbfb139f48910408df114378e3de25a95f38d733654554e8": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Shows children using the cones for soccer/sports training."
+      },
+      "50fdb0638540523e858a615d7d52a2b4a488093a3bd0b151e892a4e2bf53ec9f": {
+        "score": 8.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Captures happy family and dog successfully enjoying the backyard obstacle course."
+      },
+      "0c2e2cf1da1593e832f2b467702545b62a9444b174b218d04669c618add7aacd": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains dimension callouts, foreign text overlays, and inset guide panels."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "a21903d20e52e937b41a08af29921ef8f60afba44970f4224fe84a0d591a892d",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 contains leftover background grass debris attached to the square bases of the blue cones from the outdoor scene."
+      ],
+      "materializations": 2
+    },
+    "at": 1796903001.6650133
+  }
+}

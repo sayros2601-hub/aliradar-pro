@@ -1,0 +1,341 @@
+{
+  "input_key": "e474df8e06db799ac1c57e005bf92400b3e96d962e675db4dbf9018b2205bc4c",
+  "product_id": "1005013445161598",
+  "id": "auto-1005013445161598",
+  "source_title_sha256": "2a2750236930f5d5b4717f81dbfa7796b5915675cb21f5ae96f24001324fb05b",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7f6263f8e5d14b00ad9a2299d4f3183eV.jpg",
+      "file": "reference-29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d.png",
+      "sha256": "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d",
+      "original_sha256": "c5d4c9171c3756fd3716d25931b6404b03248f51b8bd132e52f2aef6b5c136bd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb84548ab1b414d91b874d21ce1c23cc8h.jpg",
+      "file": "reference-296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b.png",
+      "sha256": "296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b",
+      "original_sha256": "d23b96662e961ced85047544b35fb74bf6df106194dbe509e5a1d01ed8b7f3aa"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf498ee3896994ad0bb3a21ea87cf369by.jpg",
+      "file": "reference-b465db136a59d456beab1c6600f174ed4434eb1e3f3be1ca4a97991a2f8e999b.png",
+      "sha256": "b465db136a59d456beab1c6600f174ed4434eb1e3f3be1ca4a97991a2f8e999b",
+      "original_sha256": "d5d2c27fb9923604ed4e203d486074dbf723ab1a2b1170555cebe25d74f37c3a"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7f6263f8e5d14b00ad9a2299d4f3183eV.jpg",
+      "file": "reference-29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d.png",
+      "sha256": "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d",
+      "original_sha256": "c5d4c9171c3756fd3716d25931b6404b03248f51b8bd132e52f2aef6b5c136bd",
+      "material_sha256": "9400d049c016b049c63ea2b1261b5ffa8ad2cf0e3330ce9a5338d88162c47ab5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb84548ab1b414d91b874d21ce1c23cc8h.jpg",
+      "file": "reference-296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b.png",
+      "sha256": "296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b",
+      "original_sha256": "d23b96662e961ced85047544b35fb74bf6df106194dbe509e5a1d01ed8b7f3aa",
+      "material_sha256": "fc6d4fa86be0f2c15327246ee82c39b353055dceb2113c85f11bd610a02fcc4a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf498ee3896994ad0bb3a21ea87cf369by.jpg",
+      "file": "reference-b465db136a59d456beab1c6600f174ed4434eb1e3f3be1ca4a97991a2f8e999b.png",
+      "sha256": "b465db136a59d456beab1c6600f174ed4434eb1e3f3be1ca4a97991a2f8e999b",
+      "original_sha256": "d5d2c27fb9923604ed4e203d486074dbf723ab1a2b1170555cebe25d74f37c3a",
+      "material_sha256": "0cab288840f451e42fe1f74f05af8f0631a626c51415970167f4c553c035bb33"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product is accurately represented with correct identity, shape, and completeness.",
+          "Image 3 displays clean cutout edges against the pastel blue inspection background without trapped white pockets, halos, or floor shadow smudges.",
+          "The camera angle and pose provide a distinct and informative view of the lathe."
+        ]
+      },
+      "rejected_images": [
+        "35c8741a6566891a02c0bec2f1001c4f3c139936c1baa46d13ddd7ee3853c772"
+      ],
+      "rejected_sources": [
+        "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose.",
+      "source_file": "reference-296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b.png",
+      "source_sha256": "296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb84548ab1b414d91b874d21ce1c23cc8h.jpg",
+      "original_sha256": "d23b96662e961ced85047544b35fb74bf6df106194dbe509e5a1d01ed8b7f3aa",
+      "output_file": "hero-49b7084ca40a558ad3a53968437bec4c7814abc309f1dbc0305b9300eab6b5e6.webp",
+      "image_sha256": "49b7084ca40a558ad3a53968437bec4c7814abc309f1dbc0305b9300eab6b5e6",
+      "metrics": {
+        "fg_width": 890,
+        "fg_height": 697,
+        "fg_max_side": 890,
+        "fg_min_side": 697,
+        "upscale_ratio": 1.0,
+        "sharpness": 14.45,
+        "fg_mean_luma": 99.23,
+        "fg_luma_std": 44.47,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.108,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product is accurately represented with correct identity, shape, and completeness.",
+          "Image 3 displays clean cutout edges against the pastel blue inspection background without trapped white pockets, halos, or floor shadow smudges.",
+          "The camera angle and pose provide a distinct and informative view of the lathe."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d",
+      "source_title_sha256": "2a2750236930f5d5b4717f81dbfa7796b5915675cb21f5ae96f24001324fb05b",
+      "reviewed_at": 1796902892.6210663
+    },
+    {
+      "generation_attempts": {
+        "b465db136a59d456beab1c6600f174ed4434eb1e3f3be1ca4a97991a2f8e999b": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle and pose as Image 1",
+          "Power cord present on the left in Image 1 is missing in Image 3"
+        ],
+        "reasons": [
+          "Image 3 repeats the product view from Image 1 with only a background change, violating distinctness.",
+          "The power cord visible on the left in the hero image is missing in Image 3, reducing completeness."
+        ]
+      },
+      "rejected_images": [
+        "35c8741a6566891a02c0bec2f1001c4f3c139936c1baa46d13ddd7ee3853c772",
+        "f624764fc9ba754a78627a2dc51a56fdca0a3fb93809317c608012829c0f4811"
+      ],
+      "rejected_sources": [
+        "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d",
+        "b465db136a59d456beab1c6600f174ed4434eb1e3f3be1ca4a97991a2f8e999b"
+      ],
+      "feedback": "Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {}
+  ],
+  "created_at": 1796902861.3132021,
+  "deferrals": 0,
+  "lease_owner": "7163fbd33ebf473dbd09a8ea75225abe",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796989263.9584317,
+  "source_version": "b341addaa28ef5dc38878c6972b009a936ce71c7c1a90e1c604cdae8ea850351",
+  "effort_versions": {
+    "b341addaa28ef5dc38878c6972b009a936ce71c7c1a90e1c604cdae8ea850351": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d",
+            "at": 1796902872.2315726,
+            "code": "pending_review",
+            "image_sha256": "35c8741a6566891a02c0bec2f1001c4f3c139936c1baa46d13ddd7ee3853c772"
+          },
+          {
+            "source_sha256": "296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b",
+            "at": 1796902879.5914745,
+            "code": "pending_review",
+            "image_sha256": "49b7084ca40a558ad3a53968437bec4c7814abc309f1dbc0305b9300eab6b5e6"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d",
+            "at": 1796902892.698655,
+            "code": "pending_review",
+            "image_sha256": "35c8741a6566891a02c0bec2f1001c4f3c139936c1baa46d13ddd7ee3853c772"
+          },
+          {
+            "source_sha256": "b465db136a59d456beab1c6600f174ed4434eb1e3f3be1ca4a97991a2f8e999b",
+            "at": 1796902901.5644138,
+            "code": "pending_review",
+            "image_sha256": "f624764fc9ba754a78627a2dc51a56fdca0a3fb93809317c608012829c0f4811"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "35c8741a6566891a02c0bec2f1001c4f3c139936c1baa46d13ddd7ee3853c772": {
+      "opportunities": 2,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the same camera angle, silhouette or pose as an earlier accepted frame"
+        ],
+        "reasons": [
+          "Image 3 duplicates the exact camera angle, pose, and silhouette of Image 1 and Image 2, failing the distinctness requirement."
+        ]
+      }
+    },
+    "49b7084ca40a558ad3a53968437bec4c7814abc309f1dbc0305b9300eab6b5e6": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product is accurately represented with correct identity, shape, and completeness.",
+          "Image 3 displays clean cutout edges against the pastel blue inspection background without trapped white pockets, halos, or floor shadow smudges.",
+          "The camera angle and pose provide a distinct and informative view of the lathe."
+        ]
+      }
+    },
+    "f624764fc9ba754a78627a2dc51a56fdca0a3fb93809317c608012829c0f4811": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle and pose as Image 1",
+          "Power cord present on the left in Image 1 is missing in Image 3"
+        ],
+        "reasons": [
+          "Image 3 repeats the product view from Image 1 with only a background change, violating distinctness.",
+          "The power cord visible on the left in the hero image is missing in Image 3, reducing completeness."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7f6263f8e5d14b00ad9a2299d4f3183eV.jpg",
+    "file": "reference-29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d.png",
+    "sha256": "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d",
+    "original_sha256": "c5d4c9171c3756fd3716d25931b6404b03248f51b8bd132e52f2aef6b5c136bd"
+  },
+  "gallery_plan": {
+    "source_version": "b341addaa28ef5dc38878c6972b009a936ce71c7c1a90e1c604cdae8ea850351",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Professional 14x40 inch wood turning lathe with bright red steel bed rails, enclosed red motor housing on left with switch, black faceplate, adjustable black tool rest, and tailstock with black handwheel on right.",
+    "cutout_risks": "Power cord loop and thin gaps between bed rails require precise edge separation against background; black handwheel and tool rest details need careful alpha extraction.",
+    "role_prompts": {
+      "hero": "A professional red wood turning lathe with dual bed rails, black tool rest, and motor housing, presented in a clean studio setting with professional lighting, complete uncropped view.",
+      "application": "A wood lathe machine in a workshop environment with a wooden spindle mounted between centers, sawdust particles in the air, professional studio lighting, full uncropped product.",
+      "result": "A finely turned wooden bowl and spindle mounted on a red wood lathe, showcasing precision craftsmanship, clean neutral background, complete uncropped product view."
+    },
+    "by_sha": {
+      "29ed1e1ce32a3faa6ead271bdff7f4a73b52b5ad8d20e136fba6313f8cb8404d": {
+        "score": 9.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Complete wood lathe shown from a clear front-left angle on a clean studio background."
+      },
+      "296098d4aaaebd76721a1b2518176aa0f18481d1423ec4fcf915ac1920959e1b": {
+        "score": 7.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Rear angle view showing motor housing, cooling vents, and power cable clearly."
+      },
+      "b465db136a59d456beab1c6600f174ed4434eb1e3f3be1ca4a97991a2f8e999b": {
+        "score": 2.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Cropped view missing the main motor housing and headstock, showing only tailstock and rails."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "b341addaa28ef5dc38878c6972b009a936ce71c7c1a90e1c604cdae8ea850351",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "completeness",
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 repeats the product view from Image 1 with only a background change, violating distinctness.",
+        "The power cord visible on the left in the hero image is missing in Image 3, reducing completeness."
+      ],
+      "materializations": 2
+    },
+    "at": 1796902921.9727519
+  }
+}

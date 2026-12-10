@@ -1,0 +1,207 @@
+{
+  "input_key": "f58636e5cd5f81c76f322e62a96dc4e2f8e04874c55ebd02b5bda9ed7207664b",
+  "product_id": "1005013271001886",
+  "id": "auto-1005013271001886",
+  "source_title_sha256": "d23c40e02bc4e94443ef688408aca2b16df533a2ff407b270484dd149f89dec5",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S970bc66c461d43ce97c931e58638b97ag.png",
+      "file": "reference-ab19f3b043acf23954ef0e2dccd2f5419addf3b290993df8aeabb34d38ab2c6d.png",
+      "sha256": "ab19f3b043acf23954ef0e2dccd2f5419addf3b290993df8aeabb34d38ab2c6d",
+      "original_sha256": "0e3b93f1a3cbd9186d51b3cc1a6bc0e57c280c32e447da42a8835d8ebc31eb63"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbba778e204a64ad1956f347b5ee2a659w.png",
+      "file": "reference-7b8ea0ca13a93f16fac1b75fafcca0cdc162722fbb74dd6a57fd38e74791d6bb.png",
+      "sha256": "7b8ea0ca13a93f16fac1b75fafcca0cdc162722fbb74dd6a57fd38e74791d6bb",
+      "original_sha256": "b6cbf15997416165ca4c127f8d45f9b3f08218431da45a1ac438fcf3de1033f9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa2349b32d709450c86425383e402ca61c.png",
+      "file": "reference-7268e1d973723a1b4d847f4e3d36ea036ae4639587b6e1d7a70a93ddf42b0881.png",
+      "sha256": "7268e1d973723a1b4d847f4e3d36ea036ae4639587b6e1d7a70a93ddf42b0881",
+      "original_sha256": "11bc0855ea0082a49a4c55d283387aa847233c3514880a9cc3f72cbd0dd6ecec"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S49346891706d445bb9ec3691d41da9a3j.png",
+      "file": "reference-cbe73613000da7943b4df63ec58fc76870205973fb31f2150f06d431acaf6812.png",
+      "sha256": "cbe73613000da7943b4df63ec58fc76870205973fb31f2150f06d431acaf6812",
+      "original_sha256": "c7244f88a3fc692b4f8a9cfaf9d291dc27497ce0ebc0baea3ef5b78ed72db9f6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S79db88a84c414009a169ddcaf129dcf0g.png",
+      "file": "reference-46cb3a68bc3a6f5809c66940fee5425cdd7a9bdf9cd696be60134ec3b058f19c.png",
+      "sha256": "46cb3a68bc3a6f5809c66940fee5425cdd7a9bdf9cd696be60134ec3b058f19c",
+      "original_sha256": "57e4ff1ba92db2b1bef437f11ac53c6b8e79e39741262d5ef16a7f64940cfc94"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbbef5243861d4b66adafc61267c31fa1t.png",
+      "file": "reference-4b41cfef08aa9960c4a86935575c22d07bead408a58415816bb6c747c6121c98.png",
+      "sha256": "4b41cfef08aa9960c4a86935575c22d07bead408a58415816bb6c747c6121c98",
+      "original_sha256": "c97ed79e7bde73bce9da4e18f148a8c0479d8f2322cf39e8c6fb935b61b0e8a2"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S970bc66c461d43ce97c931e58638b97ag.png",
+      "file": "reference-ab19f3b043acf23954ef0e2dccd2f5419addf3b290993df8aeabb34d38ab2c6d.png",
+      "sha256": "ab19f3b043acf23954ef0e2dccd2f5419addf3b290993df8aeabb34d38ab2c6d",
+      "original_sha256": "0e3b93f1a3cbd9186d51b3cc1a6bc0e57c280c32e447da42a8835d8ebc31eb63",
+      "material_sha256": "f8c9fa6ece4d135502449f21ac6bfe8d9014ede0138870eaf7a471369b4b096f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbba778e204a64ad1956f347b5ee2a659w.png",
+      "file": "reference-7b8ea0ca13a93f16fac1b75fafcca0cdc162722fbb74dd6a57fd38e74791d6bb.png",
+      "sha256": "7b8ea0ca13a93f16fac1b75fafcca0cdc162722fbb74dd6a57fd38e74791d6bb",
+      "original_sha256": "b6cbf15997416165ca4c127f8d45f9b3f08218431da45a1ac438fcf3de1033f9",
+      "material_sha256": "3cd6e3dfde2340d619b253c0c3c59ef370e78bccd2e21f01f10107812aa67533"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa2349b32d709450c86425383e402ca61c.png",
+      "file": "reference-7268e1d973723a1b4d847f4e3d36ea036ae4639587b6e1d7a70a93ddf42b0881.png",
+      "sha256": "7268e1d973723a1b4d847f4e3d36ea036ae4639587b6e1d7a70a93ddf42b0881",
+      "original_sha256": "11bc0855ea0082a49a4c55d283387aa847233c3514880a9cc3f72cbd0dd6ecec",
+      "material_sha256": "006dc0ce49973d71593a3aec546a0dc9e936301ecc92ccca2ded63bbe29df400"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S49346891706d445bb9ec3691d41da9a3j.png",
+      "file": "reference-cbe73613000da7943b4df63ec58fc76870205973fb31f2150f06d431acaf6812.png",
+      "sha256": "cbe73613000da7943b4df63ec58fc76870205973fb31f2150f06d431acaf6812",
+      "original_sha256": "c7244f88a3fc692b4f8a9cfaf9d291dc27497ce0ebc0baea3ef5b78ed72db9f6",
+      "material_sha256": "f09a727f814f9533861c2bfd58566902a8632bf9435b60097e6a0b0d42435f50"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S79db88a84c414009a169ddcaf129dcf0g.png",
+      "file": "reference-46cb3a68bc3a6f5809c66940fee5425cdd7a9bdf9cd696be60134ec3b058f19c.png",
+      "sha256": "46cb3a68bc3a6f5809c66940fee5425cdd7a9bdf9cd696be60134ec3b058f19c",
+      "original_sha256": "57e4ff1ba92db2b1bef437f11ac53c6b8e79e39741262d5ef16a7f64940cfc94",
+      "material_sha256": "d7a80c45cac1b3054719910deabbc6203dd5d3b4077f71e7e68d378d98c493fc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbbef5243861d4b66adafc61267c31fa1t.png",
+      "file": "reference-4b41cfef08aa9960c4a86935575c22d07bead408a58415816bb6c747c6121c98.png",
+      "sha256": "4b41cfef08aa9960c4a86935575c22d07bead408a58415816bb6c747c6121c98",
+      "original_sha256": "c97ed79e7bde73bce9da4e18f148a8c0479d8f2322cf39e8c6fb935b61b0e8a2",
+      "material_sha256": "72a917cd1bfafa53176484ab1dd7a09784dd45bb8b79f81ba8874fa058ac2300"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1796902411.3154542,
+  "deferrals": 0,
+  "lease_owner": "167e0844ef77494182e26f9e1cdd0140",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796988816.7515876,
+  "source_version": "d632e66243af13262f0d097367a38f54f17c620e274921e12415c08ed544f8fc",
+  "effort_versions": {
+    "d632e66243af13262f0d097367a38f54f17c620e274921e12415c08ed544f8fc": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S970bc66c461d43ce97c931e58638b97ag.png",
+    "file": "reference-ab19f3b043acf23954ef0e2dccd2f5419addf3b290993df8aeabb34d38ab2c6d.png",
+    "sha256": "ab19f3b043acf23954ef0e2dccd2f5419addf3b290993df8aeabb34d38ab2c6d",
+    "original_sha256": "0e3b93f1a3cbd9186d51b3cc1a6bc0e57c280c32e447da42a8835d8ebc31eb63"
+  },
+  "gallery_plan": {
+    "source_version": "d632e66243af13262f0d097367a38f54f17c620e274921e12415c08ed544f8fc",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Dark army green and black vertical multi-functional emergency radio with collapsible camping lantern top, metal handle, front LCD display, control keypad, LED flashlight, telescopic antenna, and side hand crank.",
+    "cutout_risks": "Telescopic metal antenna, top wire carry handle, and side hand crank lever are thin elements prone to clipping or background blending against similar tones.",
+    "role_prompts": {
+      "hero": "Professional commercial studio shot of the complete dark army green and black solar hand crank emergency radio lantern standing upright on a seamless neutral gray background, crisp lighting, complete product uncropped.",
+      "application": "Commercial product photography of the army green emergency radio lantern with its top camping lantern section fully extended and lit up, placed on a rustic wooden camp table in a clean studio setting, complete uncropped ",
+      "result": "Studio product shot of the emergency radio lantern showcasing its front LCD display illuminated and side hand crank extended in a clean modern workspace, crisp professional lighting, fully uncropped product."
+    },
+    "by_sha": {
+      "ab19f3b043acf23954ef0e2dccd2f5419addf3b290993df8aeabb34d38ab2c6d": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel promotional collage with text overlays."
+      },
+      "7b8ea0ca13a93f16fac1b75fafcca0cdc162722fbb74dd6a57fd38e74791d6bb": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature callout infographic poster with text and icons."
+      },
+      "7268e1d973723a1b4d847f4e3d36ea036ae4639587b6e1d7a70a93ddf42b0881": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Charging methods infographic with text and multiple split panels."
+      },
+      "cbe73613000da7943b4df63ec58fc76870205973fb31f2150f06d431acaf6812": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner with smartphone graphic and text overlay."
+      },
+      "46cb3a68bc3a6f5809c66940fee5425cdd7a9bdf9cd696be60134ec3b058f19c": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "SOS alarm promotional graphic with text and multiple insets."
+      },
+      "4b41cfef08aa9960c4a86935575c22d07bead408a58415816bb6c747c6121c98": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel product feature poster with text overlays."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "d632e66243af13262f0d097367a38f54f17c620e274921e12415c08ed544f8fc",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Multi-panel promotional collage with text overlays.",
+        "Feature callout infographic poster with text and icons.",
+        "Charging methods infographic with text and multiple split panels.",
+        "Promotional banner with smartphone graphic and text overlay.",
+        "SOS alarm promotional graphic with text and multiple insets."
+      ]
+    },
+    "at": 1796902428.4117522
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "input_key": "190e6fedfce39252189532069f3c78f5cc62ba0cf407b11f65285246b4350b61",
+  "product_id": "1005013508680901",
+  "id": "auto-1005013508680901",
+  "source_title_sha256": "230e1c654d079020158cdf382d1a24137b2025c9f900c68b7077f0e1a9329b87",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6db525084a7947d2a7200c5880adb137O.jpg",
+      "file": "reference-c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b.png",
+      "sha256": "c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b",
+      "original_sha256": "11174328ec9533e168112b97a1e11de8f3a1dbd604bc6eeef10445819697fcbd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6b09da4c2c2349fba156f8f72408189ft.jpg",
+      "file": "reference-d500eca8fda8c0d47e2b61765b62e2faba15faec4b96da7a5442cc6aa2794781.png",
+      "sha256": "d500eca8fda8c0d47e2b61765b62e2faba15faec4b96da7a5442cc6aa2794781",
+      "original_sha256": "1ad8a8a17416d18165002662c2c9ceb32ae2a93d19a3a2bc6681a5f57c8bbd56"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S355298fe12084f8e888e8cc889dda6b3f.jpg",
+      "file": "reference-13e1910f6d651f886afbb7fc0025943a80a7182c63e759df395c8b5248ef3c84.png",
+      "sha256": "13e1910f6d651f886afbb7fc0025943a80a7182c63e759df395c8b5248ef3c84",
+      "original_sha256": "16c5812742cc193bfdca741044fef742f8228a7f6292c6afaca61afcd98dbc0b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc930647d6e5b405dab4cc0fa26a9b23eW.jpg",
+      "file": "reference-c29dab8d0decbf93714ad00dfa66a7c71801bcb750b916c97dc47cbb407d1481.png",
+      "sha256": "c29dab8d0decbf93714ad00dfa66a7c71801bcb750b916c97dc47cbb407d1481",
+      "original_sha256": "02cdae533cb59007bc9c7f4a37d8912645b14582216a638e79ecf5a9dc6e4d5c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3da6040c8be74dbbab8957f4b462d58bO.jpg",
+      "file": "reference-7b13dbfd33b6da9654065c0d09cc7796d4f38d167db6f86af6be8245baa388ff.png",
+      "sha256": "7b13dbfd33b6da9654065c0d09cc7796d4f38d167db6f86af6be8245baa388ff",
+      "original_sha256": "a3fef938b1bb7dc1373ffa57accea7ef58450c05b318a0839af8101fd9dc07e6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S813295bb6551463ca551701a8de550b6G.jpg",
+      "file": "reference-b8abc324c2a347c47d617c1ad2c0816ec664309c29f78542b6bef42a2a26eb34.png",
+      "sha256": "b8abc324c2a347c47d617c1ad2c0816ec664309c29f78542b6bef42a2a26eb34",
+      "original_sha256": "1b6d45485c6b51b238b9830cbee7d1d6a8dd57292b7ee68155d739df787336fd"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6db525084a7947d2a7200c5880adb137O.jpg",
+      "file": "reference-c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b.png",
+      "sha256": "c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b",
+      "original_sha256": "11174328ec9533e168112b97a1e11de8f3a1dbd604bc6eeef10445819697fcbd",
+      "material_sha256": "1a1e19012d993d641f28015cb1a00b374d8dfd70d9adb77204173a580d63da7c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6b09da4c2c2349fba156f8f72408189ft.jpg",
+      "file": "reference-d500eca8fda8c0d47e2b61765b62e2faba15faec4b96da7a5442cc6aa2794781.png",
+      "sha256": "d500eca8fda8c0d47e2b61765b62e2faba15faec4b96da7a5442cc6aa2794781",
+      "original_sha256": "1ad8a8a17416d18165002662c2c9ceb32ae2a93d19a3a2bc6681a5f57c8bbd56",
+      "material_sha256": "f23d1a0ab43415ae0f16da1980fc3183d5c0a9f28238d7bd6e7f2f4d414ded21"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S355298fe12084f8e888e8cc889dda6b3f.jpg",
+      "file": "reference-13e1910f6d651f886afbb7fc0025943a80a7182c63e759df395c8b5248ef3c84.png",
+      "sha256": "13e1910f6d651f886afbb7fc0025943a80a7182c63e759df395c8b5248ef3c84",
+      "original_sha256": "16c5812742cc193bfdca741044fef742f8228a7f6292c6afaca61afcd98dbc0b",
+      "material_sha256": "9f9979ce0c34815a2950c7ffebe93ad15db3fa06eee4b9790d647bdadd84c9f5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc930647d6e5b405dab4cc0fa26a9b23eW.jpg",
+      "file": "reference-c29dab8d0decbf93714ad00dfa66a7c71801bcb750b916c97dc47cbb407d1481.png",
+      "sha256": "c29dab8d0decbf93714ad00dfa66a7c71801bcb750b916c97dc47cbb407d1481",
+      "original_sha256": "02cdae533cb59007bc9c7f4a37d8912645b14582216a638e79ecf5a9dc6e4d5c",
+      "material_sha256": "c6ffdc5b154e139dfe4f9f095f2b3f0125ec61c4000caaacd179f85d276cb6fc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3da6040c8be74dbbab8957f4b462d58bO.jpg",
+      "file": "reference-7b13dbfd33b6da9654065c0d09cc7796d4f38d167db6f86af6be8245baa388ff.png",
+      "sha256": "7b13dbfd33b6da9654065c0d09cc7796d4f38d167db6f86af6be8245baa388ff",
+      "original_sha256": "a3fef938b1bb7dc1373ffa57accea7ef58450c05b318a0839af8101fd9dc07e6",
+      "material_sha256": "573d2f6e2cd1d52dbd91523c9575b1161892166e3bb1b52f59c6b04c5745fee0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S813295bb6551463ca551701a8de550b6G.jpg",
+      "file": "reference-b8abc324c2a347c47d617c1ad2c0816ec664309c29f78542b6bef42a2a26eb34.png",
+      "sha256": "b8abc324c2a347c47d617c1ad2c0816ec664309c29f78542b6bef42a2a26eb34",
+      "original_sha256": "1b6d45485c6b51b238b9830cbee7d1d6a8dd57292b7ee68155d739df787336fd",
+      "material_sha256": "65650839420872fa5e72aec3d6224a3dd9ee9c4883c861133531ad0dcc78ac88"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "d500eca8fda8c0d47e2b61765b62e2faba15faec4b96da7a5442cc6aa2794781": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Dirty grey studio floor shadow smudge attached below the base"
+        ],
+        "reasons": [
+          "Image 3 has a dirty studio floor shadow smudge and residual background floor attached below the base against the pastel blue inspection backdrop."
+        ]
+      },
+      "rejected_images": [
+        "22d068d1cc0953469e13ef530b23b1013737be72e53d99b813dda51afe31d693",
+        "a7020c00249360cf5e1bfeb7c3d0f777c1fdeffe32107ed5f279df26353ab5ed"
+      ],
+      "rejected_sources": [
+        "c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b",
+        "d500eca8fda8c0d47e2b61765b62e2faba15faec4b96da7a5442cc6aa2794781"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796902792.870739,
+  "deferrals": 0,
+  "lease_owner": "102f328b67bc411da9513e47d73f9c80",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796989195.1061585,
+  "source_version": "992f91ca88d4ec1c207a72efd4f104fc0352b33961cdf2f2f5fde00c44861125",
+  "effort_versions": {
+    "992f91ca88d4ec1c207a72efd4f104fc0352b33961cdf2f2f5fde00c44861125": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b",
+            "at": 1796902805.905667,
+            "code": "pending_review",
+            "image_sha256": "22d068d1cc0953469e13ef530b23b1013737be72e53d99b813dda51afe31d693"
+          },
+          {
+            "source_sha256": "d500eca8fda8c0d47e2b61765b62e2faba15faec4b96da7a5442cc6aa2794781",
+            "at": 1796902814.1597352,
+            "code": "pending_review",
+            "image_sha256": "a7020c00249360cf5e1bfeb7c3d0f777c1fdeffe32107ed5f279df26353ab5ed"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "22d068d1cc0953469e13ef530b23b1013737be72e53d99b813dda51afe31d693": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body erased leaving only a floating human cutout fragment"
+        ],
+        "reasons": [
+          "In Image 3, the left mirror product body has been completely erased, leaving only the woman from the reflection floating as a detached cutout fragment."
+        ]
+      }
+    },
+    "a7020c00249360cf5e1bfeb7c3d0f777c1fdeffe32107ed5f279df26353ab5ed": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Dirty grey studio floor shadow smudge attached below the base"
+        ],
+        "reasons": [
+          "Image 3 has a dirty studio floor shadow smudge and residual background floor attached below the base against the pastel blue inspection backdrop."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6db525084a7947d2a7200c5880adb137O.jpg",
+    "file": "reference-c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b.png",
+    "sha256": "c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b",
+    "original_sha256": "11174328ec9533e168112b97a1e11de8f3a1dbd604bc6eeef10445819697fcbd"
+  },
+  "gallery_plan": {
+    "source_version": "992f91ca88d4ec1c207a72efd4f104fc0352b33961cdf2f2f5fde00c44861125",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Tall 43-inch vertical smart fitness mirror featuring a sleek dark grey/black metal frame, reflective interactive glass display showing workout UI, and a sturdy matching black floor stand.",
+    "cutout_risks": "Dark metallic frame against white studio background requires precise edge detection around the slim stand legs and reflective mirror glass.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete 43-inch smart fitness mirror with dark grey frame and active workout display, standing upright on a clean white background, perfectly centered, studio lighting, uncro",
+      "application": "A complete 43-inch smart fitness mirror with dark grey frame placed in a modern home gym setting, illuminated display showing yoga workout interface, lifestyle studio lighting, uncropped full view.",
+      "result": "A complete 43-inch smart fitness mirror with dark grey metallic frame and stand, displaying an interactive fitness tracking dashboard, crisp clean studio lighting, neutral background, uncropped."
+    },
+    "by_sha": {
+      "c6416b4a95229e1341ac03fd2b591e25dae244ea8e61457c5a018fb55058831b": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white background showing dual angles of the smart fitness mirror without text overlays."
+      },
+      "d500eca8fda8c0d47e2b61765b62e2faba15faec4b96da7a5442cc6aa2794781": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional collage with heavy text overlays."
+      },
+      "13e1910f6d651f886afbb7fc0025943a80a7182c63e759df395c8b5248ef3c84": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promo collage with text and multiple training mode panels."
+      },
+      "c29dab8d0decbf93714ad00dfa66a7c71801bcb750b916c97dc47cbb407d1481": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "App integration promo graphic with extensive text and icons."
+      },
+      "7b13dbfd33b6da9654065c0d09cc7796d4f38d167db6f86af6be8245baa388ff": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature spec poster with text and icons."
+      },
+      "b8abc324c2a347c47d617c1ad2c0816ec664309c29f78542b6bef42a2a26eb34": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional layout with text callouts and feature insets."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "992f91ca88d4ec1c207a72efd4f104fc0352b33961cdf2f2f5fde00c44861125",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 has a dirty studio floor shadow smudge and residual background floor attached below the base against the pastel blue inspection backdrop."
+      ],
+      "materializations": 2
+    },
+    "at": 1796902859.3250885
+  }
+}

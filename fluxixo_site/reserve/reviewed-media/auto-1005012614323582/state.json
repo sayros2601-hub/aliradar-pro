@@ -1,0 +1,253 @@
+{
+  "input_key": "2fad53e58d2175bb59401b4eea099bd4e211f88819472121dff1e09c026ca0da",
+  "product_id": "1005012614323582",
+  "id": "auto-1005012614323582",
+  "source_title_sha256": "0dfeaa11a67b98f104132f9c7cf956fbadbeee730abaab59c181daa58e33a5e4",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfcf75ecc530c41dc8ab8de5c84153a62s.jpg",
+      "file": "reference-2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9.png",
+      "sha256": "2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9",
+      "original_sha256": "fe1853f83d75e7b807354085718ea6a42e40964cf5257692813297e5c00018d2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S03356da0b89a45a1abb52e202ecc489bN.jpg",
+      "file": "reference-f38ca56a19f6fc720d659006c82ae7dbec7329b9a8abdb3d691ff2847dc6d14b.png",
+      "sha256": "f38ca56a19f6fc720d659006c82ae7dbec7329b9a8abdb3d691ff2847dc6d14b",
+      "original_sha256": "29a3560e91a41a768cf5b73d58d500adfc21b70e1f810065f871fdbda848d59c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc71668fe47a041e887596385d084e9000.jpg",
+      "file": "reference-2298fda9a018ccf69dc79460c162362e54457724633106d53d84a0d3245bd819.png",
+      "sha256": "2298fda9a018ccf69dc79460c162362e54457724633106d53d84a0d3245bd819",
+      "original_sha256": "9fd5ff83430bb2d7152f954c7eac2ab2d831f3e8ee22b22d7fb76d807fe6ba0d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb2fd508e36da4ff3ace39b842f3643e2P.jpg",
+      "file": "reference-a5b944bffd90f82e9b8c6447835236b112ddaf42eeb19ba3fa5438417b3b41c4.png",
+      "sha256": "a5b944bffd90f82e9b8c6447835236b112ddaf42eeb19ba3fa5438417b3b41c4",
+      "original_sha256": "0fedc44a110c249beb426856c27ad7971e65668258acc6a6e6fcd215f9c6c454"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfcf75ecc530c41dc8ab8de5c84153a62s.jpg",
+      "file": "reference-2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9.png",
+      "sha256": "2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9",
+      "original_sha256": "fe1853f83d75e7b807354085718ea6a42e40964cf5257692813297e5c00018d2",
+      "material_sha256": "cec51b4441a23291e5a6a0a7baa5079e80acf98354877816ba4b0b847a06135b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S03356da0b89a45a1abb52e202ecc489bN.jpg",
+      "file": "reference-f38ca56a19f6fc720d659006c82ae7dbec7329b9a8abdb3d691ff2847dc6d14b.png",
+      "sha256": "f38ca56a19f6fc720d659006c82ae7dbec7329b9a8abdb3d691ff2847dc6d14b",
+      "original_sha256": "29a3560e91a41a768cf5b73d58d500adfc21b70e1f810065f871fdbda848d59c",
+      "material_sha256": "f7dbdc60b1d775152dd3ec02f07680e4459bd8214ba38f398f3e2a31433ae632"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc71668fe47a041e887596385d084e9000.jpg",
+      "file": "reference-2298fda9a018ccf69dc79460c162362e54457724633106d53d84a0d3245bd819.png",
+      "sha256": "2298fda9a018ccf69dc79460c162362e54457724633106d53d84a0d3245bd819",
+      "original_sha256": "9fd5ff83430bb2d7152f954c7eac2ab2d831f3e8ee22b22d7fb76d807fe6ba0d",
+      "material_sha256": "8fcb1eb69b49c89f9e24718a6b37161a869236cde2f6c884f482772f59122675"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb2fd508e36da4ff3ace39b842f3643e2P.jpg",
+      "file": "reference-a5b944bffd90f82e9b8c6447835236b112ddaf42eeb19ba3fa5438417b3b41c4.png",
+      "sha256": "a5b944bffd90f82e9b8c6447835236b112ddaf42eeb19ba3fa5438417b3b41c4",
+      "original_sha256": "0fedc44a110c249beb426856c27ad7971e65668258acc6a6e6fcd215f9c6c454",
+      "material_sha256": "2678a2eff8155b742b891f9769b3bc915f2d6827e3b4358114e220b1bc0ef06b"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body cropped away leaving only a floating detached fragment"
+        ],
+        "reasons": [
+          "Image 3 crops away the main product body, leaving only a floating detached fragment of the tent."
+        ]
+      },
+      "rejected_images": [
+        "b7a110a9deaa9d55ac6ac6f976e294406ecf2cf6a847df5e3698a6b192ca01af",
+        "a2d0cd57282038d79173e9a455e16104a1a13aa08ab88ecea57a8f0106b61a08"
+      ],
+      "rejected_sources": [
+        "2298fda9a018ccf69dc79460c162362e54457724633106d53d84a0d3245bd819",
+        "2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796903115.2794468,
+  "deferrals": 0,
+  "lease_owner": "643cf6a95b3a456888f52aa7b739cf73",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796989517.203311,
+  "source_version": "1c50c599aca7659a1fcfc9b286c01fda3d992f73fdb828eb9621c17d7470d836",
+  "effort_versions": {
+    "1c50c599aca7659a1fcfc9b286c01fda3d992f73fdb828eb9621c17d7470d836": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9",
+            "at": 1796903124.830465,
+            "code": "pending_review",
+            "image_sha256": "b7a110a9deaa9d55ac6ac6f976e294406ecf2cf6a847df5e3698a6b192ca01af"
+          },
+          {
+            "source_sha256": "2298fda9a018ccf69dc79460c162362e54457724633106d53d84a0d3245bd819",
+            "at": 1796903134.0899005,
+            "code": "pending_review",
+            "image_sha256": "a2d0cd57282038d79173e9a455e16104a1a13aa08ab88ecea57a8f0106b61a08"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "b7a110a9deaa9d55ac6ac6f976e294406ecf2cf6a847df5e3698a6b192ca01af": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "repeats the exact same camera angle, silhouette, and pose as earlier frames",
+          "rough and imperfect cutout around the table base and structure"
+        ],
+        "reasons": [
+          "Image 3 repeats the identical camera angle and silhouette as Image 1 and Image 2, violating the distinctness rule.",
+          "The cutout in Image 3 exhibits jagged, rough edges and artifacts around the metal table stand."
+        ]
+      }
+    },
+    "a2d0cd57282038d79173e9a455e16104a1a13aa08ab88ecea57a8f0106b61a08": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body cropped away leaving only a floating detached fragment"
+        ],
+        "reasons": [
+          "Image 3 crops away the main product body, leaving only a floating detached fragment of the tent."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfcf75ecc530c41dc8ab8de5c84153a62s.jpg",
+    "file": "reference-2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9.png",
+    "sha256": "2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9",
+    "original_sha256": "fe1853f83d75e7b807354085718ea6a42e40964cf5257692813297e5c00018d2"
+  },
+  "gallery_plan": {
+    "source_version": "1c50c599aca7659a1fcfc9b286c01fda3d992f73fdb828eb9621c17d7470d836",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Dark gray hard-shell folding rooftop tent with black aluminum frame, waterproof canvas canopy, hydraulic lift arms, side window, and quilted mattress interior.",
+    "cutout_risks": "Dark canvas and shell against complex factory backgrounds, thin metal support struts, and reflective plastic film on top.",
+    "role_prompts": {
+      "hero": "Professional studio product shot of the dark gray hard-shell rooftop tent fully set up on a pristine white background, commercial lighting.",
+      "application": "A dark gray hard-shell rooftop tent mounted securely on the roof rack of a rugged off-road vehicle parked in a scenic mountain valley.",
+      "result": "Cozy interior view of rumtop tent featuring a comfortable quilted blue mattress and ceiling storage net under warm lighting."
+    },
+    "by_sha": {
+      "2b8871e682fd3265ca7178468abf5ab2cd10a7833c07aabcf158d3eb9039a3a9": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear front-three-quarters view of the dark gray rooftop tent on a workshop table."
+      },
+      "f38ca56a19f6fc720d659006c82ae7dbec7329b9a8abdb3d691ff2847dc6d14b": {
+        "score": 5.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Side profile view of the rooftop tent in a workshop environment."
+      },
+      "2298fda9a018ccf69dc79460c162362e54457724633106d53d84a0d3245bd819": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Clear interior perspective showing the mattress and ceiling organizer."
+      },
+      "a5b944bffd90f82e9b8c6447835236b112ddaf42eeb19ba3fa5438417b3b41c4": {
+        "score": 4.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Redundant angle of the tent in the workshop, lower priority."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "1c50c599aca7659a1fcfc9b286c01fda3d992f73fdb828eb9621c17d7470d836",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 crops away the main product body, leaving only a floating detached fragment of the tent."
+      ],
+      "materializations": 2
+    },
+    "at": 1796903150.8157895
+  }
+}

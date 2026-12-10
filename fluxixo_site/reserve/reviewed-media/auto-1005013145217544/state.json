@@ -1,0 +1,279 @@
+{
+  "input_key": "e7bd62435d3a0e8017763adae0afd2288bec9ac1cf4363687648cea92fa2ac80",
+  "product_id": "1005013145217544",
+  "id": "auto-1005013145217544",
+  "source_title_sha256": "de044fa277fceb39ae475f1ae3ffb2d9688017f4f5d415d4d12ca446a66b953f",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S941002a02cbb4b949e216e08de2d856a8.jpg",
+      "file": "reference-d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4.png",
+      "sha256": "d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4",
+      "original_sha256": "bc8628a15a56422062f7bbaa47ee2198d5ae163e7138849ef535ea3110219c54"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6143dc5ee9e840d59fd79a0aef76ee94c.jpg",
+      "file": "reference-5d6476b40c0ecabdb569bad242d0d3b056f6c512358e8e5e9f811367ae97545a.png",
+      "sha256": "5d6476b40c0ecabdb569bad242d0d3b056f6c512358e8e5e9f811367ae97545a",
+      "original_sha256": "40ccdac07ce64c0b35f970bafdea85d382f50f7b0a0b624096f720ba350727a4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sca7e47c6e67b429db46fd1509673bdebE.jpg",
+      "file": "reference-738e21906b27ef4cd0f95d360f8386c16670d36d3316a38ca289614d4da1b3ed.png",
+      "sha256": "738e21906b27ef4cd0f95d360f8386c16670d36d3316a38ca289614d4da1b3ed",
+      "original_sha256": "d22d52d1dae3709e1c904337e69eb383ef0ee80bb125272fd138561d6dac4fa7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S349a3fc3597c4b9a88fcbd3e586727945.jpg",
+      "file": "reference-059a672cefe3894b15cf52447095034bc3d8638108281c4b61b27cd20486185f.png",
+      "sha256": "059a672cefe3894b15cf52447095034bc3d8638108281c4b61b27cd20486185f",
+      "original_sha256": "cc9e90af09671852d9c137acafe5898fe93ccdc492aaa4b8b122780339b883ef"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7fc0e03ef72c4647bf2e72dd3792e021l.jpg",
+      "file": "reference-646d4c461859c445c5817f06e8e81d239086cb683d691c74866b4d4617fa1bce.png",
+      "sha256": "646d4c461859c445c5817f06e8e81d239086cb683d691c74866b4d4617fa1bce",
+      "original_sha256": "3f0f11865604f757a4a2804192859adc0a9b5c3a8278c6d45e0277eef618641a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa040c87339a44b93b8525a281959bdbeY.jpg",
+      "file": "reference-2880e641f006946937f57edc8c477d7b4732ec09a9ce555cbc6db0f01a83a58d.png",
+      "sha256": "2880e641f006946937f57edc8c477d7b4732ec09a9ce555cbc6db0f01a83a58d",
+      "original_sha256": "4c818b25697683b73fe5c82927e695e4dffa21987524dbad9902cfd7392ad982"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S941002a02cbb4b949e216e08de2d856a8.jpg",
+      "file": "reference-d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4.png",
+      "sha256": "d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4",
+      "original_sha256": "bc8628a15a56422062f7bbaa47ee2198d5ae163e7138849ef535ea3110219c54",
+      "material_sha256": "e3fa349d094243e5c83ed9c3085423730c1565c0ba1b503c438518ff1e6e6072"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6143dc5ee9e840d59fd79a0aef76ee94c.jpg",
+      "file": "reference-5d6476b40c0ecabdb569bad242d0d3b056f6c512358e8e5e9f811367ae97545a.png",
+      "sha256": "5d6476b40c0ecabdb569bad242d0d3b056f6c512358e8e5e9f811367ae97545a",
+      "original_sha256": "40ccdac07ce64c0b35f970bafdea85d382f50f7b0a0b624096f720ba350727a4",
+      "material_sha256": "58e86334134e070d3a98369be214322cdc929be3757d365e3a3af3a5b8fd507e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sca7e47c6e67b429db46fd1509673bdebE.jpg",
+      "file": "reference-738e21906b27ef4cd0f95d360f8386c16670d36d3316a38ca289614d4da1b3ed.png",
+      "sha256": "738e21906b27ef4cd0f95d360f8386c16670d36d3316a38ca289614d4da1b3ed",
+      "original_sha256": "d22d52d1dae3709e1c904337e69eb383ef0ee80bb125272fd138561d6dac4fa7",
+      "material_sha256": "6a2eb7ad44bef5183d632b886fb3c861a7d1dd324a6788c9d4e0bfaf26dd340e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S349a3fc3597c4b9a88fcbd3e586727945.jpg",
+      "file": "reference-059a672cefe3894b15cf52447095034bc3d8638108281c4b61b27cd20486185f.png",
+      "sha256": "059a672cefe3894b15cf52447095034bc3d8638108281c4b61b27cd20486185f",
+      "original_sha256": "cc9e90af09671852d9c137acafe5898fe93ccdc492aaa4b8b122780339b883ef",
+      "material_sha256": "490acde9432471a5cefb481a2e58e4fe5fa415068f098a9dd5113f90371dc87b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7fc0e03ef72c4647bf2e72dd3792e021l.jpg",
+      "file": "reference-646d4c461859c445c5817f06e8e81d239086cb683d691c74866b4d4617fa1bce.png",
+      "sha256": "646d4c461859c445c5817f06e8e81d239086cb683d691c74866b4d4617fa1bce",
+      "original_sha256": "3f0f11865604f757a4a2804192859adc0a9b5c3a8278c6d45e0277eef618641a",
+      "material_sha256": "270fdf44f45539efb5c2dfbb8812203ce081b8e541264fc8ebf50783c47a37ac"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa040c87339a44b93b8525a281959bdbeY.jpg",
+      "file": "reference-2880e641f006946937f57edc8c477d7b4732ec09a9ce555cbc6db0f01a83a58d.png",
+      "sha256": "2880e641f006946937f57edc8c477d7b4732ec09a9ce555cbc6db0f01a83a58d",
+      "original_sha256": "4c818b25697683b73fe5c82927e695e4dffa21987524dbad9902cfd7392ad982",
+      "material_sha256": "0912d36882fc28adf09020f5322c421a7a9719e6dd83e099abedc52dd8a9e5f9"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout on the lower right strap tip",
+          "clipped seller promo watermark text"
+        ],
+        "reasons": [
+          "Image 3 reveals a visibly broken and jagged cutout defect on the lower right strap tip.",
+          "The images contain an unauthorized seller contact watermark ('whatsapp : 18873824181') and clipped promotional text.",
+          "Hero image features prohibited seller watermark text."
+        ]
+      },
+      "rejected_images": [
+        "62eb55c3e35e7fc5e14dc10b0fb8f2a4396fba7f0b2e5eb4d0d6a8bab72c87c8"
+      ],
+      "rejected_sources": [
+        "5d6476b40c0ecabdb569bad242d0d3b056f6c512358e8e5e9f811367ae97545a",
+        "d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796903037.83359,
+  "deferrals": 0,
+  "lease_owner": "0374f5d32e57448ca48feffd5cbf5f84",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796989441.4027405,
+  "source_version": "bb06ab25336c4fee3ea59af894d70d78e47c4ca23128446e68d3e3dbe62ceced",
+  "effort_versions": {
+    "bb06ab25336c4fee3ea59af894d70d78e47c4ca23128446e68d3e3dbe62ceced": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4",
+            "at": 1796903055.2266116,
+            "code": "pending_review",
+            "image_sha256": "62eb55c3e35e7fc5e14dc10b0fb8f2a4396fba7f0b2e5eb4d0d6a8bab72c87c8"
+          },
+          {
+            "source_sha256": "5d6476b40c0ecabdb569bad242d0d3b056f6c512358e8e5e9f811367ae97545a",
+            "at": 1796903065.071012,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "62eb55c3e35e7fc5e14dc10b0fb8f2a4396fba7f0b2e5eb4d0d6a8bab72c87c8": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": false,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout on the lower right strap tip",
+          "clipped seller promo watermark text"
+        ],
+        "reasons": [
+          "Image 3 reveals a visibly broken and jagged cutout defect on the lower right strap tip.",
+          "The images contain an unauthorized seller contact watermark ('whatsapp : 18873824181') and clipped promotional text.",
+          "Hero image features prohibited seller watermark text."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S941002a02cbb4b949e216e08de2d856a8.jpg",
+    "file": "reference-d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4.png",
+    "sha256": "d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4",
+    "original_sha256": "bc8628a15a56422062f7bbaa47ee2198d5ae163e7138849ef535ea3110219c54"
+  },
+  "gallery_plan": {
+    "source_version": "bb06ab25336c4fee3ea59af894d70d78e47c4ca23128446e68d3e3dbe62ceced",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Smart posture corrector brace with light gray elastic straps in an 8-shape configuration, featuring a central round black digital display unit with a silver button and blue LCD numbers.",
+    "cutout_risks": "Light gray elastic straps present cutout challenges against pure white backgrounds; thin strap loops and edges require careful isolation.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete smart posture corrector brace with light gray X-shaped elastic straps and a central black digital module displaying '01', isolated on a pure white background, crisp l",
+      "application": "Lifestyle photo of a person wearing the smart posture corrector brace with light gray elastic straps and central black sensor unit over a clean t-shirt, viewed from behind in a bright modern room.",
+      "result": "E-commerce product shot of the complete smart posture corrector brace laid flat on a clean neutral surface, showing the light gray straps and central black display module clearly, high quality studio lighting."
+    },
+    "by_sha": {
+      "d7be88ca8c422c18894f40f91d7d2ae2362e0a435fd4b0fd61f78359ea1811a4": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean product view on white background showing complete item, usable as hero despite central watermark."
+      },
+      "5d6476b40c0ecabdb569bad242d0d3b056f6c512358e8e5e9f811367ae97545a": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel cartoon progress graphic with text overlays."
+      },
+      "738e21906b27ef4cd0f95d360f8386c16670d36d3316a38ca289614d4da1b3ed": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Dark infographic poster with silhouette figures and promotional text."
+      },
+      "059a672cefe3894b15cf52447095034bc3d8638108281c4b61b27cd20486185f": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional graphic with child model and technical chip inset overlay."
+      },
+      "646d4c461859c445c5817f06e8e81d239086cb683d691c74866b4d4617fa1bce": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Marketing spec poster with promotional text and framing."
+      },
+      "2880e641f006946937f57edc8c477d7b4732ec09a9ce555cbc6db0f01a83a58d": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel feature detail breakdown poster with text."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "bb06ab25336c4fee3ea59af894d70d78e47c4ca23128446e68d3e3dbe62ceced",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "markings",
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 reveals a visibly broken and jagged cutout defect on the lower right strap tip.",
+        "The images contain an unauthorized seller contact watermark ('whatsapp : 18873824181') and clipped promotional text.",
+        "Hero image features prohibited seller watermark text."
+      ],
+      "materializations": 2
+    },
+    "at": 1796903065.0727875
+  }
+}
