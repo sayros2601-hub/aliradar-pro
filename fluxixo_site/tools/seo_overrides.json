@@ -48,6 +48,20 @@
       "updated": "2026-12-07",
       "reason": "market_seo_enrichment",
       "provider": "deterministic"
+    },
+    "/products/auto-1005012856562270/": {
+      "title": "Тент на крышу для путешествий по бездорожью | FLUXIXO",
+      "description": "Тент на крышу для путешествий по бездорожью предназначен для установки на крышу автомобиля и обеспечивает комфортное и безопасное место для отдыха.",
+      "updated": "2026-12-10",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
+    },
+    "/en/products/auto-1005012856562270/": {
+      "title": "Off Road Roof Tent — matt's off road recovery | FLUXIXO",
+      "description": "The off-road roof tent is designed for outdoor enthusiasts, providing a comfortable and secure shelter for 4 people.",
+      "updated": "2026-12-10",
+      "reason": "bing_keyword_align",
+      "provider": "deterministic"
     }
   }
 }
