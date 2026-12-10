@@ -1,0 +1,293 @@
+{
+  "input_key": "8db564165d8cfaf92431037d98b5dd937b2e6c492cd823b547d47f7d5bbb4405",
+  "product_id": "1005013261379595",
+  "id": "auto-1005013261379595",
+  "source_title_sha256": "584bdaa35dbf8351ca4e5f67591bdf4a14b563ae900e7c5a067ca247cfa9a9cf",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb4e870c158f4471aafdf627845876db72.jpeg",
+      "file": "reference-29ef3e2442a36d12f320effcd4a3bddd2579c557a1d04503b2da1f05e0a2e06c.png",
+      "sha256": "29ef3e2442a36d12f320effcd4a3bddd2579c557a1d04503b2da1f05e0a2e06c",
+      "original_sha256": "bd5b92be32fff578339f070ad7c2c0a8d18b85940cfd4c53e08968cd5e9976f2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdfcb9751bade4e6aa7b2fe0be92364dfT.jpg",
+      "file": "reference-260d6c381e3b0aea520da14f4d8017d4cdda373464eb1fd272876db231ea7712.png",
+      "sha256": "260d6c381e3b0aea520da14f4d8017d4cdda373464eb1fd272876db231ea7712",
+      "original_sha256": "83655dcc0007a0d421125646a6492f91a7ba10a49d34a7bfb8eaa7f32b826932"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1ab9fe1c7c8d4c48b3498e8d4dec5d975.jpg",
+      "file": "reference-33cbf01fe297cd0818fcf2639653783aaceb322427fae595d8e99b1d1db3488a.png",
+      "sha256": "33cbf01fe297cd0818fcf2639653783aaceb322427fae595d8e99b1d1db3488a",
+      "original_sha256": "85a9ffe97f14a505bf02678f74dbbbc928b2973730bf8c74004fe59923856888"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S112fc05eceda485bae371b1119fabf29a.jpg",
+      "file": "reference-6cd6134a032d797b7728769387ead5a314431acbb6a91e64b8eca10a63bfecd3.png",
+      "sha256": "6cd6134a032d797b7728769387ead5a314431acbb6a91e64b8eca10a63bfecd3",
+      "original_sha256": "adc58ff7b7af411611ca277720e0f0e6e1757baaf1d8953a0cdeeaf0194214b7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfbeab0a0a05d45f29c88b325d53ccc6ag.png",
+      "file": "reference-23fcb735650fcf5bc653724184ec7660f78d53b1fa28e0b8f80ca596a551c912.png",
+      "sha256": "23fcb735650fcf5bc653724184ec7660f78d53b1fa28e0b8f80ca596a551c912",
+      "original_sha256": "8253a4b98eb1fb03d19cf8e6427dab2b619cbc9b2fe69e7cf0828892c9c58957"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S00c3726a480049a090e0fce6b107e762L.jpg",
+      "file": "reference-7c01e63133f209ea3dc4b797ec38bb5e99cc6d0e4a4a3b2c36c2a395fb3bbabf.png",
+      "sha256": "7c01e63133f209ea3dc4b797ec38bb5e99cc6d0e4a4a3b2c36c2a395fb3bbabf",
+      "original_sha256": "6b963638e62292d9a4107ebfcf061eb54d5c38ea5c6a69db2aeb4083c9837192"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb4e870c158f4471aafdf627845876db72.jpeg",
+      "file": "reference-29ef3e2442a36d12f320effcd4a3bddd2579c557a1d04503b2da1f05e0a2e06c.png",
+      "sha256": "29ef3e2442a36d12f320effcd4a3bddd2579c557a1d04503b2da1f05e0a2e06c",
+      "original_sha256": "bd5b92be32fff578339f070ad7c2c0a8d18b85940cfd4c53e08968cd5e9976f2",
+      "material_sha256": "d4e27035ef05b5f46a7ba982de5aa6ddc8f0a2d84d6d25e3db153c1501a5f664"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdfcb9751bade4e6aa7b2fe0be92364dfT.jpg",
+      "file": "reference-260d6c381e3b0aea520da14f4d8017d4cdda373464eb1fd272876db231ea7712.png",
+      "sha256": "260d6c381e3b0aea520da14f4d8017d4cdda373464eb1fd272876db231ea7712",
+      "original_sha256": "83655dcc0007a0d421125646a6492f91a7ba10a49d34a7bfb8eaa7f32b826932",
+      "material_sha256": "272f58b06346423ae2e8cbc86c398fe10e0940e6a9a9b7bdb10805afd967c985"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1ab9fe1c7c8d4c48b3498e8d4dec5d975.jpg",
+      "file": "reference-33cbf01fe297cd0818fcf2639653783aaceb322427fae595d8e99b1d1db3488a.png",
+      "sha256": "33cbf01fe297cd0818fcf2639653783aaceb322427fae595d8e99b1d1db3488a",
+      "original_sha256": "85a9ffe97f14a505bf02678f74dbbbc928b2973730bf8c74004fe59923856888",
+      "material_sha256": "6e232e66b3e945a4527adc8aea0a701f5f5ad6c161b9fc6e13923de319c45098"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S112fc05eceda485bae371b1119fabf29a.jpg",
+      "file": "reference-6cd6134a032d797b7728769387ead5a314431acbb6a91e64b8eca10a63bfecd3.png",
+      "sha256": "6cd6134a032d797b7728769387ead5a314431acbb6a91e64b8eca10a63bfecd3",
+      "original_sha256": "adc58ff7b7af411611ca277720e0f0e6e1757baaf1d8953a0cdeeaf0194214b7",
+      "material_sha256": "46342a55fc84063f294a141b62f8ee8877234066c42187723292d36e7fe85d46"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfbeab0a0a05d45f29c88b325d53ccc6ag.png",
+      "file": "reference-23fcb735650fcf5bc653724184ec7660f78d53b1fa28e0b8f80ca596a551c912.png",
+      "sha256": "23fcb735650fcf5bc653724184ec7660f78d53b1fa28e0b8f80ca596a551c912",
+      "original_sha256": "8253a4b98eb1fb03d19cf8e6427dab2b619cbc9b2fe69e7cf0828892c9c58957",
+      "material_sha256": "87eebb623d385c988b50ab8919d4a20ff276d66192b54514118436bf621903ea"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S00c3726a480049a090e0fce6b107e762L.jpg",
+      "file": "reference-7c01e63133f209ea3dc4b797ec38bb5e99cc6d0e4a4a3b2c36c2a395fb3bbabf.png",
+      "sha256": "7c01e63133f209ea3dc4b797ec38bb5e99cc6d0e4a4a3b2c36c2a395fb3bbabf",
+      "original_sha256": "6b963638e62292d9a4107ebfcf061eb54d5c38ea5c6a69db2aeb4083c9837192",
+      "material_sha256": "5c18aa8c239116b27c7eed8bead768a1fd4c53c3dee05c088cdee35ba2e1a34c"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette and pose as Image 2."
+        ],
+        "reasons": [
+          "Image 3 is an inspection frame that duplicates the composition of Image 2, failing the distinctness check."
+        ]
+      },
+      "rejected_images": [
+        "1943210111b7896a81195d281370d8eda1969971d94dfe47a41d5239c67fefec",
+        "af3ae6ae9a8c0e2bcceab98790d8d599d26a3f324416a4296f10e237a89c2373"
+      ],
+      "rejected_sources": [
+        "23fcb735650fcf5bc653724184ec7660f78d53b1fa28e0b8f80ca596a551c912",
+        "7c01e63133f209ea3dc4b797ec38bb5e99cc6d0e4a4a3b2c36c2a395fb3bbabf"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796906084.4486115,
+  "deferrals": 0,
+  "lease_owner": "d88945adad404f5dbac089ab92c58c49",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796992491.9423256,
+  "source_version": "3eef87630bc8cb5b6ac12f7092f93bd856adc4471a5bb9e3aa9e683fc588a6d4",
+  "effort_versions": {
+    "3eef87630bc8cb5b6ac12f7092f93bd856adc4471a5bb9e3aa9e683fc588a6d4": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "23fcb735650fcf5bc653724184ec7660f78d53b1fa28e0b8f80ca596a551c912",
+            "at": 1796906102.3225272,
+            "code": "pending_review",
+            "image_sha256": "1943210111b7896a81195d281370d8eda1969971d94dfe47a41d5239c67fefec"
+          },
+          {
+            "source_sha256": "7c01e63133f209ea3dc4b797ec38bb5e99cc6d0e4a4a3b2c36c2a395fb3bbabf",
+            "at": 1796906175.2380354,
+            "code": "pending_review",
+            "image_sha256": "af3ae6ae9a8c0e2bcceab98790d8d599d26a3f324416a4296f10e237a89c2373"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "1943210111b7896a81195d281370d8eda1969971d94dfe47a41d5239c67fefec": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the same camera angle, silhouette, and pose as Image 2."
+        ],
+        "reasons": [
+          "Image 3 duplicates the exact camera angle, silhouette, and pose of the earlier frame Image 2, making it non-distinct."
+        ]
+      }
+    },
+    "af3ae6ae9a8c0e2bcceab98790d8d599d26a3f324416a4296f10e237a89c2373": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette and pose as Image 2."
+        ],
+        "reasons": [
+          "Image 3 is an inspection frame that duplicates the composition of Image 2, failing the distinctness check."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb4e870c158f4471aafdf627845876db72.jpeg",
+    "file": "reference-29ef3e2442a36d12f320effcd4a3bddd2579c557a1d04503b2da1f05e0a2e06c.png",
+    "sha256": "29ef3e2442a36d12f320effcd4a3bddd2579c557a1d04503b2da1f05e0a2e06c",
+    "original_sha256": "bd5b92be32fff578339f070ad7c2c0a8d18b85940cfd4c53e08968cd5e9976f2"
+  },
+  "gallery_plan": {
+    "source_version": "3eef87630bc8cb5b6ac12f7092f93bd856adc4471a5bb9e3aa9e683fc588a6d4",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black carbon fibre padel tennis racket with textured diamond surface, perforated hole pattern, ergonomic handle with black grip, and colored accent details on bridge and frame.",
+    "cutout_risks": "Dark carbon fibre blends into dark backgrounds; complex hole patterns require precise edge definition around perforated face.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete black carbon fibre padel tennis racket standing upright, showcasing its textured face and ergonomic handle on a clean solid white background.",
+      "application": "Professional studio action shot of a complete carbon fibre padel tennis racket resting diagonally on a minimalist court-textured surface, highlighting its custom weight system and frame profile.",
+      "result": "Commercial studio photo of a complete black carbon fibre padel tennis racket placed neatly beside its matching black branded carrying case on a pristine white studio background."
+    },
+    "by_sha": {
+      "29ef3e2442a36d12f320effcd4a3bddd2579c557a1d04503b2da1f05e0a2e06c": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Beach lifestyle shot featuring multiple different racket variants bundled together, not suitable for single product listing."
+      },
+      "260d6c381e3b0aea520da14f4d8017d4cdda373464eb1fd272876db231ea7712": {
+        "score": 2.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up crop cuts off the handle, violating full-body product rule."
+      },
+      "33cbf01fe297cd0818fcf2639653783aaceb322427fae595d8e99b1d1db3488a": {
+        "score": 2.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Tight crop cuts off the handle and bottom portion."
+      },
+      "6cd6134a032d797b7728769387ead5a314431acbb6a91e64b8eca10a63bfecd3": {
+        "score": 2.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Close-up crop cutting off the handle and bridge."
+      },
+      "23fcb735650fcf5bc653724184ec7660f78d53b1fa28e0b8f80ca596a551c912": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean full-body studio shot showing the complete racket profile and handle on white background."
+      },
+      "7c01e63133f209ea3dc4b797ec38bb5e99cc6d0e4a4a3b2c36c2a395fb3bbabf": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Full uncropped racket shown alongside its carrying case on a clean white background."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "3eef87630bc8cb5b6ac12f7092f93bd856adc4471a5bb9e3aa9e683fc588a6d4",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 is an inspection frame that duplicates the composition of Image 2, failing the distinctness check."
+      ],
+      "materializations": 2
+    },
+    "at": 1796906203.3957186
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "input_key": "8bc3a9a3ed916a1da7d68a4dc96d3fe1b91bb3ad1b94bf411fe4319ea95d6058",
+  "product_id": "1005012913114458",
+  "id": "auto-1005012913114458",
+  "source_title_sha256": "2804bf1b6a531a0b9c903e2fd9473e0465de3e20981628e512f111ae35671013",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9dde57a577fe4805a44e80ccdd8abe9aV.jpg",
+      "file": "reference-3b02ca1028aa1e1b2d2fa9609bcd870cf84220d8d8ed1dfb6fc679b02b34ef55.png",
+      "sha256": "3b02ca1028aa1e1b2d2fa9609bcd870cf84220d8d8ed1dfb6fc679b02b34ef55",
+      "original_sha256": "5dd82a6f56d5ca033b74871463efefa55c346b454cd1748b547ee6f68e073d87"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd06938940d1248c4ab34cc0a60e281efu.jpg",
+      "file": "reference-7b49782df5ee4d35ee1452d4c657109fcc3e15db0100932fc12762d7ea6d054c.png",
+      "sha256": "7b49782df5ee4d35ee1452d4c657109fcc3e15db0100932fc12762d7ea6d054c",
+      "original_sha256": "de9551c4e31f2daf74d8134553a2e962773dadde12b92ddadd08d4c41b31e1db"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4039ca96b193410cb1fbdcad0232f4f7Y.jpg",
+      "file": "reference-f6b8873e02fba9092b1943ab69963dab4d6d3da1900c72d6be0ccf3dcde66a03.png",
+      "sha256": "f6b8873e02fba9092b1943ab69963dab4d6d3da1900c72d6be0ccf3dcde66a03",
+      "original_sha256": "49a5f86497c9fd8ff973789dff8c71bd88211290efd1005db63630fcf2b97d32"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se779acf33ada4c81a2e0c220c21ccd2f5.jpg",
+      "file": "reference-323875128c9444b7952509662dae42d6ea5fca8503c28650173318d3800af8e9.png",
+      "sha256": "323875128c9444b7952509662dae42d6ea5fca8503c28650173318d3800af8e9",
+      "original_sha256": "3d9191b7cd4c4ccb10f1b0d3c2528e50384d5144c34908f62cf8e0d0607f5456"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S791dfc5f024c41a7adac5f253600db057.jpg",
+      "file": "reference-de83842df6e33051a25dfa418e079657d3032bdd6c1e9adea12bcfd1bb3e5a05.png",
+      "sha256": "de83842df6e33051a25dfa418e079657d3032bdd6c1e9adea12bcfd1bb3e5a05",
+      "original_sha256": "7e6ce211ecd9c9a7970bf4ec89338b0e892f62f113190287b73872f8cff5b441"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S30cf4de9f8174a7789369d344ef1b1f21.jpg",
+      "file": "reference-d3624279cf6b13a6a1a75bbdea6bba6b76eab6b9d199c7b9951122fd328b1d05.png",
+      "sha256": "d3624279cf6b13a6a1a75bbdea6bba6b76eab6b9d199c7b9951122fd328b1d05",
+      "original_sha256": "42814e998a8562d45d49f636aeba08345808dbd26cae34fff21c1657c85efb7d"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9dde57a577fe4805a44e80ccdd8abe9aV.jpg",
+      "file": "reference-3b02ca1028aa1e1b2d2fa9609bcd870cf84220d8d8ed1dfb6fc679b02b34ef55.png",
+      "sha256": "3b02ca1028aa1e1b2d2fa9609bcd870cf84220d8d8ed1dfb6fc679b02b34ef55",
+      "original_sha256": "5dd82a6f56d5ca033b74871463efefa55c346b454cd1748b547ee6f68e073d87",
+      "material_sha256": "9daba1b43647ecf32468dd63e80ed571ef3cd62ef966afdf8a4c6ea4a483fffc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd06938940d1248c4ab34cc0a60e281efu.jpg",
+      "file": "reference-7b49782df5ee4d35ee1452d4c657109fcc3e15db0100932fc12762d7ea6d054c.png",
+      "sha256": "7b49782df5ee4d35ee1452d4c657109fcc3e15db0100932fc12762d7ea6d054c",
+      "original_sha256": "de9551c4e31f2daf74d8134553a2e962773dadde12b92ddadd08d4c41b31e1db",
+      "material_sha256": "6f54d32189a31998e0e33e1f3885c49b75d4bb478637ef63339166e664a0db77"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4039ca96b193410cb1fbdcad0232f4f7Y.jpg",
+      "file": "reference-f6b8873e02fba9092b1943ab69963dab4d6d3da1900c72d6be0ccf3dcde66a03.png",
+      "sha256": "f6b8873e02fba9092b1943ab69963dab4d6d3da1900c72d6be0ccf3dcde66a03",
+      "original_sha256": "49a5f86497c9fd8ff973789dff8c71bd88211290efd1005db63630fcf2b97d32",
+      "material_sha256": "5a59797139a37234ddd6371e7896896ccadd7792a1ec76d5b152fa3b76d91691"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se779acf33ada4c81a2e0c220c21ccd2f5.jpg",
+      "file": "reference-323875128c9444b7952509662dae42d6ea5fca8503c28650173318d3800af8e9.png",
+      "sha256": "323875128c9444b7952509662dae42d6ea5fca8503c28650173318d3800af8e9",
+      "original_sha256": "3d9191b7cd4c4ccb10f1b0d3c2528e50384d5144c34908f62cf8e0d0607f5456",
+      "material_sha256": "f9d4eb592542c7cec697e964c348903c992cd4821b4d80acd9edbac0599c3868"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S791dfc5f024c41a7adac5f253600db057.jpg",
+      "file": "reference-de83842df6e33051a25dfa418e079657d3032bdd6c1e9adea12bcfd1bb3e5a05.png",
+      "sha256": "de83842df6e33051a25dfa418e079657d3032bdd6c1e9adea12bcfd1bb3e5a05",
+      "original_sha256": "7e6ce211ecd9c9a7970bf4ec89338b0e892f62f113190287b73872f8cff5b441",
+      "material_sha256": "9f019c8bb55e961e92a83c41b40334d37588b891f59255c1af38edd1023dbc52"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S30cf4de9f8174a7789369d344ef1b1f21.jpg",
+      "file": "reference-d3624279cf6b13a6a1a75bbdea6bba6b76eab6b9d199c7b9951122fd328b1d05.png",
+      "sha256": "d3624279cf6b13a6a1a75bbdea6bba6b76eab6b9d199c7b9951122fd328b1d05",
+      "original_sha256": "42814e998a8562d45d49f636aeba08345808dbd26cae34fff21c1657c85efb7d",
+      "material_sha256": "2efdb635f2d09e29de57a0fa84d8aa42d76a7af214606356037132d0cf19aad9"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle and pose as Image 2",
+          "Incorrect view/role for a hero shot (displays rear view and cables instead of the front screen)",
+          "Cutout flaws with fading white remnants visible at the bottom of the cables against the blue backdrop"
+        ],
+        "reasons": [
+          "Image 3 is not distinct, as it duplicates the rear 3/4 pose and camera angle from Image 2.",
+          "The requested role is hero, but Image 3 presents a rear view rather than the front display interface.",
+          "The cutout on the pastel blue background exhibits unclean white fading artifacts at the base of the cables."
+        ]
+      },
+      "rejected_images": [
+        "54c05e70388d5019e4c7c2ac5847ed22df6b501761c3ad39f14d0a5b6f03c1f3",
+        "781d51d511e433a8f03ae3b3e38835f108e30b4776eac97c2d9036605d6765a5"
+      ],
+      "rejected_sources": [
+        "323875128c9444b7952509662dae42d6ea5fca8503c28650173318d3800af8e9",
+        "de83842df6e33051a25dfa418e079657d3032bdd6c1e9adea12bcfd1bb3e5a05"
+      ],
+      "feedback": "Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796906238.6369019,
+  "deferrals": 0,
+  "lease_owner": "2f4ceb2ed49f4384aedfa8968a00ce93",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1796992643.5978968,
+  "source_version": "c45b60b0cc26590da6255ce8e0428b83b9b73d4721697d389b6fc92927babf91",
+  "effort_versions": {
+    "c45b60b0cc26590da6255ce8e0428b83b9b73d4721697d389b6fc92927babf91": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "323875128c9444b7952509662dae42d6ea5fca8503c28650173318d3800af8e9",
+            "at": 1796906251.2195897,
+            "code": "pending_review",
+            "image_sha256": "54c05e70388d5019e4c7c2ac5847ed22df6b501761c3ad39f14d0a5b6f03c1f3"
+          },
+          {
+            "source_sha256": "de83842df6e33051a25dfa418e079657d3032bdd6c1e9adea12bcfd1bb3e5a05",
+            "at": 1796906262.2285867,
+            "code": "pending_review",
+            "image_sha256": "781d51d511e433a8f03ae3b3e38835f108e30b4776eac97c2d9036605d6765a5"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "54c05e70388d5019e4c7c2ac5847ed22df6b501761c3ad39f14d0a5b6f03c1f3": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Poor cutout quality with opaque white studio pockets trapped inside the upper stands and handle structures.",
+          "Image 3 repeats the exact same camera angle and silhouette as Image 2."
+        ],
+        "reasons": [
+          "Image 3 exhibits defective background removal, leaving unmasked white pockets trapped inside the product's frame and stands.",
+          "Image 3 is not distinct because it repeats the exact same camera angle and silhouette as Image 2."
+        ]
+      }
+    },
+    "781d51d511e433a8f03ae3b3e38835f108e30b4776eac97c2d9036605d6765a5": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle and pose as Image 2",
+          "Incorrect view/role for a hero shot (displays rear view and cables instead of the front screen)",
+          "Cutout flaws with fading white remnants visible at the bottom of the cables against the blue backdrop"
+        ],
+        "reasons": [
+          "Image 3 is not distinct, as it duplicates the rear 3/4 pose and camera angle from Image 2.",
+          "The requested role is hero, but Image 3 presents a rear view rather than the front display interface.",
+          "The cutout on the pastel blue background exhibits unclean white fading artifacts at the base of the cables."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9dde57a577fe4805a44e80ccdd8abe9aV.jpg",
+    "file": "reference-3b02ca1028aa1e1b2d2fa9609bcd870cf84220d8d8ed1dfb6fc679b02b34ef55.png",
+    "sha256": "3b02ca1028aa1e1b2d2fa9609bcd870cf84220d8d8ed1dfb6fc679b02b34ef55",
+    "original_sha256": "5dd82a6f56d5ca033b74871463efefa55c346b454cd1748b547ee6f68e073d87"
+  },
+  "gallery_plan": {
+    "source_version": "c45b60b0cc26590da6255ce8e0428b83b9b73d4721697d389b6fc92927babf91",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "White and black angular console with central touchscreen display, silver metallic trim, clear top acrylic rack holding four distinct beauty handles with grey flexible hoses and red roller/metal heads.",
+    "cutout_risks": "White/silver housing against white background requires precise edge detection; clear acrylic rack and thin cables are fragile during background removal.",
+    "role_prompts": {
+      "hero": "A professional studio shot of the complete uncropped roller 2-in-1 cryotherapy beauty machine with white angular body, touchscreen, and four handles on top, set against a pristine white background.",
+      "application": "A clean studio shot of the complete cryotherapy beauty machine showing its rear panel and connected grey hoses, set against a bright neutral background.",
+      "result": "A professional studio photo of the complete uncropped beauty machine with its touch screen active and all treatment handles neatly displayed on top, neutral studio lighting."
+    },
+    "by_sha": {
+      "3b02ca1028aa1e1b2d2fa9609bcd870cf84220d8d8ed1dfb6fc679b02b34ef55": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear shot in a showroom/salon setting showing the full machine."
+      },
+      "7b49782df5ee4d35ee1452d4c657109fcc3e15db0100932fc12762d7ea6d054c": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Front-facing view in showroom setting, good lighting and clear product visibility."
+      },
+      "f6b8873e02fba9092b1943ab69963dab4d6d3da1900c72d6be0ccf3dcde66a03": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Cuts off the main product body, only showing the upper handles and top console."
+      },
+      "323875128c9444b7952509662dae42d6ea5fca8503c28650173318d3800af8e9": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Pristine white studio background, fully visible complete machine, excellent hero candidate."
+      },
+      "de83842df6e33051a25dfa418e079657d3032bdd6c1e9adea12bcfd1bb3e5a05": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Rear-angle studio view displaying cable connections and housing structure clearly."
+      },
+      "d3624279cf6b13a6a1a75bbdea6bba6b76eab6b9d199c7b9951122fd328b1d05": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner graphic with text overlays, icons, and non-studio background."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "c45b60b0cc26590da6255ce8e0428b83b9b73d4721697d389b6fc92927babf91",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "role",
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 is not distinct, as it duplicates the rear 3/4 pose and camera angle from Image 2.",
+        "The requested role is hero, but Image 3 presents a rear view rather than the front display interface.",
+        "The cutout on the pastel blue background exhibits unclean white fading artifacts at the base of the cables."
+      ],
+      "materializations": 2
+    },
+    "at": 1796906280.6900787
+  }
+}
