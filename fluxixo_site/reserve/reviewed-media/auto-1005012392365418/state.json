@@ -79,10 +79,10 @@
   ],
   "created_at": 1796903072.4129443,
   "deferrals": 1,
-  "lease_owner": "2286db8a204042d7bef50d35057267b0",
+  "lease_owner": "e038be3f40e24af08f2c5d25d21d2e46",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 1796906674.0880125,
+  "status": "stopped",
+  "next_attempt": 0,
   "source_refresh_after": 1796989474.0012639,
   "source_version": "24a06420a5fda217d7c2ee34acc4633ff8edc220c6324454d6f0f6fdc8917d9b",
   "effort_versions": {
@@ -102,6 +102,14 @@
     ]
   },
   "review_attempts": {},
-  "preparation_failures": 1,
-  "reason": "identity_reference_unavailable"
+  "preparation_failures": 2,
+  "reason": "identity_reference_unavailable",
+  "terminal": {
+    "code": "identity_reference_unavailable",
+    "source_version": "24a06420a5fda217d7c2ee34acc4633ff8edc220c6324454d6f0f6fdc8917d9b",
+    "details": {
+      "preparation_failures": 2
+    },
+    "at": 1796907812.9710937
+  }
 }
