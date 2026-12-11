@@ -1,0 +1,100 @@
+{
+  "input_key": "0fcea480b3e591a91402bcacba807b19815fe55693434d677b4d02f2952867c6",
+  "product_id": "1005012619811477",
+  "id": "auto-1005012619811477",
+  "source_title_sha256": "4ca7aefe00503e6ff6cbb5e55f1d8d9e565bc1376d5c2aa4d658e52a0b674e02",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc01cc778ffd04808aff8122747d64cd7X.jpg",
+      "file": "reference-31b2e30bd03c07a0331142b4f433af3a1c57616f4cbc0238247909ad35c525bb.png",
+      "sha256": "31b2e30bd03c07a0331142b4f433af3a1c57616f4cbc0238247909ad35c525bb",
+      "original_sha256": "ae8d67de702a371d189154e69ec428d3b57264cfa24834a172997d649b36044c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1b6b26f555d24699ba08dee29e76e98dL.jpg",
+      "file": "reference-ac09a54739f71cf6e1f5b1766f9346b5e98edeb75130ab306b432b3701f4ade0.png",
+      "sha256": "ac09a54739f71cf6e1f5b1766f9346b5e98edeb75130ab306b432b3701f4ade0",
+      "original_sha256": "d0bb7549c2624cd5b6e4f4d5873a01eccebcfd200a21c9182ac686179691a3f3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa3be8b1d8ff84e8c88dc8ee5af8a423cX.jpg",
+      "file": "reference-537082436ef5af56e3c49786293f9a0186d85d9312ab89f0ba00acf1d7e6a22d.png",
+      "sha256": "537082436ef5af56e3c49786293f9a0186d85d9312ab89f0ba00acf1d7e6a22d",
+      "original_sha256": "e596f4bded5862179e42c74b1a28d65ea94e5899948d07729ef30a91c173413a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6094c666010b4038843db808098f0579E.jpg",
+      "file": "reference-0ee19d8618274bd0cf94ede0df9df2d49108453c434611e425c0d5d036be4469.png",
+      "sha256": "0ee19d8618274bd0cf94ede0df9df2d49108453c434611e425c0d5d036be4469",
+      "original_sha256": "c652c7115ec6c8ffd20d7c5939377d28e4f594d6f5e592ce8f0201ba0c5de59d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd5868f87c3fc4cc4b474a62ec2fa5502k.jpg",
+      "file": "reference-24639d173a3b5e54e7a3f8243e16c8fe0da9ac4d63aeea420284d52c70791bb5.png",
+      "sha256": "24639d173a3b5e54e7a3f8243e16c8fe0da9ac4d63aeea420284d52c70791bb5",
+      "original_sha256": "2c9a4ca6e3f104967d79b790a42ee34a3c5ee248bd3b354d7415e80ff633054d"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc01cc778ffd04808aff8122747d64cd7X.jpg",
+      "file": "reference-31b2e30bd03c07a0331142b4f433af3a1c57616f4cbc0238247909ad35c525bb.png",
+      "sha256": "31b2e30bd03c07a0331142b4f433af3a1c57616f4cbc0238247909ad35c525bb",
+      "original_sha256": "ae8d67de702a371d189154e69ec428d3b57264cfa24834a172997d649b36044c",
+      "material_sha256": "2b329ae300854e9dfe070583a5ebb9675329a09a99f11f673350e6b438e6a733"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1b6b26f555d24699ba08dee29e76e98dL.jpg",
+      "file": "reference-ac09a54739f71cf6e1f5b1766f9346b5e98edeb75130ab306b432b3701f4ade0.png",
+      "sha256": "ac09a54739f71cf6e1f5b1766f9346b5e98edeb75130ab306b432b3701f4ade0",
+      "original_sha256": "d0bb7549c2624cd5b6e4f4d5873a01eccebcfd200a21c9182ac686179691a3f3",
+      "material_sha256": "123239c4946c5a4d864a823332084f8a5a3550f06785a36fa5ed395813262547"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa3be8b1d8ff84e8c88dc8ee5af8a423cX.jpg",
+      "file": "reference-537082436ef5af56e3c49786293f9a0186d85d9312ab89f0ba00acf1d7e6a22d.png",
+      "sha256": "537082436ef5af56e3c49786293f9a0186d85d9312ab89f0ba00acf1d7e6a22d",
+      "original_sha256": "e596f4bded5862179e42c74b1a28d65ea94e5899948d07729ef30a91c173413a",
+      "material_sha256": "400c9199833bc8bb3d1b7326a3ad62fc2adf19fa9faac84072af4c012beff125"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6094c666010b4038843db808098f0579E.jpg",
+      "file": "reference-0ee19d8618274bd0cf94ede0df9df2d49108453c434611e425c0d5d036be4469.png",
+      "sha256": "0ee19d8618274bd0cf94ede0df9df2d49108453c434611e425c0d5d036be4469",
+      "original_sha256": "c652c7115ec6c8ffd20d7c5939377d28e4f594d6f5e592ce8f0201ba0c5de59d",
+      "material_sha256": "e5ef44f0f5fc0459b5cdd7a4b744b6ef3ca3532224ab8bb369da7d6a3fc0a744"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1796988769.7308147,
+  "deferrals": 1,
+  "lease_owner": "59bbe1abda564710a5dfbc7b94ae093c",
+  "lease_until": 0,
+  "status": "waiting",
+  "next_attempt": 1796992371.8602927,
+  "source_refresh_after": 1797075171.7712016,
+  "source_version": "867cdc7cbe3b2045266ba87d3e597f4216f736d90ca76bcc31cde6f8ab470c5c",
+  "effort_versions": {
+    "867cdc7cbe3b2045266ba87d3e597f4216f736d90ca76bcc31cde6f8ab470c5c": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "preparation_failures": 1,
+  "reason": "identity_reference_unavailable"
+}
