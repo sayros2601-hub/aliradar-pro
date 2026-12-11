@@ -5,6 +5,181 @@ window.MIRA_CATALOG = {
   "tagline": "Находки с другой стороны",
   "products": [
     {
+      "id": "auto-1005012295188730",
+      "name": "Мини-тренажер с резиновыми лентами и доской для фитнеса",
+      "headline": [
+        "Тренируй",
+        "Дома"
+      ],
+      "description": "Мини-тренажер с резиновыми лентами и доской для фитнеса - это компактное и функциональное решение для домашнего тренинга. Он позволяет выполнять различные упражнения для укрепления мышц и улучшения физической формы. Перед покупкой убедитесь, что вы правильно выберете размер и тип резиновых лент, подходящих для ваших целей и уровня тренировок.",
+      "category": "Спорт",
+      "image": "assets/images/auto-1005012295188730.webp",
+      "original": "assets/originals/auto-1005012295188730.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c4NdXOwH",
+      "sourceUrl": "https://www.aliexpress.com/item/1005012295188730.html",
+      "sourceProductId": "1005012295188730",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005012295188730.html",
+      "sourceTitle": "Smart Resistance Band Gym Equipment Mini Home Training Power Station with Fitness Board Model Handle",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Sed7540202d8546abaf862620db8f0989O.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "BR",
+      "sourceTask": "ai_rare_resistance_station",
+      "demo": false,
+      "theme": "lavender",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Мини-тренажер с резиновыми лентами и доской для фитнеса - это компактное и функциональное решение для домашнего тренинга. Он позволяет выполнять различные упражнения для укрепления мышц и улучшения физической формы. Перед покупкой убедитесь, что вы правильно выберете размер и тип резиновых лент, подходящих для ваших целей и уровня тренировок.",
+      "facts": [],
+      "availableMarkets": [
+        "RU",
+        "US",
+        "BR",
+        "MX",
+        "IL"
+      ],
+      "sourceShopId": "1104307392",
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005012295188730",
+        "source_title_sha256": "50c2915fb23160e142b115e5589a769996e4473629df23a19ecddc6b9344b834",
+        "identity_source_sha256": "08f92e8d89feb9af299a4e8715598dd3b0c976f48a66293e2777db7c7ffe29ae",
+        "identity_source_asset": "assets/originals/auto-1005012295188730-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "08f92e8d89feb9af299a4e8715598dd3b0c976f48a66293e2777db7c7ffe29ae",
+            "image_sha256": "bb39964bfce291478e950cbfd834195c91276eaa3bcd57c74d0914f84027fab7",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "08f92e8d89feb9af299a4e8715598dd3b0c976f48a66293e2777db7c7ffe29ae",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sed7540202d8546abaf862620db8f0989O.jpg",
+            "source_asset": "assets/originals/auto-1005012295188730-review-1.png",
+            "output_asset": "assets/images/auto-1005012295188730.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "7494446aac22b5a3bf4750f17fecf0be59e62dcab86dc6d3b9c3b11ae1f7e0e4",
+            "image_sha256": "cabe9be84e8a9e1e4c6ae75ceced86bee1d3f6b9a524ab30bb3cfbc41362ae41",
+            "prior_image_sha256": [
+              "bb39964bfce291478e950cbfd834195c91276eaa3bcd57c74d0914f84027fab7"
+            ],
+            "identity_source_sha256": "08f92e8d89feb9af299a4e8715598dd3b0c976f48a66293e2777db7c7ffe29ae",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S63a1f843f86142adb4f298e14a722793e.jpg",
+            "source_asset": "assets/originals/auto-1005012295188730-review-2.png",
+            "output_asset": "assets/images/auto-1005012295188730-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "89e81d2e6776a34c8f0779d368f742a38364051e0481df8bcc8a67bc419e8609",
+            "image_sha256": "5360e9de40cf94535b797d34eddbb8b14611941721f95606cf4c7cc3c23bd7a5",
+            "prior_image_sha256": [
+              "bb39964bfce291478e950cbfd834195c91276eaa3bcd57c74d0914f84027fab7",
+              "cabe9be84e8a9e1e4c6ae75ceced86bee1d3f6b9a524ab30bb3cfbc41362ae41"
+            ],
+            "identity_source_sha256": "08f92e8d89feb9af299a4e8715598dd3b0c976f48a66293e2777db7c7ffe29ae",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd576c656db248e4ac3077e3d30d7027q.jpg",
+            "source_asset": "assets/originals/auto-1005012295188730-review-3.png",
+            "output_asset": "assets/images/auto-1005012295188730-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005012295188730-v2.webp",
+        "assets/images/auto-1005012295188730-v3.webp"
+      ],
+      "sourceImageSha256": "c0ba6a554ed4c259e398b9296687b80f6676c80b24e662089a17c9ccc00b2831",
+      "sourcePixelSha256": "3e627b32348854ea00880903f08768e62a2b77fffa0154ee6f4ffabd2a9c5747",
+      "imageDhash": "34344ac4395f2c1a",
+      "imageAhash": "9f9f3f7e0c03078f",
+      "imageAspect": "1.33",
+      "sourceImageDhash": "303344795f2c19e4",
+      "sourceImageAhash": "df9f3f1c0307ffff",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 770,
+        "fg_height": 581,
+        "fg_max_side": 770,
+        "fg_min_side": 581,
+        "upscale_ratio": 1.156,
+        "sharpness": 13.438,
+        "fg_mean_luma": 126.4,
+        "fg_luma_std": 47.75,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.013,
+        "reasons": []
+      },
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "e3566c79f925984650bdd73e4bd2fd6ff318782ce9a945c45d03f8e5e3562961",
+            "checked_at": 1797000053.0802822
+          },
+          "en": {
+            "sha256": "fe58df474fe8a3eec474f66e1a5237482a7b34a48236b06ddd0c7a93fac666c6",
+            "checked_at": 1797000054.2287884
+          },
+          "pt": {
+            "sha256": "cc05716a2d5dde01bc968a5c2b80dc14e83091532d032d43f4e6880a4eabd2d9",
+            "checked_at": 1797000058.882996
+          },
+          "es": {
+            "sha256": "14e8a499ae3a2160de0c0f5b8781ef97982d5333f52d00bfdf486a7ca2d66e09",
+            "checked_at": 1797000059.7785995
+          },
+          "fr": {
+            "sha256": "0d3868d9751971590074bd5e12c05367a57e18a2779d3ca19d983ec8de6d0ceb",
+            "checked_at": 1797000065.3216224
+          },
+          "he": {
+            "sha256": "4cade799d65dfe2408b5528d89bbd9c1ef7866bcb3dd6c9833b92e92e5db1266",
+            "checked_at": 1797000066.4407887
+          }
+        }
+      }
+    },
+    {
       "id": "auto-1005012856562270",
       "name": "Тент на крышу для путешествий по бездорожью",
       "headline": [

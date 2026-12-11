@@ -8336,5 +8336,67 @@
         "השוו את נתוני המשקל והקיפול כדי לוודא התאמה מלאה לרכב."
       ]
     }
+  },
+  "auto-1005012295188730": {
+    "ru": {
+      "who": "Компактная домашняя силовая станция с фитнес-платформой и умными эспандерами подойдет тем, кто хочет проводить полноценные тренировки дома, экономя пространство и время на походы в спортзал.",
+      "skip": "Устройство не подойдет продвинутым атлетам, которым требуются предельно высокие нагрузки тяжелых классических тренажеров, а также тем, кто предпочитает исключительно свободные веса вроде тяжелых штанг и гантелей.",
+      "compare": "По сравнению с громоздкими многофункциональными тренажерами и наборами обычных резинок, эта система предлагает удобную платформу с умным управлением нагрузкой и компактное хранение дома.",
+      "check": [
+        "Убедитесь в наличии всех элементов комплекта, включая платформу, рукоятки и эспандеры.",
+        "Проверьте габариты тренажера на предмет удобства размещения в вашей жилой комнате.",
+        "Ознакомьтесь с требованиями к питанию электронных функций, если таковые предусмотрены конструкцией."
+      ]
+    },
+    "en": {
+      "who": "This compact home gym station featuring a fitness board and smart resistance bands is ideal for fitness enthusiasts looking to build strength efficiently in limited apartment spaces.",
+      "skip": "Heavyweight powerlifters requiring massive iron loads and individuals who prefer traditional bulky gym machines should skip this portable fitness training setup.",
+      "compare": "Unlike traditional heavy weights or basic exercise bands, this integrated platform and handle system delivers versatile resistance training while taking up minimal floor space.",
+      "check": [
+        "Verify the exact dimensions of the fitness board to ensure it fits your designated workout area.",
+        "Confirm all included accessories, such as the handles and bands, match the official package contents list.",
+        "Check if any electronic components require specific power sources or charging cables before starting your routine."
+      ]
+    },
+    "pt": {
+      "who": "Esta estação de treino compacta com placa de fitness e elásticos inteligentes é ideal para quem deseja manter uma rotina de exercícios eficiente sem ocupar muito espaço em casa.",
+      "skip": "Praticantes avançados que buscam cargas extremamente pesadas de musculação tradicional e pessoas que preferem grandes aparelhos de academia devem evitar este modelo compacto.",
+      "compare": "Diferente de pesos livres tradicionais ou elásticos soltos, esta plataforma integrada com pegadores oferece maior estabilidade e versatilidade para treinos caseiros variados.",
+      "check": [
+        "Verifique as dimensões da placa de fitness para garantir um espaço adequado de uso.",
+        "Confirme se todos os acessórios indicados, como pegadores e elásticos, acompanham a embalagem.",
+        "Cheque os requisitos de alimentação elétrica ou baterias caso o sistema possua funções inteligentes ativas."
+      ]
+    },
+    "es": {
+      "who": "Esta estación de entrenamiento compacta con tabla de fitness y bandas de resistencia inteligentes es ideal para quienes buscan ejercitarse en casa con máxima versatilidad y ahorro de espacio.",
+      "skip": "Atletas avanzados que requieren cargas muy pesadas de gimnasio tradicional o usuarios que prefieren grandes aparatos fijos deben evitar esta opción portátil.",
+      "compare": "A diferencia de las mancuernas pesadas o las ligas sueltas convencionales, esta plataforma integrada con agarraderas ofrece un soporte estable y práctico para rutinas caseras.",
+      "check": [
+        "Revisa las dimensiones generales de la tabla de fitness para asegurar que quepa en tu espacio.",
+        "Verifica que el contenido del paquete incluya todas las piezas descritas, como las manijas y bandas.",
+        "Confirma los requerimientos de energía o baterías si el dispositivo cuenta con componentes electrónicos inteligentes."
+      ]
+    },
+    "fr": {
+      "who": "Cette station d’entraînement compacte dotée d’une plateforme de fitness et de bandes de résistance intelligentes convient parfaitement aux personnes souhaitant s’entraîner efficacement chez elles sans encombrer leur espace.",
+      "skip": "Les adeptes de charges très lourdes et les personnes recherchant des machines de musculation traditionnelles volumineuses passeront leur chemin face à ce format compact.",
+      "compare": "Contrairement aux haltères encombrants ou aux élastiques basiques, cette plateforme intégrée avec poignées assure un entraînement complet tout en garantissant un rangement facile à la maison.",
+      "check": [
+        "Vérifiez les dimensions de la plateforme pour vous assurer qu’elle s’intègre bien dans votre espace.",
+        "Assurez-vous que le colis contient l’intégralité des accessoires mentionnés, notamment les poignées et bandes.",
+        "Contrôlez les éventuels besoins d’alimentation électrique ou de recharge si le modèle intègre des fonctions connectées."
+      ]
+    },
+    "he": {
+      "who": "תחנת אימון ביתית קומפקטית הכוללת לוח כושר וגומיות התנגדות חכמות מתאימה במיוחד למתאמנים המעוניינים לשמור על כושר גופני נוח ויעיל מבלי לתפוס מקום רב בדירה.",
+      "skip": "מתאמנים מתקדמים המחפשים משקולות כבדות במיוחד או מכוני כושר מסורתיים גדולים יוכלו לוותר על דגם קומפקטי זה שנועד לאימוני התנגדות בסיסיים ובינוניים.",
+      "compare": "בניגוד למשקף חופשי מסורתי או גומיות פשוטות ללא בסיס, מערכת אימון זו משלבת פלטפורמה ייעודית וידיות אחיזה המאפשרות ביצוע תרגילים יציבים ומגוונים בבית.",
+      "check": [
+        "בדקו את מידות לוח הכושר וודאו שהוא מתאים לשטח הפנוי בחדר האימונים שלכם.",
+        "ודאו שכל אביזרי הערכה, כולל הידיות וגומיות ההתנגדות, כלולים באריזה לפי הפירוט.",
+        "בדקו האם המוצר דורש חיבור חשמל או סוללות עבור הרכיבים החכמים וודאו תאימות למתח."
+      ]
+    }
   }
 }
