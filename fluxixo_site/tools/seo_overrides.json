@@ -62,6 +62,20 @@
       "updated": "2026-12-10",
       "reason": "bing_keyword_align",
       "provider": "deterministic"
+    },
+    "/pt/products/auto-1005012856562270/": {
+      "title": "Tenda de Teto para Viagem",
+      "description": "A tenda de teto é projetada para ser instalada no teto do veículo, oferecendo um local confortável e seguro para descansar durante viagens.",
+      "updated": "2026-12-11",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/es/products/auto-1005012856562270/": {
+      "title": "Familia Camping Techo",
+      "description": "The tienda de techo para camping ofrece un refugio cómodo y seguro para 4 personas, ideal para aventuras al aire libre en México y Latinoamérica.",
+      "updated": "2026-12-11",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
     }
   }
 }
