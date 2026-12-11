@@ -155,39 +155,47 @@
       "reviewed_at": 1796993805.5184512
     },
     {
-      "generation_attempts": {},
-      "pending": {
-        "source_file": "reference-46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac.png",
-        "source_sha256": "46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac",
-        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d1bacd677dc46f5baed05b8a99c6d65p.jpg",
-        "original_sha256": "1620d0bae69beb94267329304f11f9eb389ddf6bd6ac328923445093492b4416",
-        "output_file": "application-93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7.webp",
-        "image_sha256": "93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7",
-        "metrics": {
-          "fg_width": 742,
-          "fg_height": 800,
-          "fg_max_side": 800,
-          "fg_min_side": 742,
-          "upscale_ratio": 1.113,
-          "sharpness": 16.316,
-          "fg_mean_luma": 139.99,
-          "fg_luma_std": 47.71,
-          "max_border_clip": 0.0,
-          "clipped_edges": 0,
-          "halo_fringe_ratio": 0.07,
-          "reasons": []
-        },
-        "generated": false
-      }
+      "generation_attempts": {
+        "fa5f4cb5fc53396e851d10b504bd19dce7e1e8b06b080e9f39b50bbd17dff7db": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Severed resistance band cord ending abruptly in mid-air",
+          "Folded board floating detached in mid-air as an unnatural cutout artifact"
+        ],
+        "reasons": [
+          "The cutout creates a broken presentation where the resistance band cord is severed and trails into empty space.",
+          "The folded board from the original background is left floating detached in mid-air beside the user.",
+          "Removing the floor environment leaves the model kneeling on thin air with cut-off support pads."
+        ]
+      },
+      "rejected_images": [
+        "93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7",
+        "cf19ce0963383d7a724b32b286f12cffc5e404f51f0a482091a85128090fcbb5"
+      ],
+      "rejected_sources": [
+        "46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac",
+        "fa5f4cb5fc53396e851d10b504bd19dce7e1e8b06b080e9f39b50bbd17dff7db"
+      ],
+      "feedback": "Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts."
     },
     {}
   ],
   "created_at": 1796993391.9294727,
   "deferrals": 1,
-  "lease_owner": "0f04ec9a38b3491c955d045506913957",
+  "lease_owner": "b5ecbbc89a674a66a398d09494a6d55a",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 1796994241.3991382,
+  "status": "stopped",
+  "next_attempt": 0,
   "source_refresh_after": 1797079794.3139439,
   "source_version": "3bb54e1bf9aebc559d0aa6bc65489a41ee3faf5f348351bba3f1a7f1cd22a765",
   "effort_versions": {
@@ -211,16 +219,22 @@
         "last_code": "materialization_interrupted"
       },
       {
-        "materializations": 1,
+        "materializations": 2,
         "events": [
           {
             "source_sha256": "46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac",
             "at": 1796993805.6891909,
             "code": "pending_review",
             "image_sha256": "93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7"
+          },
+          {
+            "source_sha256": "fa5f4cb5fc53396e851d10b504bd19dce7e1e8b06b080e9f39b50bbd17dff7db",
+            "at": 1796996186.8716176,
+            "code": "pending_review",
+            "image_sha256": "cf19ce0963383d7a724b32b286f12cffc5e404f51f0a482091a85128090fcbb5"
           }
         ],
-        "last_code": "materialization_interrupted"
+        "last_code": "review_rejected"
       },
       {
         "materializations": 0,
@@ -274,9 +288,50 @@
       }
     },
     "93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7": {
+      "opportunities": 2,
+      "last_code": "review_rejected",
+      "provider_attempted": null,
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": false,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "floating or clipped seller promo text ('acity and greater') on the model's forehead and hair"
+        ],
+        "reasons": [
+          "Image 3 contains leftover, clipped promotional text on the model's forehead and hair from an incomplete cutout cleanup."
+        ]
+      }
+    },
+    "cf19ce0963383d7a724b32b286f12cffc5e404f51f0a482091a85128090fcbb5": {
       "opportunities": 1,
-      "last_code": "gemini_transport_unavailable",
-      "provider_attempted": null
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Severed resistance band cord ending abruptly in mid-air",
+          "Folded board floating detached in mid-air as an unnatural cutout artifact"
+        ],
+        "reasons": [
+          "The cutout creates a broken presentation where the resistance band cord is severed and trails into empty space.",
+          "The folded board from the original background is left floating detached in mid-air beside the user.",
+          "Removing the floor environment leaves the model kneeling on thin air with cut-off support pads."
+        ]
+      }
     }
   },
   "identity_source": {
@@ -285,5 +340,90 @@
     "sha256": "2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a",
     "original_sha256": "e7246be9534b9ff8f1e4d8c70bc26465dd857ee6aca0978882cdc24a6db8d907"
   },
-  "reason": "gemini_transport_unavailable"
+  "reason": "review_rejected",
+  "gallery_plan": {
+    "source_version": "3bb54e1bf9aebc559d0aa6bc65489a41ee3faf5f348351bba3f1a7f1cd22a765",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Multifunctional foldable home gym workout board made of pastel lavender plastic, featuring gray foam-padded handles, blue sliding roller mechanisms, yellow metal guide bars, and folding hinge design.",
+    "cutout_risks": "Pastel lavender plastic housing blends with light backgrounds; grey foam grips and thin yellow metal guide bars require precise edge masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of the complete pastel lavender foldable home gym workout board fully extended on a clean white background, highlighting sliding tracks and foam handles.",
+      "application": "Commercial studio lifestyle photo of an athlete using the complete pastel lavender home gym workout board for core pilates exercises, clean minimalist gym background.",
+      "result": "Clean studio shot of the fully unfolded complete lavender exercise platform with resistance bands neatly attached on a solid neutral grey backdrop, premium fitness equipment style."
+    },
+    "by_sha": {
+      "2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up angled shot with text overlay and cropped product edges."
+      },
+      "574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34": {
+        "score": 9.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio render showing the foldable board in open and folded states with no text or distractions."
+      },
+      "fa5f4cb5fc53396e851d10b504bd19dce7e1e8b06b080e9f39b50bbd17dff7db": {
+        "score": 8.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Lifestyle image showing user performing pilates exercise on the board."
+      },
+      "46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Lifestyle shot demonstrating push-up usage on the board."
+      },
+      "cfbcba89beaf58b3cb4a9918b29a89029a307eb7b3e7c3b9a9ac51306c320fea": {
+        "score": 4.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Top-down view with text overlay and promotional text banners."
+      },
+      "e7577b63eb9d1ef16b178ac6c81eaadaf787f47ce8db4bc96b526b97a365de2c": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel collage poster with text overlays and multiple exercise demonstrations."
+      }
+    }
+  },
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "3bb54e1bf9aebc559d0aa6bc65489a41ee3faf5f348351bba3f1a7f1cd22a765",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "The cutout creates a broken presentation where the resistance band cord is severed and trails into empty space.",
+        "The folded board from the original background is left floating detached in mid-air beside the user.",
+        "Removing the floor environment leaves the model kneeling on thin air with cut-off support pads."
+      ],
+      "materializations": 2
+    },
+    "at": 1796996289.0671136
+  }
 }

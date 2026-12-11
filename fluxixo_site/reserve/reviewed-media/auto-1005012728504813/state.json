@@ -1,0 +1,305 @@
+{
+  "input_key": "afd87a25c3c8e10df866c241b96c140a4326cfa5200bd769481277e4c9afe956",
+  "product_id": "1005012728504813",
+  "id": "auto-1005012728504813",
+  "source_title_sha256": "f55770a01ec3d2b4e78ca6544170f79b72f86a52b8d6946c7a0dc4ee6408644d",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S124103f54ad342ac92413cbc8bb4647cj.png",
+      "file": "reference-0686696e0e36e3e84b57cc0bb1ad76bd78e9f700ffe8956e2ab64e94623093b3.png",
+      "sha256": "0686696e0e36e3e84b57cc0bb1ad76bd78e9f700ffe8956e2ab64e94623093b3",
+      "original_sha256": "1b1c2a0605ab9003335459dd19dcf5ec0e84848cbb797b8680be14adba88e8b1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc719357e4a1f4488b2a444b94e55f70dS.png",
+      "file": "reference-718db5c665d7a38d096a552f135bfae4acfa5278c9316ed705c4d16f94463bf6.png",
+      "sha256": "718db5c665d7a38d096a552f135bfae4acfa5278c9316ed705c4d16f94463bf6",
+      "original_sha256": "b3565fb6284a89752cdff3fd466923c4a4b30db1bc1953287dafa3f960a710b4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b19e984454a426eb5b4b96010915a62J.jpg",
+      "file": "reference-6bafcde14950f2fbfe92a30e298018e47febfe450819966ceb06ee01c90cfc0f.png",
+      "sha256": "6bafcde14950f2fbfe92a30e298018e47febfe450819966ceb06ee01c90cfc0f",
+      "original_sha256": "ad059bd951b0aa4af61edd9c4c588429d84456455110bc82e90d4736d70d20f5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3e1c3f21773f47029b02084846ce0d59H.jpg",
+      "file": "reference-5482d67bd2f56258931c3fdde433c55311f72ed2c04e48d68bb05be809d643ab.png",
+      "sha256": "5482d67bd2f56258931c3fdde433c55311f72ed2c04e48d68bb05be809d643ab",
+      "original_sha256": "17f3cac378213100f71a77d3ba3f0301add56a0e83da9b8460c7850cfcfed283"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sde5ddc4a831e4a22b6e62bd3677df3c3q.jpg",
+      "file": "reference-3c8461aa3e9310e453eeaead7c5c3165949a1c6028890fbbb84e058908edf395.png",
+      "sha256": "3c8461aa3e9310e453eeaead7c5c3165949a1c6028890fbbb84e058908edf395",
+      "original_sha256": "9eb2edb9483bbaa09cbb3667701f9efe3d99293bc2052d290a9c512d12c3c696"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc9731e8807ba4f40a185991e3fe0d38dL.jpg",
+      "file": "reference-470d04d8172c8a2d1a152037a921e02ee93c0d643b4ade4b863a11adb4815950.png",
+      "sha256": "470d04d8172c8a2d1a152037a921e02ee93c0d643b4ade4b863a11adb4815950",
+      "original_sha256": "13c5331af45bbaf4c8c9f0fa517b723f6909f8acf084fb9cb0b60aacdc479f56"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S124103f54ad342ac92413cbc8bb4647cj.png",
+      "file": "reference-0686696e0e36e3e84b57cc0bb1ad76bd78e9f700ffe8956e2ab64e94623093b3.png",
+      "sha256": "0686696e0e36e3e84b57cc0bb1ad76bd78e9f700ffe8956e2ab64e94623093b3",
+      "original_sha256": "1b1c2a0605ab9003335459dd19dcf5ec0e84848cbb797b8680be14adba88e8b1",
+      "material_sha256": "ef056daf1ac926c411d788418ffb58d16acb6e3a22cc0c52c07f16a514b8975e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc719357e4a1f4488b2a444b94e55f70dS.png",
+      "file": "reference-718db5c665d7a38d096a552f135bfae4acfa5278c9316ed705c4d16f94463bf6.png",
+      "sha256": "718db5c665d7a38d096a552f135bfae4acfa5278c9316ed705c4d16f94463bf6",
+      "original_sha256": "b3565fb6284a89752cdff3fd466923c4a4b30db1bc1953287dafa3f960a710b4",
+      "material_sha256": "a9e828ad4d4ecc0fe7ea12d8ed1aa928ece1558e1a04c6652f28a2f51459c94c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b19e984454a426eb5b4b96010915a62J.jpg",
+      "file": "reference-6bafcde14950f2fbfe92a30e298018e47febfe450819966ceb06ee01c90cfc0f.png",
+      "sha256": "6bafcde14950f2fbfe92a30e298018e47febfe450819966ceb06ee01c90cfc0f",
+      "original_sha256": "ad059bd951b0aa4af61edd9c4c588429d84456455110bc82e90d4736d70d20f5",
+      "material_sha256": "ef1c74a986ba8ebdd03aa365d87b9d961d803643a118d092185c3a2e11592a0b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3e1c3f21773f47029b02084846ce0d59H.jpg",
+      "file": "reference-5482d67bd2f56258931c3fdde433c55311f72ed2c04e48d68bb05be809d643ab.png",
+      "sha256": "5482d67bd2f56258931c3fdde433c55311f72ed2c04e48d68bb05be809d643ab",
+      "original_sha256": "17f3cac378213100f71a77d3ba3f0301add56a0e83da9b8460c7850cfcfed283",
+      "material_sha256": "1dcf6e4aedb98884082e7a9bb38d36524ea86069bf1174d2320f5b5fc5345204"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sde5ddc4a831e4a22b6e62bd3677df3c3q.jpg",
+      "file": "reference-3c8461aa3e9310e453eeaead7c5c3165949a1c6028890fbbb84e058908edf395.png",
+      "sha256": "3c8461aa3e9310e453eeaead7c5c3165949a1c6028890fbbb84e058908edf395",
+      "original_sha256": "9eb2edb9483bbaa09cbb3667701f9efe3d99293bc2052d290a9c512d12c3c696",
+      "material_sha256": "10a9dba5fc4dc35bf459cd9424457c0e63e1f17b4728409bd23c4650505ab420"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc9731e8807ba4f40a185991e3fe0d38dL.jpg",
+      "file": "reference-470d04d8172c8a2d1a152037a921e02ee93c0d643b4ade4b863a11adb4815950.png",
+      "sha256": "470d04d8172c8a2d1a152037a921e02ee93c0d643b4ade4b863a11adb4815950",
+      "original_sha256": "13c5331af45bbaf4c8c9f0fa517b723f6909f8acf084fb9cb0b60aacdc479f56",
+      "material_sha256": "0debcebca4e3610714004f810b8261ad92965fb2fc7d501e4fc2a144d347118e"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same pose and camera angle as Image 2.",
+          "The cutout features a visibly broken and awkward vertical crop on the right side."
+        ],
+        "reasons": [
+          "Image 3 is not distinct because it duplicates the pose and angle of Image 2.",
+          "The image quality is compromised by a harsh, broken cutout truncation on the right side."
+        ]
+      },
+      "rejected_images": [
+        "328af7f0efdd59b7c0db46a9e7a9ff4bc5d1cc5b9fb7fa09207ff19336c61378",
+        "4e8123df4d0e34883c63318d240ab56aee10b566e9b01c93213911c556e4b286"
+      ],
+      "rejected_sources": [
+        "3c8461aa3e9310e453eeaead7c5c3165949a1c6028890fbbb84e058908edf395",
+        "470d04d8172c8a2d1a152037a921e02ee93c0d643b4ade4b863a11adb4815950"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796996319.9331565,
+  "deferrals": 0,
+  "lease_owner": "34d7c5de2c7c4da8afe1f653bc5afbd3",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797082722.5729327,
+  "source_version": "865665c9d391533575746ac96041ee30ea41029fbffa236b357388c7bfbd44c6",
+  "effort_versions": {
+    "865665c9d391533575746ac96041ee30ea41029fbffa236b357388c7bfbd44c6": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "470d04d8172c8a2d1a152037a921e02ee93c0d643b4ade4b863a11adb4815950",
+            "at": 1796996333.6365874,
+            "code": "pending_review",
+            "image_sha256": "328af7f0efdd59b7c0db46a9e7a9ff4bc5d1cc5b9fb7fa09207ff19336c61378"
+          },
+          {
+            "source_sha256": "3c8461aa3e9310e453eeaead7c5c3165949a1c6028890fbbb84e058908edf395",
+            "at": 1796996410.679821,
+            "code": "pending_review",
+            "image_sha256": "4e8123df4d0e34883c63318d240ab56aee10b566e9b01c93213911c556e4b286"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "328af7f0efdd59b7c0db46a9e7a9ff4bc5d1cc5b9fb7fa09207ff19336c61378": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "wrong variant: depicts a wired model with a handheld remote controller and plain brim, differing from the seller's wireless model with integrated headband controls and white brim piping",
+          "cables are severed into sharp, floating stubs",
+          "residual shadow smudges remain attached around the controller"
+        ],
+        "reasons": [
+          "The item does not match the product variant in Image 1, showing an external wired remote and lacking the white edge piping on the brim.",
+          "The power cords are crudely cut off, leaving severed wire fragments extending into mid-air.",
+          "Dirty background shadow remnants are still attached beneath the remote control module.",
+          "As a hero image, this upside-down view of a different wired variant with broken cutouts does not properly represent the product."
+        ]
+      }
+    },
+    "4e8123df4d0e34883c63318d240ab56aee10b566e9b01c93213911c556e4b286": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same pose and camera angle as Image 2.",
+          "The cutout features a visibly broken and awkward vertical crop on the right side."
+        ],
+        "reasons": [
+          "Image 3 is not distinct because it duplicates the pose and angle of Image 2.",
+          "The image quality is compromised by a harsh, broken cutout truncation on the right side."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S124103f54ad342ac92413cbc8bb4647cj.png",
+    "file": "reference-0686696e0e36e3e84b57cc0bb1ad76bd78e9f700ffe8956e2ab64e94623093b3.png",
+    "sha256": "0686696e0e36e3e84b57cc0bb1ad76bd78e9f700ffe8956e2ab64e94623093b3",
+    "original_sha256": "1b1c2a0605ab9003335459dd19dcf5ec0e84848cbb797b8680be14adba88e8b1"
+  },
+  "gallery_plan": {
+    "source_version": "865665c9d391533575746ac96041ee30ea41029fbffa236b357388c7bfbd44c6",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black cotton baseball cap housing an internal flexible multi-wavelength LED light therapy pad with 100 red, blue, and infrared diodes, connected to a small black wired controller with a digital screen and control buttons.",
+    "cutout_risks": "Black fabric against dark backgrounds can blend; separate thin dangling controller wires cleanly without clipping.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a black baseball cap with internal flexible LED light therapy pad glowing blue and red, with attached wired control unit, cleanly isolated on a pure white background.",
+      "application": "Lifestyle photo of a person comfortably relaxing on a chair wearing the black multi-wavelength LED hair growth light therapy cap indoors, soft natural lighting.",
+      "result": "Close-up studio shot of a healthy human scalp receiving targeted red and blue LED light therapy from the flexible inner pad of the cap, clean professional lighting, white background."
+    },
+    "by_sha": {
+      "0686696e0e36e3e84b57cc0bb1ad76bd78e9f700ffe8956e2ab64e94623093b3": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel promotional collage with text overlays."
+      },
+      "718db5c665d7a38d096a552f135bfae4acfa5278c9316ed705c4d16f94463bf6": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional graphic with feature callout text and inset image."
+      },
+      "6bafcde14950f2fbfe92a30e298018e47febfe450819966ceb06ee01c90cfc0f": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature mode specification poster with text and diagrams."
+      },
+      "5482d67bd2f56258931c3fdde433c55311f72ed2c04e48d68bb05be809d643ab": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional marketing banner with text overlays and feature list."
+      },
+      "3c8461aa3e9310e453eeaead7c5c3165949a1c6028890fbbb84e058908edf395": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Lifestyle photo showing a person using the product outdoors on a balcony, useful as application context."
+      },
+      "470d04d8172c8a2d1a152037a921e02ee93c0d643b4ade4b863a11adb4815950": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot of the black LED cap and wired controller on a white background with minor brand logo."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "865665c9d391533575746ac96041ee30ea41029fbffa236b357388c7bfbd44c6",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 is not distinct because it duplicates the pose and angle of Image 2.",
+        "The image quality is compromised by a harsh, broken cutout truncation on the right side."
+      ],
+      "materializations": 2
+    },
+    "at": 1796996690.2829728
+  }
+}
