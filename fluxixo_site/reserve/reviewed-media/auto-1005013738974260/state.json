@@ -1,0 +1,202 @@
+{
+  "input_key": "7e0368bdce79102d03fc8effe174a93e23ebaa71b713587dd058f1303f4a478e",
+  "product_id": "1005013738974260",
+  "id": "auto-1005013738974260",
+  "source_title_sha256": "57abdd04370e27c7b5c56b7b70f585e202704d97346f4d453b4463f5388f060e",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sce6b09ce0a1e41429e67596a51b117ebH.jpg",
+      "file": "reference-ba7dc9cfb72917310d8825757b862c1e6f98b0c451cb7b4a73f58c14000b6e9a.png",
+      "sha256": "ba7dc9cfb72917310d8825757b862c1e6f98b0c451cb7b4a73f58c14000b6e9a",
+      "original_sha256": "c66ff45706a1ad347275adea62ccd39ddf55d185fcbefa2507e27055e5742ee0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se4cc7f4391e341df9cf890ce560e8cbb1.jpg",
+      "file": "reference-ad7cae05822676e5bba3d17612f18e42d645d6824a3a9afa2972293f14fe066e.png",
+      "sha256": "ad7cae05822676e5bba3d17612f18e42d645d6824a3a9afa2972293f14fe066e",
+      "original_sha256": "20f37bf98f8e1007878e169edccdb79cf1d84849e63dc1ac8962a4239528b3ea"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8bf8f2ff769e49caa46aa689b2a397c78.jpg",
+      "file": "reference-89d810bafd2a470f478bf0fd9f9468701cd3b20cc5ce56568c6e68f9978b4019.png",
+      "sha256": "89d810bafd2a470f478bf0fd9f9468701cd3b20cc5ce56568c6e68f9978b4019",
+      "original_sha256": "2937412c812a8f2e83bfc800e2ba8446bc66ed32ddd88d3172daf078e90460b2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb4d9118f2b82446eb1f21a92d48839c1Z.jpg",
+      "file": "reference-3c7e0a154caff19980b23819e04a742e6a9a4ef3c6d6af337eaaeca3e26f1ec0.png",
+      "sha256": "3c7e0a154caff19980b23819e04a742e6a9a4ef3c6d6af337eaaeca3e26f1ec0",
+      "original_sha256": "c82089200d05c50192b94c73234d6ee53ceea80c9c5a87540b983f75dec715fd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4982e49ad6ea44d5b954ec412e747af3o.jpg",
+      "file": "reference-5d4c4c839591d8104b29ba59114e2b4682b3f26b247ccc0c8c9bfc3f710bd082.png",
+      "sha256": "5d4c4c839591d8104b29ba59114e2b4682b3f26b247ccc0c8c9bfc3f710bd082",
+      "original_sha256": "bfd4ce157e196d640b75ae8861e9c7a8f4f85e512dde3f1e83c2395034123993"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sce6b09ce0a1e41429e67596a51b117ebH.jpg",
+      "file": "reference-ba7dc9cfb72917310d8825757b862c1e6f98b0c451cb7b4a73f58c14000b6e9a.png",
+      "sha256": "ba7dc9cfb72917310d8825757b862c1e6f98b0c451cb7b4a73f58c14000b6e9a",
+      "original_sha256": "c66ff45706a1ad347275adea62ccd39ddf55d185fcbefa2507e27055e5742ee0",
+      "material_sha256": "168026965e29acdeb2109cb70d845a36a0bd9423d3a901e6bd1b0bb55b04bec8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se4cc7f4391e341df9cf890ce560e8cbb1.jpg",
+      "file": "reference-ad7cae05822676e5bba3d17612f18e42d645d6824a3a9afa2972293f14fe066e.png",
+      "sha256": "ad7cae05822676e5bba3d17612f18e42d645d6824a3a9afa2972293f14fe066e",
+      "original_sha256": "20f37bf98f8e1007878e169edccdb79cf1d84849e63dc1ac8962a4239528b3ea",
+      "material_sha256": "765d73b98acc38897477d3be9d18e72ae9906ff48645d946d403df17e3458b2e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8bf8f2ff769e49caa46aa689b2a397c78.jpg",
+      "file": "reference-89d810bafd2a470f478bf0fd9f9468701cd3b20cc5ce56568c6e68f9978b4019.png",
+      "sha256": "89d810bafd2a470f478bf0fd9f9468701cd3b20cc5ce56568c6e68f9978b4019",
+      "original_sha256": "2937412c812a8f2e83bfc800e2ba8446bc66ed32ddd88d3172daf078e90460b2",
+      "material_sha256": "87df5f037fe9c3675c11c9501e7d8f347dcc4323bc7beb42d37820f2cbce2003"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb4d9118f2b82446eb1f21a92d48839c1Z.jpg",
+      "file": "reference-3c7e0a154caff19980b23819e04a742e6a9a4ef3c6d6af337eaaeca3e26f1ec0.png",
+      "sha256": "3c7e0a154caff19980b23819e04a742e6a9a4ef3c6d6af337eaaeca3e26f1ec0",
+      "original_sha256": "c82089200d05c50192b94c73234d6ee53ceea80c9c5a87540b983f75dec715fd",
+      "material_sha256": "937948ce545008cd3a835161b2e1357086133212e972723c9c5d6511a6dbe1e3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4982e49ad6ea44d5b954ec412e747af3o.jpg",
+      "file": "reference-5d4c4c839591d8104b29ba59114e2b4682b3f26b247ccc0c8c9bfc3f710bd082.png",
+      "sha256": "5d4c4c839591d8104b29ba59114e2b4682b3f26b247ccc0c8c9bfc3f710bd082",
+      "original_sha256": "bfd4ce157e196d640b75ae8861e9c7a8f4f85e512dde3f1e83c2395034123993",
+      "material_sha256": "f67d4a3fa2eede2241e8a046990fa7f4727a1836472696cd68f22b2b03d68395"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "5d4c4c839591d8104b29ba59114e2b4682b3f26b247ccc0c8c9bfc3f710bd082": 1
+      },
+      "rejected_sources": [
+        "5d4c4c839591d8104b29ba59114e2b4682b3f26b247ccc0c8c9bfc3f710bd082",
+        "ad7cae05822676e5bba3d17612f18e42d645d6824a3a9afa2972293f14fe066e"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796992432.7595332,
+  "deferrals": 0,
+  "lease_owner": "c2548e7641064c22a7a0d631839490a6",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797078834.8621528,
+  "source_version": "aa83038c3ddf6b5b0235b300f3872318fd8706d623a3a8f6bf1c00935263f5ae",
+  "effort_versions": {
+    "aa83038c3ddf6b5b0235b300f3872318fd8706d623a3a8f6bf1c00935263f5ae": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "ad7cae05822676e5bba3d17612f18e42d645d6824a3a9afa2972293f14fe066e",
+            "at": 1796992445.6990092,
+            "code": "technical_quality"
+          },
+          {
+            "source_sha256": "5d4c4c839591d8104b29ba59114e2b4682b3f26b247ccc0c8c9bfc3f710bd082",
+            "at": 1796992498.1615622,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sce6b09ce0a1e41429e67596a51b117ebH.jpg",
+    "file": "reference-ba7dc9cfb72917310d8825757b862c1e6f98b0c451cb7b4a73f58c14000b6e9a.png",
+    "sha256": "ba7dc9cfb72917310d8825757b862c1e6f98b0c451cb7b4a73f58c14000b6e9a",
+    "original_sha256": "c66ff45706a1ad347275adea62ccd39ddf55d185fcbefa2507e27055e5742ee0"
+  },
+  "gallery_plan": {
+    "source_version": "aa83038c3ddf6b5b0235b300f3872318fd8706d623a3a8f6bf1c00935263f5ae",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Tall rectangular vertical metal panel with white housing, front face featuring a matrix of circular LED lenses, rear with cooling fans and digital display control panel, mounted on a white rolling wheeled floor stand.",
+    "cutout_risks": "White housing against white studio backgrounds may cause edge blending; caster wheels and small ventilation holes require precise masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a tall white 1000W red light therapy panel with rolling stand, glowing bright red and near-infrared LEDs, isolated on a clean seamless white background, crisp lighting, high-end",
+      "application": "A person relaxing in a modern wellness room standing in front of a tall vertical red light therapy panel mounted on a rolling stand, emitting therapeutic red light onto their back, professional lifestyle studio lighting.",
+      "result": "Close-up commercial shot of a healthy radiant skin face illuminated by soft red light therapy glow, glowing complexion, high-end skincare spa setting, clean white and warm ambient background."
+    },
+    "by_sha": {
+      "ba7dc9cfb72917310d8825757b862c1e6f98b0c451cb7b4a73f58c14000b6e9a": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel promotional collage with Chinese text and diverse product shots, unsuitable for clean cutout."
+      },
+      "ad7cae05822676e5bba3d17612f18e42d645d6824a3a9afa2972293f14fe066e": {
+        "score": 9.5,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white studio shot showing two tall white therapy panels on rolling stands (one off, one active red light), perfect hero reference."
+      },
+      "89d810bafd2a470f478bf0fd9f9468701cd3b20cc5ce56568c6e68f9978b4019": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner with red bokeh background and Chinese feature callout icons, not a clean studio shot."
+      },
+      "3c7e0a154caff19980b23819e04a742e6a9a4ef3c6d6af337eaaeca3e26f1ec0": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Specification layout graphic with accessories inset in red bordered boxes and text overlays, unsuitable for cutout."
+      },
+      "5d4c4c839591d8104b29ba59114e2b4682b3f26b247ccc0c8c9bfc3f710bd082": {
+        "score": 8.5,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clean white studio shot displaying front LED matrix and rear cooling fan/display configuration side-by-side."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "aa83038c3ddf6b5b0235b300f3872318fd8706d623a3a8f6bf1c00935263f5ae",
+    "details": {
+      "role": "hero",
+      "failed_checks": [],
+      "reasons": [],
+      "materializations": 2
+    },
+    "at": 1796992508.979727
+  }
+}

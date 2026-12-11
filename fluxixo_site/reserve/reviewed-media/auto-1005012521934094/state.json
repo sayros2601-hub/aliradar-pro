@@ -1,0 +1,207 @@
+{
+  "input_key": "f3b8c73ef1b9980cdf6b41d33fe514a17afdfe96a70036e71a6b012ef7af9cc3",
+  "product_id": "1005012521934094",
+  "id": "auto-1005012521934094",
+  "source_title_sha256": "886d4e71267df7029b76102b11e0b398cff06b4b7df5f120c63933e1fd908ca5",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S120426da63f24e71a671a734bf2ed472p.jpg",
+      "file": "reference-775a504bc808ad0d5fde64ef8013ae2c154090e8589434d97f979e4c0d6b9ecd.png",
+      "sha256": "775a504bc808ad0d5fde64ef8013ae2c154090e8589434d97f979e4c0d6b9ecd",
+      "original_sha256": "eb614423bc98efff3c9a75d83df43cc11456aa7acd49037c058606f3076cc1ff"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sca85c06f49804beb9b4186c8a782dfc1J.jpg",
+      "file": "reference-45f99c633eda06f07f262f0065c5d7279ae44ad3fd562536a2e46121a5360acf.png",
+      "sha256": "45f99c633eda06f07f262f0065c5d7279ae44ad3fd562536a2e46121a5360acf",
+      "original_sha256": "5aff7d446e8e532a32a00634a424c607c1821cbbdc33871acdb4e286d162b9c3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9a814f3ca6c4a9f850de1cb147c4b69O.jpg",
+      "file": "reference-46f272d2ca9cd94a31fa78fc714acc4a9aff123179768577d26b083eeecc2900.png",
+      "sha256": "46f272d2ca9cd94a31fa78fc714acc4a9aff123179768577d26b083eeecc2900",
+      "original_sha256": "8beeb25a3e02fb1fdba90e247fc113ac406779c1112f440869e4573c10004a62"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5c20e67c9a9e4a86bd22af5faa323323S.jpg",
+      "file": "reference-d46bdb7309b615ba7d07b34c73011502a4f92c04ac112952fcad71a5fe782b81.png",
+      "sha256": "d46bdb7309b615ba7d07b34c73011502a4f92c04ac112952fcad71a5fe782b81",
+      "original_sha256": "f572d365d51ef798a49e11941152ad3ef35409b74398f5d5529d026626bac484"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S52c0c8c7a53147abae0182ff5b3e79a95.jpg",
+      "file": "reference-8b7d48c382532ff03101a246555b2a6348f94b607a2482a62306ef76d3e4e1db.png",
+      "sha256": "8b7d48c382532ff03101a246555b2a6348f94b607a2482a62306ef76d3e4e1db",
+      "original_sha256": "dd69221aca7b2bf850d794401720ca726413c82beaec56f107307b2378651334"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2d0dee17da41470a9c78ed316b15bfbdz.jpg",
+      "file": "reference-4392cddba23d3ac905283995f03061cc002cbbded4e114f7b644de45d55a18d5.png",
+      "sha256": "4392cddba23d3ac905283995f03061cc002cbbded4e114f7b644de45d55a18d5",
+      "original_sha256": "b8b10556e87ff3aff12077bba84a77c9b807360ec21def0bf8602948020ab542"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S120426da63f24e71a671a734bf2ed472p.jpg",
+      "file": "reference-775a504bc808ad0d5fde64ef8013ae2c154090e8589434d97f979e4c0d6b9ecd.png",
+      "sha256": "775a504bc808ad0d5fde64ef8013ae2c154090e8589434d97f979e4c0d6b9ecd",
+      "original_sha256": "eb614423bc98efff3c9a75d83df43cc11456aa7acd49037c058606f3076cc1ff",
+      "material_sha256": "0146dca9747a9312253b2ea5f8a900ab2077f1c6030cbf0f71ebb2370b21659d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sca85c06f49804beb9b4186c8a782dfc1J.jpg",
+      "file": "reference-45f99c633eda06f07f262f0065c5d7279ae44ad3fd562536a2e46121a5360acf.png",
+      "sha256": "45f99c633eda06f07f262f0065c5d7279ae44ad3fd562536a2e46121a5360acf",
+      "original_sha256": "5aff7d446e8e532a32a00634a424c607c1821cbbdc33871acdb4e286d162b9c3",
+      "material_sha256": "3588b167fcef06895ddce73942f25cdb830b1d9d78d7a626b583b1e3b1fb80ba"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa9a814f3ca6c4a9f850de1cb147c4b69O.jpg",
+      "file": "reference-46f272d2ca9cd94a31fa78fc714acc4a9aff123179768577d26b083eeecc2900.png",
+      "sha256": "46f272d2ca9cd94a31fa78fc714acc4a9aff123179768577d26b083eeecc2900",
+      "original_sha256": "8beeb25a3e02fb1fdba90e247fc113ac406779c1112f440869e4573c10004a62",
+      "material_sha256": "a609a4708344771d8781863a096e2a0f2ea523c82ca4dc89341974decff61a19"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5c20e67c9a9e4a86bd22af5faa323323S.jpg",
+      "file": "reference-d46bdb7309b615ba7d07b34c73011502a4f92c04ac112952fcad71a5fe782b81.png",
+      "sha256": "d46bdb7309b615ba7d07b34c73011502a4f92c04ac112952fcad71a5fe782b81",
+      "original_sha256": "f572d365d51ef798a49e11941152ad3ef35409b74398f5d5529d026626bac484",
+      "material_sha256": "08a71f7fd227531bfeec48eb681fffec12d27eb9d9bb333c936cf5717d93ef76"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S52c0c8c7a53147abae0182ff5b3e79a95.jpg",
+      "file": "reference-8b7d48c382532ff03101a246555b2a6348f94b607a2482a62306ef76d3e4e1db.png",
+      "sha256": "8b7d48c382532ff03101a246555b2a6348f94b607a2482a62306ef76d3e4e1db",
+      "original_sha256": "dd69221aca7b2bf850d794401720ca726413c82beaec56f107307b2378651334",
+      "material_sha256": "b4a86f7ef934aefedbe18795f770d8e46e07fd7c4186b8488eb90026f0f32d79"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2d0dee17da41470a9c78ed316b15bfbdz.jpg",
+      "file": "reference-4392cddba23d3ac905283995f03061cc002cbbded4e114f7b644de45d55a18d5.png",
+      "sha256": "4392cddba23d3ac905283995f03061cc002cbbded4e114f7b644de45d55a18d5",
+      "original_sha256": "b8b10556e87ff3aff12077bba84a77c9b807360ec21def0bf8602948020ab542",
+      "material_sha256": "0025604d0e8fc22b2f27ed4acb63790f2139edef1455b80bae614e3324a84323"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1796994256.0984247,
+  "deferrals": 0,
+  "lease_owner": "d39db6a69f1240ca890f8bd0a212ab36",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797080658.5173793,
+  "source_version": "e5dc54752efa24e16d35fec1fa210ad4d47e66fabd3c79c494f1ede0c350bd6e",
+  "effort_versions": {
+    "e5dc54752efa24e16d35fec1fa210ad4d47e66fabd3c79c494f1ede0c350bd6e": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S120426da63f24e71a671a734bf2ed472p.jpg",
+    "file": "reference-775a504bc808ad0d5fde64ef8013ae2c154090e8589434d97f979e4c0d6b9ecd.png",
+    "sha256": "775a504bc808ad0d5fde64ef8013ae2c154090e8589434d97f979e4c0d6b9ecd",
+    "original_sha256": "eb614423bc98efff3c9a75d83df43cc11456aa7acd49037c058606f3076cc1ff"
+  },
+  "gallery_plan": {
+    "source_version": "e5dc54752efa24e16d35fec1fa210ad4d47e66fabd3c79c494f1ede0c350bd6e",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Floor-standing dental teeth whitening machine with white curved lamp head, orange circular control panel with buttons, blue LED light guard, flexible gooseneck pipe, white vertical column, and 5-wheel cross base.",
+    "cutout_risks": "White housing against white background risks edge loss; flexible gooseneck pipe and thin wheeled base require careful masking to preserve structural integrity.",
+    "role_prompts": {
+      "hero": "Professional floor-standing teeth whitening machine with white gooseneck lamp head, orange control panel, blue LED guard, vertical column, and 5-wheel base, isolated on a clean pure white studio background.",
+      "application": "Modern dental clinic setting, a professional floor-standing teeth whitening machine positioned near a dental chair, emitting a bright blue LED light beam toward a patient's mouth, clean clinical environment.",
+      "result": "Close-up of a sparkling white smile after dental bleaching treatment, bright healthy teeth, professional dental care result, clean clinical studio lighting."
+    },
+    "by_sha": {
+      "775a504bc808ad0d5fde64ef8013ae2c154090e8589434d97f979e4c0d6b9ecd": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Collage with patient model and marketing text overlay."
+      },
+      "45f99c633eda06f07f262f0065c5d7279ae44ad3fd562536a2e46121a5360acf": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Product structure diagram with text callouts and labels."
+      },
+      "46f272d2ca9cd94a31fa78fc714acc4a9aff123179768577d26b083eeecc2900": {
+        "score": 3.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up product photo with extensive technical text callout overlays."
+      },
+      "d46bdb7309b615ba7d07b34c73011502a4f92c04ac112952fcad71a5fe782b81": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel lighting mode comparison collage with text."
+      },
+      "8b7d48c382532ff03101a246555b2a6348f94b607a2482a62306ef76d3e4e1db": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Height and angle adjustment demonstration graphic with text."
+      },
+      "4392cddba23d3ac905283995f03061cc002cbbded4e114f7b644de45d55a18d5": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Packing list components grid with labels and text."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "e5dc54752efa24e16d35fec1fa210ad4d47e66fabd3c79c494f1ede0c350bd6e",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Collage with patient model and marketing text overlay.",
+        "Product structure diagram with text callouts and labels.",
+        "Close-up product photo with extensive technical text callout overlays.",
+        "Multi-panel lighting mode comparison collage with text.",
+        "Height and angle adjustment demonstration graphic with text."
+      ]
+    },
+    "at": 1796994271.9377644
+  }
+}

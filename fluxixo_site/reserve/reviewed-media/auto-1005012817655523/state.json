@@ -1,0 +1,340 @@
+{
+  "input_key": "0e7407d9bd2a7896242aed10b8a710c06cccc6569340e7df9c982ba81b33a316",
+  "product_id": "1005012817655523",
+  "id": "auto-1005012817655523",
+  "source_title_sha256": "f277e4d689eed8c513979afe3417261494853797b4905938829050c4bf66ccc1",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S83d09b81035f47548daeca4d7252ee50p.jpg",
+      "file": "reference-99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045.png",
+      "sha256": "99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045",
+      "original_sha256": "798218f3d7104d63adea4b4a7b2722c5090bd52d753858b877e9228e8ea97c69"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7dc2312b740e45e48d9c6fda78e66e33n.jpg",
+      "file": "reference-21da1d8a5d931263f3b38d294f109e753480bc4b2c6f06f9bf681e1d99088848.png",
+      "sha256": "21da1d8a5d931263f3b38d294f109e753480bc4b2c6f06f9bf681e1d99088848",
+      "original_sha256": "152b57813011d2b32104b727f96bab1fe9725452cd97bb5633a4da59a45f8da8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8946219965b7491694d5791443abd9b0e.jpg",
+      "file": "reference-642ac44f3c56d1ade6dd0476a1fabc26018fd9c7f8c208219665e6baf5e89756.png",
+      "sha256": "642ac44f3c56d1ade6dd0476a1fabc26018fd9c7f8c208219665e6baf5e89756",
+      "original_sha256": "367c7acac126b591a09465dbd35fdf5bdf8356ad5cad772556111e0a10c83220"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3d72cdddc8bb4e348cb77fc14440e75dt.jpg",
+      "file": "reference-1418fb7649333fbeca2c4de3a9f244f8fe5d4b41018d132c08d202415921f993.png",
+      "sha256": "1418fb7649333fbeca2c4de3a9f244f8fe5d4b41018d132c08d202415921f993",
+      "original_sha256": "c7644febf483040b64d5114f72cabf538e27771c00ab4db35cd980635130d269"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S83d09b81035f47548daeca4d7252ee50p.jpg",
+      "file": "reference-99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045.png",
+      "sha256": "99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045",
+      "original_sha256": "798218f3d7104d63adea4b4a7b2722c5090bd52d753858b877e9228e8ea97c69",
+      "material_sha256": "260ebfadd8870e1f4ba9095551ddbbfc71c7f6fcc5f1a8a3a27967d7b66dc0ce"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7dc2312b740e45e48d9c6fda78e66e33n.jpg",
+      "file": "reference-21da1d8a5d931263f3b38d294f109e753480bc4b2c6f06f9bf681e1d99088848.png",
+      "sha256": "21da1d8a5d931263f3b38d294f109e753480bc4b2c6f06f9bf681e1d99088848",
+      "original_sha256": "152b57813011d2b32104b727f96bab1fe9725452cd97bb5633a4da59a45f8da8",
+      "material_sha256": "285605476350e2b8c90f81631f7de7d1e6ab0e31a479dbecaf3c9a56442949dd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8946219965b7491694d5791443abd9b0e.jpg",
+      "file": "reference-642ac44f3c56d1ade6dd0476a1fabc26018fd9c7f8c208219665e6baf5e89756.png",
+      "sha256": "642ac44f3c56d1ade6dd0476a1fabc26018fd9c7f8c208219665e6baf5e89756",
+      "original_sha256": "367c7acac126b591a09465dbd35fdf5bdf8356ad5cad772556111e0a10c83220",
+      "material_sha256": "1eef72cabccfa6ab3ac679211f260eda8c3ac72904d11d302eb0e9e79dbce7a8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3d72cdddc8bb4e348cb77fc14440e75dt.jpg",
+      "file": "reference-1418fb7649333fbeca2c4de3a9f244f8fe5d4b41018d132c08d202415921f993.png",
+      "sha256": "1418fb7649333fbeca2c4de3a9f244f8fe5d4b41018d132c08d202415921f993",
+      "original_sha256": "c7644febf483040b64d5114f72cabf538e27771c00ab4db35cd980635130d269",
+      "material_sha256": "c2cec536280c78f91a3730cef8d8574924e5b3d96bd0df7bc83cfe018d3846ff"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045.png",
+      "source_sha256": "99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S83d09b81035f47548daeca4d7252ee50p.jpg",
+      "original_sha256": "798218f3d7104d63adea4b4a7b2722c5090bd52d753858b877e9228e8ea97c69",
+      "output_file": "hero-7c3b6e67127ea4c0f666cbea02e39eb4eb5d432a79a3d786d783443ea062432f.webp",
+      "image_sha256": "7c3b6e67127ea4c0f666cbea02e39eb4eb5d432a79a3d786d783443ea062432f",
+      "metrics": {
+        "fg_width": 622,
+        "fg_height": 793,
+        "fg_max_side": 793,
+        "fg_min_side": 622,
+        "upscale_ratio": 1.122,
+        "sharpness": 13.108,
+        "fg_mean_luma": 60.56,
+        "fg_luma_std": 58.82,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.044,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045",
+      "source_title_sha256": "f277e4d689eed8c513979afe3417261494853797b4905938829050c4bf66ccc1",
+      "reviewed_at": 1796992754.213533
+    },
+    {
+      "generation_attempts": {
+        "642ac44f3c56d1ade6dd0476a1fabc26018fd9c7f8c208219665e6baf5e89756": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Variant mismatch in top handle design and thermometer placement",
+          "Inconsistent firebox door structure",
+          "Obvious blur and retouching artifact on lower right base"
+        ],
+        "reasons": [
+          "The roof handle and thermometer configuration deviate from the primary product reference.",
+          "Firebox opening shows distorted geometry and an editing smudge at the bottom edge."
+        ]
+      },
+      "rejected_images": [
+        "b39929842bac7a8b3d23b0ee2e8c315826f7fa770b8b87c3b47a4699cb3ff444",
+        "79eb6b7fee0f46d62a260c026d1c4315f766318b74e2123a635208fe40a8f140"
+      ],
+      "rejected_sources": [
+        "1418fb7649333fbeca2c4de3a9f244f8fe5d4b41018d132c08d202415921f993",
+        "642ac44f3c56d1ade6dd0476a1fabc26018fd9c7f8c208219665e6baf5e89756"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Keep the full product with clean edges and no background artifacts."
+    },
+    {}
+  ],
+  "created_at": 1796992658.3672235,
+  "deferrals": 0,
+  "lease_owner": "92ea921940b84f908a368de237230831",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797079062.3404353,
+  "source_version": "c4a5446a3a84addf3e8ae20eaf21e2c93f93e17ad0c59fc907efb6e93672fd16",
+  "effort_versions": {
+    "c4a5446a3a84addf3e8ae20eaf21e2c93f93e17ad0c59fc907efb6e93672fd16": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045",
+            "at": 1796992670.2703962,
+            "code": "pending_review",
+            "image_sha256": "7c3b6e67127ea4c0f666cbea02e39eb4eb5d432a79a3d786d783443ea062432f"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "1418fb7649333fbeca2c4de3a9f244f8fe5d4b41018d132c08d202415921f993",
+            "at": 1796992754.6915252,
+            "code": "pending_review",
+            "image_sha256": "b39929842bac7a8b3d23b0ee2e8c315826f7fa770b8b87c3b47a4699cb3ff444"
+          },
+          {
+            "source_sha256": "642ac44f3c56d1ade6dd0476a1fabc26018fd9c7f8c208219665e6baf5e89756",
+            "at": 1796993071.8972611,
+            "code": "pending_review",
+            "image_sha256": "79eb6b7fee0f46d62a260c026d1c4315f766318b74e2123a635208fe40a8f140"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "7c3b6e67127ea4c0f666cbea02e39eb4eb5d432a79a3d786d783443ea062432f": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "b39929842bac7a8b3d23b0ee2e8c315826f7fa770b8b87c3b47a4699cb3ff444": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "The top carry handle is broken or incomplete, missing the connecting crossbar and leaving only two detached metal prongs.",
+          "The built-in temperature gauge/thermometer on the top lid shown in the reference image is missing."
+        ],
+        "reasons": [
+          "The top handle is visibly broken or incomplete compared to the reference product, lacking the horizontal bar between the two mounting posts.",
+          "The integrated thermometer on the front slope of the oven dome is missing from this unit."
+        ]
+      }
+    },
+    "79eb6b7fee0f46d62a260c026d1c4315f766318b74e2123a635208fe40a8f140": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Variant mismatch in top handle design and thermometer placement",
+          "Inconsistent firebox door structure",
+          "Obvious blur and retouching artifact on lower right base"
+        ],
+        "reasons": [
+          "The roof handle and thermometer configuration deviate from the primary product reference.",
+          "Firebox opening shows distorted geometry and an editing smudge at the bottom edge."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S83d09b81035f47548daeca4d7252ee50p.jpg",
+    "file": "reference-99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045.png",
+    "sha256": "99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045",
+    "original_sha256": "798218f3d7104d63adea4b4a7b2722c5090bd52d753858b877e9228e8ea97c69"
+  },
+  "gallery_plan": {
+    "source_version": "c4a5446a3a84addf3e8ae20eaf21e2c93f93e17ad0c59fc907efb6e93672fd16",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black matte steel portable dual-fuel pizza oven, rectangular arched-roof body, stainless steel threshold trim, upper baking stone chamber, lower wood/charcoal fire box with glass door and slide-out ash tray, top handle.",
+    "cutout_risks": "Dark matte finish against white backgrounds is clean for extraction, but subtle gaps around the sliding ash tray and small top handle require precise edge masking.",
+    "role_prompts": {
+      "hero": "A professional studio shot of the complete black matte portable dual-fuel pizza oven with arched roof, showing the beige pizza stone inside, standing on a clean white surface with soft studio lighting, uncropped.",
+      "application": "A professional studio shot of the complete black portable dual-fuel pizza oven with its lower fire box door open showing burning wood embers inside, on a clean white background, uncropped.",
+      "result": "A professional studio shot of the complete black portable dual-fuel pizza oven with a fresh artisanal pepperoni pizza baking on the wooden peel inside the upper chamber, clean white studio background, uncropped."
+    },
+    "by_sha": {
+      "99b6946f47bcded6db53fdcae58b4c1426ac3ece628e9d62eefe454a97880045": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white background studio shot showing the pizza oven with a pizza inside."
+      },
+      "21da1d8a5d931263f3b38d294f109e753480bc4b2c6f06f9bf681e1d99088848": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Grainy evening lifestyle photo with dark background and poor lighting."
+      },
+      "642ac44f3c56d1ade6dd0476a1fabc26018fd9c7f8c208219665e6baf5e89756": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white background studio shot showing the pizza oven with the pizza stone."
+      },
+      "1418fb7649333fbeca2c4de3a9f244f8fe5d4b41018d132c08d202415921f993": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clean white background studio shot showing the oven with the ash tray door open."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "c4a5446a3a84addf3e8ae20eaf21e2c93f93e17ad0c59fc907efb6e93672fd16",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "identity",
+        "shape",
+        "quality"
+      ],
+      "reasons": [
+        "The roof handle and thermometer configuration deviate from the primary product reference.",
+        "Firebox opening shows distorted geometry and an editing smudge at the bottom edge."
+      ],
+      "materializations": 2
+    },
+    "at": 1796993297.0591495
+  }
+}

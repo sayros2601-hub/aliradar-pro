@@ -1,0 +1,207 @@
+{
+  "input_key": "cf7fd079eb8f07366c4f03bc771438b721f0d417c1b6dea21d0513d76f0fe198",
+  "product_id": "1005012504960506",
+  "id": "auto-1005012504960506",
+  "source_title_sha256": "6f1bb51b866471cf3b7595906cd9f08a56af66d93068d2fbfd3c7cc0486c5663",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sff26f88e8293448a908c7aa9e22752f0h.jpg",
+      "file": "reference-f25168f22d9d00838517415e92b92074f5b1b39988f3b07630dc5e86119854e6.png",
+      "sha256": "f25168f22d9d00838517415e92b92074f5b1b39988f3b07630dc5e86119854e6",
+      "original_sha256": "d88f14b491c53f6b0faab9ef49d253fe02fcb92c477e1938ba409f98350a08d9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4ef7302fc6674c2782dfaba674a5e07fk.jpg",
+      "file": "reference-cfd21a06567ec3f36fea3a32326ac64a623d1c2f95b5d000eb4672ae57b9e6c6.png",
+      "sha256": "cfd21a06567ec3f36fea3a32326ac64a623d1c2f95b5d000eb4672ae57b9e6c6",
+      "original_sha256": "6d7f4dbba2d589bc0415c4dd21291c5de5b34cd961e6748f72056fcc74046814"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8e446625276245c4b723f8b91f877336E.jpg",
+      "file": "reference-653e1d3c0a76d5e25f1c02002c6bbdf734ccf7385d93f84e697e59f9e4caec9f.png",
+      "sha256": "653e1d3c0a76d5e25f1c02002c6bbdf734ccf7385d93f84e697e59f9e4caec9f",
+      "original_sha256": "82a9fda0853803c196e645d4f9600e6d890667f083babdeda12c61433cdc39db"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7aeebb7023f648f5954090c96d5cf090M.jpg",
+      "file": "reference-bcfe6c35bdd1914411b04cd42e25b9828db960f3de7cef5c48b8f05901b8ba8d.png",
+      "sha256": "bcfe6c35bdd1914411b04cd42e25b9828db960f3de7cef5c48b8f05901b8ba8d",
+      "original_sha256": "3a9e4b78567599b6f4d777f631befaacf5bd7bef959fa44142c97d013b8cfdf7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0fa1f727bf55449495327f8f6d62e045c.jpg",
+      "file": "reference-a586661e12cc73501bef10c33d42ae6608c86d54457db0791e73d2538049e0e6.png",
+      "sha256": "a586661e12cc73501bef10c33d42ae6608c86d54457db0791e73d2538049e0e6",
+      "original_sha256": "064b176f43912604c2fa50ceec177d0eabed1a7495c6c983b1869fbe139ac05c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8c6f38c3f681444a94f74c53dc4db250K.jpg",
+      "file": "reference-fe2837d7be0c02746ff4b2b17c1976e906d7c92e1f69014c5bf7746f3bb58d8e.png",
+      "sha256": "fe2837d7be0c02746ff4b2b17c1976e906d7c92e1f69014c5bf7746f3bb58d8e",
+      "original_sha256": "a2e0a4ddebff7da01614a3335c978dd899c3628a9a845abc76f001362c700eda"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sff26f88e8293448a908c7aa9e22752f0h.jpg",
+      "file": "reference-f25168f22d9d00838517415e92b92074f5b1b39988f3b07630dc5e86119854e6.png",
+      "sha256": "f25168f22d9d00838517415e92b92074f5b1b39988f3b07630dc5e86119854e6",
+      "original_sha256": "d88f14b491c53f6b0faab9ef49d253fe02fcb92c477e1938ba409f98350a08d9",
+      "material_sha256": "8561c386ce4e2906c2c16390c44d4efd5bbdf8804c601d974abc33ed8977349a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4ef7302fc6674c2782dfaba674a5e07fk.jpg",
+      "file": "reference-cfd21a06567ec3f36fea3a32326ac64a623d1c2f95b5d000eb4672ae57b9e6c6.png",
+      "sha256": "cfd21a06567ec3f36fea3a32326ac64a623d1c2f95b5d000eb4672ae57b9e6c6",
+      "original_sha256": "6d7f4dbba2d589bc0415c4dd21291c5de5b34cd961e6748f72056fcc74046814",
+      "material_sha256": "3b00325cfea0a89a058801c9712a77d6381c0a0250007f17d7f3a8e3b06956ab"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8e446625276245c4b723f8b91f877336E.jpg",
+      "file": "reference-653e1d3c0a76d5e25f1c02002c6bbdf734ccf7385d93f84e697e59f9e4caec9f.png",
+      "sha256": "653e1d3c0a76d5e25f1c02002c6bbdf734ccf7385d93f84e697e59f9e4caec9f",
+      "original_sha256": "82a9fda0853803c196e645d4f9600e6d890667f083babdeda12c61433cdc39db",
+      "material_sha256": "ceb989e5d636d497011f15e8655c04973eb36ff48a457e3a2642fa3d8c5bd427"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7aeebb7023f648f5954090c96d5cf090M.jpg",
+      "file": "reference-bcfe6c35bdd1914411b04cd42e25b9828db960f3de7cef5c48b8f05901b8ba8d.png",
+      "sha256": "bcfe6c35bdd1914411b04cd42e25b9828db960f3de7cef5c48b8f05901b8ba8d",
+      "original_sha256": "3a9e4b78567599b6f4d777f631befaacf5bd7bef959fa44142c97d013b8cfdf7",
+      "material_sha256": "51bc66f789feb85742e92e42a4ec1f231ade0bd78aeeb5bfed87bf28eb24d56b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0fa1f727bf55449495327f8f6d62e045c.jpg",
+      "file": "reference-a586661e12cc73501bef10c33d42ae6608c86d54457db0791e73d2538049e0e6.png",
+      "sha256": "a586661e12cc73501bef10c33d42ae6608c86d54457db0791e73d2538049e0e6",
+      "original_sha256": "064b176f43912604c2fa50ceec177d0eabed1a7495c6c983b1869fbe139ac05c",
+      "material_sha256": "b1239302ea52a4a0a73b9c4a1513a8ff062d951c9576ce86d26e9cc1858574d8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8c6f38c3f681444a94f74c53dc4db250K.jpg",
+      "file": "reference-fe2837d7be0c02746ff4b2b17c1976e906d7c92e1f69014c5bf7746f3bb58d8e.png",
+      "sha256": "fe2837d7be0c02746ff4b2b17c1976e906d7c92e1f69014c5bf7746f3bb58d8e",
+      "original_sha256": "a2e0a4ddebff7da01614a3335c978dd899c3628a9a845abc76f001362c700eda",
+      "material_sha256": "b28775b6d31a430ebbc238eedfe0231c220f44b5ab849bfd670f119d4a3178fe"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1796992588.5060513,
+  "deferrals": 0,
+  "lease_owner": "839d43ed9a5a48c781a7e881608a5a7f",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797078991.5137956,
+  "source_version": "2d3468bba3a88c68f18067825f749fbf55ec6b73a5dca30d2bdafa2e5200aecd",
+  "effort_versions": {
+    "2d3468bba3a88c68f18067825f749fbf55ec6b73a5dca30d2bdafa2e5200aecd": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sff26f88e8293448a908c7aa9e22752f0h.jpg",
+    "file": "reference-f25168f22d9d00838517415e92b92074f5b1b39988f3b07630dc5e86119854e6.png",
+    "sha256": "f25168f22d9d00838517415e92b92074f5b1b39988f3b07630dc5e86119854e6",
+    "original_sha256": "d88f14b491c53f6b0faab9ef49d253fe02fcb92c477e1938ba409f98350a08d9"
+  },
+  "gallery_plan": {
+    "source_version": "2d3468bba3a88c68f18067825f749fbf55ec6b73a5dca30d2bdafa2e5200aecd",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Compact square pet GPS tracker with rounded corners, strap loops on sides, available in matte black or glossy white housing, featuring charging contacts and indicator lights.",
+    "cutout_risks": "Compact housing with side strap loops near solid backgrounds; low-contrast edges on matte black variant against dark elements.",
+    "role_prompts": {
+      "hero": "A professional studio product photo of a standalone compact pet GPS tracker in matte black with side strap loops, centered on a clean pure white background, crisp studio lighting, high detail.",
+      "application": "A professional studio product photo of the compact pet GPS tracker attached securely to a sturdy black nylon dog collar, laid flat on a clean neutral light gray studio background.",
+      "result": "A clean commercial lifestyle product photo of a happy golden retriever wearing the compact black GPS tracker on its collar while walking in a sunlit green park, sharp focus, vibrant natural lighting."
+    },
+    "by_sha": {
+      "f25168f22d9d00838517415e92b92074f5b1b39988f3b07630dc5e86119854e6": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promo banner with text overlays and phone UI collage."
+      },
+      "cfd21a06567ec3f36fea3a32326ac64a623d1c2f95b5d000eb4672ae57b9e6c6": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Comparison infographic poster with text overlays."
+      },
+      "653e1d3c0a76d5e25f1c02002c6bbdf734ccf7385d93f84e697e59f9e4caec9f": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Collage banner with map graphic and text."
+      },
+      "bcfe6c35bdd1914411b04cd42e25b9828db960f3de7cef5c48b8f05901b8ba8d": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Marketing banner with lifestyle photo and text overlays."
+      },
+      "a586661e12cc73501bef10c33d42ae6608c86d54457db0791e73d2538049e0e6": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Spec banner with battery charging graphic and text."
+      },
+      "fe2837d7be0c02746ff4b2b17c1976e906d7c92e1f69014c5bf7746f3bb58d8e": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel collage banner with text badge."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "2d3468bba3a88c68f18067825f749fbf55ec6b73a5dca30d2bdafa2e5200aecd",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Promo banner with text overlays and phone UI collage.",
+        "Comparison infographic poster with text overlays.",
+        "Collage banner with map graphic and text.",
+        "Marketing banner with lifestyle photo and text overlays.",
+        "Spec banner with battery charging graphic and text."
+      ]
+    },
+    "at": 1796992602.4905612
+  }
+}

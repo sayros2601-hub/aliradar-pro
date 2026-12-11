@@ -1,0 +1,289 @@
+{
+  "input_key": "64277314adb32dc482021292e5543fcc742076357f16e13649b2ee2e06b519f1",
+  "product_id": "1005013539241489",
+  "id": "auto-1005013539241489",
+  "source_title_sha256": "7379536c4857f40a874874961de903d1b008e3b4cd34da3ccd4caacf26803c87",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S08ae8d1cdede43b48caf3062d821795eP.jpg",
+      "file": "reference-2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a.png",
+      "sha256": "2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a",
+      "original_sha256": "e7246be9534b9ff8f1e4d8c70bc26465dd857ee6aca0978882cdc24a6db8d907"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d5ba2dd68d741d885595ac6cc600158W.jpg",
+      "file": "reference-574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34.png",
+      "sha256": "574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34",
+      "original_sha256": "dd3524beb1055b53f0ccd93963ac22ba5e67062973e8261739cbfa43716cf3e1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S19cf600c73a24979b50a12619012c308k.jpg",
+      "file": "reference-fa5f4cb5fc53396e851d10b504bd19dce7e1e8b06b080e9f39b50bbd17dff7db.png",
+      "sha256": "fa5f4cb5fc53396e851d10b504bd19dce7e1e8b06b080e9f39b50bbd17dff7db",
+      "original_sha256": "4ae8f8bf4fecb163ef8145eb5b38d622e492f4cda1c6388541bfa2d30d77a314"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d1bacd677dc46f5baed05b8a99c6d65p.jpg",
+      "file": "reference-46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac.png",
+      "sha256": "46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac",
+      "original_sha256": "1620d0bae69beb94267329304f11f9eb389ddf6bd6ac328923445093492b4416"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4def0d41e01a442c8ac81b5faac2d3dbN.jpg",
+      "file": "reference-cfbcba89beaf58b3cb4a9918b29a89029a307eb7b3e7c3b9a9ac51306c320fea.png",
+      "sha256": "cfbcba89beaf58b3cb4a9918b29a89029a307eb7b3e7c3b9a9ac51306c320fea",
+      "original_sha256": "7964c4cbe9e2d3a4c5a8ab2b90baa25d695f1bb4c6643c5133632c005e8df9df"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S991308bdaf0c4e7b8b0931012cfe6eb1Q.jpg",
+      "file": "reference-e7577b63eb9d1ef16b178ac6c81eaadaf787f47ce8db4bc96b526b97a365de2c.png",
+      "sha256": "e7577b63eb9d1ef16b178ac6c81eaadaf787f47ce8db4bc96b526b97a365de2c",
+      "original_sha256": "338d4dbc32dbb0d930b607887a3316da4b64c4e0f949f5ef36d6b1eb3e64408f"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S08ae8d1cdede43b48caf3062d821795eP.jpg",
+      "file": "reference-2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a.png",
+      "sha256": "2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a",
+      "original_sha256": "e7246be9534b9ff8f1e4d8c70bc26465dd857ee6aca0978882cdc24a6db8d907",
+      "material_sha256": "11baf93df3c66643e9f382a9d601435ae5088f8fd6d6cdbec44fdd35a6acbca8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d5ba2dd68d741d885595ac6cc600158W.jpg",
+      "file": "reference-574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34.png",
+      "sha256": "574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34",
+      "original_sha256": "dd3524beb1055b53f0ccd93963ac22ba5e67062973e8261739cbfa43716cf3e1",
+      "material_sha256": "71306ba0d3800ea3c01b2729d0f8bc24103aee544a40d73f0e33a0258dd26914"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S19cf600c73a24979b50a12619012c308k.jpg",
+      "file": "reference-fa5f4cb5fc53396e851d10b504bd19dce7e1e8b06b080e9f39b50bbd17dff7db.png",
+      "sha256": "fa5f4cb5fc53396e851d10b504bd19dce7e1e8b06b080e9f39b50bbd17dff7db",
+      "original_sha256": "4ae8f8bf4fecb163ef8145eb5b38d622e492f4cda1c6388541bfa2d30d77a314",
+      "material_sha256": "4c2f177cf0ab60ee2fd2668b985267855a0e19a72b5a259ca0eb58bcc5300e86"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d1bacd677dc46f5baed05b8a99c6d65p.jpg",
+      "file": "reference-46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac.png",
+      "sha256": "46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac",
+      "original_sha256": "1620d0bae69beb94267329304f11f9eb389ddf6bd6ac328923445093492b4416",
+      "material_sha256": "2cec08f866c8986602e57fce70a3538ba11ea4aa388717f57bfe840385f1f7c9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4def0d41e01a442c8ac81b5faac2d3dbN.jpg",
+      "file": "reference-cfbcba89beaf58b3cb4a9918b29a89029a307eb7b3e7c3b9a9ac51306c320fea.png",
+      "sha256": "cfbcba89beaf58b3cb4a9918b29a89029a307eb7b3e7c3b9a9ac51306c320fea",
+      "original_sha256": "7964c4cbe9e2d3a4c5a8ab2b90baa25d695f1bb4c6643c5133632c005e8df9df",
+      "material_sha256": "974781a8e53506c060c0dfce740f7dc9bc684a5933313992fab2d130e8863ad7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S991308bdaf0c4e7b8b0931012cfe6eb1Q.jpg",
+      "file": "reference-e7577b63eb9d1ef16b178ac6c81eaadaf787f47ce8db4bc96b526b97a365de2c.png",
+      "sha256": "e7577b63eb9d1ef16b178ac6c81eaadaf787f47ce8db4bc96b526b97a365de2c",
+      "original_sha256": "338d4dbc32dbb0d930b607887a3316da4b64c4e0f949f5ef36d6b1eb3e64408f",
+      "material_sha256": "011c7a3bda192575503a694e7be59a96c54b6a235a6b3c1e2fdb780438591aa4"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The image accurately matches the reference design, displaying both folded and extended configurations with clean cutout edges and correct details."
+        ]
+      },
+      "rejected_images": [
+        "dcdb3c5e17903f101cec1d3b222e00c742ea0496345e09afb96ddfb14fb8b284"
+      ],
+      "rejected_sources": [
+        "2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34.png",
+      "source_sha256": "574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d5ba2dd68d741d885595ac6cc600158W.jpg",
+      "original_sha256": "dd3524beb1055b53f0ccd93963ac22ba5e67062973e8261739cbfa43716cf3e1",
+      "output_file": "hero-cc6d6a3538b009d05af5689e57132501e0506d85db01330e6b202239fd1fad5a.webp",
+      "image_sha256": "cc6d6a3538b009d05af5689e57132501e0506d85db01330e6b202239fd1fad5a",
+      "metrics": {
+        "fg_width": 873,
+        "fg_height": 890,
+        "fg_max_side": 890,
+        "fg_min_side": 873,
+        "upscale_ratio": 1.0,
+        "sharpness": 22.201,
+        "fg_mean_luma": 187.84,
+        "fg_luma_std": 43.91,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.22,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The image accurately matches the reference design, displaying both folded and extended configurations with clean cutout edges and correct details."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a",
+      "source_title_sha256": "7379536c4857f40a874874961de903d1b008e3b4cd34da3ccd4caacf26803c87",
+      "reviewed_at": 1796993805.5184512
+    },
+    {
+      "generation_attempts": {},
+      "pending": {
+        "source_file": "reference-46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac.png",
+        "source_sha256": "46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac",
+        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5d1bacd677dc46f5baed05b8a99c6d65p.jpg",
+        "original_sha256": "1620d0bae69beb94267329304f11f9eb389ddf6bd6ac328923445093492b4416",
+        "output_file": "application-93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7.webp",
+        "image_sha256": "93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7",
+        "metrics": {
+          "fg_width": 742,
+          "fg_height": 800,
+          "fg_max_side": 800,
+          "fg_min_side": 742,
+          "upscale_ratio": 1.113,
+          "sharpness": 16.316,
+          "fg_mean_luma": 139.99,
+          "fg_luma_std": 47.71,
+          "max_border_clip": 0.0,
+          "clipped_edges": 0,
+          "halo_fringe_ratio": 0.07,
+          "reasons": []
+        },
+        "generated": false
+      }
+    },
+    {}
+  ],
+  "created_at": 1796993391.9294727,
+  "deferrals": 1,
+  "lease_owner": "0f04ec9a38b3491c955d045506913957",
+  "lease_until": 0,
+  "status": "waiting",
+  "next_attempt": 1796994241.3991382,
+  "source_refresh_after": 1797079794.3139439,
+  "source_version": "3bb54e1bf9aebc559d0aa6bc65489a41ee3faf5f348351bba3f1a7f1cd22a765",
+  "effort_versions": {
+    "3bb54e1bf9aebc559d0aa6bc65489a41ee3faf5f348351bba3f1a7f1cd22a765": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a",
+            "at": 1796993670.1971385,
+            "code": "pending_review",
+            "image_sha256": "dcdb3c5e17903f101cec1d3b222e00c742ea0496345e09afb96ddfb14fb8b284"
+          },
+          {
+            "source_sha256": "574731f4c149951d9a60877fd5770cd2b2cb144642ee05ab1fba89709c289e34",
+            "at": 1796993713.7445576,
+            "code": "pending_review",
+            "image_sha256": "cc6d6a3538b009d05af5689e57132501e0506d85db01330e6b202239fd1fad5a"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "46635249fca2e47cdad10e33ece15da753ea63aa466b6aad68d36b6e85b196ac",
+            "at": 1796993805.6891909,
+            "code": "pending_review",
+            "image_sha256": "93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "dcdb3c5e17903f101cec1d3b222e00c742ea0496345e09afb96ddfb14fb8b284": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Product is severely cropped and sliced off along the top and right edges, leaving an incomplete broken cutout",
+          "Leftover UI arrow icon floating beside the product",
+          "Stray purple cutout artifact protruding from the top edge"
+        ],
+        "reasons": [
+          "The workout board is unnaturally cut off mid-frame with straight severed edges, failing completeness and shape",
+          "A hero shot must represent the complete product rather than a truncated, fragmented section",
+          "A leftover graphic icon and cutout debris remain attached in the composited frame, failing quality standards"
+        ]
+      }
+    },
+    "cc6d6a3538b009d05af5689e57132501e0506d85db01330e6b202239fd1fad5a": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The image accurately matches the reference design, displaying both folded and extended configurations with clean cutout edges and correct details."
+        ]
+      }
+    },
+    "93e17a706ab7e21cd01b9562023449ada450736c1ce6a7f2faf77db11cd550a7": {
+      "opportunities": 1,
+      "last_code": "gemini_transport_unavailable",
+      "provider_attempted": null
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S08ae8d1cdede43b48caf3062d821795eP.jpg",
+    "file": "reference-2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a.png",
+    "sha256": "2c41c7a1eec3e20e27d091a8ebf792b3c50f3786572bde6840b2f4b37a84425a",
+    "original_sha256": "e7246be9534b9ff8f1e4d8c70bc26465dd857ee6aca0978882cdc24a6db8d907"
+  },
+  "reason": "gemini_transport_unavailable"
+}

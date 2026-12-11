@@ -1,0 +1,254 @@
+{
+  "input_key": "6c947ee6c381c47575415f6eff776b4bed9f1c7cb19be9953642e26a1ee014d4",
+  "product_id": "1005009376080082",
+  "id": "auto-1005009376080082",
+  "source_title_sha256": "3066cbc17840d91c5f87c2554013c38e2cd33472610799811f2776bb1ace60aa",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se35620f6b4f84322b3fa1d0f29d6dfe8f.jpg",
+      "file": "reference-158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c.png",
+      "sha256": "158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c",
+      "original_sha256": "08ddd1a3b988de8bafb0b840370b4ef39667f1e7caee968904ade2f03a8f9bf8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7abed67fcab46a68bd62a93fbe327f6b.jpg",
+      "file": "reference-dbe12d121468c910dd0bcc25f84970ca4272f8f7b9b1aeb76a9ad5643a646c81.png",
+      "sha256": "dbe12d121468c910dd0bcc25f84970ca4272f8f7b9b1aeb76a9ad5643a646c81",
+      "original_sha256": "5d0b47c16ce812fd2e9806f423ac8a1b66cdeca2fc640d23c3962359f03b8626"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc376f1fbd5945ecb9110ee2d8a95ec91.jpg",
+      "file": "reference-2ea390c0d117a74bdc0b40f5c1557308452f76a991a4725734ec6eca141b407c.png",
+      "sha256": "2ea390c0d117a74bdc0b40f5c1557308452f76a991a4725734ec6eca141b407c",
+      "original_sha256": "581c376f4b8ba8a85c08fa0b080e50632c8a7efb570ef8ad56de7858ff4b9f3d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd1a9ce44f85f45208779356f27b7d5c0F.jpg",
+      "file": "reference-6f2a84bc4f021f3a19878ffcf3c3f873622560e117bcbedbb9001b7550259ba8.png",
+      "sha256": "6f2a84bc4f021f3a19878ffcf3c3f873622560e117bcbedbb9001b7550259ba8",
+      "original_sha256": "26a642a70c00aac5e8f12997ee42f789fe01251b872eb72ba30c9ea02c759ca2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa63d4dbc136d4484a002524a4cbd8b44T.jpg",
+      "file": "reference-39aee3e0588473da7640fa67d3a03ef51ff0f40db069026d0f9fddbc49c1c50f.png",
+      "sha256": "39aee3e0588473da7640fa67d3a03ef51ff0f40db069026d0f9fddbc49c1c50f",
+      "original_sha256": "863127ee1f5694ee5ade930836557eb804842d4fd434411106d2f8ac89f9e38f"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se35620f6b4f84322b3fa1d0f29d6dfe8f.jpg",
+      "file": "reference-158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c.png",
+      "sha256": "158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c",
+      "original_sha256": "08ddd1a3b988de8bafb0b840370b4ef39667f1e7caee968904ade2f03a8f9bf8",
+      "material_sha256": "ade5d432f5a45e452f3a8a06b58796d1a15574bfaa1a30faaba30e6c327856ec"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa7abed67fcab46a68bd62a93fbe327f6b.jpg",
+      "file": "reference-dbe12d121468c910dd0bcc25f84970ca4272f8f7b9b1aeb76a9ad5643a646c81.png",
+      "sha256": "dbe12d121468c910dd0bcc25f84970ca4272f8f7b9b1aeb76a9ad5643a646c81",
+      "original_sha256": "5d0b47c16ce812fd2e9806f423ac8a1b66cdeca2fc640d23c3962359f03b8626",
+      "material_sha256": "0cca528f7b26a1a4d87b2a1c2c642dcf60fbdf4c030cf1c5bdaed941e0137db0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc376f1fbd5945ecb9110ee2d8a95ec91.jpg",
+      "file": "reference-2ea390c0d117a74bdc0b40f5c1557308452f76a991a4725734ec6eca141b407c.png",
+      "sha256": "2ea390c0d117a74bdc0b40f5c1557308452f76a991a4725734ec6eca141b407c",
+      "original_sha256": "581c376f4b8ba8a85c08fa0b080e50632c8a7efb570ef8ad56de7858ff4b9f3d",
+      "material_sha256": "4f78d1f827a38db0105d1f440f0177cf8d919226d79ccf62cb23395d0918fff5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd1a9ce44f85f45208779356f27b7d5c0F.jpg",
+      "file": "reference-6f2a84bc4f021f3a19878ffcf3c3f873622560e117bcbedbb9001b7550259ba8.png",
+      "sha256": "6f2a84bc4f021f3a19878ffcf3c3f873622560e117bcbedbb9001b7550259ba8",
+      "original_sha256": "26a642a70c00aac5e8f12997ee42f789fe01251b872eb72ba30c9ea02c759ca2",
+      "material_sha256": "01d52312dcdcc0b63f06b78975fb78735362b939377c88bacd58b425a1228b72"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa63d4dbc136d4484a002524a4cbd8b44T.jpg",
+      "file": "reference-39aee3e0588473da7640fa67d3a03ef51ff0f40db069026d0f9fddbc49c1c50f.png",
+      "sha256": "39aee3e0588473da7640fa67d3a03ef51ff0f40db069026d0f9fddbc49c1c50f",
+      "original_sha256": "863127ee1f5694ee5ade930836557eb804842d4fd434411106d2f8ac89f9e38f",
+      "material_sha256": "9d4f5da32bd706dac569d47b3480c0d98f012d789556fe53cd2d2658ae2cd6bc"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Visibly broken cutout with jagged missing sections along the bottom base below the dispenser opening",
+          "Extraneous cutout artifact protruding behind the top lid"
+        ],
+        "reasons": [
+          "The cutout is damaged at the base, leaving missing chunks of the product body and jagged edges under the food dispenser opening.",
+          "A leftover cutout artifact is visible behind the top lid."
+        ]
+      },
+      "rejected_images": [
+        "9e61d8457c8535f605409de5ed0fa0ee35b1c26ef0d94081f154da758ace2509"
+      ],
+      "rejected_sources": [
+        "158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c",
+        "dbe12d121468c910dd0bcc25f84970ca4272f8f7b9b1aeb76a9ad5643a646c81"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796994006.8064263,
+  "deferrals": 0,
+  "lease_owner": "173df93748db46029070f89e94883b41",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797080409.593931,
+  "source_version": "0c0af03e5cd0501c2dc51bf34cb7289e5b664fa6465fd6e73ca5a0c4d4c6b1d4",
+  "effort_versions": {
+    "0c0af03e5cd0501c2dc51bf34cb7289e5b664fa6465fd6e73ca5a0c4d4c6b1d4": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c",
+            "at": 1796994023.4032078,
+            "code": "pending_review",
+            "image_sha256": "9e61d8457c8535f605409de5ed0fa0ee35b1c26ef0d94081f154da758ace2509"
+          },
+          {
+            "source_sha256": "dbe12d121468c910dd0bcc25f84970ca4272f8f7b9b1aeb76a9ad5643a646c81",
+            "at": 1796994128.2399926,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "9e61d8457c8535f605409de5ed0fa0ee35b1c26ef0d94081f154da758ace2509": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Visibly broken cutout with jagged missing sections along the bottom base below the dispenser opening",
+          "Extraneous cutout artifact protruding behind the top lid"
+        ],
+        "reasons": [
+          "The cutout is damaged at the base, leaving missing chunks of the product body and jagged edges under the food dispenser opening.",
+          "A leftover cutout artifact is visible behind the top lid."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se35620f6b4f84322b3fa1d0f29d6dfe8f.jpg",
+    "file": "reference-158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c.png",
+    "sha256": "158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c",
+    "original_sha256": "08ddd1a3b988de8bafb0b840370b4ef39667f1e7caee968904ade2f03a8f9bf8"
+  },
+  "gallery_plan": {
+    "source_version": "0c0af03e5cd0501c2dc51bf34cb7289e5b664fa6465fd6e73ca5a0c4d4c6b1d4",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "White capsule-shaped smart pet feeder housing with a black oval camera panel on upper front, central camera lens, infrared sensor, speaker grille below, and food exit hole at base.",
+    "cutout_risks": "White plastic housing blends against pure white backgrounds; curved glossy body requires precise edge definition around camera cutout and base opening.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of the complete white smart pet feeder with black camera panel, centered on a clean white background, crisp lighting, 8k resolution, uncropped.",
+      "application": "Studio product shot of the complete white automatic pet feeder placed on a modern clean wooden surface, soft ambient lighting, high-end appliance showcase, uncropped.",
+      "result": "Commercial studio photography of the complete white smart pet feeder on a minimalist light grey podium, professional lighting highlighting the camera panel and body contours, uncropped."
+    },
+    "by_sha": {
+      "158bbe2828872832a1d497583cbcaedd3af776986e8de51ec9fa38a2f788e34c": {
+        "score": 9.5,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot of the pet feeder on white background, perfect for hero."
+      },
+      "dbe12d121468c910dd0bcc25f84970ca4272f8f7b9b1aeb76a9ad5643a646c81": {
+        "score": 3.5,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains promotional text overlay and pet graphics."
+      },
+      "2ea390c0d117a74bdc0b40f5c1557308452f76a991a4725734ec6eca141b407c": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature callout diagram with text pointers."
+      },
+      "6f2a84bc4f021f3a19878ffcf3c3f873622560e117bcbedbb9001b7550259ba8": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel specification poster with text annotations."
+      },
+      "39aee3e0588473da7640fa67d3a03ef51ff0f40db069026d0f9fddbc49c1c50f": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle room scene with bottom promotional text banner."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "0c0af03e5cd0501c2dc51bf34cb7289e5b664fa6465fd6e73ca5a0c4d4c6b1d4",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "The cutout is damaged at the base, leaving missing chunks of the product body and jagged edges under the food dispenser opening.",
+        "A leftover cutout artifact is visible behind the top lid."
+      ],
+      "materializations": 2
+    },
+    "at": 1796994128.2417746
+  }
+}
