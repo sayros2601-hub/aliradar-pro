@@ -207,6 +207,14 @@
       "reserved_at": "2026-12-10T14:02:13.200992+00:00",
       "retries": 0,
       "published_day": "2026-12-10"
+    },
+    "2026-12-11": {
+      "status": "preparing",
+      "reserved_count": 1,
+      "baseline_count": 0,
+      "utc_day": "2026-12-11",
+      "reserved_at": "2026-12-11T11:31:43.886103+00:00",
+      "retries": 0
     }
   }
 }
