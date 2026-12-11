@@ -1,0 +1,305 @@
+{
+  "input_key": "b846e1932a86ffd86ee5458f425d0eadc745dda56db03b74d7fc7fc29c667301",
+  "product_id": "1005011577735286",
+  "id": "auto-1005011577735286",
+  "source_title_sha256": "c7613578e0b41cdfc1574275b2062511cfae52622cf3135821d5312ff786f1e9",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3508d3ad319f42c5aec6845b3fed7050J.jpg",
+      "file": "reference-14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2.png",
+      "sha256": "14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2",
+      "original_sha256": "de5432e87adccfd8ba9798c7cf6cd01e85e5433b3f4445624648853906809b55"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S22b36397438f4d67bfdcdfe3bdc3a090P.jpg",
+      "file": "reference-090c352015bd5444a35e6b50643c727dfc34b27137cc02e513b4cf4fc5ff697a.png",
+      "sha256": "090c352015bd5444a35e6b50643c727dfc34b27137cc02e513b4cf4fc5ff697a",
+      "original_sha256": "520a64f139d67975e30ae03cdecc59572408ed4a6cdd1d2d2e8ff72805b43eb3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se740d12cf7f64776a8e32dc5e8b673a0z.jpg",
+      "file": "reference-41d1e9142d3126ca7bcd2f680df47aa6d284a5c6b520eabcc3e6f388274c0388.png",
+      "sha256": "41d1e9142d3126ca7bcd2f680df47aa6d284a5c6b520eabcc3e6f388274c0388",
+      "original_sha256": "0e0f768bcb88f310e51abbf2337e8c8f1b3774589894a3a5f994113441e5e268"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S16a8730af07a4f7591cff8cfe73582fd9.jpg",
+      "file": "reference-8c2ceab7cf446705b5921d042b662b6b41e0197e1cab09843d4f409f2705d6da.png",
+      "sha256": "8c2ceab7cf446705b5921d042b662b6b41e0197e1cab09843d4f409f2705d6da",
+      "original_sha256": "096b4b7bb209a7410dc0ca8dccbde71690ad00b21fe5aa17390cf0a6288161d7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8620345703b24d70b2f00fe5eb0aa5efU.jpg",
+      "file": "reference-6113b40b9c045abf08ed48ed702696006738a02c2e2ca474c78b5d6324934535.png",
+      "sha256": "6113b40b9c045abf08ed48ed702696006738a02c2e2ca474c78b5d6324934535",
+      "original_sha256": "6ffceb509b990896f35095e88c178bebb5b0050d5766e8dac91065917bcd4230"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sedcb701c34974a298e6b35ce94266707U.jpg",
+      "file": "reference-d9668090df48bdde0eb775016e9836079fe0e8d8ff37fa91d23df378716b1d20.png",
+      "sha256": "d9668090df48bdde0eb775016e9836079fe0e8d8ff37fa91d23df378716b1d20",
+      "original_sha256": "6a081442a82af317028a78f66ba587f611cce46e59fb26dc72b0cd15e8d68f86"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3508d3ad319f42c5aec6845b3fed7050J.jpg",
+      "file": "reference-14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2.png",
+      "sha256": "14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2",
+      "original_sha256": "de5432e87adccfd8ba9798c7cf6cd01e85e5433b3f4445624648853906809b55",
+      "material_sha256": "b6dadebf3c06c1d36a5452e63710f89d407a570db8f109068be1a61999f0c258"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S22b36397438f4d67bfdcdfe3bdc3a090P.jpg",
+      "file": "reference-090c352015bd5444a35e6b50643c727dfc34b27137cc02e513b4cf4fc5ff697a.png",
+      "sha256": "090c352015bd5444a35e6b50643c727dfc34b27137cc02e513b4cf4fc5ff697a",
+      "original_sha256": "520a64f139d67975e30ae03cdecc59572408ed4a6cdd1d2d2e8ff72805b43eb3",
+      "material_sha256": "9b0ea846e01ee12b53787fafc5fdedb9a1c1d14f29cc16e82e1303cf41e7cb52"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se740d12cf7f64776a8e32dc5e8b673a0z.jpg",
+      "file": "reference-41d1e9142d3126ca7bcd2f680df47aa6d284a5c6b520eabcc3e6f388274c0388.png",
+      "sha256": "41d1e9142d3126ca7bcd2f680df47aa6d284a5c6b520eabcc3e6f388274c0388",
+      "original_sha256": "0e0f768bcb88f310e51abbf2337e8c8f1b3774589894a3a5f994113441e5e268",
+      "material_sha256": "14c93c9f485767a2c73ad390b32fe0149fe3dca0eff65a998d72ebbe2204f994"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S16a8730af07a4f7591cff8cfe73582fd9.jpg",
+      "file": "reference-8c2ceab7cf446705b5921d042b662b6b41e0197e1cab09843d4f409f2705d6da.png",
+      "sha256": "8c2ceab7cf446705b5921d042b662b6b41e0197e1cab09843d4f409f2705d6da",
+      "original_sha256": "096b4b7bb209a7410dc0ca8dccbde71690ad00b21fe5aa17390cf0a6288161d7",
+      "material_sha256": "7caa7c4dc872b75d5b134c9a4410239ae42a4d02cc8a7bb918abea30f5cf4277"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8620345703b24d70b2f00fe5eb0aa5efU.jpg",
+      "file": "reference-6113b40b9c045abf08ed48ed702696006738a02c2e2ca474c78b5d6324934535.png",
+      "sha256": "6113b40b9c045abf08ed48ed702696006738a02c2e2ca474c78b5d6324934535",
+      "original_sha256": "6ffceb509b990896f35095e88c178bebb5b0050d5766e8dac91065917bcd4230",
+      "material_sha256": "cfe344901051e911320bb1da5d9a31bf54a82b28c6a05f7d6771d0399a0fe209"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sedcb701c34974a298e6b35ce94266707U.jpg",
+      "file": "reference-d9668090df48bdde0eb775016e9836079fe0e8d8ff37fa91d23df378716b1d20.png",
+      "sha256": "d9668090df48bdde0eb775016e9836079fe0e8d8ff37fa91d23df378716b1d20",
+      "original_sha256": "6a081442a82af317028a78f66ba587f611cce46e59fb26dc72b0cd15e8d68f86",
+      "material_sha256": "00dca624f72bdde208487aff735eaebf94b9879078381cad26c56b0f4fbb6283"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2.png",
+      "source_sha256": "14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3508d3ad319f42c5aec6845b3fed7050J.jpg",
+      "original_sha256": "de5432e87adccfd8ba9798c7cf6cd01e85e5433b3f4445624648853906809b55",
+      "output_file": "hero-a7a9a391e90d182e2f0cb470080881a675db7fdc408478b24b72e82ea8870467.webp",
+      "image_sha256": "a7a9a391e90d182e2f0cb470080881a675db7fdc408478b24b72e82ea8870467",
+      "metrics": {
+        "fg_width": 920,
+        "fg_height": 1040,
+        "fg_max_side": 1040,
+        "fg_min_side": 920,
+        "upscale_ratio": 0.856,
+        "sharpness": 22.837,
+        "fg_mean_luma": 117.21,
+        "fg_luma_std": 67.06,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.002,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2",
+      "source_title_sha256": "c7613578e0b41cdfc1574275b2062511cfae52622cf3135821d5312ff786f1e9",
+      "reviewed_at": 1797005205.3457253
+    },
+    {
+      "generation_attempts": {
+        "090c352015bd5444a35e6b50643c727dfc34b27137cc02e513b4cf4fc5ff697a": 1,
+        "8c2ceab7cf446705b5921d042b662b6b41e0197e1cab09843d4f409f2705d6da": 1
+      },
+      "rejected_sources": [
+        "090c352015bd5444a35e6b50643c727dfc34b27137cc02e513b4cf4fc5ff697a",
+        "8c2ceab7cf446705b5921d042b662b6b41e0197e1cab09843d4f409f2705d6da"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {}
+  ],
+  "created_at": 1797005122.7098897,
+  "deferrals": 0,
+  "lease_owner": "33448a4db6464299a0c7ad4324abc1a4",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797091527.9626777,
+  "source_version": "aae2f6c2e09d9683259e88f892c9af34042f514a10b7385a88dacb2b3594b5c3",
+  "effort_versions": {
+    "aae2f6c2e09d9683259e88f892c9af34042f514a10b7385a88dacb2b3594b5c3": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2",
+            "at": 1797005150.1930392,
+            "code": "pending_review",
+            "image_sha256": "a7a9a391e90d182e2f0cb470080881a675db7fdc408478b24b72e82ea8870467"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "090c352015bd5444a35e6b50643c727dfc34b27137cc02e513b4cf4fc5ff697a",
+            "at": 1797005205.8800516,
+            "code": "duplicate_frame"
+          },
+          {
+            "source_sha256": "8c2ceab7cf446705b5921d042b662b6b41e0197e1cab09843d4f409f2705d6da",
+            "at": 1797005218.6169906,
+            "code": "duplicate_frame"
+          }
+        ],
+        "last_code": "duplicate_frame"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "a7a9a391e90d182e2f0cb470080881a675db7fdc408478b24b72e82ea8870467": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3508d3ad319f42c5aec6845b3fed7050J.jpg",
+    "file": "reference-14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2.png",
+    "sha256": "14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2",
+    "original_sha256": "de5432e87adccfd8ba9798c7cf6cd01e85e5433b3f4445624648853906809b55"
+  },
+  "gallery_plan": {
+    "source_version": "aae2f6c2e09d9683259e88f892c9af34042f514a10b7385a88dacb2b3594b5c3",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Apple-shaped interactive cat puzzle toy featuring a cream-colored carved middle core, smooth plastic green top and bottom dome sections, multiple peek-a-boo holes, and a top wand attachment slot.",
+    "cutout_risks": "Light cream-colored middle body risks blending into white studio backgrounds; thin top wand attachment and protruding plastic parts require precise edge masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete apple-shaped interactive cat puzzle toy with a green top dome, cream-colored carved middle, and matching base, isolated on a clean white background, sharp focus, stud",
+      "application": "A cute kitten playfully tapping its paw into the peek-a-boo hole of a green and cream apple-shaped interactive cat toy on a minimalist light wood floor, bright natural lighting, professional pet product photography.",
+      "result": "An apple-shaped interactive cat puzzle toy with vibrant green and cream sections, showcasing its multiple hollow holes and a teaser wand attached on top, displayed cleanly on a pristine white pedestal with soft studio sh"
+    },
+    "by_sha": {
+      "14bdd7f9a7e56df0114a4eafb26440a8c0cdfc998ef3f767fd5ea946efe29fa2": {
+        "score": 8.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Cat actively playing with the primary green variant on a floor; complete product visible and clear."
+      },
+      "090c352015bd5444a35e6b50643c727dfc34b27137cc02e513b4cf4fc5ff697a": {
+        "score": 3.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Displays two different color variants together instead of a single referenced product."
+      },
+      "41d1e9142d3126ca7bcd2f680df47aa6d284a5c6b520eabcc3e6f388274c0388": {
+        "score": 3.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Contains a secondary small cat inset/overlay graphic."
+      },
+      "8c2ceab7cf446705b5921d042b662b6b41e0197e1cab09843d4f409f2705d6da": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Features the red color variant, which differs from the primary green reference variant."
+      },
+      "6113b40b9c045abf08ed48ed702696006738a02c2e2ca474c78b5d6324934535": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Promotional collage featuring floating balls and multiple toy units."
+      },
+      "d9668090df48bdde0eb775016e9836079fe0e8d8ff37fa91d23df378716b1d20": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Specification poster layout with prominent English text overlay and technical data."
+      }
+    }
+  },
+  "reason": "duplicate_frame",
+  "terminal": {
+    "code": "duplicate_frame",
+    "source_version": "aae2f6c2e09d9683259e88f892c9af34042f514a10b7385a88dacb2b3594b5c3",
+    "details": {
+      "role": "application",
+      "failed_checks": [],
+      "reasons": [],
+      "materializations": 2
+    },
+    "at": 1797005227.3342154
+  }
+}

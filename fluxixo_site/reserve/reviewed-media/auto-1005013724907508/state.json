@@ -1,0 +1,412 @@
+{
+  "input_key": "f8eb23d5b910f39e5840eec13acfb538dba2df8cd553c684cce49c34ebd42565",
+  "product_id": "1005013724907508",
+  "id": "auto-1005013724907508",
+  "source_title_sha256": "dc3486afaf8f08c788ab568d38b9e5710f222c2916a7823d2149ef79760869fc",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc09f3cb17dbe4370a2f9f83dbb293cf5V.jpg",
+      "file": "reference-60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf.png",
+      "sha256": "60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf",
+      "original_sha256": "a75e3ebe2d573a54dd4bf655914a7bbae43a9a39a9d4ea33c3d2750355076fc4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2f581518e0fb469cb4180f60d3b114a9W.jpg",
+      "file": "reference-87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219.png",
+      "sha256": "87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219",
+      "original_sha256": "36e9bfa74cd7d9d01c162735a4d64a8849a360c8fe2a2e617a65b3e420e5cd6c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd9bfc28a698e43279e6aa1e677f8bc64n.jpg",
+      "file": "reference-fbccbb358a1ea79b698e2ccd90a267991d95f6462710bf931640e5c21179f972.png",
+      "sha256": "fbccbb358a1ea79b698e2ccd90a267991d95f6462710bf931640e5c21179f972",
+      "original_sha256": "d0a33356ad92b868bd2170e62c397429e3fdc80a36ffd5da678c5ba78e78b5d6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S94c992a4c70c4fe7a71d43858ce6cf81C.jpg",
+      "file": "reference-146e210381b1e1d74a20920c7c49415add098b7452b3c8a57b602abab48b4312.png",
+      "sha256": "146e210381b1e1d74a20920c7c49415add098b7452b3c8a57b602abab48b4312",
+      "original_sha256": "c4b2337cd7180dd3961a0f106adb257e4577953e06c4158cfffa8c110698075a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4b7150affbdd4375b4dc62d12104b0cdy.jpg",
+      "file": "reference-c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619.png",
+      "sha256": "c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619",
+      "original_sha256": "9292cffadabc83a61257767d15c83d7fc13da335b577db4bed93760806481bc9"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc09f3cb17dbe4370a2f9f83dbb293cf5V.jpg",
+      "file": "reference-60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf.png",
+      "sha256": "60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf",
+      "original_sha256": "a75e3ebe2d573a54dd4bf655914a7bbae43a9a39a9d4ea33c3d2750355076fc4",
+      "material_sha256": "af0ee5eacebe5652756e0737cdb67782d5965263da085819939d486814611e57"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2f581518e0fb469cb4180f60d3b114a9W.jpg",
+      "file": "reference-87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219.png",
+      "sha256": "87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219",
+      "original_sha256": "36e9bfa74cd7d9d01c162735a4d64a8849a360c8fe2a2e617a65b3e420e5cd6c",
+      "material_sha256": "45dcdaf5115e3b4611bf82a5973871a74a4c5aa464cee9d0a4691d6503f8c2ce"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd9bfc28a698e43279e6aa1e677f8bc64n.jpg",
+      "file": "reference-fbccbb358a1ea79b698e2ccd90a267991d95f6462710bf931640e5c21179f972.png",
+      "sha256": "fbccbb358a1ea79b698e2ccd90a267991d95f6462710bf931640e5c21179f972",
+      "original_sha256": "d0a33356ad92b868bd2170e62c397429e3fdc80a36ffd5da678c5ba78e78b5d6",
+      "material_sha256": "fc20c46ca6ed9c25ad39c1b304d75c54ebd94e3035d23bc6ea28b645de825e1e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S94c992a4c70c4fe7a71d43858ce6cf81C.jpg",
+      "file": "reference-146e210381b1e1d74a20920c7c49415add098b7452b3c8a57b602abab48b4312.png",
+      "sha256": "146e210381b1e1d74a20920c7c49415add098b7452b3c8a57b602abab48b4312",
+      "original_sha256": "c4b2337cd7180dd3961a0f106adb257e4577953e06c4158cfffa8c110698075a",
+      "material_sha256": "e08c9245acd5b002a136356a1c76d51092f9f085a606590cac6b0e7eb96e0c93"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4b7150affbdd4375b4dc62d12104b0cdy.jpg",
+      "file": "reference-c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619.png",
+      "sha256": "c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619",
+      "original_sha256": "9292cffadabc83a61257767d15c83d7fc13da335b577db4bed93760806481bc9",
+      "material_sha256": "0bb128c86c78b2d3907286074cce32aac613bbaf06dee8639b2a1e2b86ceffbd"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf.png",
+      "source_sha256": "60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc09f3cb17dbe4370a2f9f83dbb293cf5V.jpg",
+      "original_sha256": "a75e3ebe2d573a54dd4bf655914a7bbae43a9a39a9d4ea33c3d2750355076fc4",
+      "output_file": "hero-1308c88660438f03419d2775c3c2022a37c576767c197272b3e53f4c9349628f.webp",
+      "image_sha256": "1308c88660438f03419d2775c3c2022a37c576767c197272b3e53f4c9349628f",
+      "metrics": {
+        "fg_width": 970,
+        "fg_height": 1040,
+        "fg_max_side": 1040,
+        "fg_min_side": 970,
+        "upscale_ratio": 0.856,
+        "sharpness": 32.139,
+        "fg_mean_luma": 78.26,
+        "fg_luma_std": 72.44,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.132,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf",
+      "source_title_sha256": "dc3486afaf8f08c788ab568d38b9e5710f222c2916a7823d2149ef79760869fc",
+      "reviewed_at": 1797005290.1925225
+    },
+    {
+      "generation_attempts": {
+        "c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619.png",
+      "source_sha256": "c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S4b7150affbdd4375b4dc62d12104b0cdy.jpg",
+      "original_sha256": "9292cffadabc83a61257767d15c83d7fc13da335b577db4bed93760806481bc9",
+      "output_file": "application-aab07626185e389e13de8b63f90f1837bb523b2ea9c16320f2240905ab2bd6fb.webp",
+      "image_sha256": "aab07626185e389e13de8b63f90f1837bb523b2ea9c16320f2240905ab2bd6fb",
+      "metrics": {
+        "fg_width": 829,
+        "fg_height": 890,
+        "fg_max_side": 890,
+        "fg_min_side": 829,
+        "upscale_ratio": 1.0,
+        "sharpness": 35.852,
+        "fg_mean_luma": 96.45,
+        "fg_luma_std": 75.18,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.048,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [
+        "1308c88660438f03419d2775c3c2022a37c576767c197272b3e53f4c9349628f"
+      ],
+      "identity_source_sha256": "60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf",
+      "source_title_sha256": "dc3486afaf8f08c788ab568d38b9e5710f222c2916a7823d2149ef79760869fc",
+      "reviewed_at": 1797005308.153885
+    },
+    {
+      "generation_attempts": {
+        "87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "thick bright white halo outlines the silhouette"
+        ],
+        "reasons": [
+          "Image 3 has a thick bright white halo outlining the silhouette, indicating a material defect."
+        ]
+      },
+      "rejected_images": [
+        "f61e65c774e80e48311ed8fa56b36519d7e0fdaa6c88f880d2bf7c18408c9643"
+      ],
+      "retry_source_sha256": "87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219",
+      "rejected_sources": [
+        "87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    }
+  ],
+  "created_at": 1797005263.4606888,
+  "deferrals": 0,
+  "lease_owner": "3471f5936bf541528fb9d42b81a95435",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797091665.6672287,
+  "source_version": "fbe7dc8a803bfcaef62a5b917f18560d0632c266d2e1ee4122c562dfe654fa75",
+  "effort_versions": {
+    "fbe7dc8a803bfcaef62a5b917f18560d0632c266d2e1ee4122c562dfe654fa75": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf",
+            "at": 1797005282.2318223,
+            "code": "pending_review",
+            "image_sha256": "1308c88660438f03419d2775c3c2022a37c576767c197272b3e53f4c9349628f"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619",
+            "at": 1797005290.3912253,
+            "code": "pending_review",
+            "image_sha256": "aab07626185e389e13de8b63f90f1837bb523b2ea9c16320f2240905ab2bd6fb"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219",
+            "at": 1797005308.3093543,
+            "code": "pending_review",
+            "image_sha256": "f61e65c774e80e48311ed8fa56b36519d7e0fdaa6c88f880d2bf7c18408c9643"
+          },
+          {
+            "source_sha256": "87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219",
+            "at": 1797005321.6853344,
+            "code": "technical_quality"
+          }
+        ],
+        "last_code": "technical_quality"
+      }
+    ]
+  },
+  "review_attempts": {
+    "1308c88660438f03419d2775c3c2022a37c576767c197272b3e53f4c9349628f": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "aab07626185e389e13de8b63f90f1837bb523b2ea9c16320f2240905ab2bd6fb": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "f61e65c774e80e48311ed8fa56b36519d7e0fdaa6c88f880d2bf7c18408c9643": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "thick bright white halo outlines the silhouette"
+        ],
+        "reasons": [
+          "Image 3 has a thick bright white halo outlining the silhouette, indicating a material defect."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sc09f3cb17dbe4370a2f9f83dbb293cf5V.jpg",
+    "file": "reference-60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf.png",
+    "sha256": "60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf",
+    "original_sha256": "a75e3ebe2d573a54dd4bf655914a7bbae43a9a39a9d4ea33c3d2750355076fc4"
+  },
+  "gallery_plan": {
+    "source_version": "fbe7dc8a803bfcaef62a5b917f18560d0632c266d2e1ee4122c562dfe654fa75",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black multi-functional facial cleansing machine with glossy black main housing, champagne gold bezel around central digital display screen, translucent blue liquid dispensing cylinders, and an upper tool holder rack containing silver and bl",
+    "cutout_risks": "Multiple delicate thin tubes, fine metallic attachment tips on the top rack, and semi-transparent blue liquid cylinders against background can cause edge extraction artifacts.",
+    "role_prompts": {
+      "hero": "Professional studio product photo of the complete black multi-functional facial cleansing machine on a pure white background, crisp reflections, highlighting the gold screen bezel and blue liquid cylinders.",
+      "application": "A modern spa setting featuring the complete black facial cleansing machine on a clean marble counter, softly illuminated with professional salon lighting, showing the organized tool rack and display.",
+      "result": "A pristine clinical treatment room showing the complete black skincare device neatly arranged with glowing blue cylinders, clean surfaces, conveying high-end professional beauty results."
+    },
+    "by_sha": {
+      "60f5abccec21940cc965814f9af3d1218693d2273a3742aa977b29b53c65bdcf": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white studio background, uncropped, perfect reference for hero shot."
+      },
+      "87139b1d896aa29512c7b59a441237565621695785421b5863be8d7135129219": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promo image with marketing text overlay and graphic frame."
+      },
+      "fbccbb358a1ea79b698e2ccd90a267991d95f6462710bf931640e5c21179f972": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Collage with promotional text overlay and dark gradient backdrop."
+      },
+      "146e210381b1e1d74a20920c7c49415add098b7452b3c8a57b602abab48b4312": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Complex multi-panel spec collage with text and multiple inset photos."
+      },
+      "c9d8b8b66eeaa014c030c9f16b50adc1aa651bd066734e6d0954de48c0c72619": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner image with text callouts and feature callout bubbles."
+      }
+    }
+  },
+  "reason": "technical_quality",
+  "terminal": {
+    "code": "technical_quality",
+    "source_version": "fbe7dc8a803bfcaef62a5b917f18560d0632c266d2e1ee4122c562dfe654fa75",
+    "details": {
+      "role": "result",
+      "failed_checks": [
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 has a thick bright white halo outlining the silhouette, indicating a material defect."
+      ],
+      "materializations": 2
+    },
+    "at": 1797005321.6878695
+  }
+}

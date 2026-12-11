@@ -117,10 +117,10 @@
   ],
   "created_at": 1796999883.0168166,
   "deferrals": 1,
-  "lease_owner": "72fc820ab0a245c1bb62f8f4a4b46981",
+  "lease_owner": "87e20ccd358e42c79933e12c98b46839",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 1797003531.459495,
+  "status": "stopped",
+  "next_attempt": 0,
   "source_refresh_after": 1797086285.6893594,
   "source_version": "8534961dd6d64a9502736296ae04567e316143e88158c267d775e45a20de106f",
   "effort_versions": {
@@ -149,7 +149,7 @@
   },
   "review_attempts": {
     "7c40ea70e9d60b5d96152bc46b57ac427fc116ed961eeb7906446237c997d5fd": {
-      "opportunities": 1,
+      "opportunities": 2,
       "last_code": "review_uncertain"
     }
   },
@@ -226,5 +226,16 @@
       }
     }
   },
-  "reason": "review_uncertain"
+  "reason": "review_uncertain",
+  "terminal": {
+    "code": "review_uncertain",
+    "source_version": "8534961dd6d64a9502736296ae04567e316143e88158c267d775e45a20de106f",
+    "details": {
+      "role": "hero",
+      "failed_checks": [],
+      "reasons": [],
+      "review_opportunities": 2
+    },
+    "at": 1797005045.4064124
+  }
 }
