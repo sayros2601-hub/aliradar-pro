@@ -7451,6 +7451,48 @@
       ],
       "description": "אוהל הגג לטיולים מיועד למטיילים, מספק מקום מגורים בטוח ונוח ל-4 אנשים. הוא בנוי עם תקרה קשיחה וניתן לקיפול לצורך אחסון ותובלה. לפני הזמנה, יש לבדוק את התאמת האוהל לרכב ולוודא שהוא עונה על צורכיכם."
     }
+  },
+  "auto-1005012295188730": {
+    "en": {
+      "name": "Portable Fitness Trainer",
+      "headline": [
+        "Train",
+        "Anywhere"
+      ],
+      "description": "The portable fitness trainer with resistance bands and a fitness board is a compact and functional solution for home workouts. It enables you to perform various exercises to strengthen muscles and improve physical fitness. Before ordering, make sure to choose the correct size and type of resistance bands suitable for your goals and training level."
+    },
+    "pt": {
+      "name": "Treinador de Fitness Portátil",
+      "headline": [
+        "Treine",
+        "Em casa"
+      ],
+      "description": "O treinador de fitness portátil com bandas de resistência e placa de fitness é uma solução compacta e funcional para treinamento em casa. Ele permite realizar vários exercícios para fortalecer os músculos e melhorar a forma física. Antes de comprar, certifique-se de escolher o tamanho e o tipo de bandas de resistência adequados para seus objetivos e nível de treinamento."
+    },
+    "es": {
+      "name": "Entrenador de Fitness Portátil",
+      "headline": [
+        "Entrena",
+        "En casa"
+      ],
+      "description": "El entrenador de fitness portátil con bandas de resistencia y tabla de fitness es una solución compacta y funcional para entrenamiento en casa. Te permite realizar varios ejercicios para fortalecer los músculos y mejorar la forma física. Antes de ordenar, asegúrate de elegir el tamaño y el tipo de bandas de resistencia adecuados para tus objetivos y nivel de entrenamiento."
+    },
+    "fr": {
+      "name": "Entraîneur de Fitness Portatif",
+      "headline": [
+        "Entraîne",
+        "Chez vous"
+      ],
+      "description": "L'entraîneur de fitness portatif avec bandes de résistance et planche de fitness est une solution compacte et fonctionnelle pour l'entraînement à domicile. Il vous permet de réaliser différents exercices pour renforcer les muscles et améliorer la forme physique. Avant de commander, assurez-vous de choisir la taille et le type de bandes de résistance adaptés à vos objectifs et à votre niveau d'entraînement."
+    },
+    "he": {
+      "name": "מאמן כושר נייד",
+      "headline": [
+        "התאמן",
+        "בבית"
+      ],
+      "description": "מאמן הכושר הנייד עם רצועות התנגדות ולוח כושר הוא פתרון קומפקטי ותפקודי לאימון ביתי. הוא מאפשר לבצע תרגילים שונים לחיזוק השרירים ושיפור הכושר הגופני. לפני הזמנה, ודאו שבחרת את הגודל והסוג הנכונים של רצועות ההתנגדות המתאימים ליעדים ורמת האימון שלך."
+    }
   }
 };
 
