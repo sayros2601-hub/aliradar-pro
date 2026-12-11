@@ -1,0 +1,230 @@
+{
+  "input_key": "3d7fbf9bcf18edef1bd349720bba4a21f44fc83d26662f4a8f407cb763476ebb",
+  "product_id": "1005013038101749",
+  "id": "auto-1005013038101749",
+  "source_title_sha256": "24adf220daec0f3af5fa87d206ee2c21b00104b0d990f2ab28f37e96985b27d4",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S906e06bcd09643a1869dc5bd3e124d8bl.jpg",
+      "file": "reference-f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6.png",
+      "sha256": "f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6",
+      "original_sha256": "b6edad34a6206ea7f137a1151a5f6db47eece4588fb8de88109036f3f0967e2f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd68402905c224bc9b3f7a645490f6271b.jpg",
+      "file": "reference-32fd75802b37058b26df7d10d534f6550f1f2d150ad67111178685c37cb27aa8.png",
+      "sha256": "32fd75802b37058b26df7d10d534f6550f1f2d150ad67111178685c37cb27aa8",
+      "original_sha256": "288784347a7f6cba810707ba04a7fdc43f6c6eaca9f915d687ee018e10ee83c5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1b8d023263f34c8486c9ac42c4464d4bL.jpg",
+      "file": "reference-27f65b9f285ca77db2b5309260052fbb45aada3dd564f1fcc9d23b2142eaa919.png",
+      "sha256": "27f65b9f285ca77db2b5309260052fbb45aada3dd564f1fcc9d23b2142eaa919",
+      "original_sha256": "32905540778482675a7ec158cf7e2b4e5be8104000006f555287f95b71128216"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3433046facea42ca8d32fe74770f870fl.jpg",
+      "file": "reference-1595740377a6e27ebf3b752c692f6fabb7ed56be31c5419d51a6580a0f195f26.png",
+      "sha256": "1595740377a6e27ebf3b752c692f6fabb7ed56be31c5419d51a6580a0f195f26",
+      "original_sha256": "5e7cc3dbb0fb7b20e36b8e34b632659d46641e0695e313fe1e260a1dea2aee3b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S24e1569319974ac9963cccca1448fb4bL.jpg",
+      "file": "reference-1158670272bf1c438107cf04d3e9db935cacd572d5809b1313121cc5b1d43648.png",
+      "sha256": "1158670272bf1c438107cf04d3e9db935cacd572d5809b1313121cc5b1d43648",
+      "original_sha256": "2451b2438fc91c75188b567e8e33f9b18683f827e071a216a2c85c5994e782c9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa4d4e9bf5ec741dfabcccefa2d1f6b01d.jpg",
+      "file": "reference-905c6a840ffe8047e90aa851e712d74b1d3d611c3d2c42fb4216ed2ddf4f3b4a.png",
+      "sha256": "905c6a840ffe8047e90aa851e712d74b1d3d611c3d2c42fb4216ed2ddf4f3b4a",
+      "original_sha256": "fdd8bee87260584bb88a6edb74f76986ae75eb314762283e59aeb19f8601aca4"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S906e06bcd09643a1869dc5bd3e124d8bl.jpg",
+      "file": "reference-f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6.png",
+      "sha256": "f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6",
+      "original_sha256": "b6edad34a6206ea7f137a1151a5f6db47eece4588fb8de88109036f3f0967e2f",
+      "material_sha256": "c840b86ecf366282b17bacaa676ebaad0d71595847f1c167ec6550ce0a08ef89"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd68402905c224bc9b3f7a645490f6271b.jpg",
+      "file": "reference-32fd75802b37058b26df7d10d534f6550f1f2d150ad67111178685c37cb27aa8.png",
+      "sha256": "32fd75802b37058b26df7d10d534f6550f1f2d150ad67111178685c37cb27aa8",
+      "original_sha256": "288784347a7f6cba810707ba04a7fdc43f6c6eaca9f915d687ee018e10ee83c5",
+      "material_sha256": "6243a17399ba8734da89fc6c6102237cfa0181513f9a1f585c759e27c66316f5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1b8d023263f34c8486c9ac42c4464d4bL.jpg",
+      "file": "reference-27f65b9f285ca77db2b5309260052fbb45aada3dd564f1fcc9d23b2142eaa919.png",
+      "sha256": "27f65b9f285ca77db2b5309260052fbb45aada3dd564f1fcc9d23b2142eaa919",
+      "original_sha256": "32905540778482675a7ec158cf7e2b4e5be8104000006f555287f95b71128216",
+      "material_sha256": "1e32b9b6c564b3d69bc0e72e2358163bd42d845ef8e417039356123b3fa2ef64"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3433046facea42ca8d32fe74770f870fl.jpg",
+      "file": "reference-1595740377a6e27ebf3b752c692f6fabb7ed56be31c5419d51a6580a0f195f26.png",
+      "sha256": "1595740377a6e27ebf3b752c692f6fabb7ed56be31c5419d51a6580a0f195f26",
+      "original_sha256": "5e7cc3dbb0fb7b20e36b8e34b632659d46641e0695e313fe1e260a1dea2aee3b",
+      "material_sha256": "646f7b02bde598afc45a7977aec40c252717ccce57159931e9366f6c3e584b32"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S24e1569319974ac9963cccca1448fb4bL.jpg",
+      "file": "reference-1158670272bf1c438107cf04d3e9db935cacd572d5809b1313121cc5b1d43648.png",
+      "sha256": "1158670272bf1c438107cf04d3e9db935cacd572d5809b1313121cc5b1d43648",
+      "original_sha256": "2451b2438fc91c75188b567e8e33f9b18683f827e071a216a2c85c5994e782c9",
+      "material_sha256": "9855e8f5b1fa2432ee719e8ca33c186e784b4f02f06e286d7066a1e932fd0f85"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa4d4e9bf5ec741dfabcccefa2d1f6b01d.jpg",
+      "file": "reference-905c6a840ffe8047e90aa851e712d74b1d3d611c3d2c42fb4216ed2ddf4f3b4a.png",
+      "sha256": "905c6a840ffe8047e90aa851e712d74b1d3d611c3d2c42fb4216ed2ddf4f3b4a",
+      "original_sha256": "fdd8bee87260584bb88a6edb74f76986ae75eb314762283e59aeb19f8601aca4",
+      "material_sha256": "8fd574d2eb2af974e6498e0615549fd734f79d4651ae71087403507fe0819daf"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "pending": {
+        "source_file": "reference-f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6.png",
+        "source_sha256": "f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6",
+        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S906e06bcd09643a1869dc5bd3e124d8bl.jpg",
+        "original_sha256": "b6edad34a6206ea7f137a1151a5f6db47eece4588fb8de88109036f3f0967e2f",
+        "output_file": "hero-7c40ea70e9d60b5d96152bc46b57ac427fc116ed961eeb7906446237c997d5fd.webp",
+        "image_sha256": "7c40ea70e9d60b5d96152bc46b57ac427fc116ed961eeb7906446237c997d5fd",
+        "metrics": {
+          "fg_width": 1040,
+          "fg_height": 770,
+          "fg_max_side": 1040,
+          "fg_min_side": 770,
+          "upscale_ratio": 0.856,
+          "sharpness": 14.646,
+          "fg_mean_luma": 45.79,
+          "fg_luma_std": 34.68,
+          "max_border_clip": 0.0,
+          "clipped_edges": 0,
+          "halo_fringe_ratio": 0.005,
+          "reasons": []
+        },
+        "generated": false
+      }
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796999883.0168166,
+  "deferrals": 1,
+  "lease_owner": "72fc820ab0a245c1bb62f8f4a4b46981",
+  "lease_until": 0,
+  "status": "waiting",
+  "next_attempt": 1797003531.459495,
+  "source_refresh_after": 1797086285.6893594,
+  "source_version": "8534961dd6d64a9502736296ae04567e316143e88158c267d775e45a20de106f",
+  "effort_versions": {
+    "8534961dd6d64a9502736296ae04567e316143e88158c267d775e45a20de106f": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6",
+            "at": 1796999925.1662488,
+            "code": "pending_review",
+            "image_sha256": "7c40ea70e9d60b5d96152bc46b57ac427fc116ed961eeb7906446237c997d5fd"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "7c40ea70e9d60b5d96152bc46b57ac427fc116ed961eeb7906446237c997d5fd": {
+      "opportunities": 1,
+      "last_code": "review_uncertain"
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S906e06bcd09643a1869dc5bd3e124d8bl.jpg",
+    "file": "reference-f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6.png",
+    "sha256": "f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6",
+    "original_sha256": "b6edad34a6206ea7f137a1151a5f6db47eece4588fb8de88109036f3f0967e2f"
+  },
+  "gallery_plan": {
+    "source_version": "8534961dd6d64a9502736296ae04567e316143e88158c267d775e45a20de106f",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black ETFE foldable solar panel with blue accents, rectangular shape, multiple solar cells, handle and grommets for hanging",
+    "cutout_risks": "No fragile loops or light housings, but beware of cutting through solar cells or blue accents",
+    "role_prompts": {
+      "hero": "Full view of unfolded solar panel on clean white background",
+      "application": "Solar panel set up outdoors with camping gear and devices connected",
+      "result": "Close-up of solar panel's ETFE material and blue accents with a power station or devices in the background"
+    },
+    "by_sha": {
+      "f3dc6cf54f002a85cee51b2691c52fd14767dfe9fdc187fb1510dda9a85e3ff6": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Excellent full product view"
+      },
+      "32fd75802b37058b26df7d10d534f6550f1f2d150ad67111178685c37cb27aa8": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Good view of solar panel's texture and angles"
+      },
+      "27f65b9f285ca77db2b5309260052fbb45aada3dd564f1fcc9d23b2142eaa919": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear view of solar panel's backside"
+      },
+      "1595740377a6e27ebf3b752c692f6fabb7ed56be31c5419d51a6580a0f195f26": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Good view of solar panel's folded state"
+      },
+      "1158670272bf1c438107cf04d3e9db935cacd572d5809b1313121cc5b1d43648": {
+        "score": 4.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Collage with multiple images and text overlays"
+      },
+      "905c6a840ffe8047e90aa851e712d74b1d3d611c3d2c42fb4216ed2ddf4f3b4a": {
+        "score": 3.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Different variant with red accents and measurements"
+      }
+    }
+  },
+  "reason": "review_uncertain"
+}
