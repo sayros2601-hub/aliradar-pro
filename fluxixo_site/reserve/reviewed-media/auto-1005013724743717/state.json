@@ -1,0 +1,300 @@
+{
+  "input_key": "77c0d64ec92448d960ee629febdc0d522087c30c73d14dfbe6b5e2b46e105a7f",
+  "product_id": "1005013724743717",
+  "id": "auto-1005013724743717",
+  "source_title_sha256": "738a41abe26f55bbee045f1167f1a5385fc3e9a8ce21b37dbf01b0d4970a22a3",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S017a5e401d984667be1ca0ff2205f405p.jpg",
+      "file": "reference-c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3.png",
+      "sha256": "c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3",
+      "original_sha256": "6f9d268df0562a79a4f815a2ede07f0cba0b715f0bd641ae47eaa890474b9aac"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf84b8c60492547ee87c985fba9f88c5bS.jpg",
+      "file": "reference-669b99683d0b8b1c7a6dd17120f0ff35ee345c609c9bd08a4a39d8c330e4cfdc.png",
+      "sha256": "669b99683d0b8b1c7a6dd17120f0ff35ee345c609c9bd08a4a39d8c330e4cfdc",
+      "original_sha256": "7c604e787af54390e78984eae54135f61d10f809c34a40aaeeb3281770291db0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7656e515ea3c42098274b34ca38ad961E.jpg",
+      "file": "reference-cc8bef98b3e6d88dc1a141fd1eb5a7f0b008cf6653b1829c49150a73d7ffaf73.png",
+      "sha256": "cc8bef98b3e6d88dc1a141fd1eb5a7f0b008cf6653b1829c49150a73d7ffaf73",
+      "original_sha256": "c34bcc9afc191847c989a9b0158c43ba73ecf494ee292a3f2187aa7040b4feae"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdb60a6461de34701be9eb7c4d24c618f5.jpg",
+      "file": "reference-54c06317128884423ab39a54b708b1af17218dbeb4056719238e646d34cb99b7.png",
+      "sha256": "54c06317128884423ab39a54b708b1af17218dbeb4056719238e646d34cb99b7",
+      "original_sha256": "e80831f90c7248747a275ca865fb44da7f1ff90e0d5e293b239d94d51c4f8d5f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S132d2ef1382f49bebfe049902de8229fx.jpg",
+      "file": "reference-741bf0d31cd1da4ee0e299b6f2640601750d52bafa6b29a902ffbec8e0406b07.png",
+      "sha256": "741bf0d31cd1da4ee0e299b6f2640601750d52bafa6b29a902ffbec8e0406b07",
+      "original_sha256": "369e704f834f0849fea3d745aa19b936dbfc625681a08600922104e1109e276b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb2d3ac2d172147ac99adf664aa27fe5fq.jpg",
+      "file": "reference-1df2a57b901a9be3de5f267f01e319ba95320e1f140951b870ca2390f293636f.png",
+      "sha256": "1df2a57b901a9be3de5f267f01e319ba95320e1f140951b870ca2390f293636f",
+      "original_sha256": "9e7601adfc8330e0ec72d7a12133154b0cb1cdb57e867ab9452a04d57b1da918"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S017a5e401d984667be1ca0ff2205f405p.jpg",
+      "file": "reference-c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3.png",
+      "sha256": "c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3",
+      "original_sha256": "6f9d268df0562a79a4f815a2ede07f0cba0b715f0bd641ae47eaa890474b9aac",
+      "material_sha256": "8e38c38c7900c4e8d148bb4ef3b1aefc8c01726360fd96bc0a7eb51745fa045a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf84b8c60492547ee87c985fba9f88c5bS.jpg",
+      "file": "reference-669b99683d0b8b1c7a6dd17120f0ff35ee345c609c9bd08a4a39d8c330e4cfdc.png",
+      "sha256": "669b99683d0b8b1c7a6dd17120f0ff35ee345c609c9bd08a4a39d8c330e4cfdc",
+      "original_sha256": "7c604e787af54390e78984eae54135f61d10f809c34a40aaeeb3281770291db0",
+      "material_sha256": "72b3ac597fd6533439a7c678cbbc1dc633e145ed64e18f53f76209d9a15bd2ab"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7656e515ea3c42098274b34ca38ad961E.jpg",
+      "file": "reference-cc8bef98b3e6d88dc1a141fd1eb5a7f0b008cf6653b1829c49150a73d7ffaf73.png",
+      "sha256": "cc8bef98b3e6d88dc1a141fd1eb5a7f0b008cf6653b1829c49150a73d7ffaf73",
+      "original_sha256": "c34bcc9afc191847c989a9b0158c43ba73ecf494ee292a3f2187aa7040b4feae",
+      "material_sha256": "602d4f182c2846a6fd68ea6702e00734278dde293ed46409815e11ced64a670d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdb60a6461de34701be9eb7c4d24c618f5.jpg",
+      "file": "reference-54c06317128884423ab39a54b708b1af17218dbeb4056719238e646d34cb99b7.png",
+      "sha256": "54c06317128884423ab39a54b708b1af17218dbeb4056719238e646d34cb99b7",
+      "original_sha256": "e80831f90c7248747a275ca865fb44da7f1ff90e0d5e293b239d94d51c4f8d5f",
+      "material_sha256": "ad6e4259bf252f1a6d1df4555274cbd4163aac8450c8c1d90291822bd4cd8a46"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S132d2ef1382f49bebfe049902de8229fx.jpg",
+      "file": "reference-741bf0d31cd1da4ee0e299b6f2640601750d52bafa6b29a902ffbec8e0406b07.png",
+      "sha256": "741bf0d31cd1da4ee0e299b6f2640601750d52bafa6b29a902ffbec8e0406b07",
+      "original_sha256": "369e704f834f0849fea3d745aa19b936dbfc625681a08600922104e1109e276b",
+      "material_sha256": "8c816b4309dc4da7ed9227bb68176454a6218dc90fb3bf6b28f828df7fc4a903"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb2d3ac2d172147ac99adf664aa27fe5fq.jpg",
+      "file": "reference-1df2a57b901a9be3de5f267f01e319ba95320e1f140951b870ca2390f293636f.png",
+      "sha256": "1df2a57b901a9be3de5f267f01e319ba95320e1f140951b870ca2390f293636f",
+      "original_sha256": "9e7601adfc8330e0ec72d7a12133154b0cb1cdb57e867ab9452a04d57b1da918",
+      "material_sha256": "dc9bcb514a1f39bfdaea898e4c232c72235d4b2cf55b4b5562b5ff03f300a6e9"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "1df2a57b901a9be3de5f267f01e319ba95320e1f140951b870ca2390f293636f": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 2.",
+          "Incomplete background cutout with residual grass and scenery visible inside the wheel loops and frame."
+        ],
+        "reasons": [
+          "Image 3 fails distinctness by duplicating the exact pose and camera angle of Image 2.",
+          "Poor background removal quality leaves trapped background debris within the product structure."
+        ]
+      },
+      "rejected_images": [
+        "febe736cb16e392ab293259ca93343eaad2393d16b51e429dcc3512a2a29eb30",
+        "dffb2a6ed6c3f42898ade0dab4e34f37d4529ec3779d032a0ece39b9c794122b"
+      ],
+      "rejected_sources": [
+        "1df2a57b901a9be3de5f267f01e319ba95320e1f140951b870ca2390f293636f",
+        "c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1796990652.0262341,
+  "deferrals": 0,
+  "lease_owner": "29d3ae9cc54c429ebdbd1d5d6cad8ca9",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797077054.267071,
+  "source_version": "ed1be9c202924788ae9c2d8dee396c22c03c357f1ca600ca4e543491654034e4",
+  "effort_versions": {
+    "ed1be9c202924788ae9c2d8dee396c22c03c357f1ca600ca4e543491654034e4": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3",
+            "at": 1796990662.1986237,
+            "code": "pending_review",
+            "image_sha256": "febe736cb16e392ab293259ca93343eaad2393d16b51e429dcc3512a2a29eb30"
+          },
+          {
+            "source_sha256": "1df2a57b901a9be3de5f267f01e319ba95320e1f140951b870ca2390f293636f",
+            "at": 1796990724.8474958,
+            "code": "pending_review",
+            "image_sha256": "dffb2a6ed6c3f42898ade0dab4e34f37d4529ec3779d032a0ece39b9c794122b"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "febe736cb16e392ab293259ca93343eaad2393d16b51e429dcc3512a2a29eb30": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as the earlier frames."
+        ],
+        "reasons": [
+          "Image 3 fails the distinctness requirement by repeating the identical camera angle and pose presented in Image 1 and Image 2."
+        ]
+      }
+    },
+    "dffb2a6ed6c3f42898ade0dab4e34f37d4529ec3779d032a0ece39b9c794122b": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "Image 3 repeats the exact same camera angle, silhouette, and pose as Image 2.",
+          "Incomplete background cutout with residual grass and scenery visible inside the wheel loops and frame."
+        ],
+        "reasons": [
+          "Image 3 fails distinctness by duplicating the exact pose and camera angle of Image 2.",
+          "Poor background removal quality leaves trapped background debris within the product structure."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S017a5e401d984667be1ca0ff2205f405p.jpg",
+    "file": "reference-c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3.png",
+    "sha256": "c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3",
+    "original_sha256": "6f9d268df0562a79a4f815a2ede07f0cba0b715f0bd641ae47eaa890474b9aac"
+  },
+  "gallery_plan": {
+    "source_version": "ed1be9c202924788ae9c2d8dee396c22c03c357f1ca600ca4e543491654034e4",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Foldable 3-wheel electric golf push trolley with metallic silver stainless steel frame, large black rubber-treaded rear wheels with silver rims, front caster wheel, vertical adjustable handlebar, and black securing straps.",
+    "cutout_risks": "Thin metal frame tubes and narrow spokes on wheels require precise masking against white backgrounds; avoid clipping thin wires or strap loops.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete foldable 3-wheel electric golf push trolley with metallic silver frame and black wheels, standing upright on a seamless pure white background, crisp lighting, commerc",
+      "application": "Action studio shot of a complete 3-wheel electric golf push trolley being adjusted on a clean neutral grey studio backdrop, highlighting its metallic frame, folding joints, and handle controls.",
+      "result": "Lifestyle photo of a complete foldable 3-wheel electric golf push trolley loaded with a black golf bag, standing on a manicured green golf course fairway under soft daylight."
+    },
+    "by_sha": {
+      "c9bf7e69c24d34b53a5967e20edfd43ae468a7806751c3906f4d163c162497d3": {
+        "score": 8.5,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot of the complete golf trolley, minor logo overlay."
+      },
+      "669b99683d0b8b1c7a6dd17120f0ff35ee345c609c9bd08a4a39d8c330e4cfdc": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Studio photo of the cart variant against white background."
+      },
+      "cc8bef98b3e6d88dc1a141fd1eb5a7f0b008cf6653b1829c49150a73d7ffaf73": {
+        "score": 3.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up of a single wheel, not the complete cart."
+      },
+      "54c06317128884423ab39a54b708b1af17218dbeb4056719238e646d34cb99b7": {
+        "score": 3.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up detail shot of the control panel/handlebar part only."
+      },
+      "741bf0d31cd1da4ee0e299b6f2640601750d52bafa6b29a902ffbec8e0406b07": {
+        "score": 6.5,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Indoor lifestyle setting showing the assembled trolley in use/storage."
+      },
+      "1df2a57b901a9be3de5f267f01e319ba95320e1f140951b870ca2390f293636f": {
+        "score": 8.5,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Outdoor contextual shot with golf bag on the course."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "ed1be9c202924788ae9c2d8dee396c22c03c357f1ca600ca4e543491654034e4",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality",
+        "distinct"
+      ],
+      "reasons": [
+        "Image 3 fails distinctness by duplicating the exact pose and camera angle of Image 2.",
+        "Poor background removal quality leaves trapped background debris within the product structure."
+      ],
+      "materializations": 2
+    },
+    "at": 1796990740.0173552
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "input_key": "6b19f1410b9e06fcf33a8cbeb3f0f36a9457ee0ec087ada8b69d25b93cc76e5f",
+  "product_id": "1005012807206351",
+  "id": "auto-1005012807206351",
+  "source_title_sha256": "2f09e3fbfb3d504bf2fb5df008dc8fb05220bc480e98c6ca48f9f797aefb2cb9",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S90701f2d7ccb4b60bcfef429a55cb42by.jpg",
+      "file": "reference-49b1e29f1a58fa8031a34d773a78bc4f6123cf1e35062efe3b5ca7182ceebf15.png",
+      "sha256": "49b1e29f1a58fa8031a34d773a78bc4f6123cf1e35062efe3b5ca7182ceebf15",
+      "original_sha256": "f9ef9d4ef148aed678e9b84fb398954e6b6d74a0008eaa4adffcd3ecc16d104f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa236c1ff9cf0490ab2b78f46c0b9ae4cp.jpg",
+      "file": "reference-b6d5a9d7c284b4d8129b4400d0d4deacf3ef4dbb3b0295b685cdd405a768f7c2.png",
+      "sha256": "b6d5a9d7c284b4d8129b4400d0d4deacf3ef4dbb3b0295b685cdd405a768f7c2",
+      "original_sha256": "dc1a5a6847af2a29596b31d9a6dcc46fb19bed287a2f45df48df106aa88cc4c4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S50a02971dd144a16a2a6ade7e4ba6048T.jpg",
+      "file": "reference-45c940c7f82bc65ffc6bd0060f1329f1698b41f10a0c6d96d821e17fa0271f03.png",
+      "sha256": "45c940c7f82bc65ffc6bd0060f1329f1698b41f10a0c6d96d821e17fa0271f03",
+      "original_sha256": "43337966d5bc0e6fbf15903d00d2cd21786474b249106d4a2e5f1212078d88cf"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S06d8fabb01334f8ba3a022a91fb28885G.jpg",
+      "file": "reference-b6a25bfdd4ebf14e09c4bd8aeded855ef745f51c869187d681bdaf487f1e9b25.png",
+      "sha256": "b6a25bfdd4ebf14e09c4bd8aeded855ef745f51c869187d681bdaf487f1e9b25",
+      "original_sha256": "66882d4df66609b6a7aab23f608decac8583b920d56d16736e6919e4e48b20fb"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2a7d0c6267ab4685be54fae268589918F.jpg",
+      "file": "reference-8bbc7fa7ce9d656bf1036c251f2ee12dfc660b86dba0e031c1c0d29100a50334.png",
+      "sha256": "8bbc7fa7ce9d656bf1036c251f2ee12dfc660b86dba0e031c1c0d29100a50334",
+      "original_sha256": "d0f8b7faa3c6210c41bb096f64c3c11dd49a322d22bb7702daff66e867696092"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sae71cc3d761d4775a665c7b49f7a9cafe.jpg",
+      "file": "reference-cf551849020fa369c3aebc743d4a16386b95675bfad4206a1f5235056195366f.png",
+      "sha256": "cf551849020fa369c3aebc743d4a16386b95675bfad4206a1f5235056195366f",
+      "original_sha256": "c1370f66ac44578bbe4b62c846080b25671dd7b48c894b8259f82679fd1457e8"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S90701f2d7ccb4b60bcfef429a55cb42by.jpg",
+      "file": "reference-49b1e29f1a58fa8031a34d773a78bc4f6123cf1e35062efe3b5ca7182ceebf15.png",
+      "sha256": "49b1e29f1a58fa8031a34d773a78bc4f6123cf1e35062efe3b5ca7182ceebf15",
+      "original_sha256": "f9ef9d4ef148aed678e9b84fb398954e6b6d74a0008eaa4adffcd3ecc16d104f",
+      "material_sha256": "fdd6c410e8eab0ef866d29b5dc5ee4e401723558b50c046444b87ef2ca8b5077"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa236c1ff9cf0490ab2b78f46c0b9ae4cp.jpg",
+      "file": "reference-b6d5a9d7c284b4d8129b4400d0d4deacf3ef4dbb3b0295b685cdd405a768f7c2.png",
+      "sha256": "b6d5a9d7c284b4d8129b4400d0d4deacf3ef4dbb3b0295b685cdd405a768f7c2",
+      "original_sha256": "dc1a5a6847af2a29596b31d9a6dcc46fb19bed287a2f45df48df106aa88cc4c4",
+      "material_sha256": "b1aec01ac4148a4c6455ab34c291f12c3ccc092fc894c0f98391fe4f0b488a2a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S50a02971dd144a16a2a6ade7e4ba6048T.jpg",
+      "file": "reference-45c940c7f82bc65ffc6bd0060f1329f1698b41f10a0c6d96d821e17fa0271f03.png",
+      "sha256": "45c940c7f82bc65ffc6bd0060f1329f1698b41f10a0c6d96d821e17fa0271f03",
+      "original_sha256": "43337966d5bc0e6fbf15903d00d2cd21786474b249106d4a2e5f1212078d88cf",
+      "material_sha256": "8123611f551965d5f190381f7227f266ec6ccaad6da827d224e522a2127488b4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S06d8fabb01334f8ba3a022a91fb28885G.jpg",
+      "file": "reference-b6a25bfdd4ebf14e09c4bd8aeded855ef745f51c869187d681bdaf487f1e9b25.png",
+      "sha256": "b6a25bfdd4ebf14e09c4bd8aeded855ef745f51c869187d681bdaf487f1e9b25",
+      "original_sha256": "66882d4df66609b6a7aab23f608decac8583b920d56d16736e6919e4e48b20fb",
+      "material_sha256": "ef23102e82ada3860af63d96400767b5a139e82c31fdb84852237534a208a0c0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2a7d0c6267ab4685be54fae268589918F.jpg",
+      "file": "reference-8bbc7fa7ce9d656bf1036c251f2ee12dfc660b86dba0e031c1c0d29100a50334.png",
+      "sha256": "8bbc7fa7ce9d656bf1036c251f2ee12dfc660b86dba0e031c1c0d29100a50334",
+      "original_sha256": "d0f8b7faa3c6210c41bb096f64c3c11dd49a322d22bb7702daff66e867696092",
+      "material_sha256": "7d86930b899062a8bedadb1d8ec0491845be6f970425642376f1ba586b435887"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sae71cc3d761d4775a665c7b49f7a9cafe.jpg",
+      "file": "reference-cf551849020fa369c3aebc743d4a16386b95675bfad4206a1f5235056195366f.png",
+      "sha256": "cf551849020fa369c3aebc743d4a16386b95675bfad4206a1f5235056195366f",
+      "original_sha256": "c1370f66ac44578bbe4b62c846080b25671dd7b48c894b8259f82679fd1457e8",
+      "material_sha256": "e6e97056e6a93dfc8a36b537cbcd3c779a671ed658d04bdf50283c0fd7440e81"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1796990605.6607456,
+  "deferrals": 0,
+  "lease_owner": "ce50f9c61ddc4208b19b7ab518d43d71",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797077008.7217147,
+  "source_version": "bf2682b38e30db9ecae4d27cdb976d3ea9db4965a17a0faaeaa48dbe31a8f0ca",
+  "effort_versions": {
+    "bf2682b38e30db9ecae4d27cdb976d3ea9db4965a17a0faaeaa48dbe31a8f0ca": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S90701f2d7ccb4b60bcfef429a55cb42by.jpg",
+    "file": "reference-49b1e29f1a58fa8031a34d773a78bc4f6123cf1e35062efe3b5ca7182ceebf15.png",
+    "sha256": "49b1e29f1a58fa8031a34d773a78bc4f6123cf1e35062efe3b5ca7182ceebf15",
+    "original_sha256": "f9ef9d4ef148aed678e9b84fb398954e6b6d74a0008eaa4adffcd3ecc16d104f"
+  },
+  "gallery_plan": {
+    "source_version": "bf2682b38e30db9ecae4d27cdb976d3ea9db4965a17a0faaeaa48dbe31a8f0ca",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Round black wall-mounted smart boxing reflex target with 6 circular strike pads featuring blue LED light rings, central digital LED display with touch controls.",
+    "cutout_risks": "Black housing against dark backgrounds or complex LED lit surfaces; circular pads must maintain clean boundary edges without bleeding into background.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a round black smart boxing reflex target mounted on a clean white wall, featuring 6 circular strike pads with glowing blue LED rings and a central digital control display, front",
+      "application": "Action shot of an athletic man in a modern gym throwing a punch at the round black smart boxing reflex target mounted on a concrete wall, blue LED lights active on the strike pads, dynamic lighting, professional sports p",
+      "result": "Clean studio shot of the round black smart boxing reflex target mounted in a minimalist home gym setup, displaying workout metrics on the central LED screen, surrounded by boxing gloves, professional interior lighting."
+    },
+    "by_sha": {
+      "49b1e29f1a58fa8031a34d773a78bc4f6123cf1e35062efe3b5ca7182ceebf15": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel installation guide collage with text and diagrams."
+      },
+      "b6d5a9d7c284b4d8129b4400d0d4deacf3ef4dbb3b0295b685cdd405a768f7c2": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promo composite graphic with boxer, floating icons, and text."
+      },
+      "45c940c7f82bc65ffc6bd0060f1329f1698b41f10a0c6d96d821e17fa0271f03": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Bluetooth instruction collage with phone screen and text overlay."
+      },
+      "b6a25bfdd4ebf14e09c4bd8aeded855ef745f51c869187d681bdaf487f1e9b25": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature highlight collage with text callout banners."
+      },
+      "8bbc7fa7ce9d656bf1036c251f2ee12dfc660b86dba0e031c1c0d29100a50334": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Comparison chart collage with text overlays and graphics."
+      },
+      "cf551849020fa369c3aebc743d4a16386b95675bfad4206a1f5235056195366f": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "4-panel user demographic collage with text labels."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "bf2682b38e30db9ecae4d27cdb976d3ea9db4965a17a0faaeaa48dbe31a8f0ca",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Multi-panel installation guide collage with text and diagrams.",
+        "Promo composite graphic with boxer, floating icons, and text.",
+        "Bluetooth instruction collage with phone screen and text overlay.",
+        "Feature highlight collage with text callout banners.",
+        "Comparison chart collage with text overlays and graphics."
+      ]
+    },
+    "at": 1796990617.3954875
+  }
+}

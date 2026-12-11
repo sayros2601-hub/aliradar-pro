@@ -1,0 +1,333 @@
+{
+  "input_key": "0ffb803bd8dca8fd92ae56587c1bb99a886eba879518e3117ad4dfe95d34966e",
+  "product_id": "1005011996048573",
+  "id": "auto-1005011996048573",
+  "source_title_sha256": "4df7c73345d27d05c4d0d10a013156c38fcd6a6159d6a90ee596eb5f8b4c1f37",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3effdf8bf3ef4f80a290eb808aa187af8.jpg",
+      "file": "reference-9f99e8ced9c19004329ec9c915540d4ffc4af7f87c539cca656bbd1eca762614.png",
+      "sha256": "9f99e8ced9c19004329ec9c915540d4ffc4af7f87c539cca656bbd1eca762614",
+      "original_sha256": "e55f3499689cb54f8cb39d9bbd76ea88ff9d1d68e21968ad5f3388218f3c68f0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S35192bb738c9422e870806ed0eece2732.jpg",
+      "file": "reference-33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517.png",
+      "sha256": "33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517",
+      "original_sha256": "77457b6736923e1e81a41d85b096b27e1fc0c4facd79e708a03132f12a705786"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfeb5aa0c5f694af085c602781c584fa4f.jpg",
+      "file": "reference-7832bdfb53f50ef24325917a100b7708d34b4a7ed8a84050b77aae7b5ac90d6e.png",
+      "sha256": "7832bdfb53f50ef24325917a100b7708d34b4a7ed8a84050b77aae7b5ac90d6e",
+      "original_sha256": "06869df93ad41f2dcd5c366afdc0d0a3439da6a65d25cafd12fa23ee97f0b0a2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2b45ca2b84ef4408b6c541b200d2a99fe.jpg",
+      "file": "reference-9bfa18b5c43e56466d27c9d799efec9cd62b1684ee90352c26c1ce60351c01e7.png",
+      "sha256": "9bfa18b5c43e56466d27c9d799efec9cd62b1684ee90352c26c1ce60351c01e7",
+      "original_sha256": "1dae4000c7e5fa61be9ad0be766c28d0ff4197fcedc701f371b221be94069d71"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S748454d5e24347f98dc24770149222d3P.jpg",
+      "file": "reference-7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540.png",
+      "sha256": "7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540",
+      "original_sha256": "53f658c0929ae2ccbe5e1a2cc41b665a09ae2939ed00745c32fe4b30069bee82"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3effdf8bf3ef4f80a290eb808aa187af8.jpg",
+      "file": "reference-9f99e8ced9c19004329ec9c915540d4ffc4af7f87c539cca656bbd1eca762614.png",
+      "sha256": "9f99e8ced9c19004329ec9c915540d4ffc4af7f87c539cca656bbd1eca762614",
+      "original_sha256": "e55f3499689cb54f8cb39d9bbd76ea88ff9d1d68e21968ad5f3388218f3c68f0",
+      "material_sha256": "5053bb549ef5f1275becf006b9eedf6c7844d0d0f9252ee84c90dfae21c811ff"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S35192bb738c9422e870806ed0eece2732.jpg",
+      "file": "reference-33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517.png",
+      "sha256": "33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517",
+      "original_sha256": "77457b6736923e1e81a41d85b096b27e1fc0c4facd79e708a03132f12a705786",
+      "material_sha256": "6cf26ff098263ffdfaa58b449d61ac742668c31919541d42e5e989b753e716b7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfeb5aa0c5f694af085c602781c584fa4f.jpg",
+      "file": "reference-7832bdfb53f50ef24325917a100b7708d34b4a7ed8a84050b77aae7b5ac90d6e.png",
+      "sha256": "7832bdfb53f50ef24325917a100b7708d34b4a7ed8a84050b77aae7b5ac90d6e",
+      "original_sha256": "06869df93ad41f2dcd5c366afdc0d0a3439da6a65d25cafd12fa23ee97f0b0a2",
+      "material_sha256": "21c6d2ba53acaf600f5834fdfeadba7edb6599386a365d18958ece2dac935bdb"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2b45ca2b84ef4408b6c541b200d2a99fe.jpg",
+      "file": "reference-9bfa18b5c43e56466d27c9d799efec9cd62b1684ee90352c26c1ce60351c01e7.png",
+      "sha256": "9bfa18b5c43e56466d27c9d799efec9cd62b1684ee90352c26c1ce60351c01e7",
+      "original_sha256": "1dae4000c7e5fa61be9ad0be766c28d0ff4197fcedc701f371b221be94069d71",
+      "material_sha256": "f1e59d7e4e0623bacc3ec47c376868e8b8cafbaefa23a2c4c39bfbcae9060bb7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S748454d5e24347f98dc24770149222d3P.jpg",
+      "file": "reference-7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540.png",
+      "sha256": "7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540",
+      "original_sha256": "53f658c0929ae2ccbe5e1a2cc41b665a09ae2939ed00745c32fe4b30069bee82",
+      "material_sha256": "10e8bb434919806f6c5d3743d7d5d206c0eb8da3a0dc8089643403efc5528760"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the reference variant in shape, color, and features.",
+          "The cutout is clean with no trapped background pockets or harsh halos.",
+          "Presents a clear hero product shot distinct from the reference images."
+        ]
+      },
+      "rejected_images": [
+        "a02f7f28e6cd00966bcd0d42c08583545e4826a10383de31c13a1ccd5e59a58c"
+      ],
+      "rejected_sources": [
+        "7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts. Use a genuinely different documented product story, not another crop or hand pose.",
+      "source_file": "reference-33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517.png",
+      "source_sha256": "33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S35192bb738c9422e870806ed0eece2732.jpg",
+      "original_sha256": "77457b6736923e1e81a41d85b096b27e1fc0c4facd79e708a03132f12a705786",
+      "output_file": "hero-3169a480dc2235947851c83c7c37b660363dc9fcebe1d610c39eae25dda6523f.webp",
+      "image_sha256": "3169a480dc2235947851c83c7c37b660363dc9fcebe1d610c39eae25dda6523f",
+      "metrics": {
+        "fg_width": 550,
+        "fg_height": 890,
+        "fg_max_side": 890,
+        "fg_min_side": 550,
+        "upscale_ratio": 1.0,
+        "sharpness": 19.354,
+        "fg_mean_luma": 199.96,
+        "fg_luma_std": 48.93,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.185,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the reference variant in shape, color, and features.",
+          "The cutout is clean with no trapped background pockets or harsh halos.",
+          "Presents a clear hero product shot distinct from the reference images."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "9f99e8ced9c19004329ec9c915540d4ffc4af7f87c539cca656bbd1eca762614",
+      "source_title_sha256": "4df7c73345d27d05c4d0d10a013156c38fcd6a6159d6a90ee596eb5f8b4c1f37",
+      "reviewed_at": 1796990819.498541
+    },
+    {
+      "generation_attempts": {
+        "9bfa18b5c43e56466d27c9d799efec9cd62b1684ee90352c26c1ce60351c01e7": 1
+      },
+      "rejected_sources": [
+        "7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540",
+        "9bfa18b5c43e56466d27c9d799efec9cd62b1684ee90352c26c1ce60351c01e7"
+      ],
+      "feedback": "Preserve the complete product and provide a clean, distinct frame."
+    },
+    {}
+  ],
+  "created_at": 1796990789.1391544,
+  "deferrals": 0,
+  "lease_owner": "b37f29a2dfab47228e1c9d016a41beda",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797077190.9968977,
+  "source_version": "b76d92ba212cb46520410d959caac36c46f43128735c2b44100a35737fa0cbf9",
+  "effort_versions": {
+    "b76d92ba212cb46520410d959caac36c46f43128735c2b44100a35737fa0cbf9": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540",
+            "at": 1796990798.7411947,
+            "code": "pending_review",
+            "image_sha256": "a02f7f28e6cd00966bcd0d42c08583545e4826a10383de31c13a1ccd5e59a58c"
+          },
+          {
+            "source_sha256": "33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517",
+            "at": 1796990807.129507,
+            "code": "pending_review",
+            "image_sha256": "3169a480dc2235947851c83c7c37b660363dc9fcebe1d610c39eae25dda6523f"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540",
+            "at": 1796990819.5916781,
+            "code": "duplicate_frame"
+          },
+          {
+            "source_sha256": "9bfa18b5c43e56466d27c9d799efec9cd62b1684ee90352c26c1ce60351c01e7",
+            "at": 1796990821.2859347,
+            "code": "duplicate_frame"
+          }
+        ],
+        "last_code": "duplicate_frame"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "a02f7f28e6cd00966bcd0d42c08583545e4826a10383de31c13a1ccd5e59a58c": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": false,
+        "material_defects": [
+          "visibly broken cutout with corrupted frame geometry and floating detached debris",
+          "repeats the exact same camera angle and silhouette as Image 2"
+        ],
+        "reasons": [
+          "Image 3 has severe cutout defects, including mangled frame lines, missing segments, and floating detached fragments.",
+          "The camera angle and silhouette repeat Image 2 exactly, violating the distinct frame requirement.",
+          "Quality is set to false due to the defective background cutout."
+        ]
+      }
+    },
+    "3169a480dc2235947851c83c7c37b660363dc9fcebe1d610c39eae25dda6523f": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product accurately matches the reference variant in shape, color, and features.",
+          "The cutout is clean with no trapped background pockets or harsh halos.",
+          "Presents a clear hero product shot distinct from the reference images."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3effdf8bf3ef4f80a290eb808aa187af8.jpg",
+    "file": "reference-9f99e8ced9c19004329ec9c915540d4ffc4af7f87c539cca656bbd1eca762614.png",
+    "sha256": "9f99e8ced9c19004329ec9c915540d4ffc4af7f87c539cca656bbd1eca762614",
+    "original_sha256": "e55f3499689cb54f8cb39d9bbd76ea88ff9d1d68e21968ad5f3388218f3c68f0"
+  },
+  "gallery_plan": {
+    "source_version": "b76d92ba212cb46520410d959caac36c46f43128735c2b44100a35737fa0cbf9",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Multifunctional squat machine and fitness equipment with white steel folding frame, pink cushioned seat, pink handlebar grips, resistance bands, and digital fitness monitor.",
+    "cutout_risks": "White steel frame elements can blend into pure white backgrounds; thin resistance cords and black adjustment knobs require precise edge definition during masking.",
+    "role_prompts": {
+      "hero": "Professional commercial studio product photography of the complete white and pink home squat exercise machine, centered on a pristine seamless white background, soft professional studio lighting, crisp shadows, uncropped",
+      "application": "Professional studio shot of a fitness model correctly performing a deep squat using the complete white and pink squat machine on a clean neutral studio floor, fully visible uncropped equipment, crisp lighting.",
+      "result": "High-end studio product shot of the white and pink squat fitness machine folded compactly on a pristine white background, showcasing its space-saving design, complete unit uncropped, professional lighting."
+    },
+    "by_sha": {
+      "9f99e8ced9c19004329ec9c915540d4ffc4af7f87c539cca656bbd1eca762614": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional lifestyle image with extensive text overlays and inset collage elements."
+      },
+      "33fc2dbda0b4d990709ba24dc1e8d34e215b15c89ea87c1571d86910d1548517": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional image featuring an inset cutout product graphic on the right."
+      },
+      "7832bdfb53f50ef24325917a100b7708d34b4a7ed8a84050b77aae7b5ac90d6e": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel exercise instruction collage with text callout banners."
+      },
+      "9bfa18b5c43e56466d27c9d799efec9cd62b1684ee90352c26c1ce60351c01e7": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature breakdown promotional collage with text callouts and inset graphics."
+      },
+      "7eace6cf05ee86eeba2bc8832db4a5bc7c87438e252c205ebb439992a5110540": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white studio background displaying the complete uncropped squat machine clearly."
+      }
+    }
+  },
+  "reason": "duplicate_frame",
+  "terminal": {
+    "code": "duplicate_frame",
+    "source_version": "b76d92ba212cb46520410d959caac36c46f43128735c2b44100a35737fa0cbf9",
+    "details": {
+      "role": "application",
+      "failed_checks": [],
+      "reasons": [],
+      "materializations": 2
+    },
+    "at": 1796990828.0796044
+  }
+}
