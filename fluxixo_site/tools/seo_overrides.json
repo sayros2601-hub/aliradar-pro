@@ -76,6 +76,20 @@
       "updated": "2026-12-11",
       "reason": "market_seo_enrichment",
       "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/products/auto-1005012295188730/": {
+      "title": "Мини-тренажер с резиновыми лентами и доской для | FLUXIXO",
+      "description": "Мини-тренажер с резиновыми лентами и доской для фитнеса - это компактное и функциональное решение для домашнего тренинга.",
+      "updated": "2026-12-11",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
+    },
+    "/en/products/auto-1005012295188730/": {
+      "title": "Portable Fitness Trainer — crunch fitness | FLUXIXO",
+      "description": "The portable fitness trainer with resistance bands and a fitness board is a compact and functional solution for home workouts.",
+      "updated": "2026-12-11",
+      "reason": "bing_keyword_align",
+      "provider": "deterministic"
     }
   }
 }
