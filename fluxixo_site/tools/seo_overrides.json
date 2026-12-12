@@ -90,6 +90,20 @@
       "updated": "2026-12-11",
       "reason": "bing_keyword_align",
       "provider": "deterministic"
+    },
+    "/pt/products/auto-1005012295188730/": {
+      "title": "Aparelho de Treino Portátil",
+      "description": "Aprenda a se manter ativo em casa com o treinador de fitness portátil, equipado com bandas de resistência e placa de fitness para um treino completo e eficaz.",
+      "updated": "2026-12-12",
+      "reason": "market_seo_enrichment",
+      "provider": "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    },
+    "/es/products/auto-1005012295188730/": {
+      "title": "Entrenador de Fitness Portátil | FLUXIXO",
+      "description": "El entrenador de fitness portátil con bandas de resistencia y tabla de fitness es una solución compacta y funcional para entrenamiento en casa.",
+      "updated": "2026-12-12",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
     }
   }
 }
