@@ -1,0 +1,185 @@
+{
+  "input_key": "980c55248ceac154977aa4a6aef3c2913d93b9732e46c829f8221c543ccd3be5",
+  "product_id": "1005012402506133",
+  "id": "auto-1005012402506133",
+  "source_title_sha256": "e0d5e72cc446ab69c0b44aa5d628cd1ef9c256634f1e336a3c26e2bdf9ff9c1d",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S216dac5e502d4f098fd67c5eda4418afO.jpg",
+      "file": "reference-4cefa7b19a2aee58591c2bbac1352d0a4c9308785c5487a608ea854c9bffe067.png",
+      "sha256": "4cefa7b19a2aee58591c2bbac1352d0a4c9308785c5487a608ea854c9bffe067",
+      "original_sha256": "d2b481d6e66b9c63a066633328d540d5eae4712b6f9df9a4bd61c9d8e6290eca"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1c21061362e14f209ac6f6f252e949ccV.jpg",
+      "file": "reference-7b2c10f56aab9e590f7453ab8441eb566dd8f72ab1e6c41f70d7fd028ad283ed.png",
+      "sha256": "7b2c10f56aab9e590f7453ab8441eb566dd8f72ab1e6c41f70d7fd028ad283ed",
+      "original_sha256": "9d0bf7e41b89fd21b82f2b0309ad56364e34ae2e5af66b2e08406a6b855c61d9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S77489eab67a048ab83cb08970bee8ea68.jpg",
+      "file": "reference-5bdb5cf53df4347384c70029a34cb9383893c11668ecaafc1b74489cc164ac4a.png",
+      "sha256": "5bdb5cf53df4347384c70029a34cb9383893c11668ecaafc1b74489cc164ac4a",
+      "original_sha256": "4f9c63f8cb848f801b382a9a2c398ddd034574ecc70a75f52dc65890e25f0f4b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7866157639540a393b5d0b1939965e1U.jpg",
+      "file": "reference-baa3276080d8d993693adefa25d0d43a73d0fc34fd2ef1e736652dfff0fcc337.png",
+      "sha256": "baa3276080d8d993693adefa25d0d43a73d0fc34fd2ef1e736652dfff0fcc337",
+      "original_sha256": "af95d831640cf467460f376014da88dd849625a97a9eda20035c52cdc23d679e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S10d7a05930504fa1a30e0fcdc00b8a19M.jpg",
+      "file": "reference-eb16ce60c0591137c5a57b36f379d98275e01120a1be54d6f756a79a08cabc6f.png",
+      "sha256": "eb16ce60c0591137c5a57b36f379d98275e01120a1be54d6f756a79a08cabc6f",
+      "original_sha256": "6474aa81c427acfaf02af6266fc81abf843357e4247ccc6bacb85283ca08d5f4"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S216dac5e502d4f098fd67c5eda4418afO.jpg",
+      "file": "reference-4cefa7b19a2aee58591c2bbac1352d0a4c9308785c5487a608ea854c9bffe067.png",
+      "sha256": "4cefa7b19a2aee58591c2bbac1352d0a4c9308785c5487a608ea854c9bffe067",
+      "original_sha256": "d2b481d6e66b9c63a066633328d540d5eae4712b6f9df9a4bd61c9d8e6290eca",
+      "material_sha256": "38057566270bec9ed29f91d8004f519a169690bb90c6d4ce57e38d957d0e47e6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S1c21061362e14f209ac6f6f252e949ccV.jpg",
+      "file": "reference-7b2c10f56aab9e590f7453ab8441eb566dd8f72ab1e6c41f70d7fd028ad283ed.png",
+      "sha256": "7b2c10f56aab9e590f7453ab8441eb566dd8f72ab1e6c41f70d7fd028ad283ed",
+      "original_sha256": "9d0bf7e41b89fd21b82f2b0309ad56364e34ae2e5af66b2e08406a6b855c61d9",
+      "material_sha256": "5a772bb3b5d2a425f69844adaa289c98d7d750a6b7fba90ad724906ff8958978"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S77489eab67a048ab83cb08970bee8ea68.jpg",
+      "file": "reference-5bdb5cf53df4347384c70029a34cb9383893c11668ecaafc1b74489cc164ac4a.png",
+      "sha256": "5bdb5cf53df4347384c70029a34cb9383893c11668ecaafc1b74489cc164ac4a",
+      "original_sha256": "4f9c63f8cb848f801b382a9a2c398ddd034574ecc70a75f52dc65890e25f0f4b",
+      "material_sha256": "16c530e0d53fcde7df62d63946fedbd773befc6e2537d9a3d1a98a7f79491ea7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7866157639540a393b5d0b1939965e1U.jpg",
+      "file": "reference-baa3276080d8d993693adefa25d0d43a73d0fc34fd2ef1e736652dfff0fcc337.png",
+      "sha256": "baa3276080d8d993693adefa25d0d43a73d0fc34fd2ef1e736652dfff0fcc337",
+      "original_sha256": "af95d831640cf467460f376014da88dd849625a97a9eda20035c52cdc23d679e",
+      "material_sha256": "7f3dfae3bf73e7df1c4fce6b282f37a901307d34baad0fe31e9c614a57840759"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S10d7a05930504fa1a30e0fcdc00b8a19M.jpg",
+      "file": "reference-eb16ce60c0591137c5a57b36f379d98275e01120a1be54d6f756a79a08cabc6f.png",
+      "sha256": "eb16ce60c0591137c5a57b36f379d98275e01120a1be54d6f756a79a08cabc6f",
+      "original_sha256": "6474aa81c427acfaf02af6266fc81abf843357e4247ccc6bacb85283ca08d5f4",
+      "material_sha256": "aa5901d5c0fa06efca7454fb7cfb1741e3f5489e33cdf2db0b3e2590949be5fc"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1797082456.882578,
+  "deferrals": 0,
+  "lease_owner": "2c8c25e6c33d489680d2f04bff7813a3",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797168858.84314,
+  "source_version": "1c81b33c6ae446d8dce0e350ff65bd84a24926656fbc419fe6c41c26927ca72b",
+  "effort_versions": {
+    "1c81b33c6ae446d8dce0e350ff65bd84a24926656fbc419fe6c41c26927ca72b": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S216dac5e502d4f098fd67c5eda4418afO.jpg",
+    "file": "reference-4cefa7b19a2aee58591c2bbac1352d0a4c9308785c5487a608ea854c9bffe067.png",
+    "sha256": "4cefa7b19a2aee58591c2bbac1352d0a4c9308785c5487a608ea854c9bffe067",
+    "original_sha256": "d2b481d6e66b9c63a066633328d540d5eae4712b6f9df9a4bd61c9d8e6290eca"
+  },
+  "gallery_plan": {
+    "source_version": "1c81b33c6ae446d8dce0e350ff65bd84a24926656fbc419fe6c41c26927ca72b",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Compact white portable infrared physiotherapy LED panel with rounded rectangular housing, grid of red LED dots, digital control screen at bottom, and hinged rear stand/mirror cover.",
+    "cutout_risks": "White plastic housing against white background creates low contrast; integrated hinges and screen bezels require precise masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a compact white infrared physiotherapy LED panel, showing the front grid of red LED bulbs and digital display screen, clean pure white background, crisp commercial lighting.",
+      "application": "Professional lifestyle photography of a person using a compact white red-light therapy panel on their face, clean modern vanity setting, soft natural lighting, full uncropped product visible.",
+      "result": "High-end commercial product shot of the white infrared physiotherapy panel displaying active red light therapy, elegant minimalist wellness studio background, premium aesthetic, full uncropped device."
+    },
+    "by_sha": {
+      "4cefa7b19a2aee58591c2bbac1352d0a4c9308785c5487a608ea854c9bffe067": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promo banner collage with model and text overlays."
+      },
+      "7b2c10f56aab9e590f7453ab8441eb566dd8f72ab1e6c41f70d7fd028ad283ed": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Infographic comparison chart collage with extensive text."
+      },
+      "5bdb5cf53df4347384c70029a34cb9383893c11668ecaafc1b74489cc164ac4a": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel application mode collage with text."
+      },
+      "baa3276080d8d993693adefa25d0d43a73d0fc34fd2ef1e736652dfff0fcc337": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Skin monitoring promotional graphic with text overlays."
+      },
+      "eb16ce60c0591137c5a57b36f379d98275e01120a1be54d6f756a79a08cabc6f": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Results statistical graphic with text overlay."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "1c81b33c6ae446d8dce0e350ff65bd84a24926656fbc419fe6c41c26927ca72b",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Promo banner collage with model and text overlays.",
+        "Infographic comparison chart collage with extensive text.",
+        "Multi-panel application mode collage with text.",
+        "Skin monitoring promotional graphic with text overlays.",
+        "Results statistical graphic with text overlay."
+      ]
+    },
+    "at": 1797082466.6758182
+  }
+}
