@@ -1,0 +1,404 @@
+{
+  "input_key": "961e09b170c0bf804abcd4c38c570b52f6b4c27ed9d338d1fdc29d00eb039e2d",
+  "product_id": "1005012573175697",
+  "id": "auto-1005012573175697",
+  "source_title_sha256": "40f252441e49692f57d1fcaa10ef9bd4d0a97fc7014b01ac3611132b826fb025",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdb8f135ce61e4d2bb7ba3a987f3c5ef3z.jpg",
+      "file": "reference-d66550879d34a9082c8bb300a8c0d459a42b184b3b66e8ab143b3d223a91956b.png",
+      "sha256": "d66550879d34a9082c8bb300a8c0d459a42b184b3b66e8ab143b3d223a91956b",
+      "original_sha256": "888755fd2e7ae954ac38b324f0b2e385fadf95bda8c6040457745c3132f0eee6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S44c14c05e01b46009fcf32b6ebe88cadC.jpg",
+      "file": "reference-a7d569b8e49a11f3bdf14ef94a57886d0547cd4413de2448c92ac4be577f9828.png",
+      "sha256": "a7d569b8e49a11f3bdf14ef94a57886d0547cd4413de2448c92ac4be577f9828",
+      "original_sha256": "a65821eda1ab636c74d9475f681ace9c6cc8cb81881997622540b00b51fbea73"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sad94ac98dab24eecab46e68a97e186e6W.jpg",
+      "file": "reference-522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b.png",
+      "sha256": "522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b",
+      "original_sha256": "b3d9a2090fc6e0b251fc6ad329838af126a0329e596cc204cc2557b81609d182"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S95d69bf2efc74f14800ea479511236c7T.jpg",
+      "file": "reference-daac062072b3312a99067d743e197cb7ad519056d9472721a645027eb14682c5.png",
+      "sha256": "daac062072b3312a99067d743e197cb7ad519056d9472721a645027eb14682c5",
+      "original_sha256": "c3b3d69bedac2daef07d6546a923a0bc3eb840cdb1e59681c4b75850957d132f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7d53953c477b45b980dd1f8bfed2de529.jpg",
+      "file": "reference-2c6d4693899de4918cd0cb286d21991890aafcb28fe507577ea36b245e13f687.png",
+      "sha256": "2c6d4693899de4918cd0cb286d21991890aafcb28fe507577ea36b245e13f687",
+      "original_sha256": "a472427387a66ca160fdcf2f3a1d88cf49746a4a40174894d00d3ee1254f6377"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0c83332ee6464c9b8c5f341dec8de91fc.jpg",
+      "file": "reference-702b7a1569a42030fccc50183b32da638cd286f78f5a970075afc4d07d2d8b39.png",
+      "sha256": "702b7a1569a42030fccc50183b32da638cd286f78f5a970075afc4d07d2d8b39",
+      "original_sha256": "14a1bda261f5798e40bc9403fb4682b7b56bb184b400ed28b50978a3d63461e5"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdb8f135ce61e4d2bb7ba3a987f3c5ef3z.jpg",
+      "file": "reference-d66550879d34a9082c8bb300a8c0d459a42b184b3b66e8ab143b3d223a91956b.png",
+      "sha256": "d66550879d34a9082c8bb300a8c0d459a42b184b3b66e8ab143b3d223a91956b",
+      "original_sha256": "888755fd2e7ae954ac38b324f0b2e385fadf95bda8c6040457745c3132f0eee6",
+      "material_sha256": "3544e170ef3d7255bd58f4d58feb0b6f7eea4e3cc6e461b13d4e44f5e03e5d4f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S44c14c05e01b46009fcf32b6ebe88cadC.jpg",
+      "file": "reference-a7d569b8e49a11f3bdf14ef94a57886d0547cd4413de2448c92ac4be577f9828.png",
+      "sha256": "a7d569b8e49a11f3bdf14ef94a57886d0547cd4413de2448c92ac4be577f9828",
+      "original_sha256": "a65821eda1ab636c74d9475f681ace9c6cc8cb81881997622540b00b51fbea73",
+      "material_sha256": "aa0ae579930fe337bd19d02bcdb94d3e2359727ef8e26fe598f5ec4a63eb0f25"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sad94ac98dab24eecab46e68a97e186e6W.jpg",
+      "file": "reference-522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b.png",
+      "sha256": "522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b",
+      "original_sha256": "b3d9a2090fc6e0b251fc6ad329838af126a0329e596cc204cc2557b81609d182",
+      "material_sha256": "450801d6100fa6bd87c39de7f8ef33aa4c65933182298f89afbe619cb878a100"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S95d69bf2efc74f14800ea479511236c7T.jpg",
+      "file": "reference-daac062072b3312a99067d743e197cb7ad519056d9472721a645027eb14682c5.png",
+      "sha256": "daac062072b3312a99067d743e197cb7ad519056d9472721a645027eb14682c5",
+      "original_sha256": "c3b3d69bedac2daef07d6546a923a0bc3eb840cdb1e59681c4b75850957d132f",
+      "material_sha256": "c9eb2053edd268b5f50069aabfb671945ed6668d4a2c2485808abb51d460220a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7d53953c477b45b980dd1f8bfed2de529.jpg",
+      "file": "reference-2c6d4693899de4918cd0cb286d21991890aafcb28fe507577ea36b245e13f687.png",
+      "sha256": "2c6d4693899de4918cd0cb286d21991890aafcb28fe507577ea36b245e13f687",
+      "original_sha256": "a472427387a66ca160fdcf2f3a1d88cf49746a4a40174894d00d3ee1254f6377",
+      "material_sha256": "3d2a20f8b50f10ce4e07b7c8fbcd0250261f4397dafc97b4010bd5cf831942e7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0c83332ee6464c9b8c5f341dec8de91fc.jpg",
+      "file": "reference-702b7a1569a42030fccc50183b32da638cd286f78f5a970075afc4d07d2d8b39.png",
+      "sha256": "702b7a1569a42030fccc50183b32da638cd286f78f5a970075afc4d07d2d8b39",
+      "original_sha256": "14a1bda261f5798e40bc9403fb4682b7b56bb184b400ed28b50978a3d63461e5",
+      "material_sha256": "98e706c897366813a6d0c4cacb0b1039fd5ab54e7a0465f5315519ff2f060585"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Clean cutout with accurate shape, complete features, and proper hero presentation."
+        ]
+      },
+      "rejected_images": [
+        "6bcc9d756d3f9167510a1ade1f887a4b05fd2f894e72dc28bf0df820e888bc37"
+      ],
+      "rejected_sources": [
+        "522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-daac062072b3312a99067d743e197cb7ad519056d9472721a645027eb14682c5.png",
+      "source_sha256": "daac062072b3312a99067d743e197cb7ad519056d9472721a645027eb14682c5",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S95d69bf2efc74f14800ea479511236c7T.jpg",
+      "original_sha256": "c3b3d69bedac2daef07d6546a923a0bc3eb840cdb1e59681c4b75850957d132f",
+      "output_file": "hero-4b42d100d451ad55936c481ce5485141ee0e837a72ba6808189e958f0d301a76.webp",
+      "image_sha256": "4b42d100d451ad55936c481ce5485141ee0e837a72ba6808189e958f0d301a76",
+      "metrics": {
+        "fg_width": 1040,
+        "fg_height": 861,
+        "fg_max_side": 1040,
+        "fg_min_side": 861,
+        "upscale_ratio": 0.856,
+        "sharpness": 18.546,
+        "fg_mean_luma": 112.78,
+        "fg_luma_std": 54.7,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.034,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Clean cutout with accurate shape, complete features, and proper hero presentation."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "d66550879d34a9082c8bb300a8c0d459a42b184b3b66e8ab143b3d223a91956b",
+      "source_title_sha256": "40f252441e49692f57d1fcaa10ef9bd4d0a97fc7014b01ac3611132b826fb025",
+      "reviewed_at": 1797075696.388169
+    },
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Does not depict the requested application role, showing only an isolated product cutout without use, water, or setup context.",
+          "Leftover background concrete debris remains trapped inside the chiller frame honeycomb mesh.",
+          "Incomplete, severed wooden step fragment remains on the left side of the tub."
+        ],
+        "reasons": [
+          "The requested role is application, but the image is a plain product cutout identical to the reference photo with no demonstration of use or functional context.",
+          "The cutout quality is flawed, leaving original concrete background trapped inside the metal honeycomb perforations.",
+          "The accessory stairs on the left are clipped down to an incomplete, severed fragment."
+        ]
+      },
+      "rejected_images": [
+        "6bcc9d756d3f9167510a1ade1f887a4b05fd2f894e72dc28bf0df820e888bc37",
+        "33ef9286be46379423e49157fddf32704f43ff64297367a43fbe90079df2a620"
+      ],
+      "rejected_sources": [
+        "2c6d4693899de4918cd0cb286d21991890aafcb28fe507577ea36b245e13f687",
+        "522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b"
+      ],
+      "feedback": "Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts."
+    },
+    {}
+  ],
+  "created_at": 1797075580.8120434,
+  "deferrals": 0,
+  "lease_owner": "a19889fbe5bf4d9fa51f09ce2fc89487",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797161983.1133356,
+  "source_version": "5995d1c56a7ae7f3dbda467ce57309302fbff20ec6a74612d41e71d6acdb23c5",
+  "effort_versions": {
+    "5995d1c56a7ae7f3dbda467ce57309302fbff20ec6a74612d41e71d6acdb23c5": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b",
+            "at": 1797075589.914267,
+            "code": "pending_review",
+            "image_sha256": "6bcc9d756d3f9167510a1ade1f887a4b05fd2f894e72dc28bf0df820e888bc37"
+          },
+          {
+            "source_sha256": "daac062072b3312a99067d743e197cb7ad519056d9472721a645027eb14682c5",
+            "at": 1797075641.5829208,
+            "code": "pending_review",
+            "image_sha256": "4b42d100d451ad55936c481ce5485141ee0e837a72ba6808189e958f0d301a76"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b",
+            "at": 1797075696.5326054,
+            "code": "pending_review",
+            "image_sha256": "6bcc9d756d3f9167510a1ade1f887a4b05fd2f894e72dc28bf0df820e888bc37"
+          },
+          {
+            "source_sha256": "2c6d4693899de4918cd0cb286d21991890aafcb28fe507577ea36b245e13f687",
+            "at": 1797075746.0726511,
+            "code": "pending_review",
+            "image_sha256": "33ef9286be46379423e49157fddf32704f43ff64297367a43fbe90079df2a620"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "6bcc9d756d3f9167510a1ade1f887a4b05fd2f894e72dc28bf0df820e888bc37": {
+      "opportunities": 2,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "A large section of the tub wall behind the steps has been erroneously erased, showing the background through the product body",
+          "Does not fulfill the requested 'application' role, showing only an isolated product cutout without any in-use, setup, or operational context"
+        ],
+        "reasons": [
+          "The cutout has a severe defect where the wooden wall behind the ladder has been partially deleted, leaving the rim floating over the background.",
+          "The image does not show an application or functional setup step as requested; it is merely an isolated product shot."
+        ]
+      }
+    },
+    "4b42d100d451ad55936c481ce5485141ee0e837a72ba6808189e958f0d301a76": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Clean cutout with accurate shape, complete features, and proper hero presentation."
+        ]
+      }
+    },
+    "33ef9286be46379423e49157fddf32704f43ff64297367a43fbe90079df2a620": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Does not depict the requested application role, showing only an isolated product cutout without use, water, or setup context.",
+          "Leftover background concrete debris remains trapped inside the chiller frame honeycomb mesh.",
+          "Incomplete, severed wooden step fragment remains on the left side of the tub."
+        ],
+        "reasons": [
+          "The requested role is application, but the image is a plain product cutout identical to the reference photo with no demonstration of use or functional context.",
+          "The cutout quality is flawed, leaving original concrete background trapped inside the metal honeycomb perforations.",
+          "The accessory stairs on the left are clipped down to an incomplete, severed fragment."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdb8f135ce61e4d2bb7ba3a987f3c5ef3z.jpg",
+    "file": "reference-d66550879d34a9082c8bb300a8c0d459a42b184b3b66e8ab143b3d223a91956b.png",
+    "sha256": "d66550879d34a9082c8bb300a8c0d459a42b184b3b66e8ab143b3d223a91956b",
+    "original_sha256": "888755fd2e7ae954ac38b324f0b2e385fadf95bda8c6040457745c3132f0eee6"
+  },
+  "gallery_plan": {
+    "source_version": "5995d1c56a7ae7f3dbda467ce57309302fbff20ec6a74612d41e71d6acdb23c5",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Oval cedar barrel cold plunge tank made of vertical red wood staves bound by two polished stainless steel metal bands, with an attached wooden step ladder and a matching wooden-housed chiller unit.",
+    "cutout_risks": "Wood grain texture variations, fine gaps between vertical staves, and stainless steel band reflections against white backgrounds.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of the complete oval red cedar barrel ice bath tub with attached wooden steps and matching wooden-housed chiller unit, centered on a clean white background, commercial lighting.",
+      "application": "Studio shot of the red cedar cold plunge tank with stainless steel bands and wooden step ladder, showing the interior stainless steel lining and chiller unit enclosure on a neutral background.",
+      "result": "High-end commercial product shot of the complete cedar barrel ice bath spa setup with wooden steps and chiller box, pristine studio lighting, immaculate white background."
+    },
+    "by_sha": {
+      "d66550879d34a9082c8bb300a8c0d459a42b184b3b66e8ab143b3d223a91956b": {
+        "score": 5.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Outdoor concrete floor background with brand logo overlay"
+      },
+      "a7d569b8e49a11f3bdf14ef94a57886d0547cd4413de2448c92ac4be577f9828": {
+        "score": 5.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Outdoor concrete background with brand logo overlay"
+      },
+      "522fa5738a2ebf89e916b64ab195f164a667f45cfef90b1b7c854eddc30cb20b": {
+        "score": 9.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean white studio background cutout showing complete cedar tub, steps, and chiller enclosure"
+      },
+      "daac062072b3312a99067d743e197cb7ad519056d9472721a645027eb14682c5": {
+        "score": 8.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear white studio cutout from alternative angle showing full product setup"
+      },
+      "2c6d4693899de4918cd0cb286d21991890aafcb28fe507577ea36b245e13f687": {
+        "score": 8.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Clear white studio cutout showing full assembly from different perspective"
+      },
+      "702b7a1569a42030fccc50183b32da638cd286f78f5a970075afc4d07d2d8b39": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Promotional banner with multiple tubs, text overlay, and snowy mountain background"
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "5995d1c56a7ae7f3dbda467ce57309302fbff20ec6a74612d41e71d6acdb23c5",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "completeness",
+        "role",
+        "quality"
+      ],
+      "reasons": [
+        "The requested role is application, but the image is a plain product cutout identical to the reference photo with no demonstration of use or functional context.",
+        "The cutout quality is flawed, leaving original concrete background trapped inside the metal honeycomb perforations.",
+        "The accessory stairs on the left are clipped down to an incomplete, severed fragment."
+      ],
+      "materializations": 2
+    },
+    "at": 1797075783.2345345
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "input_key": "38747488b15b7fb42e1549c347052fb800903a668a4bf325f4ac99c5331a015c",
+  "product_id": "1005012168505397",
+  "id": "auto-1005012168505397",
+  "source_title_sha256": "c3cb96a5490cc33ed2f3441b31a29366b23cc1dddd66ffc594667b9954d096d9",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S75d9d527d67e40d18903beacc252ad0a3.jpg",
+      "file": "reference-8dca8e10d65e3f06a970493418801a20def605d3365332b200afdc408397fb15.png",
+      "sha256": "8dca8e10d65e3f06a970493418801a20def605d3365332b200afdc408397fb15",
+      "original_sha256": "69137ef422dd837dc73b69661e7d4fb65508bd6f72e90bb84fd00927acab59d1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4579eb681af64292b0f48b940ea686d13.jpg",
+      "file": "reference-be1d55d0cb1e19eadb75ad527a6ce89b2985c85c3dd68d19453ebb746f0b6904.png",
+      "sha256": "be1d55d0cb1e19eadb75ad527a6ce89b2985c85c3dd68d19453ebb746f0b6904",
+      "original_sha256": "1c127d79354dfd65353133cd36323e4d5291f4681b944965f96181b500b587ca"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf897b985e7f04014951ca8facede8171C.jpg",
+      "file": "reference-7dcb33f023091b443828a0859fb90d5032b50a3d7891cb2851172bf2ac527c53.png",
+      "sha256": "7dcb33f023091b443828a0859fb90d5032b50a3d7891cb2851172bf2ac527c53",
+      "original_sha256": "463388db3b7f0017b5943b42d7f0cf8b9e6742e7cb4b38f755907057255413b7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf1b8572db2094519a10f1552b5e0623e7.jpg",
+      "file": "reference-c5abd93c39d2ff8bda5f556265d9c54a0e60f702b9f6a843b2cca6671ac030a4.png",
+      "sha256": "c5abd93c39d2ff8bda5f556265d9c54a0e60f702b9f6a843b2cca6671ac030a4",
+      "original_sha256": "6462ae6abababdc86bbf2ff13de0dad12d792c2ab5d3ebe0eb6bb0e0c3919c5f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S902a004c6ad142ba97c1bc15a59292139.jpg",
+      "file": "reference-72335391ccd309a07c6ba27458438776607cec36c7d91ffc25ee92e5bff14d51.png",
+      "sha256": "72335391ccd309a07c6ba27458438776607cec36c7d91ffc25ee92e5bff14d51",
+      "original_sha256": "3ab9e3dd6b03f5de72cddaf73567f5365f2e3c3f3138719c8fc034c5801d7775"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8e4c15d41eb349718bcfa6c64ee140f7h.jpg",
+      "file": "reference-8fd4ed3333cc54a7c5a15c3393987b46df8846d109b24744540cbffb4bb02c52.png",
+      "sha256": "8fd4ed3333cc54a7c5a15c3393987b46df8846d109b24744540cbffb4bb02c52",
+      "original_sha256": "5961a4df7ecd86e09d60836e00241d63af866da1500404f30f0dbb5be8d8ff9c"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S75d9d527d67e40d18903beacc252ad0a3.jpg",
+      "file": "reference-8dca8e10d65e3f06a970493418801a20def605d3365332b200afdc408397fb15.png",
+      "sha256": "8dca8e10d65e3f06a970493418801a20def605d3365332b200afdc408397fb15",
+      "original_sha256": "69137ef422dd837dc73b69661e7d4fb65508bd6f72e90bb84fd00927acab59d1",
+      "material_sha256": "d1b15aaabf4bebdc0d7330957adcc924e3188116dd2a7cb87e1fa7ca89fbf51b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S4579eb681af64292b0f48b940ea686d13.jpg",
+      "file": "reference-be1d55d0cb1e19eadb75ad527a6ce89b2985c85c3dd68d19453ebb746f0b6904.png",
+      "sha256": "be1d55d0cb1e19eadb75ad527a6ce89b2985c85c3dd68d19453ebb746f0b6904",
+      "original_sha256": "1c127d79354dfd65353133cd36323e4d5291f4681b944965f96181b500b587ca",
+      "material_sha256": "ba479a28ce8f601fb6078c40c55f440a4100f1773833a3166140ccb55d628fe0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf897b985e7f04014951ca8facede8171C.jpg",
+      "file": "reference-7dcb33f023091b443828a0859fb90d5032b50a3d7891cb2851172bf2ac527c53.png",
+      "sha256": "7dcb33f023091b443828a0859fb90d5032b50a3d7891cb2851172bf2ac527c53",
+      "original_sha256": "463388db3b7f0017b5943b42d7f0cf8b9e6742e7cb4b38f755907057255413b7",
+      "material_sha256": "7caebc94ddb124801a7c4658b2766b950e669f6f6d21e83501c42f821c683eb7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf1b8572db2094519a10f1552b5e0623e7.jpg",
+      "file": "reference-c5abd93c39d2ff8bda5f556265d9c54a0e60f702b9f6a843b2cca6671ac030a4.png",
+      "sha256": "c5abd93c39d2ff8bda5f556265d9c54a0e60f702b9f6a843b2cca6671ac030a4",
+      "original_sha256": "6462ae6abababdc86bbf2ff13de0dad12d792c2ab5d3ebe0eb6bb0e0c3919c5f",
+      "material_sha256": "9b902564c9cc88abae26d33549d1e9385c0f614fc9b1dfda65ce44958f1cea80"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S902a004c6ad142ba97c1bc15a59292139.jpg",
+      "file": "reference-72335391ccd309a07c6ba27458438776607cec36c7d91ffc25ee92e5bff14d51.png",
+      "sha256": "72335391ccd309a07c6ba27458438776607cec36c7d91ffc25ee92e5bff14d51",
+      "original_sha256": "3ab9e3dd6b03f5de72cddaf73567f5365f2e3c3f3138719c8fc034c5801d7775",
+      "material_sha256": "0d9783a30f66741ade1203967ceaf4a580d46f4fc8594f951010ab6449ca1b18"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8e4c15d41eb349718bcfa6c64ee140f7h.jpg",
+      "file": "reference-8fd4ed3333cc54a7c5a15c3393987b46df8846d109b24744540cbffb4bb02c52.png",
+      "sha256": "8fd4ed3333cc54a7c5a15c3393987b46df8846d109b24744540cbffb4bb02c52",
+      "original_sha256": "5961a4df7ecd86e09d60836e00241d63af866da1500404f30f0dbb5be8d8ff9c",
+      "material_sha256": "e516f0a30156ab6c82c14a4fb96318e5d852f7442a78e2f57966e7ab897b3b1e"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "Wrong product variant and geometry; fails to reflect primary reference"
+        ],
+        "reasons": [
+          "Product variant and design do not match primary reference"
+        ]
+      },
+      "rejected_images": [
+        "eab5768fb65754b1cc1847f1b6effa29512cce58e495098b6cc6950803749626",
+        "49f06f559260618d141ffc15f5befc47f7853b3fe6918c7ded4ad25e40cd9e49"
+      ],
+      "rejected_sources": [
+        "be1d55d0cb1e19eadb75ad527a6ce89b2985c85c3dd68d19453ebb746f0b6904",
+        "c5abd93c39d2ff8bda5f556265d9c54a0e60f702b9f6a843b2cca6671ac030a4"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Preserve only authentic reference markings; do not add or replace branding."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1797075230.4914887,
+  "deferrals": 0,
+  "lease_owner": "788a38569a104c08b8c850b4457c5fc4",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797161631.8649588,
+  "source_version": "9b3f3339ea5690874da1fe48b7a6272fdef902c9d67a518f323231f568aa46cb",
+  "effort_versions": {
+    "9b3f3339ea5690874da1fe48b7a6272fdef902c9d67a518f323231f568aa46cb": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "be1d55d0cb1e19eadb75ad527a6ce89b2985c85c3dd68d19453ebb746f0b6904",
+            "at": 1797075241.661198,
+            "code": "pending_review",
+            "image_sha256": "eab5768fb65754b1cc1847f1b6effa29512cce58e495098b6cc6950803749626"
+          },
+          {
+            "source_sha256": "c5abd93c39d2ff8bda5f556265d9c54a0e60f702b9f6a843b2cca6671ac030a4",
+            "at": 1797075470.7367275,
+            "code": "pending_review",
+            "image_sha256": "49f06f559260618d141ffc15f5befc47f7853b3fe6918c7ded4ad25e40cd9e49"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "eab5768fb65754b1cc1847f1b6effa29512cce58e495098b6cc6950803749626": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "wrong variant: Image 3 depicts the CFE PVG3-3kWh model rather than the CFE PVG2-2kWh model fixed by Image 1, missing the external tubular roll-cage frame and featuring a different chassis design and control panel"
+        ],
+        "reasons": [
+          "Image 1 establishes the product variant as the CFE PVG2-2kWh, characterized by an external tubular metal roll-cage frame running from top to bottom.",
+          "Image 3 instead copies the pose reference (Image 2), depicting the CFE PVG3-3kWh model with separate top-mounted handles, a chamfered front control console, and different model markings.",
+          "Because the image depicts the wrong product variant and shape, identity, shape, completeness, and markings fail."
+        ]
+      }
+    },
+    "49f06f559260618d141ffc15f5befc47f7853b3fe6918c7ded4ad25e40cd9e49": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": false,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "Wrong product variant and geometry; fails to reflect primary reference"
+        ],
+        "reasons": [
+          "Product variant and design do not match primary reference"
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S75d9d527d67e40d18903beacc252ad0a3.jpg",
+    "file": "reference-8dca8e10d65e3f06a970493418801a20def605d3365332b200afdc408397fb15.png",
+    "sha256": "8dca8e10d65e3f06a970493418801a20def605d3365332b200afdc408397fb15",
+    "original_sha256": "69137ef422dd837dc73b69661e7d4fb65508bd6f72e90bb84fd00927acab59d1"
+  },
+  "gallery_plan": {
+    "source_version": "9b3f3339ea5690874da1fe48b7a6272fdef902c9d67a518f323231f568aa46cb",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black rectangular portable solar generator unit with black metal housing, dual silver top handles, control panel with LCD screen and AC sockets, side ventilation louvers, and four caster wheels.",
+    "cutout_risks": "Dark matte black body against dark backgrounds requires precise edge contrast; slender caster wheels and top handles need careful masking to prevent clipping.",
+    "role_prompts": {
+      "hero": "Studio product shot of the complete black 3KWH portable solar generator with top handles and caster wheels, front-right angle showing control panel and LCD display, clean white background, professional commercial lightin",
+      "application": "Studio shot of the complete black 3KWH portable solar generator on a clean neutral background, showing side ventilation slots and CFE branding clearly, professional soft studio lighting, uncropped.",
+      "result": "Studio product shot of the complete black 3KWH portable solar generator viewed from the rear showing the cooling fan and power ports, resting on caster wheels, clean bright studio backdrop, flawless cutout."
+    },
+    "by_sha": {
+      "8dca8e10d65e3f06a970493418801a20def605d3365332b200afdc408397fb15": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Incorrect variant (2kWh model shown instead of 3kWh)."
+      },
+      "be1d55d0cb1e19eadb75ad527a6ce89b2985c85c3dd68d19453ebb746f0b6904": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean 3/4 front view of the 3kWh solar generator with clear control panel, handles, and wheels on white background."
+      },
+      "7dcb33f023091b443828a0859fb90d5032b50a3d7891cb2851172bf2ac527c53": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Incorrect variant (2kWh model shown instead of 3kWh)."
+      },
+      "c5abd93c39d2ff8bda5f556265d9c54a0e60f702b9f6a843b2cca6671ac030a4": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear front-left perspective showing side ventilation and CFE branding on the correct 3kWh model."
+      },
+      "72335391ccd309a07c6ba27458438776607cec36c7d91ffc25ee92e5bff14d51": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Detailed front control panel perspective of the 3kWh solar generator on white studio background."
+      },
+      "8fd4ed3333cc54a7c5a15c3393987b46df8846d109b24744540cbffb4bb02c52": {
+        "score": 5.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Rear view of 3kWh model; redundant angle not needed as primary hero/app/result role."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "9b3f3339ea5690874da1fe48b7a6272fdef902c9d67a518f323231f568aa46cb",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "identity",
+        "shape",
+        "completeness",
+        "markings"
+      ],
+      "reasons": [
+        "Product variant and design do not match primary reference"
+      ],
+      "materializations": 2
+    },
+    "at": 1797075541.7946973
+  }
+}
