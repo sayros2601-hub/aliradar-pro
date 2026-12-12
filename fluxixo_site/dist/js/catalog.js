@@ -5,6 +5,187 @@ window.MIRA_CATALOG = {
   "tagline": "Находки с другой стороны",
   "products": [
     {
+      "id": "auto-1005012985391872",
+      "name": "Тренажер для скалолазания и силы пальцев",
+      "headline": [
+        "Тренажер для скалолазания",
+        "Прокачка силы хвата дома"
+      ],
+      "description": "Домашний фингерборд разработан для развития цепкости пальцев и выносливости кистей, необходимых в скалолазании и боулдеринге. Снаряд крепится на вертикальную поверхность для регулярных тренировок верхней части тела в помещении. Перед покупкой убедитесь в прочности несущей стены и наличии надежного крепежа для безопасной эксплуатации.",
+      "category": "Спорт",
+      "image": "assets/images/auto-1005012985391872.webp",
+      "original": "assets/originals/auto-1005012985391872.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c3evv3ql",
+      "sourceUrl": "https://www.aliexpress.com/item/1005012985391872.html",
+      "sourceProductId": "1005012985391872",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005012985391872.html",
+      "sourceTitle": "Professional Indoor Fingerboard for Rock Climbing Training Hangboard Bouldering Trainer Home Workout Equipment",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/H43dbeeabd53c487bac1e09d5e306cdd52.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "FR",
+      "sourceTask": "ai_rare_climbing_hangboard",
+      "demo": false,
+      "theme": "sand",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Домашний фингерборд разработан для развития цепкости пальцев и выносливости кистей, необходимых в скалолазании и боулдеринге. Снаряд крепится на вертикальную поверхность для регулярных тренировок верхней части тела в помещении. Перед покупкой убедитесь в прочности несущей стены и наличии надежного крепежа для безопасной эксплуатации.",
+      "facts": [],
+      "availableMarkets": [
+        "RU",
+        "US",
+        "BR",
+        "MX",
+        "IL",
+        "FR"
+      ],
+      "presearchStatus": {
+        "checked": false,
+        "status": "not_run",
+        "saturated": false
+      },
+      "sourceShopId": "5834295",
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005012985391872",
+        "source_title_sha256": "a31c4345a3250222e519c7b67052f492bdf71bc0f0405b90928d3836251b9fb1",
+        "identity_source_sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+        "identity_source_asset": "assets/originals/auto-1005012985391872-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1",
+            "image_sha256": "b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/H43dbeeabd53c487bac1e09d5e306cdd52.jpg",
+            "source_asset": "assets/originals/auto-1005012985391872-review-1.png",
+            "output_asset": "assets/images/auto-1005012985391872.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e",
+            "image_sha256": "6ad9fdf3fa3e986736ec2e1caeb2d37a81e1ed13e062f5d06b3bfd77b348e113",
+            "prior_image_sha256": [
+              "b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d"
+            ],
+            "identity_source_sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab3dd2ce67634ccf85207897c50d7dcaT.jpg",
+            "source_asset": "assets/originals/auto-1005012985391872-review-2.png",
+            "output_asset": "assets/images/auto-1005012985391872-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9",
+            "image_sha256": "664147b4a151cf4c36fdedff7929af52dbc65ffe3ddc607dcca274e4648cf06d",
+            "prior_image_sha256": [
+              "b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d",
+              "6ad9fdf3fa3e986736ec2e1caeb2d37a81e1ed13e062f5d06b3bfd77b348e113"
+            ],
+            "identity_source_sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3da020547e544548990caf2877dc21adN.jpg",
+            "source_asset": "assets/originals/auto-1005012985391872-review-3.png",
+            "output_asset": "assets/images/auto-1005012985391872-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": []
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005012985391872-v2.webp",
+        "assets/images/auto-1005012985391872-v3.webp"
+      ],
+      "sourceImageSha256": "7385b5fc2fa0e897ab401789bf4a9f7be75f09f8786ddd3a7dbf1574a7151900",
+      "sourcePixelSha256": "2cd913a86a62ed77f5bb2ced2a0a67cdc65f076404f1cd7b39f775546de82d2f",
+      "imageDhash": "91e8a2e1f2704f4d",
+      "imageAhash": "fdf8f838380001ff",
+      "imageAspect": "3.07",
+      "sourceImageDhash": "595959c0c1714fc4",
+      "sourceImageAhash": "ffedffff000000ff",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 1040,
+        "fg_height": 339,
+        "fg_max_side": 1040,
+        "fg_min_side": 339,
+        "upscale_ratio": 0.856,
+        "sharpness": 10.37,
+        "fg_mean_luma": 168.12,
+        "fg_luma_std": 28.69,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.0,
+        "reasons": []
+      },
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "9190bb95f9f536d44cbd77fc9a3a647abfe64b7614ca5878c36de28daba43681",
+            "checked_at": 1797088162.7498486
+          },
+          "en": {
+            "sha256": "100c9d20899267b65741d0734ec78a7a332c536ca507905330fcf74246730d6a",
+            "checked_at": 1797088164.6277473
+          },
+          "pt": {
+            "sha256": "2f3959866e2be8e4318bc04348b1cf30d13bdb01fc5c384a4d70fcfdb77b3b84",
+            "checked_at": 1797088166.3075812
+          },
+          "es": {
+            "sha256": "c4ebc2c89b81edf1db76e1dcd4a97c38c772ca45acb2328d9f70486bb520a973",
+            "checked_at": 1797088167.6289303
+          },
+          "fr": {
+            "sha256": "b44ea46f0d9e6c2363247fa7cf6a804aa724dbac552b0d0753793e22a5d884da",
+            "checked_at": 1797088168.7412128
+          },
+          "he": {
+            "sha256": "489932b7c60a2f0d7310c4160286dd7d805e0c59ae54ab95d29783cc69390b2c",
+            "checked_at": 1797088172.80384
+          }
+        }
+      }
+    },
+    {
       "id": "auto-1005012295188730",
       "name": "Мини-тренажер с резиновыми лентами и доской для фитнеса",
       "headline": [

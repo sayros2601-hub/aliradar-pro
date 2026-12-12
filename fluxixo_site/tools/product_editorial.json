@@ -8398,5 +8398,67 @@
         "בדקו האם המוצר דורש חיבור חשמל או סוללות עבור הרכיבים החכמים וודאו תאימות למתח."
       ]
     }
+  },
+  "auto-1005012985391872": {
+    "ru": {
+      "who": "Тренажер для скалолазания и боулдеринга подходит спортсменам и любителям, желающим развивать силу пальцев и хват в домашних условиях. Это отличный выбор для регулярных тренировок силы цепкости и выносливости кистей перед выездами на скалы.",
+      "skip": "Устройство не подойдет новичкам без базы или тем, кто ищет полноценный турник для подтягиваний с широким хватом, так как данный снаряд узкоспециализирован именно на нагрузку пальцев, кистей и предплечий.",
+      "compare": "В отличие от универсальных турников или эспандеров для кистей, этот подвесной снаряд имитирует реальный рельеф скал, обеспечивая специфическую нагрузку на разные фаланги, что эффективнее для скалолазов.",
+      "check": [
+        "Убедитесь в наличии надежной несущей стены или дверного проема для безопасного монтажа тренажера.",
+        "Проверьте комплектацию на наличие крепежных элементов для установки устройства дома.",
+        "Изучите габариты панели, чтобы она соответствовала вашему пространству для тренировок."
+      ]
+    },
+    "en": {
+      "who": "Ideal for rock climbers and bouldering enthusiasts looking to build serious finger strength and forearm endurance at home. It suits athletes wanting structured grip training sessions without always visiting a climbing gym.",
+      "skip": "Skip this if you are a total beginner to climbing or need a multi-purpose pull-up bar with wide grips, because this specialized training board focuses strictly on finger micro-holds and intense dead hangs.",
+      "compare": "Compared to basic hand grippers or standard pull-up bars, this indoor training board provides authentic holds that closely mimic outdoor rock faces for targeted climbing progression.",
+      "check": [
+        "Verify the exact dimensions of the board to ensure it fits your chosen training space.",
+        "Check the included mounting hardware details to prepare for safe and stable wall installation.",
+        "Confirm the configuration of holds matches your specific climbing skill level and training goals."
+      ]
+    },
+    "pt": {
+      "who": "Perfeito para escaladores e praticantes de boulder que desejam aprimorar a força dos dedos e a resistência do antebraço em casa. Atende muito bem atletas focados em treinos específicos de pegada.",
+      "skip": "Evite este modelo se você é iniciante absoluto na escalada ou procura apenas uma barra de tração comum, pois esta prancha foca exclusivamente em agarras técnicas para dedos e exigirá adaptação gradual.",
+      "compare": "Ao contrário de hand grips convencionais ou barras tradicionais, este equipamento simula fielmente as agarras de rocha natural, oferecendo uma evolução muito mais direcionada para quem pratica escalada esportiva.",
+      "check": [
+        "Verifique as dimensões totais da placa para garantir que ela caiba perfeitamente no seu espaço de treino.",
+        "Confirme os detalhes dos acessórios de fixação incluídos para assegurar uma instalação firme e segura na parede.",
+        "Analise o tipo de agarras disponíveis para ter certeza de que atendem ao seu nível atual de escalada."
+      ]
+    },
+    "es": {
+      "who": "Ideal para escaladores y entusiastas del búlder que buscan mejorar su fuerza de dedos y resistencia de antebrazos en casa. Es perfecto para quienes desean mantener un entrenamiento constante de agarre sin salir.",
+      "skip": "Evita este equipo si eres principiante absoluto en la escalada o buscas una barra de dominadas tradicional, ya que esta tabla se enfoca exclusivamente en pequeños agarres técnicos para la fuerza específica.",
+      "compare": "A diferencia de las pinzas de mano comunes o barras estándar, esta tabla de entrenamiento simula de forma realista los relieves de roca, brindando una progresión mucho más especializada para la escalada.",
+      "check": [
+        "Verifica las dimensiones generales de la tabla para asegurar que se adapte correctamente a tu espacio de entrenamiento.",
+        "Revisa los detalles de los elementos de montaje incluidos para garantizar una instalación firme y segura en la pared.",
+        "Confirma que el diseño de los agarres corresponda al nivel técnico que manejas en tus sesiones actuales de escalada."
+      ]
+    },
+    "fr": {
+      "who": "Idéal pour les grimpeurs et les passionnés de bloc qui souhaitent développer la force de leurs doigts et l’endurance de leurs avant-bras à la maison. Cet équipement convient parfaitement pour un entraînement régulier de la préhension.",
+      "skip": "Évitez ce produit si vous débutez complètement en escalade ou si vous cherchez une simple barre de traction polyvalente, car cette poutre d’entraînement se concentre exclusivement sur des prises exigeantes pour les doigts.",
+      "compare": "Contrairement aux pinces de musculation classiques ou aux barres de traction standard, cette planche simule fidèlement les prises de rocher pour une progression technique plus ciblée en escalade.",
+      "check": [
+        "Vérifiez les dimensions exactes de la poutre pour vous assurer qu’elle s’intègre bien dans votre espace.",
+        "Contrôlez la présence des accessoires de fixation fournis afin de garantir une installation murale solide et sécurisée.",
+        "Assurez-vous que le profil des prises correspond bien à votre niveau actuel de pratique en escalade."
+      ]
+    },
+    "he": {
+      "who": "אידיאלי עבור מטפסים וחובבי בולדר המעוניינים לפתח כוח אצבעות וסיבולת אמות במסגרת אימונים ביתיים. מוצר זה מתאים במיוחד לתרגול אחיזה מתקדם ולשיפור היכולות הספורטיביות לפני הגעה לסלע.",
+      "skip": "הימנעו מרכישה זו אם אתם מתחילים לחלוטין בתחום הטיפוס או מחפשים מוט מתח פשוט עם אחיזות רחבות, היות שמדובר בלוח מקצועי הממוקד באחיזות אצבעות מאתגרות בלבד.",
+      "compare": "בניגוד למכשירים לחיזוק כף היד או למוטות מתח רגילים, לוח טיפוס זה מדמה בצורה נאמנה את סוגי האחיזות המצויים במסלולי טיפוס אמיתיים ומאפשר התקדמות מקצועית מדויקת.",
+      "check": [
+        "בדקו את מידות הלוח כדי לוודא שהוא מתאים בצורה מדויקת למרחב האימונים הביתי שלכם.",
+        "ודאו אילו אביזרי התקנה כלולים בערכה כדי להיערך נכון לעגינה בטוחה ויציבה בקיר.",
+        "בדקו שסוגי האחיזות והכיסים בלוח תואמים את רמת הטיפוס הנוכחית ואת יעדי האימון שלכם."
+      ]
+    }
   }
 }
