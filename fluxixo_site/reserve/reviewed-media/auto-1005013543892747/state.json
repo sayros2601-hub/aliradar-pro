@@ -1,0 +1,279 @@
+{
+  "input_key": "9ae9681396a0c68dc7a3bf22ebbbb659f453c6be5f77327046075bfa8accf292",
+  "product_id": "1005013543892747",
+  "id": "auto-1005013543892747",
+  "source_title_sha256": "a341559cf3484a9734e271c4fec608a9f99fbb28f376091907e017e83d01ceaf",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0ced516f7d5843f68f3b02eb032e34cc4.jpg",
+      "file": "reference-66400020fea88914b0f05b102ec5d19427d1f9e5e3da86c9b475615325d9bdca.png",
+      "sha256": "66400020fea88914b0f05b102ec5d19427d1f9e5e3da86c9b475615325d9bdca",
+      "original_sha256": "910c479c17cdee3ac7b46e30d7e4f2f8426a8db7ed6576bbb0e82895b43381a7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Seb873c1798ab4c21824e6fedeb6526eb5.jpg",
+      "file": "reference-4455ddbd1c2025773377996f9fdc5e177724518efcbfb5089e53fe4c8e4d180f.png",
+      "sha256": "4455ddbd1c2025773377996f9fdc5e177724518efcbfb5089e53fe4c8e4d180f",
+      "original_sha256": "1e32590084f06d1965daf5dedb53c84cab82ebf7cfc4548e56c3ba83e5f61e27"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf2c7adfd8a77463ea11aed464ee4a402n.jpg",
+      "file": "reference-e5d959820ee3984081ef2331d5c3405c82172aec6c3b9c00c44e74cba3835154.png",
+      "sha256": "e5d959820ee3984081ef2331d5c3405c82172aec6c3b9c00c44e74cba3835154",
+      "original_sha256": "2ab7dda90d601a9009da5f3d0c3d27919262aa6f94ec7689d7817ef06ff2708a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S724f5fa5c64c4d59a5d9a5ce80ac87ac7.jpg",
+      "file": "reference-ea9976d84435ba8b48cf4c9b9903022cba69bd91d77d36618d4e65522ac6df66.png",
+      "sha256": "ea9976d84435ba8b48cf4c9b9903022cba69bd91d77d36618d4e65522ac6df66",
+      "original_sha256": "31061f78c14d6733c1656f6eac10003b0637a564fbbcc2c89fdfa45fd70c2dc4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8fcc2f6dbe294074a4a4527ee96d630ck.jpg",
+      "file": "reference-e32b588f52e9b1f3814dcf1513dda4163c49f43ded9726fc4e654296080ea7fa.png",
+      "sha256": "e32b588f52e9b1f3814dcf1513dda4163c49f43ded9726fc4e654296080ea7fa",
+      "original_sha256": "84bb20032a6da5b0c3ae7c9a20b9d34d4f4610a6cdf570a91ab6d23386fa4d4e"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0ced516f7d5843f68f3b02eb032e34cc4.jpg",
+      "file": "reference-66400020fea88914b0f05b102ec5d19427d1f9e5e3da86c9b475615325d9bdca.png",
+      "sha256": "66400020fea88914b0f05b102ec5d19427d1f9e5e3da86c9b475615325d9bdca",
+      "original_sha256": "910c479c17cdee3ac7b46e30d7e4f2f8426a8db7ed6576bbb0e82895b43381a7",
+      "material_sha256": "be35776e3c2d1f99e8c485fc64b3d14e8bbed31f2d24c8ffbc5fd7a1dc167b0f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Seb873c1798ab4c21824e6fedeb6526eb5.jpg",
+      "file": "reference-4455ddbd1c2025773377996f9fdc5e177724518efcbfb5089e53fe4c8e4d180f.png",
+      "sha256": "4455ddbd1c2025773377996f9fdc5e177724518efcbfb5089e53fe4c8e4d180f",
+      "original_sha256": "1e32590084f06d1965daf5dedb53c84cab82ebf7cfc4548e56c3ba83e5f61e27",
+      "material_sha256": "478e679f1dc34626dce2b2125d69cb6c4729fb2107e931186cad52b7dbd880a1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf2c7adfd8a77463ea11aed464ee4a402n.jpg",
+      "file": "reference-e5d959820ee3984081ef2331d5c3405c82172aec6c3b9c00c44e74cba3835154.png",
+      "sha256": "e5d959820ee3984081ef2331d5c3405c82172aec6c3b9c00c44e74cba3835154",
+      "original_sha256": "2ab7dda90d601a9009da5f3d0c3d27919262aa6f94ec7689d7817ef06ff2708a",
+      "material_sha256": "92183538e73050e41e7a5ef2447f327a2bc727f158d6c2ff5d290cbe5a8234f7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S724f5fa5c64c4d59a5d9a5ce80ac87ac7.jpg",
+      "file": "reference-ea9976d84435ba8b48cf4c9b9903022cba69bd91d77d36618d4e65522ac6df66.png",
+      "sha256": "ea9976d84435ba8b48cf4c9b9903022cba69bd91d77d36618d4e65522ac6df66",
+      "original_sha256": "31061f78c14d6733c1656f6eac10003b0637a564fbbcc2c89fdfa45fd70c2dc4",
+      "material_sha256": "55ecce1ad40908fd95ee35dea7a24b670e237eef3f4e2c59d91b8138ed492615"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8fcc2f6dbe294074a4a4527ee96d630ck.jpg",
+      "file": "reference-e32b588f52e9b1f3814dcf1513dda4163c49f43ded9726fc4e654296080ea7fa.png",
+      "sha256": "e32b588f52e9b1f3814dcf1513dda4163c49f43ded9726fc4e654296080ea7fa",
+      "original_sha256": "84bb20032a6da5b0c3ae7c9a20b9d34d4f4610a6cdf570a91ab6d23386fa4d4e",
+      "material_sha256": "5cf68868b485b4950469bfb8f399e177cce522d65813f13f1043e9e2bd8dc3f8"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "e5d959820ee3984081ef2331d5c3405c82172aec6c3b9c00c44e74cba3835154": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Severe cutout defects with the background erasing into the neck of the right device and jagged, clipped edges on the brush head"
+        ],
+        "reasons": [
+          "The cutout is damaged, with noticeable erosion and background bleed into the body of the right handle.",
+          "The top edge of the silicone brush attachment is unnaturally clipped and jagged."
+        ]
+      },
+      "rejected_images": [
+        "20aae187a8caacea463594332576c20fdfb986ce8578f6d9e9bd821881d0ea2d",
+        "bef73bcc8e6e0249d42460fde602f8442b2b6fca15b949161f177a294f861f66"
+      ],
+      "rejected_sources": [
+        "4455ddbd1c2025773377996f9fdc5e177724518efcbfb5089e53fe4c8e4d180f",
+        "e5d959820ee3984081ef2331d5c3405c82172aec6c3b9c00c44e74cba3835154"
+      ],
+      "feedback": "Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1797086389.235859,
+  "deferrals": 0,
+  "lease_owner": "107822823d314f1f9d86fdc610fedcd7",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797172790.4284835,
+  "source_version": "4bf2f63bb42621076cfde0af5f2fbe17042ce363311b4d3b64a45c5e3177c279",
+  "effort_versions": {
+    "4bf2f63bb42621076cfde0af5f2fbe17042ce363311b4d3b64a45c5e3177c279": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "4455ddbd1c2025773377996f9fdc5e177724518efcbfb5089e53fe4c8e4d180f",
+            "at": 1797086397.0266833,
+            "code": "pending_review",
+            "image_sha256": "20aae187a8caacea463594332576c20fdfb986ce8578f6d9e9bd821881d0ea2d"
+          },
+          {
+            "source_sha256": "e5d959820ee3984081ef2331d5c3405c82172aec6c3b9c00c44e74cba3835154",
+            "at": 1797086423.8259397,
+            "code": "pending_review",
+            "image_sha256": "bef73bcc8e6e0249d42460fde602f8442b2b6fca15b949161f177a294f861f66"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "20aae187a8caacea463594332576c20fdfb986ce8578f6d9e9bd821881d0ea2d": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "main product body erased leaving only floating button strip and fragments",
+          "severely broken cutout with missing parts of brush head and attachment heads"
+        ],
+        "reasons": [
+          "The cutout has failed completely: the main device body is erased leaving only a detached, floating button strip.",
+          "The brush head and multiple accessory attachment heads have been largely erased into broken fragments and crescent outlines."
+        ]
+      }
+    },
+    "bef73bcc8e6e0249d42460fde602f8442b2b6fca15b949161f177a294f861f66": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Severe cutout defects with the background erasing into the neck of the right device and jagged, clipped edges on the brush head"
+        ],
+        "reasons": [
+          "The cutout is damaged, with noticeable erosion and background bleed into the body of the right handle.",
+          "The top edge of the silicone brush attachment is unnaturally clipped and jagged."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S0ced516f7d5843f68f3b02eb032e34cc4.jpg",
+    "file": "reference-66400020fea88914b0f05b102ec5d19427d1f9e5e3da86c9b475615325d9bdca.png",
+    "sha256": "66400020fea88914b0f05b102ec5d19427d1f9e5e3da86c9b475615325d9bdca",
+    "original_sha256": "910c479c17cdee3ac7b46e30d7e4f2f8426a8db7ed6576bbb0e82895b43381a7"
+  },
+  "gallery_plan": {
+    "source_version": "4bf2f63bb42621076cfde0af5f2fbe17042ce363311b4d3b64a45c5e3177c279",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "White T-shaped ergonomic electric facial cleansing brush with silver control panel strip, circular brush head, digital LED screen variant, and multiple swappable attachments.",
+    "cutout_risks": "White plastic housing against white background may cause edge bleeding; transparent or light-colored attachments require precise edge separation.",
+    "role_prompts": {
+      "hero": "Commercial product photography of a complete white electric sonic facial cleansing brush with a round silicone brush head and silver control panel, standing upright on a clean minimalist white studio podium with soft lig",
+      "application": "A close-up lifestyle shot of a woman gently using a white electric facial cleansing brush on her cheek, with light foaming cleanser and soft natural spa lighting, showing the complete uncropped device in hand.",
+      "result": "A pristine flat-lay or studio shot of the complete white facial cleansing brush alongside its 5 interchangeable heads and charging cable neatly arranged on a clean white surface with fresh water droplets."
+    },
+    "by_sha": {
+      "66400020fea88914b0f05b102ec5d19427d1f9e5e3da86c9b475615325d9bdca": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel promotional collage with text overlays and usage steps."
+      },
+      "4455ddbd1c2025773377996f9fdc5e177724518efcbfb5089e53fe4c8e4d180f": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot showing the complete product, retail box, charging cable, and attachments on white background."
+      },
+      "e5d959820ee3984081ef2331d5c3405c82172aec6c3b9c00c44e74cba3835154": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Studio display showing digital screen variant, water splash effect, and attachments."
+      },
+      "ea9976d84435ba8b48cf4c9b9903022cba69bd91d77d36618d4e65522ac6df66": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional graphic focused on battery capacity and charging compatibility with text."
+      },
+      "e32b588f52e9b1f3814dcf1513dda4163c49f43ded9726fc4e654296080ea7fa": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel usage instruction guide with text overlays and model photos."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "4bf2f63bb42621076cfde0af5f2fbe17042ce363311b4d3b64a45c5e3177c279",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "shape",
+        "completeness",
+        "quality"
+      ],
+      "reasons": [
+        "The cutout is damaged, with noticeable erosion and background bleed into the body of the right handle.",
+        "The top edge of the silicone brush attachment is unnaturally clipped and jagged."
+      ],
+      "materializations": 2
+    },
+    "at": 1797086445.7610974
+  }
+}

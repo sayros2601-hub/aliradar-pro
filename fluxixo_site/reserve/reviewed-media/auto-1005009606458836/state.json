@@ -1,0 +1,403 @@
+{
+  "input_key": "b309864b0c7e74aa54a4b023978d9d29aa19ca7140e6b0076f2b732f3c7db556",
+  "product_id": "1005009606458836",
+  "id": "auto-1005009606458836",
+  "source_title_sha256": "7be3fad877102796c6223f20f9fb90a31087954afa74185465feeea1a94351b3",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5348abf5186748858620653419bc744aS.jpg",
+      "file": "reference-87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4.png",
+      "sha256": "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4",
+      "original_sha256": "d71b20238e0b618fc70c81ddd8983f12f6eef9e61501248cd1e297d666295034"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S643d795bbd214386a86513f408bc57719.jpg",
+      "file": "reference-9526e9dba26102a930f4de3fefb80f311886cfaceab3542f8213627146b5bcfe.png",
+      "sha256": "9526e9dba26102a930f4de3fefb80f311886cfaceab3542f8213627146b5bcfe",
+      "original_sha256": "81759e000d2b51dc6f4a3db76ff26722afdaddcc99a1544d57b2d53e145cec21"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S72d71d56cdab4d4382205b5557dae798V.jpg",
+      "file": "reference-00798bc4ce1c45c4481230adf55ab74bd94c52b3ec2b848db5f199ff46652fd1.png",
+      "sha256": "00798bc4ce1c45c4481230adf55ab74bd94c52b3ec2b848db5f199ff46652fd1",
+      "original_sha256": "f9b08d5ac277f3efaf6a641ae51559f07e0655098a36fdc192fb28bdaffb5a17"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd2696ab9470b4052b8e24dca8d8799aeo.jpg",
+      "file": "reference-67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e.png",
+      "sha256": "67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e",
+      "original_sha256": "1671be7b4f9c89965ac759360ce20186561ac2e62275ac92f82d77c73af4261c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S370450645d4e461f8f120d7415d3f150l.jpg",
+      "file": "reference-c189aeb4fb1dfba6cedafdd1a44fe7aa512c8b8a30bd1edf9082fb0a91b40640.png",
+      "sha256": "c189aeb4fb1dfba6cedafdd1a44fe7aa512c8b8a30bd1edf9082fb0a91b40640",
+      "original_sha256": "0c7fa2df3c11953238ad9c6284b5e0efa85f57bcf541d8aeef8b51b1d7d20ae2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8ee42afa8e6140aab7b635f4b1bf258ep.jpg",
+      "file": "reference-1360257ff9c4666378af1910c258e0cd7550390624589628e5b233c1ce0a6ab0.png",
+      "sha256": "1360257ff9c4666378af1910c258e0cd7550390624589628e5b233c1ce0a6ab0",
+      "original_sha256": "409be7bc437c0b01c2e713ba6f8ec676bf4d4602aef87cdb7fa10cb407d41b8a"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5348abf5186748858620653419bc744aS.jpg",
+      "file": "reference-87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4.png",
+      "sha256": "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4",
+      "original_sha256": "d71b20238e0b618fc70c81ddd8983f12f6eef9e61501248cd1e297d666295034",
+      "material_sha256": "bd9021522b92a99fff23b20e01d75480e5a2c15d035863ff9fb1d0345c09a51e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S643d795bbd214386a86513f408bc57719.jpg",
+      "file": "reference-9526e9dba26102a930f4de3fefb80f311886cfaceab3542f8213627146b5bcfe.png",
+      "sha256": "9526e9dba26102a930f4de3fefb80f311886cfaceab3542f8213627146b5bcfe",
+      "original_sha256": "81759e000d2b51dc6f4a3db76ff26722afdaddcc99a1544d57b2d53e145cec21",
+      "material_sha256": "e355447c0c7d722551d57aaa496af5fb460684d09bfb7ca65f512a7c7651d7a5"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S72d71d56cdab4d4382205b5557dae798V.jpg",
+      "file": "reference-00798bc4ce1c45c4481230adf55ab74bd94c52b3ec2b848db5f199ff46652fd1.png",
+      "sha256": "00798bc4ce1c45c4481230adf55ab74bd94c52b3ec2b848db5f199ff46652fd1",
+      "original_sha256": "f9b08d5ac277f3efaf6a641ae51559f07e0655098a36fdc192fb28bdaffb5a17",
+      "material_sha256": "d24a75a8775cbdb62f7ba6c079588dd9754d4bf42e8d3c7b8c218cdc4208e6d7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd2696ab9470b4052b8e24dca8d8799aeo.jpg",
+      "file": "reference-67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e.png",
+      "sha256": "67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e",
+      "original_sha256": "1671be7b4f9c89965ac759360ce20186561ac2e62275ac92f82d77c73af4261c",
+      "material_sha256": "4f6854a7a22da0b2923bee6005cd27785109facd23179db9c7c1a8d2d096ee20"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S370450645d4e461f8f120d7415d3f150l.jpg",
+      "file": "reference-c189aeb4fb1dfba6cedafdd1a44fe7aa512c8b8a30bd1edf9082fb0a91b40640.png",
+      "sha256": "c189aeb4fb1dfba6cedafdd1a44fe7aa512c8b8a30bd1edf9082fb0a91b40640",
+      "original_sha256": "0c7fa2df3c11953238ad9c6284b5e0efa85f57bcf541d8aeef8b51b1d7d20ae2",
+      "material_sha256": "5c03cfcf1bb98c78218b4d05b13cffd78240cb581a39d87edb8dc3973334d701"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8ee42afa8e6140aab7b635f4b1bf258ep.jpg",
+      "file": "reference-1360257ff9c4666378af1910c258e0cd7550390624589628e5b233c1ce0a6ab0.png",
+      "sha256": "1360257ff9c4666378af1910c258e0cd7550390624589628e5b233c1ce0a6ab0",
+      "original_sha256": "409be7bc437c0b01c2e713ba6f8ec676bf4d4602aef87cdb7fa10cb407d41b8a",
+      "material_sha256": "a873f25e9ad53ec1ab08b2aa91bec8aa164c71c4c86d779e098dd3fd306d075d"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Clean standalone hero presentation matching the reference product accurately."
+        ]
+      },
+      "rejected_images": [
+        "0f9ceb0e13aeaaca7d49127c14be8d0a8ad74b0bad934fc585f0f4857e05404c"
+      ],
+      "rejected_sources": [
+        "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4"
+      ],
+      "feedback": "Restore all reference product parts without adding accessories. Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e.png",
+      "source_sha256": "67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sd2696ab9470b4052b8e24dca8d8799aeo.jpg",
+      "original_sha256": "1671be7b4f9c89965ac759360ce20186561ac2e62275ac92f82d77c73af4261c",
+      "output_file": "hero-3bc3dcd411d93f63fbf4a80726bcdcb8e655f8af6d30f70bd634c5937f287329.webp",
+      "image_sha256": "3bc3dcd411d93f63fbf4a80726bcdcb8e655f8af6d30f70bd634c5937f287329",
+      "metrics": {
+        "fg_width": 789,
+        "fg_height": 890,
+        "fg_max_side": 890,
+        "fg_min_side": 789,
+        "upscale_ratio": 1.0,
+        "sharpness": 31.682,
+        "fg_mean_luma": 146.84,
+        "fg_luma_std": 52.98,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.063,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Clean standalone hero presentation matching the reference product accurately."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4",
+      "source_title_sha256": "7be3fad877102796c6223f20f9fb90a31087954afa74185465feeea1a94351b3",
+      "reviewed_at": 1797086244.396201
+    },
+    {
+      "generation_attempts": {
+        "1360257ff9c4666378af1910c258e0cd7550390624589628e5b233c1ce0a6ab0": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": false,
+        "material_defects": [
+          "The image does not depict an application or in-use scenario; it presents a standalone product cutout.",
+          "Repeats substantially the same isolated front three-quarter view as the earlier accepted frame."
+        ],
+        "reasons": [
+          "The requested role is application, but the image shows an isolated product shot on a plain background rather than being worn, adjusted, or used.",
+          "The camera angle, framing, and overall pose duplicate the earlier accepted hero frame."
+        ]
+      },
+      "rejected_images": [
+        "0f9ceb0e13aeaaca7d49127c14be8d0a8ad74b0bad934fc585f0f4857e05404c",
+        "32124193c1419542f7ffcd964c5ae089c8bfb364e24baf877a8229031215d69f"
+      ],
+      "rejected_sources": [
+        "1360257ff9c4666378af1910c258e0cd7550390624589628e5b233c1ce0a6ab0",
+        "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4"
+      ],
+      "feedback": "Show the documented use or result; if unsupported, show a truthful functional detail. Use a genuinely different documented product story, not another crop or hand pose."
+    },
+    {}
+  ],
+  "created_at": 1797086035.5487282,
+  "deferrals": 0,
+  "lease_owner": "f80da91f97164ca4b5dd3664c61228c2",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797172439.5102136,
+  "source_version": "c0821a92e06526ca506e51e542b9ef53b5103d93b95a2d01d39052aaa84198a1",
+  "effort_versions": {
+    "c0821a92e06526ca506e51e542b9ef53b5103d93b95a2d01d39052aaa84198a1": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4",
+            "at": 1797086046.4227576,
+            "code": "pending_review",
+            "image_sha256": "0f9ceb0e13aeaaca7d49127c14be8d0a8ad74b0bad934fc585f0f4857e05404c"
+          },
+          {
+            "source_sha256": "67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e",
+            "at": 1797086159.5964284,
+            "code": "pending_review",
+            "image_sha256": "3bc3dcd411d93f63fbf4a80726bcdcb8e655f8af6d30f70bd634c5937f287329"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4",
+            "at": 1797086244.7645383,
+            "code": "pending_review",
+            "image_sha256": "0f9ceb0e13aeaaca7d49127c14be8d0a8ad74b0bad934fc585f0f4857e05404c"
+          },
+          {
+            "source_sha256": "1360257ff9c4666378af1910c258e0cd7550390624589628e5b233c1ce0a6ab0",
+            "at": 1797086305.920422,
+            "code": "pending_review",
+            "image_sha256": "32124193c1419542f7ffcd964c5ae089c8bfb364e24baf877a8229031215d69f"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "0f9ceb0e13aeaaca7d49127c14be8d0a8ad74b0bad934fc585f0f4857e05404c": {
+      "opportunities": 2,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with the model's right arm and lower torso improperly erased",
+          "clipped seller watermark text visible along the bottom edge of the vest"
+        ],
+        "reasons": [
+          "The cutout is visibly broken: the model's right arm (viewer's left) has been completely cut away along the vest boundary while the other arm and neck remain, and the torso below the vest is unnaturally severed.",
+          "Clipped watermark text ('K R Y...') from the original source image is left floating at the bottom edge of the cutout.",
+          "Quality fails due to defective silhouette extraction and leftover clipped watermark debris."
+        ]
+      }
+    },
+    "3bc3dcd411d93f63fbf4a80726bcdcb8e655f8af6d30f70bd634c5937f287329": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Clean standalone hero presentation matching the reference product accurately."
+        ]
+      }
+    },
+    "32124193c1419542f7ffcd964c5ae089c8bfb364e24baf877a8229031215d69f": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": false,
+        "material_defects": [
+          "The image does not depict an application or in-use scenario; it presents a standalone product cutout.",
+          "Repeats substantially the same isolated front three-quarter view as the earlier accepted frame."
+        ],
+        "reasons": [
+          "The requested role is application, but the image shows an isolated product shot on a plain background rather than being worn, adjusted, or used.",
+          "The camera angle, framing, and overall pose duplicate the earlier accepted hero frame."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5348abf5186748858620653419bc744aS.jpg",
+    "file": "reference-87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4.png",
+    "sha256": "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4",
+    "original_sha256": "d71b20238e0b618fc70c81ddd8983f12f6eef9e61501248cd1e297d666295034"
+  },
+  "gallery_plan": {
+    "source_version": "c0821a92e06526ca506e51e542b9ef53b5103d93b95a2d01d39052aaa84198a1",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Multicam camouflage tactical weighted vest featuring laser-cut MOLLE webbing panels on front and back, adjustable padded shoulder straps, elastic cummerbund, and breathable 3D mesh inner padding.",
+    "cutout_risks": "Camouflage pattern edges may blend with complex backgrounds; mesh texture requires precise edge definition during cutout.",
+    "role_prompts": {
+      "hero": "Studio product photography of a complete multicam tactical weighted vest with laser-cut MOLLE and padded shoulder straps, displayed upright on a clean neutral grey background, professional lighting, photorealistic.",
+      "application": "Studio action shot of the complete multicam tactical weighted vest worn by an athlete during a workout, clean minimalist gym background, professional studio lighting, sharp focus.",
+      "result": "Studio product shot of the complete multicam tactical weighted vest laid flat showing its inner breathable mesh and ergonomic design, clean white background, commercial e-commerce lighting."
+    },
+    "by_sha": {
+      "87805326a448646266c8affdcb5711b3e972c1e0cc4fb6abf66272f854668fd4": {
+        "score": 8.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear front view of the tactical vest worn by a model, excellent lighting and showcase of the product structure despite a small brand logo in the corner."
+      },
+      "9526e9dba26102a930f4de3fefb80f311886cfaceab3542f8213627146b5bcfe": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional collage with text overlays and cropped circular detail callouts."
+      },
+      "00798bc4ce1c45c4481230adf55ab74bd94c52b3ec2b848db5f199ff46652fd1": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Spec callout poster with lettered zoom-in inset boxes and heavy text."
+      },
+      "67b2684e1845461a57bb2401e5730683370e983ee93e481a650e4488c540622e": {
+        "score": 4.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner image featuring text headers and feature highlight circles."
+      },
+      "c189aeb4fb1dfba6cedafdd1a44fe7aa512c8b8a30bd1edf9082fb0a91b40640": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Weight plate combination infographic and chart with multiple text elements."
+      },
+      "1360257ff9c4666378af1910c258e0cd7550390624589628e5b233c1ce0a6ab0": {
+        "score": 4.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Size formation chart graphic attached below product photos."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "c0821a92e06526ca506e51e542b9ef53b5103d93b95a2d01d39052aaa84198a1",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "role",
+        "distinct"
+      ],
+      "reasons": [
+        "The requested role is application, but the image shows an isolated product shot on a plain background rather than being worn, adjusted, or used.",
+        "The camera angle, framing, and overall pose duplicate the earlier accepted hero frame."
+      ],
+      "materializations": 2
+    },
+    "at": 1797086374.0648816
+  }
+}
