@@ -1,0 +1,22 @@
+{
+  "input_key": "ce07d1fac80b24188b20c3bd73cfe9c3847f0a221b2e86b0667d7aef66e86758",
+  "product_id": "1005012494963862",
+  "id": "auto-1005012494963862",
+  "source_title_sha256": "dc3eac2f1b85b0e58746bc3da152104a881986509dd815a6d49fecb40405eaaa",
+  "sources": [],
+  "source_history": [],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1797087876.6885333,
+  "deferrals": 1,
+  "lease_owner": "75ab915f1c2d4bab8d392f2b59e37ddf",
+  "lease_until": 0,
+  "status": "waiting",
+  "next_attempt": 1797091483.4199173,
+  "source_refresh_after": 1797174283.4193797,
+  "preparation_failures": 1,
+  "reason": "source_unavailable"
+}

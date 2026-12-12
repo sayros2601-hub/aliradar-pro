@@ -1,0 +1,437 @@
+{
+  "input_key": "b6039b917ba4dc25940df3ea7b6899ea848fd1495deb0a1caf1055323d0c439e",
+  "product_id": "1005012985391872",
+  "id": "auto-1005012985391872",
+  "source_title_sha256": "a31c4345a3250222e519c7b67052f492bdf71bc0f0405b90928d3836251b9fb1",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6dc3f9e83178425d9515965f22ea0066X.jpg",
+      "file": "reference-c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd.png",
+      "sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+      "original_sha256": "89684f55af96c2dfbc6c5e82de3a8a525ecd9bc06d6abbe8759a2ab945aa3cda"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3da020547e544548990caf2877dc21adN.jpg",
+      "file": "reference-8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9.png",
+      "sha256": "8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9",
+      "original_sha256": "90e503fc08dc3a27d50d7c4d3233d33e98699b5298833808b9830a48ccab8565"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H43dbeeabd53c487bac1e09d5e306cdd52.jpg",
+      "file": "reference-a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1.png",
+      "sha256": "a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1",
+      "original_sha256": "7385b5fc2fa0e897ab401789bf4a9f7be75f09f8786ddd3a7dbf1574a7151900"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H037b30c7a72a4022a47a7ed43525a7c0i.jpg",
+      "file": "reference-0c355d72f5200e230fd9eeda09278c2be5db7a9b4867bcd46887cbcfc1387552.png",
+      "sha256": "0c355d72f5200e230fd9eeda09278c2be5db7a9b4867bcd46887cbcfc1387552",
+      "original_sha256": "ad3db38cd60b734b9fc2ab4168bdca000af976054eba9f8a207b0cd1dad4dae8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H459e422a007f47d5866673846a7c0be7c.jpg",
+      "file": "reference-67ed7d5d47877e116898ac4d4cd6b022d85126499d92f97832ac7f278e4c1873.png",
+      "sha256": "67ed7d5d47877e116898ac4d4cd6b022d85126499d92f97832ac7f278e4c1873",
+      "original_sha256": "90ea9a301b9d3a4ba96530cf60d30bd65fd43a8f68c5eccf1b7a0dcf429f88f6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab3dd2ce67634ccf85207897c50d7dcaT.jpg",
+      "file": "reference-8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e.png",
+      "sha256": "8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e",
+      "original_sha256": "62bfc411db71155e3800f903004b70bd70f5f26c540c02d6a386f23b3c012c3c"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6dc3f9e83178425d9515965f22ea0066X.jpg",
+      "file": "reference-c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd.png",
+      "sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+      "original_sha256": "89684f55af96c2dfbc6c5e82de3a8a525ecd9bc06d6abbe8759a2ab945aa3cda",
+      "material_sha256": "47d67fa1c1ca4d68f2fbde0b8897922927fda28eaf021f9ef27c1aa41fc3f2ba"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3da020547e544548990caf2877dc21adN.jpg",
+      "file": "reference-8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9.png",
+      "sha256": "8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9",
+      "original_sha256": "90e503fc08dc3a27d50d7c4d3233d33e98699b5298833808b9830a48ccab8565",
+      "material_sha256": "73d60922fb070a10d288db9102f9d188afaa7f9dc0838e1dd4f7cb2708acb168"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H43dbeeabd53c487bac1e09d5e306cdd52.jpg",
+      "file": "reference-a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1.png",
+      "sha256": "a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1",
+      "original_sha256": "7385b5fc2fa0e897ab401789bf4a9f7be75f09f8786ddd3a7dbf1574a7151900",
+      "material_sha256": "0e3aa55aae03c258537d2c0458ab2b510ef885ecc415fbdfaab42500a9268daa"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H037b30c7a72a4022a47a7ed43525a7c0i.jpg",
+      "file": "reference-0c355d72f5200e230fd9eeda09278c2be5db7a9b4867bcd46887cbcfc1387552.png",
+      "sha256": "0c355d72f5200e230fd9eeda09278c2be5db7a9b4867bcd46887cbcfc1387552",
+      "original_sha256": "ad3db38cd60b734b9fc2ab4168bdca000af976054eba9f8a207b0cd1dad4dae8",
+      "material_sha256": "2b19d6cd91d7fadbb8cf6a6d2131565e8a0c5856720cf5ab8e20713189e403be"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/H459e422a007f47d5866673846a7c0be7c.jpg",
+      "file": "reference-67ed7d5d47877e116898ac4d4cd6b022d85126499d92f97832ac7f278e4c1873.png",
+      "sha256": "67ed7d5d47877e116898ac4d4cd6b022d85126499d92f97832ac7f278e4c1873",
+      "original_sha256": "90ea9a301b9d3a4ba96530cf60d30bd65fd43a8f68c5eccf1b7a0dcf429f88f6",
+      "material_sha256": "93a2c96a38331cd47593abc51c32b47a2e2d211b5960b291f9caac864a9f7c66"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab3dd2ce67634ccf85207897c50d7dcaT.jpg",
+      "file": "reference-8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e.png",
+      "sha256": "8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e",
+      "original_sha256": "62bfc411db71155e3800f903004b70bd70f5f26c540c02d6a386f23b3c012c3c",
+      "material_sha256": "3c8402389a62504e25dc4bf4a3663879cb820b2db17a482aa0e6dc1a826514c9"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1.png",
+      "source_sha256": "a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/H43dbeeabd53c487bac1e09d5e306cdd52.jpg",
+      "original_sha256": "7385b5fc2fa0e897ab401789bf4a9f7be75f09f8786ddd3a7dbf1574a7151900",
+      "output_file": "hero-b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d.webp",
+      "image_sha256": "b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d",
+      "metrics": {
+        "fg_width": 1040,
+        "fg_height": 339,
+        "fg_max_side": 1040,
+        "fg_min_side": 339,
+        "upscale_ratio": 0.856,
+        "sharpness": 10.37,
+        "fg_mean_luma": 168.12,
+        "fg_luma_std": 28.69,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.0,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+      "source_title_sha256": "a31c4345a3250222e519c7b67052f492bdf71bc0f0405b90928d3836251b9fb1",
+      "reviewed_at": 1797088121.639591
+    },
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e.png",
+      "source_sha256": "8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Sab3dd2ce67634ccf85207897c50d7dcaT.jpg",
+      "original_sha256": "62bfc411db71155e3800f903004b70bd70f5f26c540c02d6a386f23b3c012c3c",
+      "output_file": "application-6ad9fdf3fa3e986736ec2e1caeb2d37a81e1ed13e062f5d06b3bfd77b348e113.webp",
+      "image_sha256": "6ad9fdf3fa3e986736ec2e1caeb2d37a81e1ed13e062f5d06b3bfd77b348e113",
+      "metrics": {
+        "fg_width": 764,
+        "fg_height": 1040,
+        "fg_max_side": 1040,
+        "fg_min_side": 764,
+        "upscale_ratio": 0.856,
+        "sharpness": 10.147,
+        "fg_mean_luma": 96.9,
+        "fg_luma_std": 59.86,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.003,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [
+        "b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d"
+      ],
+      "identity_source_sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+      "source_title_sha256": "a31c4345a3250222e519c7b67052f492bdf71bc0f0405b90928d3836251b9fb1",
+      "reviewed_at": 1797088128.1996567
+    },
+    {
+      "generation_attempts": {
+        "8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9.png",
+      "source_sha256": "8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3da020547e544548990caf2877dc21adN.jpg",
+      "original_sha256": "90e503fc08dc3a27d50d7c4d3233d33e98699b5298833808b9830a48ccab8565",
+      "output_file": "result-664147b4a151cf4c36fdedff7929af52dbc65ffe3ddc607dcca274e4648cf06d.webp",
+      "image_sha256": "664147b4a151cf4c36fdedff7929af52dbc65ffe3ddc607dcca274e4648cf06d",
+      "metrics": {
+        "fg_width": 689,
+        "fg_height": 890,
+        "fg_max_side": 890,
+        "fg_min_side": 689,
+        "upscale_ratio": 1.0,
+        "sharpness": 14.444,
+        "fg_mean_luma": 133.6,
+        "fg_luma_std": 71.98,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.046,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [
+        "b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d",
+        "6ad9fdf3fa3e986736ec2e1caeb2d37a81e1ed13e062f5d06b3bfd77b348e113"
+      ],
+      "identity_source_sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+      "source_title_sha256": "a31c4345a3250222e519c7b67052f492bdf71bc0f0405b90928d3836251b9fb1",
+      "reviewed_at": 1797088140.5077748
+    }
+  ],
+  "created_at": 1797088100.5862026,
+  "deferrals": 0,
+  "lease_owner": "b2c940da292e4c2aa8f54013bb815e7c",
+  "lease_until": 0,
+  "status": "ready",
+  "next_attempt": 0,
+  "source_refresh_after": 1797174505.3232386,
+  "source_version": "61834696babe73088703e6195f1ba45e30edc54bbdedd7e19b977b9c532e3074",
+  "effort_versions": {
+    "61834696babe73088703e6195f1ba45e30edc54bbdedd7e19b977b9c532e3074": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1",
+            "at": 1797088114.5416934,
+            "code": "pending_review",
+            "image_sha256": "b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e",
+            "at": 1797088122.0717897,
+            "code": "pending_review",
+            "image_sha256": "6ad9fdf3fa3e986736ec2e1caeb2d37a81e1ed13e062f5d06b3bfd77b348e113"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9",
+            "at": 1797088128.5807707,
+            "code": "pending_review",
+            "image_sha256": "664147b4a151cf4c36fdedff7929af52dbc65ffe3ddc607dcca274e4648cf06d"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      }
+    ]
+  },
+  "review_attempts": {
+    "b0fc7bed8fd7249411fb93f2cba2f311c2b9a31f4b6d62bf451d6482de84030d": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "6ad9fdf3fa3e986736ec2e1caeb2d37a81e1ed13e062f5d06b3bfd77b348e113": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "664147b4a151cf4c36fdedff7929af52dbc65ffe3ddc607dcca274e4648cf06d": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6dc3f9e83178425d9515965f22ea0066X.jpg",
+    "file": "reference-c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd.png",
+    "sha256": "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd",
+    "original_sha256": "89684f55af96c2dfbc6c5e82de3a8a525ecd9bc06d6abbe8759a2ab945aa3cda"
+  },
+  "gallery_plan": {
+    "source_version": "61834696babe73088703e6195f1ba45e30edc54bbdedd7e19b977b9c532e3074",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Rectangular natural light wood rock climbing hangboard with carved finger pockets of varying depths and lengths, two prominent central wooden ball slopers, top flat slopers, and engraved logo.",
+    "cutout_risks": "Light natural wood color blends with white backgrounds; precise edge definition needed around complex carved finger pockets and spherical slopers.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a complete natural light wood climbing hangboard mounted on a pristine solid white background, featuring all carved finger pockets and dual ball slopers clearly visible, front v",
+      "application": "Dynamic studio action shot of an athlete's hands gripping the carved pockets of a complete natural wood climbing hangboard on a clean neutral background, professional lighting, crisp focus.",
+      "result": "Clean fitness studio shot of a complete natural light wood hangboard securely mounted on a white wall, showing professional rock climbing training equipment ready for use, sharp details, balanced lighting."
+    },
+    "by_sha": {
+      "c708a76353c9d514efac7d4c749afffa181e3d925ea01f9fdf7a0bd638313afd": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel collage with hand close-ups, unsuitable for hero or isolation."
+      },
+      "8bc1c55d95b642e7215c0ed3907a60c93c477284ace9ba142b68bb7892a2a0c9": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel tutorial collage with instructional text and diagrams."
+      },
+      "a3dbebd51fef79c4f91bb2029fcb946afd6d0326748137e346c014e0c65e9cc1": {
+        "score": 8.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot of the wooden hangboard with installation screws and wall plugs."
+      },
+      "0c355d72f5200e230fd9eeda09278c2be5db7a9b4867bcd46887cbcfc1387552": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Dimensional specification poster with text, diagrams, and measurements."
+      },
+      "67ed7d5d47877e116898ac4d4cd6b022d85126499d92f97832ac7f278e4c1873": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Feature highlight collage with numbered callouts and close-up sections."
+      },
+      "8f68816eaaa6fb6aee4fccf9e694b10c898d4986265e7980db25dcef4526909e": {
+        "score": 9.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear lifestyle/studio action shot of a person using the hangboard."
+      }
+    }
+  },
+  "reason": ""
+}

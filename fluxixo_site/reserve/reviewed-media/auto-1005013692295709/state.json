@@ -1,0 +1,373 @@
+{
+  "input_key": "05e2fdd08bcbae3223f89dc2cfc206a812784ad1eed24964d2978f7c67655b34",
+  "product_id": "1005013692295709",
+  "id": "auto-1005013692295709",
+  "source_title_sha256": "1719f8de1d2197f1f4b3648f818d4b025366bdf2294feb05e0d6e85a4188386a",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S698f75a8e0a04932b53b0ca7c8464065E.jpg",
+      "file": "reference-b1fed084f6d31e45fe9ae912fa84d00f4c90177459b780fb3901e31f2d626d7b.png",
+      "sha256": "b1fed084f6d31e45fe9ae912fa84d00f4c90177459b780fb3901e31f2d626d7b",
+      "original_sha256": "8a4797a83363ded71e05e1455f4f00cb84070dd441e7d04dfd099266dcf6b13b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S13308354676d4decb875a34c48c702d1U.jpg",
+      "file": "reference-c409687bbac29457daa91d898f4a8ddb816463a18ba23b0d42235c5ea25511e2.png",
+      "sha256": "c409687bbac29457daa91d898f4a8ddb816463a18ba23b0d42235c5ea25511e2",
+      "original_sha256": "895b9b69d0536c69648aa0535e499675208d26cc3ddd3871982ded227427d5de"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7368fea5f6dd4ba3a4745e3bc7ede22fn.jpg",
+      "file": "reference-96720c51dbe5064cb9dafe65d7647f3af5c31669592aa81c5e902400b2b43285.png",
+      "sha256": "96720c51dbe5064cb9dafe65d7647f3af5c31669592aa81c5e902400b2b43285",
+      "original_sha256": "ea3930a6782f3bc439dc635609fad63d3c4280bbb67a622bc91eea10334dc3e6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/See06eadc4d5f436caffab70336fade995.jpg",
+      "file": "reference-0449661d0f741246c4c370411711b58f4e51a50fd3cb3c6194a6ac6b33e13bb6.png",
+      "sha256": "0449661d0f741246c4c370411711b58f4e51a50fd3cb3c6194a6ac6b33e13bb6",
+      "original_sha256": "4e64dbc80f64cdb5f5b93b9f09a41f3f308ee0d6cbc93ca81ad00033a8f424ef"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf95b9e5281a142498bb1d1a3197d37f0Z.jpg",
+      "file": "reference-1fed6a8b97a941ba6ce14539df5dd7ab8d94088ae9ffa1a910ba3609d052f100.png",
+      "sha256": "1fed6a8b97a941ba6ce14539df5dd7ab8d94088ae9ffa1a910ba3609d052f100",
+      "original_sha256": "906689bb87e913fe9ebb1f72b73a1b8008c537f768e0a0b770cd6d53baeb57a2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6d6333e9ae464f27b9df5f6cbbf8a2fbV.jpg",
+      "file": "reference-6dd19a986c022e5b7204a03e6ab56ee8012d707672a574f7e979b62d9ff3edd3.png",
+      "sha256": "6dd19a986c022e5b7204a03e6ab56ee8012d707672a574f7e979b62d9ff3edd3",
+      "original_sha256": "655972a5ce9ed5351f325d0edb65cd6677cc23fc4870ec72ead74a2266f286da"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S698f75a8e0a04932b53b0ca7c8464065E.jpg",
+      "file": "reference-b1fed084f6d31e45fe9ae912fa84d00f4c90177459b780fb3901e31f2d626d7b.png",
+      "sha256": "b1fed084f6d31e45fe9ae912fa84d00f4c90177459b780fb3901e31f2d626d7b",
+      "original_sha256": "8a4797a83363ded71e05e1455f4f00cb84070dd441e7d04dfd099266dcf6b13b",
+      "material_sha256": "2d09aa0c7565eecc729a23355c7b57d41ffe32d0a889a88f54b14868b4d561f0"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S13308354676d4decb875a34c48c702d1U.jpg",
+      "file": "reference-c409687bbac29457daa91d898f4a8ddb816463a18ba23b0d42235c5ea25511e2.png",
+      "sha256": "c409687bbac29457daa91d898f4a8ddb816463a18ba23b0d42235c5ea25511e2",
+      "original_sha256": "895b9b69d0536c69648aa0535e499675208d26cc3ddd3871982ded227427d5de",
+      "material_sha256": "5d305fa2e382cbb2eb5b0c244d86518512cf5178960adf39d5dcb550f190dc9c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7368fea5f6dd4ba3a4745e3bc7ede22fn.jpg",
+      "file": "reference-96720c51dbe5064cb9dafe65d7647f3af5c31669592aa81c5e902400b2b43285.png",
+      "sha256": "96720c51dbe5064cb9dafe65d7647f3af5c31669592aa81c5e902400b2b43285",
+      "original_sha256": "ea3930a6782f3bc439dc635609fad63d3c4280bbb67a622bc91eea10334dc3e6",
+      "material_sha256": "8ca45b35bd27d8ad50f3d00b63f8664255fbdc77ac1cafae86f5a1a66d13272f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/See06eadc4d5f436caffab70336fade995.jpg",
+      "file": "reference-0449661d0f741246c4c370411711b58f4e51a50fd3cb3c6194a6ac6b33e13bb6.png",
+      "sha256": "0449661d0f741246c4c370411711b58f4e51a50fd3cb3c6194a6ac6b33e13bb6",
+      "original_sha256": "4e64dbc80f64cdb5f5b93b9f09a41f3f308ee0d6cbc93ca81ad00033a8f424ef",
+      "material_sha256": "fcfac086f4f934dccb44f1b3071d5592bfc01f908c93eb695692f5962b444591"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf95b9e5281a142498bb1d1a3197d37f0Z.jpg",
+      "file": "reference-1fed6a8b97a941ba6ce14539df5dd7ab8d94088ae9ffa1a910ba3609d052f100.png",
+      "sha256": "1fed6a8b97a941ba6ce14539df5dd7ab8d94088ae9ffa1a910ba3609d052f100",
+      "original_sha256": "906689bb87e913fe9ebb1f72b73a1b8008c537f768e0a0b770cd6d53baeb57a2",
+      "material_sha256": "9a11497ed0f2dcff4d96a937af008084cc54c6d74cd93a214f98b98093a79eb1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6d6333e9ae464f27b9df5f6cbbf8a2fbV.jpg",
+      "file": "reference-6dd19a986c022e5b7204a03e6ab56ee8012d707672a574f7e979b62d9ff3edd3.png",
+      "sha256": "6dd19a986c022e5b7204a03e6ab56ee8012d707672a574f7e979b62d9ff3edd3",
+      "original_sha256": "655972a5ce9ed5351f325d0edb65cd6677cc23fc4870ec72ead74a2266f286da",
+      "material_sha256": "f29de414a65c9515475772ccaac7eba065d355bd98fb16e0b708c6119fa94436"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "source_file": "reference-c409687bbac29457daa91d898f4a8ddb816463a18ba23b0d42235c5ea25511e2.png",
+      "source_sha256": "c409687bbac29457daa91d898f4a8ddb816463a18ba23b0d42235c5ea25511e2",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S13308354676d4decb875a34c48c702d1U.jpg",
+      "original_sha256": "895b9b69d0536c69648aa0535e499675208d26cc3ddd3871982ded227427d5de",
+      "output_file": "hero-b37317c7ef30b76013924c2848f1da868fe468e622408666b20cae9ec51d34d4.webp",
+      "image_sha256": "b37317c7ef30b76013924c2848f1da868fe468e622408666b20cae9ec51d34d4",
+      "metrics": {
+        "fg_width": 812,
+        "fg_height": 1040,
+        "fg_max_side": 1040,
+        "fg_min_side": 812,
+        "upscale_ratio": 0.856,
+        "sharpness": 6.206,
+        "fg_mean_luma": 44.3,
+        "fg_luma_std": 17.34,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.01,
+        "reasons": []
+      },
+      "generated": false,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "b1fed084f6d31e45fe9ae912fa84d00f4c90177459b780fb3901e31f2d626d7b",
+      "source_title_sha256": "1719f8de1d2197f1f4b3648f818d4b025366bdf2294feb05e0d6e85a4188386a",
+      "reviewed_at": 1797087997.367469
+    },
+    {
+      "generation_attempts": {
+        "0449661d0f741246c4c370411711b58f4e51a50fd3cb3c6194a6ac6b33e13bb6": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "The image does not show the product in application or use, displaying only a standalone product shot without a bicycle, rider, or setup step."
+        ],
+        "reasons": [
+          "The requested role is 'application', but Image 3 provides an isolated studio shot of the trainer rather than demonstrating its documented use, setup, or functional application."
+        ]
+      },
+      "rejected_images": [
+        "f7289d7ab39f064f2cdb4faf1f6477dc0aa948ec3bec8cebf1fc5d6e1e916a23",
+        "728855c5b9adffedf381c59be54e946f9fdb0eb8de19acbfaa1633725ea01600"
+      ],
+      "rejected_sources": [
+        "0449661d0f741246c4c370411711b58f4e51a50fd3cb3c6194a6ac6b33e13bb6",
+        "96720c51dbe5064cb9dafe65d7647f3af5c31669592aa81c5e902400b2b43285"
+      ],
+      "feedback": "Show the documented use or result; if unsupported, show a truthful functional detail."
+    },
+    {}
+  ],
+  "created_at": 1797087902.4932377,
+  "deferrals": 0,
+  "lease_owner": "263f90ad34d943088b16b20a2146b4f8",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797174305.3273692,
+  "source_version": "368dbf5acafa110a33dbd2c32641a965f6bdf66e1f2e729629473d5311ada0cd",
+  "effort_versions": {
+    "368dbf5acafa110a33dbd2c32641a965f6bdf66e1f2e729629473d5311ada0cd": [
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "c409687bbac29457daa91d898f4a8ddb816463a18ba23b0d42235c5ea25511e2",
+            "at": 1797087913.5573761,
+            "code": "pending_review",
+            "image_sha256": "b37317c7ef30b76013924c2848f1da868fe468e622408666b20cae9ec51d34d4"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "96720c51dbe5064cb9dafe65d7647f3af5c31669592aa81c5e902400b2b43285",
+            "at": 1797087997.4866033,
+            "code": "pending_review",
+            "image_sha256": "f7289d7ab39f064f2cdb4faf1f6477dc0aa948ec3bec8cebf1fc5d6e1e916a23"
+          },
+          {
+            "source_sha256": "0449661d0f741246c4c370411711b58f4e51a50fd3cb3c6194a6ac6b33e13bb6",
+            "at": 1797088037.0280876,
+            "code": "pending_review",
+            "image_sha256": "728855c5b9adffedf381c59be54e946f9fdb0eb8de19acbfaa1633725ea01600"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "b37317c7ef30b76013924c2848f1da868fe468e622408666b20cae9ec51d34d4": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "f7289d7ab39f064f2cdb4faf1f6477dc0aa948ec3bec8cebf1fc5d6e1e916a23": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "The requested role is 'application', but the image shows a static isolated product shot rather than the bike trainer in use or set up with a bicycle."
+        ],
+        "reasons": [
+          "Fails role requirement: does not show an application or functional setup step, showing only a standalone studio product cutout."
+        ]
+      }
+    },
+    "728855c5b9adffedf381c59be54e946f9fdb0eb8de19acbfaa1633725ea01600": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "The image does not show the product in application or use, displaying only a standalone product shot without a bicycle, rider, or setup step."
+        ],
+        "reasons": [
+          "The requested role is 'application', but Image 3 provides an isolated studio shot of the trainer rather than demonstrating its documented use, setup, or functional application."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S698f75a8e0a04932b53b0ca7c8464065E.jpg",
+    "file": "reference-b1fed084f6d31e45fe9ae912fa84d00f4c90177459b780fb3901e31f2d626d7b.png",
+    "sha256": "b1fed084f6d31e45fe9ae912fa84d00f4c90177459b780fb3901e31f2d626d7b",
+    "original_sha256": "8a4797a83363ded71e05e1455f4f00cb84070dd441e7d04dfd099266dcf6b13b"
+  },
+  "gallery_plan": {
+    "source_version": "368dbf5acafa110a33dbd2c32641a965f6bdf66e1f2e729629473d5311ada0cd",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black molded plastic direct-drive smart bike trainer with integrated carrying handle, stabilizing base feet, and red/white ThinkRider X2MAX branding.",
+    "cutout_risks": "Black matte finish may blend into dark backgrounds; top integrated carry handle cutout requires precise edge isolation.",
+    "role_prompts": {
+      "hero": "Studio product shot of a complete black ThinkRider X2MAX smart bike trainer on a clean white background, angled side view showing red and white branding and integrated handle.",
+      "application": "Professional studio photograph of the complete black direct-drive bike trainer set up on a seamless white floor, showing base feet and side profile clearly.",
+      "result": "High-end commercial photo of the complete black indoor bike trainer showing the flywheel gear side with fin pattern and X2MAX logo on a pristine white studio background."
+    },
+    "by_sha": {
+      "b1fed084f6d31e45fe9ae912fa84d00f4c90177459b780fb3901e31f2d626d7b": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional collage with text overlay and multiple accessories."
+      },
+      "c409687bbac29457daa91d898f4a8ddb816463a18ba23b0d42235c5ea25511e2": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean studio shot showing side profile and branding."
+      },
+      "96720c51dbe5064cb9dafe65d7647f3af5c31669592aa81c5e902400b2b43285": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clean angle studio shot of the trainer."
+      },
+      "0449661d0f741246c4c370411711b58f4e51a50fd3cb3c6194a6ac6b33e13bb6": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Clear studio view of the reverse flywheel side."
+      },
+      "1fed6a8b97a941ba6ce14539df5dd7ab8d94088ae9ffa1a910ba3609d052f100": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Redundant side angle shot."
+      },
+      "6dd19a986c022e5b7204a03e6ab56ee8012d707672a574f7e979b62d9ff3edd3": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Redundant straight-on view."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "368dbf5acafa110a33dbd2c32641a965f6bdf66e1f2e729629473d5311ada0cd",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "role"
+      ],
+      "reasons": [
+        "The requested role is 'application', but Image 3 provides an isolated studio shot of the trainer rather than demonstrating its documented use, setup, or functional application."
+      ],
+      "materializations": 2
+    },
+    "at": 1797088084.933116
+  }
+}
