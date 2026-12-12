@@ -1,0 +1,303 @@
+{
+  "input_key": "650c28b5a514c8fd7b699d212785ae5dad8832c1824e96f73381fe5b305abba4",
+  "product_id": "1005012423113997",
+  "id": "auto-1005012423113997",
+  "source_title_sha256": "5df8ff6f41bb843bbedf11beb12d392c3b6c97cf1201a3472d12c51585e9a0d7",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S42ba1df3965a437290fca8e6e2eb0d55D.jpg",
+      "file": "reference-463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4.png",
+      "sha256": "463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4",
+      "original_sha256": "4bdf25bb23535e344c2fdb8da074b886b0c7af0c308dcb4e9a18dec723352f5d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa54b53ed74a04ac3903a826a490444a3A.jpg",
+      "file": "reference-0079cad748e974bf24f3bafb617f2170cb9eed19d15ba2c3736a01a741985570.png",
+      "sha256": "0079cad748e974bf24f3bafb617f2170cb9eed19d15ba2c3736a01a741985570",
+      "original_sha256": "b6f2045d40407f0883ca04dd6df90d6917406df52917a8d0d493f3df75454c36"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S237cfa8ee89e4ea3b8426e389d85a203q.jpg",
+      "file": "reference-7344b05f81fae05076afef35021dbfc8b16420a5c54b78452bfb4c323deca0c1.png",
+      "sha256": "7344b05f81fae05076afef35021dbfc8b16420a5c54b78452bfb4c323deca0c1",
+      "original_sha256": "019f4db31827628d3f6cf1046a669e3bad93dde7d79305e3faef2a6c3cb474a8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S356214d9074b4d72ba36576a89b875edH.jpg",
+      "file": "reference-6ba5d614c3227b2db4556a1e870116ac520ca91489b3470141b8cd8133791922.png",
+      "sha256": "6ba5d614c3227b2db4556a1e870116ac520ca91489b3470141b8cd8133791922",
+      "original_sha256": "ec6409988848d762c6585cc269ee84b60070c55bb9afcb9ba8d81d0de080882b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S41ebfba30000471f9de9318c39c2bb4a7.jpg",
+      "file": "reference-733ef4d930a17eb8f0a01b1150ba5ec0077901b5eaf9af68ff1b20853c5be92d.png",
+      "sha256": "733ef4d930a17eb8f0a01b1150ba5ec0077901b5eaf9af68ff1b20853c5be92d",
+      "original_sha256": "ee98c089c44f69d029ba9ad8d96a96600a0a1913e52818bbce134982b8d71e01"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6233df8cb5a44879be172c3f0bdf88e0H.jpg",
+      "file": "reference-2b5bf9a1c1a59d6ad54b23aca3b1efaa264a7df4353361543bcbe354283e8c36.png",
+      "sha256": "2b5bf9a1c1a59d6ad54b23aca3b1efaa264a7df4353361543bcbe354283e8c36",
+      "original_sha256": "fab67b86c2113b04812867d016089b7a672b9451c579e1580415585b30a5600f"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S42ba1df3965a437290fca8e6e2eb0d55D.jpg",
+      "file": "reference-463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4.png",
+      "sha256": "463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4",
+      "original_sha256": "4bdf25bb23535e344c2fdb8da074b886b0c7af0c308dcb4e9a18dec723352f5d",
+      "material_sha256": "5123e637e93b73c0bd3fe0ca28615984a625c8d67f889ca6ae1e7902f18303df"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sa54b53ed74a04ac3903a826a490444a3A.jpg",
+      "file": "reference-0079cad748e974bf24f3bafb617f2170cb9eed19d15ba2c3736a01a741985570.png",
+      "sha256": "0079cad748e974bf24f3bafb617f2170cb9eed19d15ba2c3736a01a741985570",
+      "original_sha256": "b6f2045d40407f0883ca04dd6df90d6917406df52917a8d0d493f3df75454c36",
+      "material_sha256": "98d336fb11f03a81c73e7a7688a352d1531adc5e6395738a64311dfbf1c38f85"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S237cfa8ee89e4ea3b8426e389d85a203q.jpg",
+      "file": "reference-7344b05f81fae05076afef35021dbfc8b16420a5c54b78452bfb4c323deca0c1.png",
+      "sha256": "7344b05f81fae05076afef35021dbfc8b16420a5c54b78452bfb4c323deca0c1",
+      "original_sha256": "019f4db31827628d3f6cf1046a669e3bad93dde7d79305e3faef2a6c3cb474a8",
+      "material_sha256": "21be9eb6616f4c32477f12d888f0893c226c6748311a7bb0e339d5bf17cbc2ad"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S356214d9074b4d72ba36576a89b875edH.jpg",
+      "file": "reference-6ba5d614c3227b2db4556a1e870116ac520ca91489b3470141b8cd8133791922.png",
+      "sha256": "6ba5d614c3227b2db4556a1e870116ac520ca91489b3470141b8cd8133791922",
+      "original_sha256": "ec6409988848d762c6585cc269ee84b60070c55bb9afcb9ba8d81d0de080882b",
+      "material_sha256": "eaffc767db0d6601b8fe22f47d7dc06159822ed43d59cf5b192b67f1cd04bc58"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S41ebfba30000471f9de9318c39c2bb4a7.jpg",
+      "file": "reference-733ef4d930a17eb8f0a01b1150ba5ec0077901b5eaf9af68ff1b20853c5be92d.png",
+      "sha256": "733ef4d930a17eb8f0a01b1150ba5ec0077901b5eaf9af68ff1b20853c5be92d",
+      "original_sha256": "ee98c089c44f69d029ba9ad8d96a96600a0a1913e52818bbce134982b8d71e01",
+      "material_sha256": "12d14c27f7895b506624db458cd31d734fc97e0cd489bacb6ce1fd0cdd061723"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6233df8cb5a44879be172c3f0bdf88e0H.jpg",
+      "file": "reference-2b5bf9a1c1a59d6ad54b23aca3b1efaa264a7df4353361543bcbe354283e8c36.png",
+      "sha256": "2b5bf9a1c1a59d6ad54b23aca3b1efaa264a7df4353361543bcbe354283e8c36",
+      "original_sha256": "fab67b86c2113b04812867d016089b7a672b9451c579e1580415585b30a5600f",
+      "material_sha256": "0b08725a5aa93225bb3b9952e5bd3b607fb0996269e21e01aa385441a001803b"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "0079cad748e974bf24f3bafb617f2170cb9eed19d15ba2c3736a01a741985570": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": false,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "Missing second arm and handle assembly",
+          "Missing central crossbar and base footplates",
+          "Mismatched frame structure and base color"
+        ],
+        "reasons": [
+          "Model differs substantially from the reference product, omitting key components including the second pulley arm, crossbar, and proper base structure."
+        ]
+      },
+      "rejected_images": [
+        "7bd43dd39a672ca504f19dd0273ae46af0b2e8809e9446c6588178963172fad5",
+        "792cc53bcd1d75148c09e5f4677842cfbf00af3ec0b982be8ccca091be3d959d"
+      ],
+      "rejected_sources": [
+        "0079cad748e974bf24f3bafb617f2170cb9eed19d15ba2c3736a01a741985570",
+        "463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4"
+      ],
+      "feedback": "Restore the exact primary-reference product variant; do not substitute another product. Restore the exact reference shape and proportions; do not invent geometry. Restore all reference product parts without adding accessories. Keep the original product color and materials without recoloring."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1797077039.2637737,
+  "deferrals": 0,
+  "lease_owner": "bdc1a9ba159a445e9b733861a0b7a187",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797163441.662236,
+  "source_version": "848e1aea41c3520a0ad200e2c4e34971757508054b6639700480d734f2ad961e",
+  "effort_versions": {
+    "848e1aea41c3520a0ad200e2c4e34971757508054b6639700480d734f2ad961e": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4",
+            "at": 1797077049.8856568,
+            "code": "pending_review",
+            "image_sha256": "7bd43dd39a672ca504f19dd0273ae46af0b2e8809e9446c6588178963172fad5"
+          },
+          {
+            "source_sha256": "0079cad748e974bf24f3bafb617f2170cb9eed19d15ba2c3736a01a741985570",
+            "at": 1797077137.1573248,
+            "code": "pending_review",
+            "image_sha256": "792cc53bcd1d75148c09e5f4677842cfbf00af3ec0b982be8ccca091be3d959d"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "7bd43dd39a672ca504f19dd0273ae46af0b2e8809e9446c6588178963172fad5": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": false,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Right handle attachment is missing",
+          "Central structural mast is partially erased with background showing through the frame"
+        ],
+        "reasons": [
+          "The D-handle on the right pulley arm is missing.",
+          "The central vertical mast has been partially cut out and erased, leaving noticeable missing gaps in the frame."
+        ]
+      }
+    },
+    "792cc53bcd1d75148c09e5f4677842cfbf00af3ec0b982be8ccca091be3d959d": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": false,
+        "shape": false,
+        "completeness": false,
+        "color": false,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "Missing second arm and handle assembly",
+          "Missing central crossbar and base footplates",
+          "Mismatched frame structure and base color"
+        ],
+        "reasons": [
+          "Model differs substantially from the reference product, omitting key components including the second pulley arm, crossbar, and proper base structure."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S42ba1df3965a437290fca8e6e2eb0d55D.jpg",
+    "file": "reference-463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4.png",
+    "sha256": "463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4",
+    "original_sha256": "4bdf25bb23535e344c2fdb8da074b886b0c7af0c308dcb4e9a18dec723352f5d"
+  },
+  "gallery_plan": {
+    "source_version": "848e1aea41c3520a0ad200e2c4e34971757508054b6639700480d734f2ad961e",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Wall-mounted cable crossover machine, matte black vertical central tower with silver steel guide rails, adjustable dual swivel arms with black handles and red adjustment knobs, wide base support feet.",
+    "cutout_risks": "Thin steel cables, narrow swivel arms, hanging handle straps, and low-contrast dark housing against white backgrounds.",
+    "role_prompts": {
+      "hero": "Professional commercial studio product photography of the complete wall-mounted cable crossover machine centered against a clean white seamless background, frontal symmetrical view, crisp lighting, ultra-detailed.",
+      "application": "Studio product shot of the complete wall-mounted cable crossover machine with one adjustable arm pivoted outward, displayed on a clean neutral grey gradient background, commercial fitness equipment styling.",
+      "result": "High-end fitness showroom photography showing the complete wall-mounted cable crossover machine installed in a modern home gym with wooden floors and soft ambient lighting, uncropped and fully visible."
+    },
+    "by_sha": {
+      "463197822b5790f2255eedb21fa8b0bc0f688ab27abc0197e49d3eb4df99e5e4": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean front view on white background, perfectly uncropped and showcases the full machine."
+      },
+      "0079cad748e974bf24f3bafb617f2170cb9eed19d15ba2c3736a01a741985570": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear angled studio view showing arm articulation on a clean background."
+      },
+      "7344b05f81fae05076afef35021dbfc8b16420a5c54b78452bfb4c323deca0c1": {
+        "score": 7.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Realistic gym setting showing the machine installed and in context."
+      },
+      "6ba5d614c3227b2db4556a1e870116ac520ca91489b3470141b8cd8133791922": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains promotional badges and text overlays."
+      },
+      "733ef4d930a17eb8f0a01b1150ba5ec0077901b5eaf9af68ff1b20853c5be92d": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains promotional badges and text overlays."
+      },
+      "2b5bf9a1c1a59d6ad54b23aca3b1efaa264a7df4353361543bcbe354283e8c36": {
+        "score": 3.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Poor lighting and messy background environment."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "848e1aea41c3520a0ad200e2c4e34971757508054b6639700480d734f2ad961e",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "identity",
+        "shape",
+        "completeness",
+        "color"
+      ],
+      "reasons": [
+        "Model differs substantially from the reference product, omitting key components including the second pulley arm, crossbar, and proper base structure."
+      ],
+      "materializations": 2
+    },
+    "at": 1797077189.5186791
+  }
+}

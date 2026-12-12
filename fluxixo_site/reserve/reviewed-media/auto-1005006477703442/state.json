@@ -1,0 +1,207 @@
+{
+  "input_key": "f529b81dda1d50e062463ed0b4de5be603f05bca17e295641ad2916bd6ee6927",
+  "product_id": "1005006477703442",
+  "id": "auto-1005006477703442",
+  "source_title_sha256": "ab17d96a5f108f4aee3c7e452ec3dc9185407e942099fe87b0a709a3a8b45542",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scd008a896dd049759412dda76475c15cQ.jpg",
+      "file": "reference-42dee965540cc01768d6c11caef8e0ae7d80ef9c1fb6ef77705af21557714c0e.png",
+      "sha256": "42dee965540cc01768d6c11caef8e0ae7d80ef9c1fb6ef77705af21557714c0e",
+      "original_sha256": "bc27ec46bcb4c30e1e89919425ac8c827b34de444f4f2aad41919510dfc4bb0c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S265f16066efe49f2b77af008b3a920bbc.jpg",
+      "file": "reference-10653ddb21bbbee7a103e4c0dd3858c9372048bdab574d10ea2b0ed805ef4cf0.png",
+      "sha256": "10653ddb21bbbee7a103e4c0dd3858c9372048bdab574d10ea2b0ed805ef4cf0",
+      "original_sha256": "7ed032a33568f0c01339a18356827cd1f0343a42a4e320c5d14c8112de72a4d3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2865a70b5dd54b0d967fcdc700e330df5.jpg",
+      "file": "reference-974db8791a9e6075c17559193e558b1412fc30df6e931509f4feb85cc875ce09.png",
+      "sha256": "974db8791a9e6075c17559193e558b1412fc30df6e931509f4feb85cc875ce09",
+      "original_sha256": "97a23472efbe8016d918f11b85f39aa5965493ab8b68a9191ff57ce722519511"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb645b4f67b0e42e6bad37464365a5a98C.jpg",
+      "file": "reference-d0eb65aa9fe69df70f4c894778988c0e84fcfb4fd5e527a7a6d6ef69c998b46e.png",
+      "sha256": "d0eb65aa9fe69df70f4c894778988c0e84fcfb4fd5e527a7a6d6ef69c998b46e",
+      "original_sha256": "d4a07a764ddb3989dc513044cb0526ff440b47c3a7a51447f61c229755f1ebb4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S01d6e60315ee43fcb8054d4ac1ed2c437.jpg",
+      "file": "reference-4824a970f81dee64fb75ace3c2cbb55b408ca4332d8e69ce6b725c19c4fd91b2.png",
+      "sha256": "4824a970f81dee64fb75ace3c2cbb55b408ca4332d8e69ce6b725c19c4fd91b2",
+      "original_sha256": "348ff2b5731f622102c1f72a96733b41512e5b05fa92067d62e5d339be43ec9a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scbe86f19f1ed47bea0409ef7f99a5cfdm.jpg",
+      "file": "reference-6a915384ae88c14459d623abe317cd0e2cd63c29e871a376be5eb3b08b4c35fc.png",
+      "sha256": "6a915384ae88c14459d623abe317cd0e2cd63c29e871a376be5eb3b08b4c35fc",
+      "original_sha256": "6a5f09de2e823e1525a6cd4f408029285854bbb075f0b853cb1742e45e0a7d93"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scd008a896dd049759412dda76475c15cQ.jpg",
+      "file": "reference-42dee965540cc01768d6c11caef8e0ae7d80ef9c1fb6ef77705af21557714c0e.png",
+      "sha256": "42dee965540cc01768d6c11caef8e0ae7d80ef9c1fb6ef77705af21557714c0e",
+      "original_sha256": "bc27ec46bcb4c30e1e89919425ac8c827b34de444f4f2aad41919510dfc4bb0c",
+      "material_sha256": "c5d11f3b4b6260d3d127f18908e353e60f1db7ce15515b2a25d0cb5e543e9cbe"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S265f16066efe49f2b77af008b3a920bbc.jpg",
+      "file": "reference-10653ddb21bbbee7a103e4c0dd3858c9372048bdab574d10ea2b0ed805ef4cf0.png",
+      "sha256": "10653ddb21bbbee7a103e4c0dd3858c9372048bdab574d10ea2b0ed805ef4cf0",
+      "original_sha256": "7ed032a33568f0c01339a18356827cd1f0343a42a4e320c5d14c8112de72a4d3",
+      "material_sha256": "97b173882d322c80365bf82d31c1564162b4367bb626c7818bb3e98a5b3a8792"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2865a70b5dd54b0d967fcdc700e330df5.jpg",
+      "file": "reference-974db8791a9e6075c17559193e558b1412fc30df6e931509f4feb85cc875ce09.png",
+      "sha256": "974db8791a9e6075c17559193e558b1412fc30df6e931509f4feb85cc875ce09",
+      "original_sha256": "97a23472efbe8016d918f11b85f39aa5965493ab8b68a9191ff57ce722519511",
+      "material_sha256": "85dbf205c8f54bf6e692dd43eec03d3355344c42708061299b1ed8b9e0698715"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sb645b4f67b0e42e6bad37464365a5a98C.jpg",
+      "file": "reference-d0eb65aa9fe69df70f4c894778988c0e84fcfb4fd5e527a7a6d6ef69c998b46e.png",
+      "sha256": "d0eb65aa9fe69df70f4c894778988c0e84fcfb4fd5e527a7a6d6ef69c998b46e",
+      "original_sha256": "d4a07a764ddb3989dc513044cb0526ff440b47c3a7a51447f61c229755f1ebb4",
+      "material_sha256": "6d25a0aa9b3bd97ecb6d2d18fd5d215dcebaaa4d62a19101c2cb623c19538681"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S01d6e60315ee43fcb8054d4ac1ed2c437.jpg",
+      "file": "reference-4824a970f81dee64fb75ace3c2cbb55b408ca4332d8e69ce6b725c19c4fd91b2.png",
+      "sha256": "4824a970f81dee64fb75ace3c2cbb55b408ca4332d8e69ce6b725c19c4fd91b2",
+      "original_sha256": "348ff2b5731f622102c1f72a96733b41512e5b05fa92067d62e5d339be43ec9a",
+      "material_sha256": "1b5b95e0c1f98071780500dc59e9bd9f3e9669940057499e28309c4bc444d329"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scbe86f19f1ed47bea0409ef7f99a5cfdm.jpg",
+      "file": "reference-6a915384ae88c14459d623abe317cd0e2cd63c29e871a376be5eb3b08b4c35fc.png",
+      "sha256": "6a915384ae88c14459d623abe317cd0e2cd63c29e871a376be5eb3b08b4c35fc",
+      "original_sha256": "6a5f09de2e823e1525a6cd4f408029285854bbb075f0b853cb1742e45e0a7d93",
+      "material_sha256": "b77366dffe9236ce70f9d751c2e801feb65d12fb14cf9131fa1f36bf0feb8635"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1797077222.9224896,
+  "deferrals": 0,
+  "lease_owner": "3d4bd11a74224ffca04cb5426f586f66",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797163624.805508,
+  "source_version": "09d589fc8df0e03bffd052323163df0af2dec8b95796d60ea02c0fbf2fe2bb64",
+  "effort_versions": {
+    "09d589fc8df0e03bffd052323163df0af2dec8b95796d60ea02c0fbf2fe2bb64": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scd008a896dd049759412dda76475c15cQ.jpg",
+    "file": "reference-42dee965540cc01768d6c11caef8e0ae7d80ef9c1fb6ef77705af21557714c0e.png",
+    "sha256": "42dee965540cc01768d6c11caef8e0ae7d80ef9c1fb6ef77705af21557714c0e",
+    "original_sha256": "bc27ec46bcb4c30e1e89919425ac8c827b34de444f4f2aad41919510dfc4bb0c"
+  },
+  "gallery_plan": {
+    "source_version": "09d589fc8df0e03bffd052323163df0af2dec8b95796d60ea02c0fbf2fe2bb64",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black aerodynamic electric air pump with bright orange central handle and control panel. Features digital LED screen, 4 buttons, black flexible hose, 12V plug, and interchangeable black nozzle adapters.",
+    "cutout_risks": "Black matte housing can blend into dark backgrounds; orange handle accents and thin corrugated hose require careful edge definition to avoid clipping.",
+    "role_prompts": {
+      "hero": "Professional studio product photography of a 20 PSI double stage electric air pump with black aerodynamic body and bright orange central handle, digital display screen, and attached black flexible hose, isolated on a pur",
+      "application": "An electric 20 PSI air pump connected to a blue stand-up paddle board on a sandy beach shore during bright daylight, showing inflation process, high resolution, realistic outdoor product lifestyle photography.",
+      "result": "A fully inflated inflatable SUP paddle board floating calmly on clear turquoise ocean water under bright sunlight, vibrant colors, premium outdoor sports photography, professional presentation."
+    },
+    "by_sha": {
+      "42dee965540cc01768d6c11caef8e0ae7d80ef9c1fb6ef77705af21557714c0e": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains brand logo top-left and lifestyle photo insets at the bottom."
+      },
+      "10653ddb21bbbee7a103e4c0dd3858c9372048bdab574d10ea2b0ed805ef4cf0": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Includes lifestyle circle inset in the top-right corner."
+      },
+      "974db8791a9e6075c17559193e558b1412fc30df6e931509f4feb85cc875ce09": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Displays two different pump variants (HT-781 vs HT-782) with comparative text labels."
+      },
+      "d0eb65aa9fe69df70f4c894778988c0e84fcfb4fd5e527a7a6d6ef69c998b46e": {
+        "score": 3.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Features red text callouts and arrows overlaying the bottom view of the pump."
+      },
+      "4824a970f81dee64fb75ace3c2cbb55b408ca4332d8e69ce6b725c19c4fd91b2": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Cropped close-up showing only the handle and control panel, cutting off the main product body."
+      },
+      "6a915384ae88c14459d623abe317cd0e2cd63c29e871a376be5eb3b08b4c35fc": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": true,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Dark promotional poster with marketing text overlays and cropped view of nozzle attachment."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "09d589fc8df0e03bffd052323163df0af2dec8b95796d60ea02c0fbf2fe2bb64",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Contains brand logo top-left and lifestyle photo insets at the bottom.",
+        "Includes lifestyle circle inset in the top-right corner.",
+        "Displays two different pump variants (HT-781 vs HT-782) with comparative text labels.",
+        "Features red text callouts and arrows overlaying the bottom view of the pump.",
+        "Cropped close-up showing only the handle and control panel, cutting off the main product body."
+      ]
+    },
+    "at": 1797077235.5813682
+  }
+}
