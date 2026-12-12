@@ -7493,6 +7493,48 @@
       ],
       "description": "מאמן הכושר הנייד עם רצועות התנגדות ולוח כושר הוא פתרון קומפקטי ותפקודי לאימון ביתי. הוא מאפשר לבצע תרגילים שונים לחיזוק השרירים ושיפור הכושר הגופני. לפני הזמנה, ודאו שבחרת את הגודל והסוג הנכונים של רצועות ההתנגדות המתאימים ליעדים ורמת האימון שלך."
     }
+  },
+  "auto-1005012985391872": {
+    "en": {
+      "name": "Indoor Climbing Fingerboard Grip Trainer",
+      "headline": [
+        "Build climbing grip strength",
+        "Home bouldering workout tool"
+      ],
+      "description": "This indoor training board is engineered to improve finger endurance and grip power for rock climbing and bouldering enthusiasts. It mounts securely to home walls to facilitate upper body training routines without visiting a gym. Before ordering, verify your wall surface stability and ensure you have proper mounting hardware for safe installation."
+    },
+    "pt": {
+      "name": "Prancha de treino para escalada e força",
+      "headline": [
+        "Treine a pegada para escalada",
+        "Equipamento para bouldering"
+      ],
+      "description": "Esta prancha de escalada indoor foi desenvolvida para aprimorar a resistência dos dedos e a força de preensão em treinos de bouldering e escalada esportiva. O acessório se fixa em paredes residenciais para sessões diárias de condicionamento físico superior. Antes de finalizar a compra, verifique a resistência da parede e certifique-se de contar com suportes de fixação adequados."
+    },
+    "es": {
+      "name": "Tabla de escalada y fuerza de dedos",
+      "headline": [
+        "Entrena tu fuerza de agarre",
+        "Equipo para escalada en casa"
+      ],
+      "description": "Esta tabla de entrenamiento para interiores está diseñada para fortalecer los dedos y mejorar la resistencia en la escalada en roca y el bouldering. El dispositivo se instala en muros residenciales para realizar rutinas de acondicionamiento físico sin salir de casa. Antes de pedir el producto, verifica la solidez del muro y asegúrate de contar con los soportes de fijación apropiados."
+    },
+    "fr": {
+      "name": "Panneau d’entraînement pour escalade",
+      "headline": [
+        "Renforcez la prise en escalade",
+        "Outil de bouldering à la maison"
+      ],
+      "description": "Ce panneau d’escalade intérieur est conçu pour développer la force des doigts et l’endurance des mains lors de séances de grimpe ou de bloc. L’accessoire se fixe solidement sur un mur pour permettre un entraînement intensif directement chez vous. Avant de passer commande, vérifiez la solidité de votre mur porteur et assurez-vous de disposer du matériel de fixation adapté."
+    },
+    "he": {
+      "name": "לוח אימון אצבעות לטיפוס סלעים ובולדר",
+      "headline": [
+        "חיזוק אחיזה לטיפוס קירות",
+        "ציוד אימון ביתי לבולדר"
+      ],
+      "description": "לוח טיפוס פנימי זה מיועד לפיתוח סיבולת אצבעות וכוח אחיזה עבור מתאמני טיפוס סלעים ובולדרינג במסגרת ביתית. המתקן מותקן על גבי קירות פנימיים כדי לאפשר שגרת אימוני כוח לפלג גוף עליון ללא צורך במכון ייעודי. לפני ביצוע ההזמנה, בדקו את חוזק הקירות המיועדים להתקנת העזר וודאו שיש ברשותכם את חומרת החיבור המתאימה."
+    }
   }
 };
 
