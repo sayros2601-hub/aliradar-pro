@@ -218,12 +218,13 @@
       "published_day": "2026-12-11"
     },
     "2026-12-12": {
-      "status": "prepared",
+      "status": "published",
       "reserved_count": 1,
       "baseline_count": 0,
       "utc_day": "2026-12-12",
       "reserved_at": "2026-12-12T15:02:15.824268+00:00",
-      "retries": 0
+      "retries": 0,
+      "published_day": "2026-12-12"
     }
   }
 }
