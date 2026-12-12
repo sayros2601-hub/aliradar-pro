@@ -1,0 +1,465 @@
+{
+  "input_key": "31dba9afe76b8e65dc1110a026f54adb6f01ce0174724007173f5c8cea43af40",
+  "product_id": "1005010705622857",
+  "id": "auto-1005010705622857",
+  "source_title_sha256": "4c6a1686e61d416d0f305d50fa93134a2efa9664ecfd528735effd92c9aac4fe",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S372e80facdea4f59b22fb38bc352d00av.jpg",
+      "file": "reference-f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220.png",
+      "sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+      "original_sha256": "dffdfcff03f95016c9cca7f5eac26419d8ab36fed95f2183e053b87a02e0f8c8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdbfec2360ed04d049db19faeebdcac31y.jpg",
+      "file": "reference-a7508d7d1d6ae6f1671c216d7dc2671d680a2fd368a296aca660c9171fdef098.png",
+      "sha256": "a7508d7d1d6ae6f1671c216d7dc2671d680a2fd368a296aca660c9171fdef098",
+      "original_sha256": "71b7227163d974e26a2d93da61df9d548fa23f0bf492970abdeab0c74ea73ff4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3a0792286ac241778411d27857e8a09fs.jpg",
+      "file": "reference-2734acdbdafbccd1bb5f2086a9b132fa57137015decc26c043dbed4bf13ec8a0.png",
+      "sha256": "2734acdbdafbccd1bb5f2086a9b132fa57137015decc26c043dbed4bf13ec8a0",
+      "original_sha256": "328c5d1f491414711e2566f8cc870c59861766e5654895252733fc30a4f35193"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3bec4c3e0a934675bb1af58371b569dcF.jpg",
+      "file": "reference-60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008.png",
+      "sha256": "60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008",
+      "original_sha256": "8a2387a906f409a3ec633b3dc28e5675a8c707ade54faa4e7f9f3eae2a205a65"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scfb4eb61d4ef49afb1c1d4a834d892f2x.jpg",
+      "file": "reference-acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02.png",
+      "sha256": "acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02",
+      "original_sha256": "5c88d3be57bac8ad9a6c5b25cfef8abb51c3e78a43ba7af7a02563ee34f64da4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2489d767737e4ac3bbcd37532346dd743.jpg",
+      "file": "reference-b8519bece9be54824c7486d905df1aa3a27ee2640838589a1a5a8bee3a79d2d4.png",
+      "sha256": "b8519bece9be54824c7486d905df1aa3a27ee2640838589a1a5a8bee3a79d2d4",
+      "original_sha256": "f994885584c9d4ba2282ced0377cd98dc2da892cf331e4c58616876dfabb69ff"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S372e80facdea4f59b22fb38bc352d00av.jpg",
+      "file": "reference-f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220.png",
+      "sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+      "original_sha256": "dffdfcff03f95016c9cca7f5eac26419d8ab36fed95f2183e053b87a02e0f8c8",
+      "material_sha256": "70536f81f59e2983ed81db75f797afe5c557dd1ecced9e8c97e0701f5425cb36"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sdbfec2360ed04d049db19faeebdcac31y.jpg",
+      "file": "reference-a7508d7d1d6ae6f1671c216d7dc2671d680a2fd368a296aca660c9171fdef098.png",
+      "sha256": "a7508d7d1d6ae6f1671c216d7dc2671d680a2fd368a296aca660c9171fdef098",
+      "original_sha256": "71b7227163d974e26a2d93da61df9d548fa23f0bf492970abdeab0c74ea73ff4",
+      "material_sha256": "7825ae58ee418e6b09f7145a1d8110510690e7d708f1b2542f46ca1ec6d75fd2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3a0792286ac241778411d27857e8a09fs.jpg",
+      "file": "reference-2734acdbdafbccd1bb5f2086a9b132fa57137015decc26c043dbed4bf13ec8a0.png",
+      "sha256": "2734acdbdafbccd1bb5f2086a9b132fa57137015decc26c043dbed4bf13ec8a0",
+      "original_sha256": "328c5d1f491414711e2566f8cc870c59861766e5654895252733fc30a4f35193",
+      "material_sha256": "da82519df1c0c7f4be6b96ef8b2cf618982a2b2b42351a60048771c70393ffc2"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3bec4c3e0a934675bb1af58371b569dcF.jpg",
+      "file": "reference-60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008.png",
+      "sha256": "60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008",
+      "original_sha256": "8a2387a906f409a3ec633b3dc28e5675a8c707ade54faa4e7f9f3eae2a205a65",
+      "material_sha256": "4f4e34066af2209a67cc961a894a64f736cb2ac0186310c968c6d464fdc981f8"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scfb4eb61d4ef49afb1c1d4a834d892f2x.jpg",
+      "file": "reference-acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02.png",
+      "sha256": "acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02",
+      "original_sha256": "5c88d3be57bac8ad9a6c5b25cfef8abb51c3e78a43ba7af7a02563ee34f64da4",
+      "material_sha256": "19d7fdbd557138cfb72f96f54f999009b27f07439cc74880bacf139f8d57fb26"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S2489d767737e4ac3bbcd37532346dd743.jpg",
+      "file": "reference-b8519bece9be54824c7486d905df1aa3a27ee2640838589a1a5a8bee3a79d2d4.png",
+      "sha256": "b8519bece9be54824c7486d905df1aa3a27ee2640838589a1a5a8bee3a79d2d4",
+      "original_sha256": "f994885584c9d4ba2282ced0377cd98dc2da892cf331e4c58616876dfabb69ff",
+      "material_sha256": "df778c5867cff4c9148c30f46afaae227dc83690ed5da2e553b6c4c207c757fc"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "rejected_images": [
+        "c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1"
+      ],
+      "rejected_sources": [
+        "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008.png",
+      "source_sha256": "60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S3bec4c3e0a934675bb1af58371b569dcF.jpg",
+      "original_sha256": "8a2387a906f409a3ec633b3dc28e5675a8c707ade54faa4e7f9f3eae2a205a65",
+      "output_file": "hero-ed44477df718eaec9da1af3f2b72b4005fe8c9944a854c67dabc6abedd3d9e11.webp",
+      "image_sha256": "ed44477df718eaec9da1af3f2b72b4005fe8c9944a854c67dabc6abedd3d9e11",
+      "metrics": {
+        "fg_width": 796,
+        "fg_height": 890,
+        "fg_max_side": 890,
+        "fg_min_side": 796,
+        "upscale_ratio": 1.0,
+        "sharpness": 18.637,
+        "fg_mean_luma": 157.44,
+        "fg_luma_std": 68.12,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.05,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+      "source_title_sha256": "4c6a1686e61d416d0f305d50fa93134a2efa9664ecfd528735effd92c9aac4fe",
+      "reviewed_at": 1797079086.476412
+    },
+    {
+      "generation_attempts": {
+        "acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Truthfully presents the functional rear details of the planer, including the dust collection port, cooling fan, and outfeed bed, fulfilling the requested role.",
+          "Shows the complete, intact product with accurate silver aluminum finish and grey components matching the reference.",
+          "Clean cutout with sharp edges, no trapped white pockets, halos, or floor smudges on the inspection backdrop.",
+          "Distinct rear-perspective angle compared to the earlier accepted front-view frame."
+        ]
+      },
+      "rejected_images": [
+        "c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1"
+      ],
+      "rejected_sources": [
+        "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220"
+      ],
+      "feedback": "Show the documented use or result; if unsupported, show a truthful functional detail. Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02.png",
+      "source_sha256": "acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Scfb4eb61d4ef49afb1c1d4a834d892f2x.jpg",
+      "original_sha256": "5c88d3be57bac8ad9a6c5b25cfef8abb51c3e78a43ba7af7a02563ee34f64da4",
+      "output_file": "application-2eafbed32f010e5d5268bdc508973ba1bdda68fcdfe1610c529927ef3863183a.webp",
+      "image_sha256": "2eafbed32f010e5d5268bdc508973ba1bdda68fcdfe1610c529927ef3863183a",
+      "metrics": {
+        "fg_width": 812,
+        "fg_height": 890,
+        "fg_max_side": 890,
+        "fg_min_side": 812,
+        "upscale_ratio": 1.0,
+        "sharpness": 16.958,
+        "fg_mean_luma": 167.51,
+        "fg_luma_std": 50.68,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.045,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Truthfully presents the functional rear details of the planer, including the dust collection port, cooling fan, and outfeed bed, fulfilling the requested role.",
+          "Shows the complete, intact product with accurate silver aluminum finish and grey components matching the reference.",
+          "Clean cutout with sharp edges, no trapped white pockets, halos, or floor smudges on the inspection backdrop.",
+          "Distinct rear-perspective angle compared to the earlier accepted front-view frame."
+        ]
+      },
+      "prior_image_sha256": [
+        "ed44477df718eaec9da1af3f2b72b4005fe8c9944a854c67dabc6abedd3d9e11"
+      ],
+      "identity_source_sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+      "source_title_sha256": "4c6a1686e61d416d0f305d50fa93134a2efa9664ecfd528735effd92c9aac4fe",
+      "reviewed_at": 1797079235.10352
+    },
+    {
+      "generation_attempts": {},
+      "pending": {
+        "source_file": "reference-f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220.png",
+        "source_sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+        "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S372e80facdea4f59b22fb38bc352d00av.jpg",
+        "original_sha256": "dffdfcff03f95016c9cca7f5eac26419d8ab36fed95f2183e053b87a02e0f8c8",
+        "output_file": "result-c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1.webp",
+        "image_sha256": "c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1",
+        "metrics": {
+          "fg_width": 844,
+          "fg_height": 1040,
+          "fg_max_side": 1040,
+          "fg_min_side": 844,
+          "upscale_ratio": 0.856,
+          "sharpness": 13.423,
+          "fg_mean_luma": 148.85,
+          "fg_luma_std": 53.25,
+          "max_border_clip": 0.0,
+          "clipped_edges": 0,
+          "halo_fringe_ratio": 0.049,
+          "reasons": []
+        },
+        "generated": false
+      }
+    }
+  ],
+  "created_at": 1797078847.399681,
+  "deferrals": 0,
+  "lease_owner": "23c3316276004b18948ca7294388106e",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797165249.1532452,
+  "source_version": "a103ebf18e394a60e2ad3fd0988e87a2962bdc6bd64ab1d44435dccff347962f",
+  "effort_versions": {
+    "a103ebf18e394a60e2ad3fd0988e87a2962bdc6bd64ab1d44435dccff347962f": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+            "at": 1797078857.0817668,
+            "code": "pending_review",
+            "image_sha256": "c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1"
+          },
+          {
+            "source_sha256": "60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008",
+            "at": 1797078953.9896915,
+            "code": "pending_review",
+            "image_sha256": "ed44477df718eaec9da1af3f2b72b4005fe8c9944a854c67dabc6abedd3d9e11"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+            "at": 1797079086.6096632,
+            "code": "pending_review",
+            "image_sha256": "c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1"
+          },
+          {
+            "source_sha256": "acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02",
+            "at": 1797079153.2173216,
+            "code": "pending_review",
+            "image_sha256": "2eafbed32f010e5d5268bdc508973ba1bdda68fcdfe1610c529927ef3863183a"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 1,
+        "events": [
+          {
+            "source_sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+            "at": 1797079235.2467363,
+            "code": "pending_review",
+            "image_sha256": "c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      }
+    ]
+  },
+  "review_attempts": {
+    "c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1": {
+      "opportunities": 2,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Opaque white studio background remains trapped inside the frame opening of the planer"
+        ],
+        "reasons": [
+          "Cutout error: the white background was not removed from the internal opening of the machine frame.",
+          "Does not fulfill the requested application role as it is an isolated product shot with no workpiece, setup, or demonstrated operation."
+        ]
+      }
+    },
+    "ed44477df718eaec9da1af3f2b72b4005fe8c9944a854c67dabc6abedd3d9e11": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": []
+      }
+    },
+    "2eafbed32f010e5d5268bdc508973ba1bdda68fcdfe1610c529927ef3863183a": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "Truthfully presents the functional rear details of the planer, including the dust collection port, cooling fan, and outfeed bed, fulfilling the requested role.",
+          "Shows the complete, intact product with accurate silver aluminum finish and grey components matching the reference.",
+          "Clean cutout with sharp edges, no trapped white pockets, halos, or floor smudges on the inspection backdrop.",
+          "Distinct rear-perspective angle compared to the earlier accepted front-view frame."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S372e80facdea4f59b22fb38bc352d00av.jpg",
+    "file": "reference-f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220.png",
+    "sha256": "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220",
+    "original_sha256": "dffdfcff03f95016c9cca7f5eac26419d8ab36fed95f2183e053b87a02e0f8c8"
+  },
+  "gallery_plan": {
+    "source_version": "a103ebf18e394a60e2ad3fd0988e87a2962bdc6bd64ab1d44435dccff347962f",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Compact benchtop thickness planer with silver aluminum extrusion body, grey plastic side belt guard, top adjustment knob, front power switch plate, and rear dust collection port.",
+    "cutout_risks": "Silver aluminum body blends with light backgrounds; fine screw details and cooling fan mesh require precise edge masking.",
+    "role_prompts": {
+      "hero": "Professional studio product photo of a compact benchtop thickness planer with silver aluminum body, grey side belt guard, and adjustment knob on a clean seamless white background, crisp lighting.",
+      "application": "Professional action photo of the benchtop thickness planer operating in a clean modern workshop, planing a piece of hardwood smoothly, bright studio lighting, commercial product photography.",
+      "result": "High-end commercial photography showcasing the precision-planed smooth wooden board resting beside the compact aluminum benchtop thickness planer on a neat workbench, sharp details."
+    },
+    "by_sha": {
+      "f29bab218360503837d881a88a758e7f83995afe01d5cc34157ba280a750c220": {
+        "score": 9.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clean front-right angle studio shot of the planer with no text overlays."
+      },
+      "a7508d7d1d6ae6f1671c216d7dc2671d680a2fd368a296aca660c9171fdef098": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains red dimension lines and blue text overlays."
+      },
+      "2734acdbdafbccd1bb5f2086a9b132fa57137015decc26c043dbed4bf13ec8a0": {
+        "score": 2.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Contains dimension line and text overlay."
+      },
+      "60df94615cccf13bf1422927bad52193d24115ddc85f8343c64ef24df9496008": {
+        "score": 8.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear top-rear perspective showing the dust collection port and adjustment knob."
+      },
+      "acb6b83de045b705123f5c897f0ad6ee7d244f2fd3f4f5d95a3332289e9a9e02": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Rear angle view showing cooling fan grill and dust port clearly."
+      },
+      "b8519bece9be54824c7486d905df1aa3a27ee2640838589a1a5a8bee3a79d2d4": {
+        "score": 7.0,
+        "background_type": "white_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Duplicate rear angle view, unnecessary given other clean shots."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "a103ebf18e394a60e2ad3fd0988e87a2962bdc6bd64ab1d44435dccff347962f",
+    "details": {
+      "role": "result",
+      "failed_checks": [],
+      "reasons": [],
+      "review_opportunities": 2,
+      "image_sha256": "c4f21d8ffd7bb7bc6013b387f5e225f3eae812a4ba2b5b2d0c1c5c0e8c1980a1"
+    },
+    "at": 1797079238.8443353
+  }
+}
