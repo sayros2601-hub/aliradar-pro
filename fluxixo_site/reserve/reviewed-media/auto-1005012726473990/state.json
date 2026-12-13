@@ -1,0 +1,421 @@
+{
+  "input_key": "0dbd0d712cb9c40cb2eac687f32966c54dff05a03a3e1e12e3aa68bf68dd5331",
+  "product_id": "1005012726473990",
+  "id": "auto-1005012726473990",
+  "source_title_sha256": "88fc8d6ed2d13c24517b9d223b7ed0f052a08d40f71ab79c6dd0b60c32100d20",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S642af7c58dad4d5fb1e7480162b930eee.jpg",
+      "file": "reference-2bb726ceeb3141dac077c4b77c68bb30ef53e5f89e59aa93157756d9f83823a1.png",
+      "sha256": "2bb726ceeb3141dac077c4b77c68bb30ef53e5f89e59aa93157756d9f83823a1",
+      "original_sha256": "82dd2fb136ddec0cde792f3a85cd1c4d5f7841a4e0ada6c41d0565d19c41b6fc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S73b2b7cde15a48edac819c79a42503a2U.jpg",
+      "file": "reference-69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909.png",
+      "sha256": "69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909",
+      "original_sha256": "dc8460acf89f1ef041e13222429b9aa28b7c2e97871f0866177c248b84165c1f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S51164b2290e446f1bea06a101e50401bv.jpg",
+      "file": "reference-efd9a2d50dee4735a405642c4ab4d7987d38afa5c3406b7258061247929b48c2.png",
+      "sha256": "efd9a2d50dee4735a405642c4ab4d7987d38afa5c3406b7258061247929b48c2",
+      "original_sha256": "ba729dcea53fde8fbea6fc1d7c9880381b616aab04e11201de85cedf125e5828"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6ec93860f84e48c3b45385e38c5d76c5H.jpg",
+      "file": "reference-09714ce1f23a308c796bb4dede27dd5de7a47d5917e3b16253fba54dc11cec17.png",
+      "sha256": "09714ce1f23a308c796bb4dede27dd5de7a47d5917e3b16253fba54dc11cec17",
+      "original_sha256": "19d7e99c0c022b4292b7d5e9272b5bbe0373bab584e835a8398d744e81bd1b82"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S07c76244cf964a3082ec7e6d2952b543f.jpg",
+      "file": "reference-f3fb3a8eaea01f3da17906cbe9eaeb9221cc95b1ffda1403c57da43cde7c9946.png",
+      "sha256": "f3fb3a8eaea01f3da17906cbe9eaeb9221cc95b1ffda1403c57da43cde7c9946",
+      "original_sha256": "07f0e000873266b393fe521135258205123adc6c355301cdcfcf3685d3eec45f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S10eabc4cadbe4f969e3e18929dd97cbb8.jpg",
+      "file": "reference-52ad50d6904d294bfa96f62399044814727c2b528ee5287cc8ae250605b9a554.png",
+      "sha256": "52ad50d6904d294bfa96f62399044814727c2b528ee5287cc8ae250605b9a554",
+      "original_sha256": "deb29956f7318eb76770c01bdd99114b986e2e536cf76bba39e288ac3a431232"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S642af7c58dad4d5fb1e7480162b930eee.jpg",
+      "file": "reference-2bb726ceeb3141dac077c4b77c68bb30ef53e5f89e59aa93157756d9f83823a1.png",
+      "sha256": "2bb726ceeb3141dac077c4b77c68bb30ef53e5f89e59aa93157756d9f83823a1",
+      "original_sha256": "82dd2fb136ddec0cde792f3a85cd1c4d5f7841a4e0ada6c41d0565d19c41b6fc",
+      "material_sha256": "b9c96f22a11a323091d83a0d4698d4dabe61f42ea48e9e9dddde4b00c4d2acab"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S73b2b7cde15a48edac819c79a42503a2U.jpg",
+      "file": "reference-69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909.png",
+      "sha256": "69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909",
+      "original_sha256": "dc8460acf89f1ef041e13222429b9aa28b7c2e97871f0866177c248b84165c1f",
+      "material_sha256": "e29555c69925e52510422b0bbdffaa5528140f58fe160a388a68701827d18d18"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S51164b2290e446f1bea06a101e50401bv.jpg",
+      "file": "reference-efd9a2d50dee4735a405642c4ab4d7987d38afa5c3406b7258061247929b48c2.png",
+      "sha256": "efd9a2d50dee4735a405642c4ab4d7987d38afa5c3406b7258061247929b48c2",
+      "original_sha256": "ba729dcea53fde8fbea6fc1d7c9880381b616aab04e11201de85cedf125e5828",
+      "material_sha256": "1f8c25bdfc6960161473eb88908396321af107067cbdb395755b394e6f68fa7b"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6ec93860f84e48c3b45385e38c5d76c5H.jpg",
+      "file": "reference-09714ce1f23a308c796bb4dede27dd5de7a47d5917e3b16253fba54dc11cec17.png",
+      "sha256": "09714ce1f23a308c796bb4dede27dd5de7a47d5917e3b16253fba54dc11cec17",
+      "original_sha256": "19d7e99c0c022b4292b7d5e9272b5bbe0373bab584e835a8398d744e81bd1b82",
+      "material_sha256": "ea1814ec9c7fc383e58e2ce22f78c65187c99b7fa259ac9832008185b760a0e7"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S07c76244cf964a3082ec7e6d2952b543f.jpg",
+      "file": "reference-f3fb3a8eaea01f3da17906cbe9eaeb9221cc95b1ffda1403c57da43cde7c9946.png",
+      "sha256": "f3fb3a8eaea01f3da17906cbe9eaeb9221cc95b1ffda1403c57da43cde7c9946",
+      "original_sha256": "07f0e000873266b393fe521135258205123adc6c355301cdcfcf3685d3eec45f",
+      "material_sha256": "38c299d9e1ca1ffc8755dd5d30d808b20ac5e1643adb7760ffc958e7b81167f3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S10eabc4cadbe4f969e3e18929dd97cbb8.jpg",
+      "file": "reference-52ad50d6904d294bfa96f62399044814727c2b528ee5287cc8ae250605b9a554.png",
+      "sha256": "52ad50d6904d294bfa96f62399044814727c2b528ee5287cc8ae250605b9a554",
+      "original_sha256": "deb29956f7318eb76770c01bdd99114b986e2e536cf76bba39e288ac3a431232",
+      "material_sha256": "5d208d7b5c13dff18aeed534a3c288c3db7c0d1794e10dbaae1a390b1a5c5d45"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909": 1
+      },
+      "last_assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product correctly matches the requested pet bath dryer variant with a cat inside.",
+          "Image 3 is cleanly isolated on the inspection backdrop without cutout flaws, halos, or trapped background artifacts.",
+          "The presentation and perspective are distinct from the reference frame."
+        ]
+      },
+      "rejected_images": [
+        "97c31cb4d7e40bc18f19a570bfdd5166b31eb5bdd880780bc5d5b2e69f1bfaed"
+      ],
+      "rejected_sources": [
+        "52ad50d6904d294bfa96f62399044814727c2b528ee5287cc8ae250605b9a554"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts.",
+      "source_file": "reference-69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909.png",
+      "source_sha256": "69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909",
+      "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S73b2b7cde15a48edac819c79a42503a2U.jpg",
+      "original_sha256": "dc8460acf89f1ef041e13222429b9aa28b7c2e97871f0866177c248b84165c1f",
+      "output_file": "hero-80820584be1504bf2eebd93b97b5230489f96001eb36a360beef283293ae61f6.webp",
+      "image_sha256": "80820584be1504bf2eebd93b97b5230489f96001eb36a360beef283293ae61f6",
+      "metrics": {
+        "fg_width": 890,
+        "fg_height": 846,
+        "fg_max_side": 890,
+        "fg_min_side": 846,
+        "upscale_ratio": 1.0,
+        "sharpness": 12.362,
+        "fg_mean_luma": 170.86,
+        "fg_luma_std": 53.13,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.044,
+        "reasons": []
+      },
+      "generated": true,
+      "policy": "fluxixo-reference-review-v2",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product correctly matches the requested pet bath dryer variant with a cat inside.",
+          "Image 3 is cleanly isolated on the inspection backdrop without cutout flaws, halos, or trapped background artifacts.",
+          "The presentation and perspective are distinct from the reference frame."
+        ]
+      },
+      "prior_image_sha256": [],
+      "identity_source_sha256": "2bb726ceeb3141dac077c4b77c68bb30ef53e5f89e59aa93157756d9f83823a1",
+      "source_title_sha256": "88fc8d6ed2d13c24517b9d223b7ed0f052a08d40f71ab79c6dd0b60c32100d20",
+      "reviewed_at": 1797169058.45288
+    },
+    {
+      "generation_attempts": {
+        "09714ce1f23a308c796bb4dede27dd5de7a47d5917e3b16253fba54dc11cec17": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout along the top edge"
+        ],
+        "reasons": [
+          "Image 3 has a visibly broken, jagged cutout defect along the top edge of the product."
+        ]
+      },
+      "rejected_images": [
+        "f897e7fbc289ee609a5b713c11fe572d38395e91081d55c713f77c9b5a6022d2",
+        "ea1846bf9e05f9c3d34bfe132cbc58eb95e9f499e26d996aebbc3ffe7d0327cc"
+      ],
+      "rejected_sources": [
+        "09714ce1f23a308c796bb4dede27dd5de7a47d5917e3b16253fba54dc11cec17",
+        "efd9a2d50dee4735a405642c4ab4d7987d38afa5c3406b7258061247929b48c2"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts."
+    },
+    {}
+  ],
+  "created_at": 1797168915.2881396,
+  "deferrals": 0,
+  "lease_owner": "99b5403df4f648ec896c07e87990f382",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797255317.8594048,
+  "source_version": "be854ddf512500d8902ce8b3b5c41afd5b9d847c85fe14072de3f0acab9c3d21",
+  "effort_versions": {
+    "be854ddf512500d8902ce8b3b5c41afd5b9d847c85fe14072de3f0acab9c3d21": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "52ad50d6904d294bfa96f62399044814727c2b528ee5287cc8ae250605b9a554",
+            "at": 1797168926.8801239,
+            "code": "pending_review",
+            "image_sha256": "97c31cb4d7e40bc18f19a570bfdd5166b31eb5bdd880780bc5d5b2e69f1bfaed"
+          },
+          {
+            "source_sha256": "69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909",
+            "at": 1797169043.455733,
+            "code": "pending_review",
+            "image_sha256": "80820584be1504bf2eebd93b97b5230489f96001eb36a360beef283293ae61f6"
+          }
+        ],
+        "last_code": "materialization_interrupted"
+      },
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "efd9a2d50dee4735a405642c4ab4d7987d38afa5c3406b7258061247929b48c2",
+            "at": 1797169058.6186032,
+            "code": "pending_review",
+            "image_sha256": "f897e7fbc289ee609a5b713c11fe572d38395e91081d55c713f77c9b5a6022d2"
+          },
+          {
+            "source_sha256": "09714ce1f23a308c796bb4dede27dd5de7a47d5917e3b16253fba54dc11cec17",
+            "at": 1797169068.613746,
+            "code": "pending_review",
+            "image_sha256": "ea1846bf9e05f9c3d34bfe132cbc58eb95e9f499e26d996aebbc3ffe7d0327cc"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "97c31cb4d7e40bc18f19a570bfdd5166b31eb5bdd880780bc5d5b2e69f1bfaed": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with missing top frame section and mangled door transparency"
+        ],
+        "reasons": [
+          "Image 3 reveals a severely broken cutout with a missing section at the top frame and incorrect transparency/fragments on the door."
+        ]
+      }
+    },
+    "80820584be1504bf2eebd93b97b5230489f96001eb36a360beef283293ae61f6": {
+      "opportunities": 1,
+      "last_code": "accepted",
+      "assessment": {
+        "accepted": true,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [],
+        "reasons": [
+          "The product correctly matches the requested pet bath dryer variant with a cat inside.",
+          "Image 3 is cleanly isolated on the inspection backdrop without cutout flaws, halos, or trapped background artifacts.",
+          "The presentation and perspective are distinct from the reference frame."
+        ]
+      }
+    },
+    "f897e7fbc289ee609a5b713c11fe572d38395e91081d55c713f77c9b5a6022d2": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "dirty grey studio floor shadow smudges remain attached below the base and woman"
+        ],
+        "reasons": [
+          "Original floor shadow and surface shading from the source image remain attached below the product base and the woman against the pastel blue inspection backdrop."
+        ]
+      }
+    },
+    "ea1846bf9e05f9c3d34bfe132cbc58eb95e9f499e26d996aebbc3ffe7d0327cc": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout along the top edge"
+        ],
+        "reasons": [
+          "Image 3 has a visibly broken, jagged cutout defect along the top edge of the product."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S642af7c58dad4d5fb1e7480162b930eee.jpg",
+    "file": "reference-2bb726ceeb3141dac077c4b77c68bb30ef53e5f89e59aa93157756d9f83823a1.png",
+    "sha256": "2bb726ceeb3141dac077c4b77c68bb30ef53e5f89e59aa93157756d9f83823a1",
+    "original_sha256": "82dd2fb136ddec0cde792f3a85cd1c4d5f7841a4e0ada6c41d0565d19c41b6fc"
+  },
+  "gallery_plan": {
+    "source_version": "be854ddf512500d8902ce8b3b5c41afd5b9d847c85fe14072de3f0acab9c3d21",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "Cube-shaped white/cream pet drying chamber with rounded corners, clear transparent front door, internal ventilation grilles, and top control panel.",
+    "cutout_risks": "White plastic housing against white backgrounds risks edge loss; transparent acrylic door causes reflections and background bleed.",
+    "role_prompts": {
+      "hero": "Studio product shot of a modern white and cream pet drying chamber with rounded corners and a clear transparent front door, clean white background, professional lighting.",
+      "application": "A cute fluffy cat resting comfortably inside a sleek white pet drying chamber on a minimalist wooden surface, soft indoor lighting, photorealistic product photography.",
+      "result": "A pristine white pet drying machine placed in a bright, modern living room, highlighting its sleek cube design and transparent door, commercial product photo."
+    },
+    "by_sha": {
+      "2bb726ceeb3141dac077c4b77c68bb30ef53e5f89e59aa93157756d9f83823a1": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel collage with heavy Chinese text overlays."
+      },
+      "69c1163de340ede61fc2d76ad44ac0ad84b953acd511bf5614bd2057ab453909": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Clear view of pet drying chamber with cat inside, minor text watermark."
+      },
+      "efd9a2d50dee4735a405642c4ab4d7987d38afa5c3406b7258061247929b48c2": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Lifestyle context showing user interacting with the pet drying chamber."
+      },
+      "09714ce1f23a308c796bb4dede27dd5de7a47d5917e3b16253fba54dc11cec17": {
+        "score": 5.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Product shot with airflow graphics and cat inside."
+      },
+      "f3fb3a8eaea01f3da17906cbe9eaeb9221cc95b1ffda1403c57da43cde7c9946": {
+        "score": 5.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Clean product showcase angle with promotional badges."
+      },
+      "52ad50d6904d294bfa96f62399044814727c2b528ee5287cc8ae250605b9a554": {
+        "score": 7.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "High-quality isolated-style product view of the pet drying box."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "be854ddf512500d8902ce8b3b5c41afd5b9d847c85fe14072de3f0acab9c3d21",
+    "details": {
+      "role": "application",
+      "failed_checks": [
+        "quality"
+      ],
+      "reasons": [
+        "Image 3 has a visibly broken, jagged cutout defect along the top edge of the product."
+      ],
+      "materializations": 2
+    },
+    "at": 1797169082.3237138
+  }
+}
