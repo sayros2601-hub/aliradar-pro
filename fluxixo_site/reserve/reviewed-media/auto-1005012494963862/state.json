@@ -12,11 +12,19 @@
   ],
   "created_at": 1797087876.6885333,
   "deferrals": 1,
-  "lease_owner": "75ab915f1c2d4bab8d392f2b59e37ddf",
+  "lease_owner": "cb5e5988d94d402eb962e5973949e731",
   "lease_until": 0,
-  "status": "waiting",
-  "next_attempt": 1797091483.4199173,
+  "status": "stopped",
+  "next_attempt": 0,
   "source_refresh_after": 1797174283.4193797,
-  "preparation_failures": 1,
-  "reason": "source_unavailable"
+  "preparation_failures": 2,
+  "reason": "source_unavailable",
+  "terminal": {
+    "code": "source_unavailable",
+    "source_version": "9e3a8cba49b3697abedf965f2bbc4937514c05878e07464f2e514606a1db1292",
+    "details": {
+      "preparation_failures": 2
+    },
+    "at": 1797161590.6813524
+  }
 }

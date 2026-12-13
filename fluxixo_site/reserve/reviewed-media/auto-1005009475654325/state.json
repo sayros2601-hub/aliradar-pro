@@ -1,0 +1,207 @@
+{
+  "input_key": "2162761997a2ce68c4cee2e9ae1aa29632ee93cb504f8794015b866b42987e08",
+  "product_id": "1005009475654325",
+  "id": "auto-1005009475654325",
+  "source_title_sha256": "46e94f653278a48949ba8b6c69664d324e51f84f7a2f63f4cc7ab8425f62d385",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S580adbb5517a47a49b50051e9776217cS.jpg",
+      "file": "reference-2442dbae181977abc38a93ea838efd41f9ffb2088d74b1a6972de6933c01907f.png",
+      "sha256": "2442dbae181977abc38a93ea838efd41f9ffb2088d74b1a6972de6933c01907f",
+      "original_sha256": "a765651ebcaf06abec1a919bb84abd80d2404b888867e3a71e87b5a43c4a57b9"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S745c349ed0ad47068f43cb1c303d3a2fg.jpg",
+      "file": "reference-f0afc3a07171f61f5a9edaf7b6d84041a3e1579e2c8cb156ddd32f395c06b952.png",
+      "sha256": "f0afc3a07171f61f5a9edaf7b6d84041a3e1579e2c8cb156ddd32f395c06b952",
+      "original_sha256": "3abb3ccb514c24e25e9f8b9d9b6a45a17a291c45c066114e36eb511e0c8dfe3c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbe8a16bc8aa54a67a541e5b37ed363b8Y.jpg",
+      "file": "reference-0feff851a328cab4417a1b078e78257240bed63c5e3f0c2d14972440b4117c12.png",
+      "sha256": "0feff851a328cab4417a1b078e78257240bed63c5e3f0c2d14972440b4117c12",
+      "original_sha256": "7ba48f3f8e7efd80961ac63d5f1b69aa7de45ef78b7524530c8612bc52bfc607"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5bc202746b0a4ebd9ecb4caa46c57becQ.jpg",
+      "file": "reference-45f190282765f5ad5701aaaf80a9cee41a9e8876b09f9e239816edef8d678610.png",
+      "sha256": "45f190282765f5ad5701aaaf80a9cee41a9e8876b09f9e239816edef8d678610",
+      "original_sha256": "fd78e1e53a32d26bbc8af68ed889ffd9ad39cadb760ef851114d22fb596d171f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S845dd80b8dd149fda6d815c8b7a9f8008.jpg",
+      "file": "reference-484f14b8d30f3902d55e4d8f1ff1e5bef6258613d2d2904c01ca45171f189b15.png",
+      "sha256": "484f14b8d30f3902d55e4d8f1ff1e5bef6258613d2d2904c01ca45171f189b15",
+      "original_sha256": "c3d522c15e06c32cc8dbd5ceafe9e2843e57f9f1a8a78e3f17965b80c70188c3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S543f27756f544a09824d8645934962daE.png",
+      "file": "reference-6076d8b6ae3a7bf82d3e15ec034d22f730c5b7627823a9d6faed1489b2589b67.png",
+      "sha256": "6076d8b6ae3a7bf82d3e15ec034d22f730c5b7627823a9d6faed1489b2589b67",
+      "original_sha256": "8d274f6310e8df3dba88b9cefc7eda48bdda0a9efcf403f916c83a7fd9a5f6d6"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S580adbb5517a47a49b50051e9776217cS.jpg",
+      "file": "reference-2442dbae181977abc38a93ea838efd41f9ffb2088d74b1a6972de6933c01907f.png",
+      "sha256": "2442dbae181977abc38a93ea838efd41f9ffb2088d74b1a6972de6933c01907f",
+      "original_sha256": "a765651ebcaf06abec1a919bb84abd80d2404b888867e3a71e87b5a43c4a57b9",
+      "material_sha256": "7593954916971d6155625b38b1ba61fb29c0cfb22522bd18136b38482982d2ce"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S745c349ed0ad47068f43cb1c303d3a2fg.jpg",
+      "file": "reference-f0afc3a07171f61f5a9edaf7b6d84041a3e1579e2c8cb156ddd32f395c06b952.png",
+      "sha256": "f0afc3a07171f61f5a9edaf7b6d84041a3e1579e2c8cb156ddd32f395c06b952",
+      "original_sha256": "3abb3ccb514c24e25e9f8b9d9b6a45a17a291c45c066114e36eb511e0c8dfe3c",
+      "material_sha256": "db3707f79b5954a025cb65a4d5b4a53ba5f91608a27069b33d79bfd5faebcacd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbe8a16bc8aa54a67a541e5b37ed363b8Y.jpg",
+      "file": "reference-0feff851a328cab4417a1b078e78257240bed63c5e3f0c2d14972440b4117c12.png",
+      "sha256": "0feff851a328cab4417a1b078e78257240bed63c5e3f0c2d14972440b4117c12",
+      "original_sha256": "7ba48f3f8e7efd80961ac63d5f1b69aa7de45ef78b7524530c8612bc52bfc607",
+      "material_sha256": "e5ff3fcd72f63aaadd099d858660bc7034fccef4b38347be278930db0266659a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5bc202746b0a4ebd9ecb4caa46c57becQ.jpg",
+      "file": "reference-45f190282765f5ad5701aaaf80a9cee41a9e8876b09f9e239816edef8d678610.png",
+      "sha256": "45f190282765f5ad5701aaaf80a9cee41a9e8876b09f9e239816edef8d678610",
+      "original_sha256": "fd78e1e53a32d26bbc8af68ed889ffd9ad39cadb760ef851114d22fb596d171f",
+      "material_sha256": "5bc86e5c91efcdb83779514115f67be96ec95ef3e336bf8f7f405f1dfd7cdadd"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S845dd80b8dd149fda6d815c8b7a9f8008.jpg",
+      "file": "reference-484f14b8d30f3902d55e4d8f1ff1e5bef6258613d2d2904c01ca45171f189b15.png",
+      "sha256": "484f14b8d30f3902d55e4d8f1ff1e5bef6258613d2d2904c01ca45171f189b15",
+      "original_sha256": "c3d522c15e06c32cc8dbd5ceafe9e2843e57f9f1a8a78e3f17965b80c70188c3",
+      "material_sha256": "976de04850fa38c323b68433467c20a8c16e3ae0423dfeee109d5b3fd63f6b2c"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S543f27756f544a09824d8645934962daE.png",
+      "file": "reference-6076d8b6ae3a7bf82d3e15ec034d22f730c5b7627823a9d6faed1489b2589b67.png",
+      "sha256": "6076d8b6ae3a7bf82d3e15ec034d22f730c5b7627823a9d6faed1489b2589b67",
+      "original_sha256": "8d274f6310e8df3dba88b9cefc7eda48bdda0a9efcf403f916c83a7fd9a5f6d6",
+      "material_sha256": "e1bfc6ff9a8509e4fae56b5039b961702d207cc821c3e77b28fc518db4528f80"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1797161638.754681,
+  "deferrals": 0,
+  "lease_owner": "26fa03ac25c9445b8aa2976cfa3ce79b",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797248039.9482553,
+  "source_version": "78d828b024b6b9dc9f6b8b1aa8bba5d842c530d29945fad9bb95d7bab91feaa1",
+  "effort_versions": {
+    "78d828b024b6b9dc9f6b8b1aa8bba5d842c530d29945fad9bb95d7bab91feaa1": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S580adbb5517a47a49b50051e9776217cS.jpg",
+    "file": "reference-2442dbae181977abc38a93ea838efd41f9ffb2088d74b1a6972de6933c01907f.png",
+    "sha256": "2442dbae181977abc38a93ea838efd41f9ffb2088d74b1a6972de6933c01907f",
+    "original_sha256": "a765651ebcaf06abec1a919bb84abd80d2404b888867e3a71e87b5a43c4a57b9"
+  },
+  "gallery_plan": {
+    "source_version": "78d828b024b6b9dc9f6b8b1aa8bba5d842c530d29945fad9bb95d7bab91feaa1",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "K-SKIN 2-in-1 nano steam hair straightener and styling comb, white rectangular main housing with black comb teeth panel, 7 steam holes, 3 silver control buttons, and removable water tank window.",
+    "cutout_risks": "White plastic housing against white studio backgrounds may blend; delicate black comb teeth and dangling power cord require precise masking.",
+    "role_prompts": {
+      "hero": "A professional studio product shot of the complete white and black 2-in-1 steam hair straightener upright on a clean neutral grey backdrop, soft studio lighting, showcasing the full body, comb teeth, and control buttons.",
+      "application": "A professional studio lifestyle shot of the complete white and black steam hair straightener being held by a hand styling silky hair on a clean minimalist neutral background, highlighting the steam function and comb.",
+      "result": "A professional studio product result shot showing the complete white and black steam hair straightener resting next to a sleek arrangement of smooth, glossy straight hair tresses on a clean studio surface."
+    },
+    "by_sha": {
+      "2442dbae181977abc38a93ea838efd41f9ffb2088d74b1a6972de6933c01907f": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional collage combining model and product views; not a clean studio shot."
+      },
+      "f0afc3a07171f61f5a9edaf7b6d84041a3e1579e2c8cb156ddd32f395c06b952": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Product render with promotional English text overlay and decorative element."
+      },
+      "0feff851a328cab4417a1b078e78257240bed63c5e3f0c2d14972440b4117c12": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle photo featuring heavy marketing text overlays and graphics."
+      },
+      "45f190282765f5ad5701aaaf80a9cee41a9e8876b09f9e239816edef8d678610": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up promotional shot with feature callout text and graphic frame."
+      },
+      "484f14b8d30f3902d55e4d8f1ff1e5bef6258613d2d2904c01ca45171f189b15": {
+        "score": 2.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Lifestyle image cluttered with temperature spec text overlays."
+      },
+      "6076d8b6ae3a7bf82d3e15ec034d22f730c5b7627823a9d6faed1489b2589b67": {
+        "score": 1.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": false,
+        "best_role": "reject",
+        "reason": "Different color variant (maroon) compared to the primary white reference variant."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "78d828b024b6b9dc9f6b8b1aa8bba5d842c530d29945fad9bb95d7bab91feaa1",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Promotional collage combining model and product views; not a clean studio shot.",
+        "Product render with promotional English text overlay and decorative element.",
+        "Lifestyle photo featuring heavy marketing text overlays and graphics.",
+        "Close-up promotional shot with feature callout text and graphic frame.",
+        "Lifestyle image cluttered with temperature spec text overlays."
+      ]
+    },
+    "at": 1797161648.7269745
+  }
+}
