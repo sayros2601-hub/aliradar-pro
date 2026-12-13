@@ -1,0 +1,292 @@
+{
+  "input_key": "acf72e5f637d33db4e8881c9922eee08f052872a4393ef8c5d469da8014d4531",
+  "product_id": "1005013053912607",
+  "id": "auto-1005013053912607",
+  "source_title_sha256": "d0ce1d67b3b68c88b71e7d5013121c57b2c1e8a3dea89643b170336c6d0d32c7",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5ddca653cb14499e850d5ad60d7ee8f35.jpg",
+      "file": "reference-87024580c947d3ac3afb037bb929130ba020580ff64bece2e7270ebf084ce258.png",
+      "sha256": "87024580c947d3ac3afb037bb929130ba020580ff64bece2e7270ebf084ce258",
+      "original_sha256": "616cdd507233a2b78247cc7cc268f0811c2e4a8d5eb7c9e36fe61ba203774dad"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sda398d0365774290b1c6b7f090c640a84.jpg",
+      "file": "reference-4c2d10a041b888ce9fc1af6e95918a641931d6686d51f3e57bf5a443029c7d64.png",
+      "sha256": "4c2d10a041b888ce9fc1af6e95918a641931d6686d51f3e57bf5a443029c7d64",
+      "original_sha256": "4ba6428e2c7be7185750d07e912f57deee3439838c3c94adb151947b464ea45e"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sddda43c2847a4f8e9da350926652428dt.jpg",
+      "file": "reference-7f5bed82d19d14e2ec160dec2ce1d3207dbc5270d5659df2c2bb157420b7ab88.png",
+      "sha256": "7f5bed82d19d14e2ec160dec2ce1d3207dbc5270d5659df2c2bb157420b7ab88",
+      "original_sha256": "87976fcc0ad895c601d3b48104450df23a817e6963e65f4600d04d2ffb38ed1f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S783ddbf7568e4b2c8451e61ed2dde893x.jpg",
+      "file": "reference-e8842f0ee32e3f94cdfe49178c494ca2eb503a1f6922ef11a66506a54fbed0f7.png",
+      "sha256": "e8842f0ee32e3f94cdfe49178c494ca2eb503a1f6922ef11a66506a54fbed0f7",
+      "original_sha256": "f8be923fe6739591b315cd23de8e9b3dd0c9a5cd42aa3bc134e34c0232b02cb6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3130b5f518384963b5d40646f0926841U.jpg",
+      "file": "reference-611b8b8b2077760257d5b29af3091eb95787bbad67d4f0f853a9b5a4441966cd.png",
+      "sha256": "611b8b8b2077760257d5b29af3091eb95787bbad67d4f0f853a9b5a4441966cd",
+      "original_sha256": "60899d0020a70e5a778d6740369bc2f88b9856d723e3fa7e22fe219f64002eb4"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5e57a4a340c84d68ae25d7d2622454f5Z.jpg",
+      "file": "reference-de3034757e37535979730d5cbfe73c43ad6ea105153e1c4911762bfcb6102ab9.png",
+      "sha256": "de3034757e37535979730d5cbfe73c43ad6ea105153e1c4911762bfcb6102ab9",
+      "original_sha256": "685e07a899277f019279d0240ee97493d89e9ad69059380ee3c8d03c11e9e162"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5ddca653cb14499e850d5ad60d7ee8f35.jpg",
+      "file": "reference-87024580c947d3ac3afb037bb929130ba020580ff64bece2e7270ebf084ce258.png",
+      "sha256": "87024580c947d3ac3afb037bb929130ba020580ff64bece2e7270ebf084ce258",
+      "original_sha256": "616cdd507233a2b78247cc7cc268f0811c2e4a8d5eb7c9e36fe61ba203774dad",
+      "material_sha256": "761774a48ecdd19831574993f6f113ae5a6c1b60a75c37453c13c162d6922a5f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sda398d0365774290b1c6b7f090c640a84.jpg",
+      "file": "reference-4c2d10a041b888ce9fc1af6e95918a641931d6686d51f3e57bf5a443029c7d64.png",
+      "sha256": "4c2d10a041b888ce9fc1af6e95918a641931d6686d51f3e57bf5a443029c7d64",
+      "original_sha256": "4ba6428e2c7be7185750d07e912f57deee3439838c3c94adb151947b464ea45e",
+      "material_sha256": "ab43e40eadce1b516210dce9991c56194e5e2c21e36d11b62ee02bd643821280"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sddda43c2847a4f8e9da350926652428dt.jpg",
+      "file": "reference-7f5bed82d19d14e2ec160dec2ce1d3207dbc5270d5659df2c2bb157420b7ab88.png",
+      "sha256": "7f5bed82d19d14e2ec160dec2ce1d3207dbc5270d5659df2c2bb157420b7ab88",
+      "original_sha256": "87976fcc0ad895c601d3b48104450df23a817e6963e65f4600d04d2ffb38ed1f",
+      "material_sha256": "0ce3e0c7f43a7cf112d3570f811bc229d3154d1511b03ccab6257d58c03db2ef"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S3130b5f518384963b5d40646f0926841U.jpg",
+      "file": "reference-611b8b8b2077760257d5b29af3091eb95787bbad67d4f0f853a9b5a4441966cd.png",
+      "sha256": "611b8b8b2077760257d5b29af3091eb95787bbad67d4f0f853a9b5a4441966cd",
+      "original_sha256": "60899d0020a70e5a778d6740369bc2f88b9856d723e3fa7e22fe219f64002eb4",
+      "material_sha256": "00b29ec479bfa506ee85de702579d88eae8565838cd3d0c27c26e56dfcfde130"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5e57a4a340c84d68ae25d7d2622454f5Z.jpg",
+      "file": "reference-de3034757e37535979730d5cbfe73c43ad6ea105153e1c4911762bfcb6102ab9.png",
+      "sha256": "de3034757e37535979730d5cbfe73c43ad6ea105153e1c4911762bfcb6102ab9",
+      "original_sha256": "685e07a899277f019279d0240ee97493d89e9ad69059380ee3c8d03c11e9e162",
+      "material_sha256": "496c3c38ef8b5f4efb5b70dee2b9b7c68c0fbedb311e91287ccea8f212d314f0"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {},
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "Crank arms are cropped off on the right edge, leaving incomplete product fragments unsuitable for a hero image"
+        ],
+        "reasons": [
+          "The image shows partial, cropped sections of two different crank spiders rather than the complete crankset",
+          "Essential parts of the product including the full crank arms and pedal mounts are cut off",
+          "Does not fulfill the requested hero role"
+        ]
+      },
+      "rejected_images": [
+        "92e3abffd0577a5617baffc7c00d32025057a6723ea6a713c24a0153ec7e5d56",
+        "a5897746086164d13d6edbccf77f45bd3c2f56acd12af9a020797ab9032ef316"
+      ],
+      "rejected_sources": [
+        "4c2d10a041b888ce9fc1af6e95918a641931d6686d51f3e57bf5a443029c7d64",
+        "de3034757e37535979730d5cbfe73c43ad6ea105153e1c4911762bfcb6102ab9"
+      ],
+      "feedback": "Restore all reference product parts without adding accessories. Show the documented use or result; if unsupported, show a truthful functional detail."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1797163752.6494672,
+  "deferrals": 0,
+  "lease_owner": "f6968482304d481e9266ebc326dbcd38",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797250154.4624715,
+  "source_version": "a3bd4e32f922964703089bd67ef4e30a89b70baae58d2fded1cb38007065e226",
+  "effort_versions": {
+    "a3bd4e32f922964703089bd67ef4e30a89b70baae58d2fded1cb38007065e226": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "de3034757e37535979730d5cbfe73c43ad6ea105153e1c4911762bfcb6102ab9",
+            "at": 1797163767.2910135,
+            "code": "pending_review",
+            "image_sha256": "92e3abffd0577a5617baffc7c00d32025057a6723ea6a713c24a0153ec7e5d56"
+          },
+          {
+            "source_sha256": "4c2d10a041b888ce9fc1af6e95918a641931d6686d51f3e57bf5a443029c7d64",
+            "at": 1797163913.755317,
+            "code": "pending_review",
+            "image_sha256": "a5897746086164d13d6edbccf77f45bd3c2f56acd12af9a020797ab9032ef316"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "92e3abffd0577a5617baffc7c00d32025057a6723ea6a713c24a0153ec7e5d56": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "detached collage callout circle beside the product"
+        ],
+        "reasons": [
+          "The image includes a detached graphic callout circle in the bottom right corner retained from the reference collage."
+        ]
+      }
+    },
+    "a5897746086164d13d6edbccf77f45bd3c2f56acd12af9a020797ab9032ef316": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": false,
+        "color": true,
+        "markings": true,
+        "role": false,
+        "quality": true,
+        "distinct": true,
+        "material_defects": [
+          "Crank arms are cropped off on the right edge, leaving incomplete product fragments unsuitable for a hero image"
+        ],
+        "reasons": [
+          "The image shows partial, cropped sections of two different crank spiders rather than the complete crankset",
+          "Essential parts of the product including the full crank arms and pedal mounts are cut off",
+          "Does not fulfill the requested hero role"
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S5ddca653cb14499e850d5ad60d7ee8f35.jpg",
+    "file": "reference-87024580c947d3ac3afb037bb929130ba020580ff64bece2e7270ebf084ce258.png",
+    "sha256": "87024580c947d3ac3afb037bb929130ba020580ff64bece2e7270ebf084ce258",
+    "original_sha256": "616cdd507233a2b78247cc7cc268f0811c2e4a8d5eb7c9e36fe61ba203774dad"
+  },
+  "gallery_plan": {
+    "source_version": "a3bd4e32f922964703089bd67ef4e30a89b70baae58d2fded1cb38007065e226",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Black carbon fiber road bike crankset with glossy woven finish, aluminum alloy 29mm spindle, XPOWER-S power meter module, 4-bolt 110BCD spider, white brand lettering 'THERPANTAHI'.",
+    "cutout_risks": "Glossy carbon surfaces reflect studio highlights; dark black finish against pure white backgrounds requires careful contrast to preserve sharp edges.",
+    "role_prompts": {
+      "hero": "A professional studio product photo of a complete black carbon fiber road bike crankset with XPOWER-S power meter and 29mm spindle, displayed uncropped on a clean neutral grey background with soft cinematic lighting.",
+      "application": "A clean studio shot of the black carbon fiber crankset and 4-bolt 110BCD spider installed on a professional road bicycle drivetrain, sharp focus, studio lighting, uncropped.",
+      "result": "A close-up studio product photo of the XPOWER-S power meter module and carbon crank arm showing glossy woven carbon texture and white branding, clean white background, uncropped."
+    },
+    "by_sha": {
+      "87024580c947d3ac3afb037bb929130ba020580ff64bece2e7270ebf084ce258": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional banner with heavy top and bottom text overlays."
+      },
+      "4c2d10a041b888ce9fc1af6e95918a641931d6686d51f3e57bf5a443029c7d64": {
+        "score": 4.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Clear product view showing crankset components on white background."
+      },
+      "7f5bed82d19d14e2ec160dec2ce1d3207dbc5270d5659df2c2bb157420b7ab88": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Interface diagram with text, incomplete product view."
+      },
+      "e8842f0ee32e3f94cdfe49178c494ca2eb503a1f6922ef11a66506a54fbed0f7": {
+        "score": 3.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Interface diagram with text, incomplete product view."
+      },
+      "611b8b8b2077760257d5b29af3091eb95787bbad67d4f0f853a9b5a4441966cd": {
+        "score": 4.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "result",
+        "reason": "Detailed shot of power meter and crank arm against white background."
+      },
+      "de3034757e37535979730d5cbfe73c43ad6ea105153e1c4911762bfcb6102ab9": {
+        "score": 5.0,
+        "background_type": "white_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "hero",
+        "reason": "Best full view of the carbon fiber crankset and 4-bolt 110BCD interface."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "a3bd4e32f922964703089bd67ef4e30a89b70baae58d2fded1cb38007065e226",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "completeness",
+        "role"
+      ],
+      "reasons": [
+        "The image shows partial, cropped sections of two different crank spiders rather than the complete crankset",
+        "Essential parts of the product including the full crank arms and pedal mounts are cut off",
+        "Does not fulfill the requested hero role"
+      ],
+      "materializations": 2
+    },
+    "at": 1797164051.9105704
+  }
+}

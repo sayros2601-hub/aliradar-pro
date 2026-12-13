@@ -1,0 +1,294 @@
+{
+  "input_key": "bcc412811b7b0e2343c636d21dc401a1f441141867e0f1f1065d81b97b9b5239",
+  "product_id": "1005010690974059",
+  "id": "auto-1005010690974059",
+  "source_title_sha256": "0ad957e3c2c8246ab57e4821c61e05bda4b5abac2b7761916d0285db1e446a90",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf1fddcf8d1d94a0584fe97a59f7ced392.jpg",
+      "file": "reference-58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e.png",
+      "sha256": "58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e",
+      "original_sha256": "4e46b61edc4aae2f3e36360a4aea4ede3548c0977f358c2bed12857f98e5c145"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S553b5c5fc1d84587bbd8aa92fba80f9f0.jpg",
+      "file": "reference-f5dcecb38a99729cdd0e7b5408916521ffd43a8139f688936cc4b4b5ced43170.png",
+      "sha256": "f5dcecb38a99729cdd0e7b5408916521ffd43a8139f688936cc4b4b5ced43170",
+      "original_sha256": "fa7484de850bc0ddd6051e30bd663b1960ba3537bdf09a89cd9309f66e80807a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S70eab5a524f740d6adfecec93aceaad2m.jpg",
+      "file": "reference-2aa09b95af259fe51fb9b8e1c45021e6e275eda2f87fa036d7429aedb90c3648.png",
+      "sha256": "2aa09b95af259fe51fb9b8e1c45021e6e275eda2f87fa036d7429aedb90c3648",
+      "original_sha256": "69f6e3d1ea8f195b026e9259f75e6267eb8768a60047e9e787b468ef74d4a415"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S141a3953030547d09041663d9b48e5b1m.jpg",
+      "file": "reference-7214d9432769ef5b592b25a462fc85c46058a14df7346c2442cbafca69dc4e22.png",
+      "sha256": "7214d9432769ef5b592b25a462fc85c46058a14df7346c2442cbafca69dc4e22",
+      "original_sha256": "8c8aa41bb65a3b85f3e7ffad22dc2c9abdea9d37876b34f1349e066941139b5a"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfe1043e8fbf6486982c8013b1787effdV.jpg",
+      "file": "reference-36026bef540159c562dc32539ef33954d27870f440169df17d4184da692cc560.png",
+      "sha256": "36026bef540159c562dc32539ef33954d27870f440169df17d4184da692cc560",
+      "original_sha256": "f6089a04ae2e1ef2ef9a001e399dcbd17b57b78a93e38cb1f9983504f47a7879"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se02b595a676b45fba4e050239073e68e7.jpg",
+      "file": "reference-fc12eb98d1955e76c854b3a25db2923c28c9806ed548114ecbb60d6e5bc3f232.png",
+      "sha256": "fc12eb98d1955e76c854b3a25db2923c28c9806ed548114ecbb60d6e5bc3f232",
+      "original_sha256": "932ce117d011b1c922989b5128dcf26b78a863c87400b231453c769fc2d3aa5a"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf1fddcf8d1d94a0584fe97a59f7ced392.jpg",
+      "file": "reference-58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e.png",
+      "sha256": "58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e",
+      "original_sha256": "4e46b61edc4aae2f3e36360a4aea4ede3548c0977f358c2bed12857f98e5c145",
+      "material_sha256": "f90820c8658ecb4bd576ecde450c5a22c4b6a4fddd710f3e435ffbef51a5d9de"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S553b5c5fc1d84587bbd8aa92fba80f9f0.jpg",
+      "file": "reference-f5dcecb38a99729cdd0e7b5408916521ffd43a8139f688936cc4b4b5ced43170.png",
+      "sha256": "f5dcecb38a99729cdd0e7b5408916521ffd43a8139f688936cc4b4b5ced43170",
+      "original_sha256": "fa7484de850bc0ddd6051e30bd663b1960ba3537bdf09a89cd9309f66e80807a",
+      "material_sha256": "74dd268e41c54e619b4eeaf2e4d60f690f1de4af8350f8713c3125a60e07da04"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S70eab5a524f740d6adfecec93aceaad2m.jpg",
+      "file": "reference-2aa09b95af259fe51fb9b8e1c45021e6e275eda2f87fa036d7429aedb90c3648.png",
+      "sha256": "2aa09b95af259fe51fb9b8e1c45021e6e275eda2f87fa036d7429aedb90c3648",
+      "original_sha256": "69f6e3d1ea8f195b026e9259f75e6267eb8768a60047e9e787b468ef74d4a415",
+      "material_sha256": "651b05692a7181e3462ebf6c15856c8647cce72f7ffad10732252a2ffa267215"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S141a3953030547d09041663d9b48e5b1m.jpg",
+      "file": "reference-7214d9432769ef5b592b25a462fc85c46058a14df7346c2442cbafca69dc4e22.png",
+      "sha256": "7214d9432769ef5b592b25a462fc85c46058a14df7346c2442cbafca69dc4e22",
+      "original_sha256": "8c8aa41bb65a3b85f3e7ffad22dc2c9abdea9d37876b34f1349e066941139b5a",
+      "material_sha256": "fea619f9366b1d61869db8f88557e35a020ce2e21d00fb0c28fef8e8e72364c6"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sfe1043e8fbf6486982c8013b1787effdV.jpg",
+      "file": "reference-36026bef540159c562dc32539ef33954d27870f440169df17d4184da692cc560.png",
+      "sha256": "36026bef540159c562dc32539ef33954d27870f440169df17d4184da692cc560",
+      "original_sha256": "f6089a04ae2e1ef2ef9a001e399dcbd17b57b78a93e38cb1f9983504f47a7879",
+      "material_sha256": "9be26838ac536ee57e6aa2f952696f876f1af18a45706ef0efea76bd05851c50"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Se02b595a676b45fba4e050239073e68e7.jpg",
+      "file": "reference-fc12eb98d1955e76c854b3a25db2923c28c9806ed548114ecbb60d6e5bc3f232.png",
+      "sha256": "fc12eb98d1955e76c854b3a25db2923c28c9806ed548114ecbb60d6e5bc3f232",
+      "original_sha256": "932ce117d011b1c922989b5128dcf26b78a863c87400b231453c769fc2d3aa5a",
+      "material_sha256": "52c6f33a64b11bce8e9539d01c70621509dc5809c14d0193f3b73d529ec38c33"
+    }
+  ],
+  "slots": [
+    {
+      "generation_attempts": {
+        "f5dcecb38a99729cdd0e7b5408916521ffd43a8139f688936cc4b4b5ced43170": 1
+      },
+      "last_assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Leftover background debris and jagged white artifact attached to the top of the vacuum cleaner"
+        ],
+        "reasons": [
+          "The cutout is defective, leaving a prominent jagged block of unremoved white background attached to the top of the vacuum body."
+        ]
+      },
+      "rejected_images": [
+        "986db739491e60c14c355118c3e381f069322897a6b1963f17aaba7687c5ad93",
+        "5530830fc1237b9dbde78c8cd5aed41a500568e542cd9a32016f5eeb132dc38c"
+      ],
+      "rejected_sources": [
+        "58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e",
+        "f5dcecb38a99729cdd0e7b5408916521ffd43a8139f688936cc4b4b5ced43170"
+      ],
+      "feedback": "Keep the full product with clean edges and no background artifacts."
+    },
+    {},
+    {}
+  ],
+  "created_at": 1797163498.572363,
+  "deferrals": 0,
+  "lease_owner": "64baafff246f4b35a4065ee531eea6b4",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797249900.7532852,
+  "source_version": "2bcde8a4f9b455ef105fedc9ae0edb75c52ddb00e780bec6107d723459dbe668",
+  "effort_versions": {
+    "2bcde8a4f9b455ef105fedc9ae0edb75c52ddb00e780bec6107d723459dbe668": [
+      {
+        "materializations": 2,
+        "events": [
+          {
+            "source_sha256": "58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e",
+            "at": 1797163512.24413,
+            "code": "pending_review",
+            "image_sha256": "986db739491e60c14c355118c3e381f069322897a6b1963f17aaba7687c5ad93"
+          },
+          {
+            "source_sha256": "f5dcecb38a99729cdd0e7b5408916521ffd43a8139f688936cc4b4b5ced43170",
+            "at": 1797163668.565183,
+            "code": "pending_review",
+            "image_sha256": "5530830fc1237b9dbde78c8cd5aed41a500568e542cd9a32016f5eeb132dc38c"
+          }
+        ],
+        "last_code": "review_rejected"
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {
+    "986db739491e60c14c355118c3e381f069322897a6b1963f17aaba7687c5ad93": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "visibly broken cutout with jagged, damaged edges and floor debris along the flexible hose"
+        ],
+        "reasons": [
+          "The cutout is visibly broken, showing ragged edges, holes cut into the flexible hose ribs, and residual background debris trapped within the hose loop."
+        ]
+      }
+    },
+    "5530830fc1237b9dbde78c8cd5aed41a500568e542cd9a32016f5eeb132dc38c": {
+      "opportunities": 1,
+      "last_code": "review_rejected",
+      "assessment": {
+        "accepted": false,
+        "identity": true,
+        "shape": true,
+        "completeness": true,
+        "color": true,
+        "markings": true,
+        "role": true,
+        "quality": false,
+        "distinct": true,
+        "material_defects": [
+          "Leftover background debris and jagged white artifact attached to the top of the vacuum cleaner"
+        ],
+        "reasons": [
+          "The cutout is defective, leaving a prominent jagged block of unremoved white background attached to the top of the vacuum body."
+        ]
+      }
+    }
+  },
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sf1fddcf8d1d94a0584fe97a59f7ced392.jpg",
+    "file": "reference-58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e.png",
+    "sha256": "58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e",
+    "original_sha256": "4e46b61edc4aae2f3e36360a4aea4ede3548c0977f358c2bed12857f98e5c145"
+  },
+  "gallery_plan": {
+    "source_version": "2bcde8a4f9b455ef105fedc9ae0edb75c52ddb00e780bec6107d723459dbe668",
+    "has_white_or_light_body": true,
+    "product_visual_spec": "White and light-grey cylindrical pet grooming vacuum base unit with a transparent dust cup, grey carrying handle, flexible hose, and various white/grey grooming attachments.",
+    "cutout_risks": "Light white/grey housing against light backgrounds; flexible hose and transparent dust cup require precise alpha masking to avoid jagged edges.",
+    "role_prompts": {
+      "hero": "Professional studio product photo of the complete white and grey pet grooming vacuum kit with main unit, hose, and all attachments neatly arranged on a clean white background, soft cinematic studio lighting.",
+      "application": "Studio product shot of the white pet grooming vacuum cleaner unit with its flexible hose and grooming clipper attachment in action on a clean surface, highly detailed, professional lighting.",
+      "result": "Commercial studio photography showcasing the complete pet grooming vacuum system with its transparent dust cup and tool stand fully populated, clean white gradient backdrop."
+    },
+    "by_sha": {
+      "58132ae0db7b2769a51f3ddf4c928d49b89ca594b27e492846807caa06d5f03e": {
+        "score": 6.0,
+        "background_type": "lifestyle",
+        "has_text_overlay": false,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "application",
+        "reason": "Lifestyle shot showing the pet grooming vacuum kit in use with a dog, clear and uncropped."
+      },
+      "f5dcecb38a99729cdd0e7b5408916521ffd43a8139f688936cc4b4b5ced43170": {
+        "score": 3.0,
+        "background_type": "solid_studio",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Product shot with dimension measurement lines and text overlays."
+      },
+      "2aa09b95af259fe51fb9b8e1c45021e6e275eda2f87fa036d7429aedb90c3648": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promotional graphic displaying the 7 tools with text labels."
+      },
+      "7214d9432769ef5b592b25a462fc85c46058a14df7346c2442cbafca69dc4e22": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Multi-panel collage containing unrelated items like a mop."
+      },
+      "36026bef540159c562dc32539ef33954d27870f440169df17d4184da692cc560": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Close-up promotional banner with extensive English text overlays and callout arrows."
+      },
+      "fc12eb98d1955e76c854b3a25db2923c28c9806ed548114ecbb60d6e5bc3f232": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Accessory spec poster displaying guard combs with text labels."
+      }
+    }
+  },
+  "reason": "review_rejected",
+  "terminal": {
+    "code": "review_rejected",
+    "source_version": "2bcde8a4f9b455ef105fedc9ae0edb75c52ddb00e780bec6107d723459dbe668",
+    "details": {
+      "role": "hero",
+      "failed_checks": [
+        "quality"
+      ],
+      "reasons": [
+        "The cutout is defective, leaving a prominent jagged block of unremoved white background attached to the top of the vacuum body."
+      ],
+      "materializations": 2
+    },
+    "at": 1797163736.1492784
+  }
+}
