@@ -104,6 +104,20 @@
       "updated": "2026-12-12",
       "reason": "market_seo_enrichment",
       "provider": "deterministic"
+    },
+    "/products/auto-1005012985391872/": {
+      "title": "Тренажер для скалолазания и силы пальцев | FLUXIXO",
+      "description": "Домашний фингерборд разработан для развития цепкости пальцев и выносливости кистей, необходимых в скалолазании и боулдеринге.",
+      "updated": "2026-12-13",
+      "reason": "market_seo_enrichment",
+      "provider": "deterministic"
+    },
+    "/en/products/auto-1005012985391872/": {
+      "title": "Indoor Climbing Fingerboard Grip Trainer | FLUXIXO",
+      "description": "This indoor training board is engineered to improve finger endurance and grip power for rock climbing and bouldering enthusiasts.",
+      "updated": "2026-12-13",
+      "reason": "bing_keyword_align",
+      "provider": "deterministic"
     }
   }
 }
