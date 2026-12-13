@@ -5,6 +5,198 @@ window.MIRA_CATALOG = {
   "tagline": "Находки с другой стороны",
   "products": [
     {
+      "id": "auto-1005010081710953",
+      "name": "Мятный интерактивный робот-питомец",
+      "headline": [
+        "Плюшевый робот с голосом",
+        "Управление через приложение"
+      ],
+      "description": "Этот мягкий интерактивный питомец оснащен светящимися LED-глазами и функцией голосового управления для увлекательного общения. Устройство поддерживает подключение к смартфону через фирменное приложение и работает от встроенного аккумулятора с зарядкой по USB. Перед заказом обязательно проверьте комплектацию кабелем питания и убедитесь в совместимости управляющей программы с вашей версией операционной системы мобильного устройства.",
+      "category": "Питомцы",
+      "image": "assets/images/auto-1005010081710953.webp",
+      "original": "assets/originals/auto-1005010081710953.webp",
+      "imageNote": "Изображение подготовлено из фотографии продавца. Исходная фотография доступна для сравнения.",
+      "affiliateUrl": "https://s.click.aliexpress.com/e/_c4mWHpCt",
+      "sourceUrl": "https://www.aliexpress.com/item/1005010081710953.html",
+      "sourceProductId": "1005010081710953",
+      "sourceDetailUrl": "https://www.aliexpress.com/item/1005010081710953.html",
+      "sourceTitle": "Yaya-AI Plush Robot w/Smart Voice&LED Eyes, Interactive Companion Toy w/Tuya App Control, USB Rechargeable E-Pet - Mint Green",
+      "sourceImageUrl": "https://ae-pic-a1.aliexpress-media.com/kf/Scc46e5b48f1e4e86bbed846deef990e1N.jpg",
+      "sourceModelKey": null,
+      "sourceMarket": "BR",
+      "sourceTask": "ai_rare_companion_robot",
+      "demo": false,
+      "theme": "sand",
+      "scale": 0.85,
+      "rotation": 0,
+      "details": "Этот мягкий интерактивный питомец оснащен светящимися LED-глазами и функцией голосового управления для увлекательного общения. Устройство поддерживает подключение к смартфону через фирменное приложение и работает от встроенного аккумулятора с зарядкой по USB. Перед заказом обязательно проверьте комплектацию кабелем питания и убедитесь в совместимости управляющей программы с вашей версией операционной системы мобильного устройства.",
+      "facts": [],
+      "availableMarkets": [
+        "US",
+        "BR",
+        "MX",
+        "IL"
+      ],
+      "presearchStatus": {
+        "checked": false,
+        "status": "not_run",
+        "saturated": false
+      },
+      "sourceShopId": "1102841982",
+      "mediaReview": {
+        "policy": "fluxixo-reference-review-v2",
+        "product_id": "1005010081710953",
+        "source_title_sha256": "6f850642ea653941d86db0fe84fc7ff18a556214339ee3e1efd25e5e16bd796c",
+        "identity_source_sha256": "ca1ccf385f09da9b534a74e7fbb7d49b2b41f78121faaccced2b32015105c66a",
+        "identity_source_asset": "assets/originals/auto-1005010081710953-identity.png",
+        "frames": [
+          {
+            "role": "hero",
+            "source_sha256": "68f1b8f0fa942758b6b5ba24f99eeb3fbd051b62dd464489b789a7fde1116ef8",
+            "image_sha256": "f4125c09cb75855d61fa480c70927ab1e315c1baf7c70368d41ac3c4c61a020c",
+            "prior_image_sha256": [],
+            "identity_source_sha256": "ca1ccf385f09da9b534a74e7fbb7d49b2b41f78121faaccced2b32015105c66a",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/Scc46e5b48f1e4e86bbed846deef990e1N.jpg",
+            "source_asset": "assets/originals/auto-1005010081710953-review-1.png",
+            "output_asset": "assets/images/auto-1005010081710953.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "The product correctly matches the requested mint green Yaya-AI plush robot across all images.",
+                "Image 1 serves as an effective hero image showing the product alongside relevant app integration and feature callouts.",
+                "Image 2 and Image 3 present distinct poses and angles with no repetition of silhouette.",
+                "Image 3 displays a clean cutout on the inspection backdrop free of halos, trapped studio pockets, or floor shadow smudges."
+              ]
+            }
+          },
+          {
+            "role": "application",
+            "source_sha256": "4d6788ecebf3214486f1dc6912e868ffcf6b28a1655e76d34b9206a505c7a41c",
+            "image_sha256": "28567bad46ed2992550a3779e57fbdfb97b978575624666bdbf5cb0b7237d582",
+            "prior_image_sha256": [
+              "f4125c09cb75855d61fa480c70927ab1e315c1baf7c70368d41ac3c4c61a020c"
+            ],
+            "identity_source_sha256": "ca1ccf385f09da9b534a74e7fbb7d49b2b41f78121faaccced2b32015105c66a",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S52eccc5aa06846c4a6203a1c8c1f77e4P.jpg",
+            "source_asset": "assets/originals/auto-1005010081710953-review-2.png",
+            "output_asset": "assets/images/auto-1005010081710953-v2.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "The product images accurately match the requested Yaya-AI plush robot variant in mint green.",
+                "The hero image, application/feature reference, and inspection frames correctly represent the product and its functional details.",
+                "Cutouts and angles are clean and distinct without significant defects."
+              ]
+            }
+          },
+          {
+            "role": "result",
+            "source_sha256": "ca1ccf385f09da9b534a74e7fbb7d49b2b41f78121faaccced2b32015105c66a",
+            "image_sha256": "20b848458b2710fc5130f479b9eea40fc0c7cb136d57740f8993193419b22657",
+            "prior_image_sha256": [
+              "f4125c09cb75855d61fa480c70927ab1e315c1baf7c70368d41ac3c4c61a020c",
+              "28567bad46ed2992550a3779e57fbdfb97b978575624666bdbf5cb0b7237d582"
+            ],
+            "identity_source_sha256": "ca1ccf385f09da9b534a74e7fbb7d49b2b41f78121faaccced2b32015105c66a",
+            "source_url": "https://ae-pic-a1.aliexpress-media.com/kf/S90f2549b43d84239b890d18b92505fecH.jpg",
+            "source_asset": "assets/originals/auto-1005010081710953-review-3.png",
+            "output_asset": "assets/images/auto-1005010081710953-v3.webp",
+            "assessment": {
+              "accepted": true,
+              "identity": true,
+              "shape": true,
+              "completeness": true,
+              "color": true,
+              "markings": true,
+              "role": true,
+              "quality": true,
+              "distinct": true,
+              "material_defects": [],
+              "reasons": [
+                "The final frame correctly displays the mint green Yaya-AI plush robot with its distinctive accessories and facial features.",
+                "The cutout on the pastel blue inspection backdrop is clean with no residual shadows or halos.",
+                "The camera angle and pose are distinct from the previous frames."
+              ]
+            }
+          }
+        ]
+      },
+      "mediaReviewRequired": true,
+      "views": [
+        "assets/images/auto-1005010081710953-v2.webp",
+        "assets/images/auto-1005010081710953-v3.webp"
+      ],
+      "sourceImageSha256": "6d412d9c687980237455c725950d9a33f9e99fbb80327ecd43808914253a109f",
+      "sourcePixelSha256": "98952529e42b2ab1792f8381231c5372b743134ed8735aa9f16cebfa82000eb7",
+      "imageDhash": "0f332f3f672b1e8e",
+      "imageAhash": "c181018193c1e7e7",
+      "imageAspect": "0.89",
+      "sourceImageDhash": "1d0d3ebecd9999e0",
+      "sourceImageAhash": "c787870701c8cffc",
+      "imageQualityVerified": true,
+      "imageQualityMetrics": {
+        "fg_width": 929,
+        "fg_height": 1040,
+        "fg_max_side": 1040,
+        "fg_min_side": 929,
+        "upscale_ratio": 0.856,
+        "sharpness": 9.138,
+        "fg_mean_luma": 201.92,
+        "fg_luma_std": 32.35,
+        "max_border_clip": 0.0,
+        "clipped_edges": 0,
+        "halo_fringe_ratio": 0.194,
+        "reasons": []
+      },
+      "externalOriginality": {
+        "policy": "tavily-keyless-description-v1",
+        "locales": {
+          "ru": {
+            "sha256": "4d996e3f31ff93d7ac6da939ba78543b043b43c47c47be67548ea35adeaff88f",
+            "checked_at": 1797169289.8833675
+          },
+          "en": {
+            "sha256": "ae729949373455fdee3599b5336115ac3dd1f58dc8ba18ec1ea0853ca499efbd",
+            "checked_at": 1797169291.078356
+          },
+          "pt": {
+            "sha256": "c573bef07f8befd6cbceb4f47b34868cbbb9ec013fd9a98119883f02cd63ae66",
+            "checked_at": 1797169292.5024953
+          },
+          "es": {
+            "sha256": "908d52c666a4340b8bf55fd93be77e0bba11cf915bdb04d60b9e92d9a1ecc551",
+            "checked_at": 1797169296.90092
+          },
+          "fr": {
+            "sha256": "734635ead9d555c02190da020a799b776f01929cb1c40679005ac2632fa26d31",
+            "checked_at": 1797169298.1670291
+          },
+          "he": {
+            "sha256": "4f0cdffa450410717248941bc91f6d96b57bf30080e59bb08a0744765c24e1f8",
+            "checked_at": 1797169299.0296965
+          }
+        }
+      }
+    },
+    {
       "id": "auto-1005012985391872",
       "name": "Тренажер для скалолазания и силы пальцев",
       "headline": [

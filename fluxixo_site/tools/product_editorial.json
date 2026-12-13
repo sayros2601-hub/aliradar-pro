@@ -8460,5 +8460,67 @@
         "בדקו שסוגי האחיזות והכיסים בלוח תואמים את רמת הטיפוס הנוכחית ואת יעדי האימון שלכם."
       ]
     }
+  },
+  "auto-1005010081710953": {
+    "ru": {
+      "who": "Интерактивный плюшевый робот создан для детей и родителей, ищущих необычного электронного питомца с голосовым управлением и яркими светодиодными глазами для увлекательных ежедневных игр.",
+      "skip": "Устройство не подойдет тем, кто ожидает полноценного живого питомца с автономным передвижением по дому или сложным искусственным интеллектом для серьезного обучения программированию.",
+      "compare": "В отличие от простых мягких игрушек без электроники, эта модель предлагает интерактивную связь через фирменное приложение и голосовые команды, но уступает полноразмерным роботам-компаньонам по функционалу.",
+      "check": [
+        "Убедитесь в наличии кабеля USB в комплекте для удобной зарядки аккумулятора устройства.",
+        "Проверьте стабильность сопряжения робота со смартфоном через фирменное приложение для полноценного управления функциями.",
+        "Оцените работоспособность голосовых команд и светодиодных индикаторов при первом включении игрушки."
+      ]
+    },
+    "en": {
+      "who": "This mint green interactive plush robot is designed for kids and families wanting an engaging electronic pet featuring voice control and expressive LED eyes for daily fun.",
+      "skip": "Skip this companion toy if you expect a fully autonomous moving pet that navigates freely across rooms or advanced programming capabilities for older tech hobbyists.",
+      "compare": "Unlike traditional stuffed animals without electronics, this model adds smart voice responses and mobile app connectivity, though it remains a simplified companion rather than an advanced robot.",
+      "check": [
+        "Verify the inclusion of the USB charging cable in the package for powering up the battery.",
+        "Test the wireless connection with your smartphone app to ensure smooth interactive controls.",
+        "Check the responsiveness of the voice recognition and LED eyes upon initial startup."
+      ]
+    },
+    "pt": {
+      "who": "Este robô de pelúcia interativo verde-menta foi criado para crianças e famílias que buscam um pet eletrônico divertido com controle de voz e olhos de LED para brincadeiras diárias.",
+      "skip": "Evite este brinquedo se você espera um animal de estimação autônomo que caminhe livremente pela casa ou recursos avançados de programação para entusiastas de tecnologia avançada.",
+      "compare": "Ao contrário de bichinhos de pelúcia tradicionais sem eletrônica, este modelo traz respostas de voz inteligente e aplicativo, embora continue sendo um companheiro simples e não um robô avançado.",
+      "check": [
+        "Verifique se o cabo USB está incluído na embalagem para realizar a recarga correta da bateria.",
+        "Confirme a estabilidade da conexão do robô com o aplicativo no celular para acessar todas as funções.",
+        "Teste o funcionamento dos comandos de voz e dos olhos de LED logo após ligar o produto."
+      ]
+    },
+    "es": {
+      "who": "Este robot de peluche interactivo en color verde menta está diseñado para niños y familias que buscan una mascota electrónica divertida con control de voz y ojos LED.",
+      "skip": "Pasa de este juguete si esperas una mascota autónoma que camine libremente por la casa o funciones avanzadas de programación para usuarios expertos en tecnología robótica.",
+      "compare": "A diferencia de los peluches tradicionales sin componentes electrónicos, este modelo ofrece respuestas de voz y conectividad mediante aplicación, aunque funciona como un compañero simplificado.",
+      "check": [
+        "Verifica la presencia del cable USB incluido en el empaque para cargar la batería adecuadamente.",
+        "Comprueba la conectividad de la aplicación en tu celular para asegurar el control de las funciones.",
+        "Revisa el correcto funcionamiento del sistema de voz y de los ojos LED al encender el dispositivo."
+      ]
+    },
+    "fr": {
+      "who": "Ce robot en peluche interactif vert menthe est conçu pour les enfants et les familles qui recherchent un animal de compagnie électronique amusant avec commande vocale et yeux LED.",
+      "skip": "Passez votre chemin si vous attendez un animal autonome capable de se déplacer librement dans la maison ou des fonctions de programmation avancées pour les passionnés de technologie.",
+      "compare": "Contrairement aux peluches traditionnelles sans électronique, ce modèle intègre des réponses vocales intelligentes et une application mobile, tout en restant un compagnon ludique simplifié.",
+      "check": [
+        "Vérifiez la présence du câble USB inclus dans l’emballage pour recharger la batterie de l’appareil.",
+        "Testez la connexion sans fil avec l’application sur votre smartphone pour commander toutes les fonctions.",
+        "Assurez-vous du bon fonctionnement des commandes vocales et des indicateurs LED lors du premier démarrage."
+      ]
+    },
+    "he": {
+      "who": "רובוט קטיפה אינטראקטיבי בצבע ירוק מנטה מיועד לילדים ולמשפחות המעוניינים בחיית מחמד אלקטרונית מהנה הכוללת שליטה קולית ועיני לד חכמות למשחק יומיומי.",
+      "skip": "ודאו שאינכם מצפים לחיית מחמד עצמאית לחלוטין שמטיילת לבד ברחבי הבית או ליכולות תכנות מתקדמות המיועדות לחובבי טכנולוגיה מקצועיים.",
+      "compare": "בניגוד לבובות פרווה רגילות ללא רכיבים אלקטרוניים, דגם זה מציע תגובות קוליות חכמות וחיבור ליישומון ייעודי, אך נשאר בן לוויה פשוט יחסית ולא רובוט מתקדם.",
+      "check": [
+        "בדקו את הימצאותו של כבל טעינת USB באריזה לצורך טעינת הסוללה של המוצר.",
+        "ודאו את יציבות החיבור בין הרובוט ליישומון החכם בטלפון הנייד לשליטה מלאה בפונקציות.",
+        "בדקו את תקינות הפקודות הקוליות ועיני ה־LED בעת הפעלת הצעצוע בפעם הראשונה."
+      ]
+    }
   }
 }

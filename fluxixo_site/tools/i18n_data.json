@@ -7407,6 +7407,48 @@
         ],
         "description": "לוח טיפוס פנימי זה מיועד לפיתוח סיבולת אצבעות וכוח אחיזה עבור מתאמני טיפוס סלעים ובולדרינג במסגרת ביתית. המתקן מותקן על גבי קירות פנימיים כדי לאפשר שגרת אימוני כוח לפלג גוף עליון ללא צורך במכון ייעודי. לפני ביצוע ההזמנה, בדקו את חוזק הקירות המיועדים להתקנת העזר וודאו שיש ברשותכם את חומרת החיבור המתאימה."
       }
+    },
+    "auto-1005010081710953": {
+      "en": {
+        "name": "Mint Green Interactive Plush Robot Pet",
+        "headline": [
+          "Voice and app controlled pet",
+          "USB rechargeable electronic toy"
+        ],
+        "description": "This charming mint green companion toy features expressive LED eyes and smart voice interaction for engaging playtime experiences. Powered by a built-in USB rechargeable battery, it connects seamlessly to mobile applications for remote operation. Before purchasing, verify that your smartphone meets the software requirements and check the included accessories for a hassle-free setup."
+      },
+      "pt": {
+        "name": "robô de pelúcia interativo menta",
+        "headline": [
+          "Companheiro com voz inteligente",
+          "Recarregável por USB e app"
+        ],
+        "description": "Este simpático brinquedo de pelúcia combina comandos de voz inteligentes e olhos de LED expressivos para interações divertidas no dia a dia. O modelo recarregável via USB se conecta a aplicativos de celular para facilitar o controle remoto das funções. Antes de finalizar a compra, verifique a compatibilidade do software com o seu smartphone e confira os itens inclusos na embalagem."
+      },
+      "es": {
+        "name": "Robot de peluche interactivo menta",
+        "headline": [
+          "Compañero interactivo de voz",
+          "Control mediante app y USB"
+        ],
+        "description": "Este tierno robot de peluche integra funciones de voz inteligente y ojos LED para ofrecer una compañía interactiva muy divertida. Funciona con batería recargable por USB y permite la vinculación mediante aplicaciones en tu celular para un manejo práctico. Antes de confirmar tu pedido, verifica la compatibilidad de la aplicación móvil y revisa los accesorios incluidos."
+      },
+      "fr": {
+        "name": "robot peluche interactif menthe",
+        "headline": [
+          "Compagnon intelligent et vocal",
+          "Recharge USB et application"
+        ],
+        "description": "Ce charmant robot peluche interactif intègre des yeux LED lumineux ainsi qu’une reconnaissance vocale pour animer vos moments de détente. Il fonctionne sur batterie rechargeable par USB et se pilote facilement via une application mobile dédiée. Avant de commander, vérifiez la compatibilité logicielle avec votre smartphone et examinez attentivement le contenu du colis."
+      },
+      "he": {
+        "name": "רובוט פרווה אינטראקטיבי מנטה",
+        "headline": [
+          "חיית מחמד קולית וחכמה",
+          "שליטה באפליקציה וטעינת USB"
+        ],
+        "description": "בובת רובוט פרווה אינטראקטיבית זו משלבת עיני LED מוארות ויכולת זיהוי קול חכמה לחוויית משחק מהנה במיוחד. המוצר פועל באמצעות סוללה נטענת דרך חיבור USB ומתחבר ליישומון ייעודי לשליטה מרחוק דרך הטלפון. לפני הרכישה, בדקו את תאימות מערכת ההפעלה שלכם ליישומון וודאו אילו אביזרים כלולים בערכה."
+      }
     }
   }
 }
