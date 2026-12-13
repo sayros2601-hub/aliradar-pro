@@ -177,6 +177,21 @@
       "content_type": "image/webp",
       "sha256": "7932628de4bae14ee410ad3812927c911ed3c076af9b0f86e240500e4b58b9ef"
     },
+    "assets/images/auto-1005010081710953-v2.webp": {
+      "bytes": 343284,
+      "content_type": "image/webp",
+      "sha256": "28567bad46ed2992550a3779e57fbdfb97b978575624666bdbf5cb0b7237d582"
+    },
+    "assets/images/auto-1005010081710953-v3.webp": {
+      "bytes": 628338,
+      "content_type": "image/webp",
+      "sha256": "20b848458b2710fc5130f479b9eea40fc0c7cb136d57740f8993193419b22657"
+    },
+    "assets/images/auto-1005010081710953.webp": {
+      "bytes": 604602,
+      "content_type": "image/webp",
+      "sha256": "f4125c09cb75855d61fa480c70927ab1e315c1baf7c70368d41ac3c4c61a020c"
+    },
     "assets/images/auto-1005010092410193-v2.webp": {
       "bytes": 262776,
       "content_type": "image/webp",
@@ -2717,6 +2732,31 @@
       "content_type": "image/webp",
       "sha256": "947872d88b238b2607abe06d7a1727bb059a100f0c66c04db72c6eb29c1dceb9"
     },
+    "assets/originals/auto-1005010081710953-identity.png": {
+      "bytes": 1856895,
+      "content_type": "image/png",
+      "sha256": "ca1ccf385f09da9b534a74e7fbb7d49b2b41f78121faaccced2b32015105c66a"
+    },
+    "assets/originals/auto-1005010081710953-review-1.png": {
+      "bytes": 1341319,
+      "content_type": "image/png",
+      "sha256": "68f1b8f0fa942758b6b5ba24f99eeb3fbd051b62dd464489b789a7fde1116ef8"
+    },
+    "assets/originals/auto-1005010081710953-review-2.png": {
+      "bytes": 791732,
+      "content_type": "image/png",
+      "sha256": "4d6788ecebf3214486f1dc6912e868ffcf6b28a1655e76d34b9206a505c7a41c"
+    },
+    "assets/originals/auto-1005010081710953-review-3.png": {
+      "bytes": 1856895,
+      "content_type": "image/png",
+      "sha256": "ca1ccf385f09da9b534a74e7fbb7d49b2b41f78121faaccced2b32015105c66a"
+    },
+    "assets/originals/auto-1005010081710953.webp": {
+      "bytes": 831166,
+      "content_type": "image/webp",
+      "sha256": "910b9278823b580302658be1b7e61dac9d7d990fa979fb3c3e4482bdbaa7c021"
+    },
     "assets/originals/auto-1005010092410193-identity.png": {
       "bytes": 149865,
       "content_type": "image/png",
@@ -4257,6 +4297,11 @@
       "content_type": "image/jpeg",
       "sha256": "1a52727b2173f5702a20f53418437589c3a0fcd5808da14430871d2f6e934e1a"
     },
+    "assets/pinterest/auto-1005010081710953.jpg": {
+      "bytes": 100794,
+      "content_type": "image/jpeg",
+      "sha256": "6e99bc7c9b0823ea1eaa01fa38436a4c1416b0551416f9d68aa88685f003357e"
+    },
     "assets/pinterest/auto-1005010092410193.jpg": {
       "bytes": 36193,
       "content_type": "image/jpeg",
@@ -5291,6 +5336,51 @@
       "bytes": 26200,
       "content_type": "image/webp",
       "sha256": "4fe65cdb5cca87b87e3571c87f0d40a083f827d1d901c382ba7653b52e6f5a85"
+    },
+    "assets/thumbs/auto-1005010081710953-320.webp": {
+      "bytes": 13656,
+      "content_type": "image/webp",
+      "sha256": "7a1f5ccfe1ee902793f559624d8777b58e8c0d32443364496f573b658478a34b"
+    },
+    "assets/thumbs/auto-1005010081710953-480.webp": {
+      "bytes": 24452,
+      "content_type": "image/webp",
+      "sha256": "363f4f7fc4beeab7a11120a8a97fc0999ab333cd04694289e44261eeafc3e79f"
+    },
+    "assets/thumbs/auto-1005010081710953-800.webp": {
+      "bytes": 47364,
+      "content_type": "image/webp",
+      "sha256": "5a28f729fcd0d46f80188a560c3feb38b71d983688118842af5f1fe5d3ac9c87"
+    },
+    "assets/thumbs/auto-1005010081710953-v2-320.webp": {
+      "bytes": 10608,
+      "content_type": "image/webp",
+      "sha256": "28714ca971ecfe57dd6d4a4c19289edfb65a2633311eccd130a758d4a3f6edcd"
+    },
+    "assets/thumbs/auto-1005010081710953-v2-480.webp": {
+      "bytes": 18936,
+      "content_type": "image/webp",
+      "sha256": "3b548dd0e7ae1c2a63569dbb83e12c4e38486af4c0e7e7c35954fe78b950c762"
+    },
+    "assets/thumbs/auto-1005010081710953-v2-800.webp": {
+      "bytes": 38148,
+      "content_type": "image/webp",
+      "sha256": "af3a20ca57ecd6faa5572aae36a8e479b89fe1e20bd3d8feaeda5f391d3e2e82"
+    },
+    "assets/thumbs/auto-1005010081710953-v3-320.webp": {
+      "bytes": 11860,
+      "content_type": "image/webp",
+      "sha256": "3e192e937c09a3be249caa93722b0f6db53ea628505561345425b42fb5fc5b0c"
+    },
+    "assets/thumbs/auto-1005010081710953-v3-480.webp": {
+      "bytes": 21364,
+      "content_type": "image/webp",
+      "sha256": "b7f9a4df0739c99a10489d2c5d887b5be3a95aa18a46b0fb65e7527a843b2839"
+    },
+    "assets/thumbs/auto-1005010081710953-v3-800.webp": {
+      "bytes": 45718,
+      "content_type": "image/webp",
+      "sha256": "429fecf72b0e3a2a5d83bf82425416df53cb15d34cc070db7fed7656a27f54ee"
     },
     "assets/thumbs/auto-1005010092410193-320.webp": {
       "bytes": 7634,
