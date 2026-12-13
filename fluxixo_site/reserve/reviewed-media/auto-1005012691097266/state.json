@@ -1,0 +1,207 @@
+{
+  "input_key": "dd6dbc4cc8f6112805d47c088008e83fd6605c21406ea27d957f6576a44cacf6",
+  "product_id": "1005012691097266",
+  "id": "auto-1005012691097266",
+  "source_title_sha256": "6c29108e8228eaaf46689301f497bfcdebcd5a407c107ffa872d2e28a5ea89c4",
+  "sources": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8fa2fdcf1417409bb105b38f987e2d93z.jpg",
+      "file": "reference-92b3a240ecd154adcf222c019d7226001e1e7b906c295199ee5dc5dc92f0563e.png",
+      "sha256": "92b3a240ecd154adcf222c019d7226001e1e7b906c295199ee5dc5dc92f0563e",
+      "original_sha256": "621b44af2e8aed72a548e3fc61305d7cf95e5a6af39c5d6ae777f7c48422925d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbd70491eeb43470cb3161af1df175fdaC.jpg",
+      "file": "reference-6c5b1daf3cfe6a9683b83552bc14c2d4452222bd19477803ed5fc2a445660f0a.png",
+      "sha256": "6c5b1daf3cfe6a9683b83552bc14c2d4452222bd19477803ed5fc2a445660f0a",
+      "original_sha256": "505adfd87b3f164e8db52a2db25b844893bedcacf2623b0c69f42becb5f8e6e1"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6380ba6078104ffc954e051dbd8fdaf2E.jpg",
+      "file": "reference-90e3e98977de21cb3d56e22439229941dad4f7bc832b79c5ff3948eecdfdea88.png",
+      "sha256": "90e3e98977de21cb3d56e22439229941dad4f7bc832b79c5ff3948eecdfdea88",
+      "original_sha256": "8803f68c91cabd615bc2d7ff82ca7ddda747df625cbf5b79c7f74b9f33f76b4d"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9d66f888aad94f4e98d948bfa46c06b5t.jpg",
+      "file": "reference-9d42baf063737d903a08033befce1320fd2c6dbbb12a2acba201e4686bb4595c.png",
+      "sha256": "9d42baf063737d903a08033befce1320fd2c6dbbb12a2acba201e4686bb4595c",
+      "original_sha256": "f73c9bded1d91b7a1dd9655a9304c09c001e26a83ca7c234c2e1489b9b7ccedc"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b1166d7c76c43f5860e700aaa2043eal.jpg",
+      "file": "reference-1d6c1617e4abc3244594c00f6daaa26114449df08c29040470731d2357050ca7.png",
+      "sha256": "1d6c1617e4abc3244594c00f6daaa26114449df08c29040470731d2357050ca7",
+      "original_sha256": "2db71302b585129f2a61fca3f3b538ed819fb0117f4b207f5301e6550369dbc3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scb8cb5aba86b4bb6bb3fe070d6d385abM.jpg",
+      "file": "reference-491788c38b72cc50eaca25d6a6f79e7cf0872e21d55f7c7c3d9a56cc48275b92.png",
+      "sha256": "491788c38b72cc50eaca25d6a6f79e7cf0872e21d55f7c7c3d9a56cc48275b92",
+      "original_sha256": "fc87dfed4499be51c6dfcd887d07c0f762ebd82b5a51c10f3e909d5a4bae29af"
+    }
+  ],
+  "source_history": [
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8fa2fdcf1417409bb105b38f987e2d93z.jpg",
+      "file": "reference-92b3a240ecd154adcf222c019d7226001e1e7b906c295199ee5dc5dc92f0563e.png",
+      "sha256": "92b3a240ecd154adcf222c019d7226001e1e7b906c295199ee5dc5dc92f0563e",
+      "original_sha256": "621b44af2e8aed72a548e3fc61305d7cf95e5a6af39c5d6ae777f7c48422925d",
+      "material_sha256": "d12d6363450e35a7efcadb641de065122582f218b379871f1491a9e429ae5b83"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Sbd70491eeb43470cb3161af1df175fdaC.jpg",
+      "file": "reference-6c5b1daf3cfe6a9683b83552bc14c2d4452222bd19477803ed5fc2a445660f0a.png",
+      "sha256": "6c5b1daf3cfe6a9683b83552bc14c2d4452222bd19477803ed5fc2a445660f0a",
+      "original_sha256": "505adfd87b3f164e8db52a2db25b844893bedcacf2623b0c69f42becb5f8e6e1",
+      "material_sha256": "dcddd2d08c3f9eba1e7f499c0ab2c523b7aa41e70dc09b32c955c28a3c4d4177"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S6380ba6078104ffc954e051dbd8fdaf2E.jpg",
+      "file": "reference-90e3e98977de21cb3d56e22439229941dad4f7bc832b79c5ff3948eecdfdea88.png",
+      "sha256": "90e3e98977de21cb3d56e22439229941dad4f7bc832b79c5ff3948eecdfdea88",
+      "original_sha256": "8803f68c91cabd615bc2d7ff82ca7ddda747df625cbf5b79c7f74b9f33f76b4d",
+      "material_sha256": "cafe8af441eed899bcb33999d77c54f80a1480a6635a1b6bd89fa609b54c9be3"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S9d66f888aad94f4e98d948bfa46c06b5t.jpg",
+      "file": "reference-9d42baf063737d903a08033befce1320fd2c6dbbb12a2acba201e4686bb4595c.png",
+      "sha256": "9d42baf063737d903a08033befce1320fd2c6dbbb12a2acba201e4686bb4595c",
+      "original_sha256": "f73c9bded1d91b7a1dd9655a9304c09c001e26a83ca7c234c2e1489b9b7ccedc",
+      "material_sha256": "6ffbd6d84e148b31d19a944a6f76e3171a901c817966e9375a67d9afe1c8d51f"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/S7b1166d7c76c43f5860e700aaa2043eal.jpg",
+      "file": "reference-1d6c1617e4abc3244594c00f6daaa26114449df08c29040470731d2357050ca7.png",
+      "sha256": "1d6c1617e4abc3244594c00f6daaa26114449df08c29040470731d2357050ca7",
+      "original_sha256": "2db71302b585129f2a61fca3f3b538ed819fb0117f4b207f5301e6550369dbc3",
+      "material_sha256": "0538e4c50b2fa848cc529b7b7c0acd1c586eaa60c230bae767b8d6f39707b896"
+    },
+    {
+      "url": "https://ae-pic-a1.aliexpress-media.com/kf/Scb8cb5aba86b4bb6bb3fe070d6d385abM.jpg",
+      "file": "reference-491788c38b72cc50eaca25d6a6f79e7cf0872e21d55f7c7c3d9a56cc48275b92.png",
+      "sha256": "491788c38b72cc50eaca25d6a6f79e7cf0872e21d55f7c7c3d9a56cc48275b92",
+      "original_sha256": "fc87dfed4499be51c6dfcd887d07c0f762ebd82b5a51c10f3e909d5a4bae29af",
+      "material_sha256": "7a81d25c11df4a16eb74759d53e5f06d1524d999f7a22115ebdf4b3100c1e966"
+    }
+  ],
+  "slots": [
+    {},
+    {},
+    {}
+  ],
+  "created_at": 1797165268.8806975,
+  "deferrals": 0,
+  "lease_owner": "1b267250aabc4c77ba1e94472306cdf7",
+  "lease_until": 0,
+  "status": "stopped",
+  "next_attempt": 0,
+  "source_refresh_after": 1797251671.1140406,
+  "source_version": "76d057adf409f2c7c0647af3882cfc1d54cfa6622582473c1f05ad0f3d607d46",
+  "effort_versions": {
+    "76d057adf409f2c7c0647af3882cfc1d54cfa6622582473c1f05ad0f3d607d46": [
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      },
+      {
+        "materializations": 0,
+        "events": []
+      }
+    ]
+  },
+  "review_attempts": {},
+  "identity_source": {
+    "url": "https://ae-pic-a1.aliexpress-media.com/kf/S8fa2fdcf1417409bb105b38f987e2d93z.jpg",
+    "file": "reference-92b3a240ecd154adcf222c019d7226001e1e7b906c295199ee5dc5dc92f0563e.png",
+    "sha256": "92b3a240ecd154adcf222c019d7226001e1e7b906c295199ee5dc5dc92f0563e",
+    "original_sha256": "621b44af2e8aed72a548e3fc61305d7cf95e5a6af39c5d6ae777f7c48422925d"
+  },
+  "gallery_plan": {
+    "source_version": "76d057adf409f2c7c0647af3882cfc1d54cfa6622582473c1f05ad0f3d607d46",
+    "has_white_or_light_body": false,
+    "product_visual_spec": "Compact electric thruster motor in dark grey and light grey/silver matte plastic, fin-shaped dorsal mount, cylindrical ducted propeller shroud at rear, attached black waterproof cable and connector.",
+    "cutout_risks": "Attached long black power cable with connector, rear propeller shroud ring structure, fin-mounting tracks requiring precise edge preservation.",
+    "role_prompts": {
+      "hero": "A professional studio product photo of the complete IFUNGOO Y04 electric thruster for kayaks and SUPs, featuring dark grey and silver matte plastic body, dorsal fin mount, and rear ducted propeller shroud, isolated on a ",
+      "application": "A clean studio product shot showing the complete grey electric thruster motor placed alongside its matching grey waterproof battery case and black connecting cable on a clean light grey studio background, crisp details, ",
+      "result": "A commercial studio shot of the complete electric surfboard thruster unit with clear view of the propeller housing, mounting fin, and power cable, set against a minimalist neutral studio backdrop, professional e-commerce"
+    },
+    "by_sha": {
+      "92b3a240ecd154adcf222c019d7226001e1e7b906c295199ee5dc5dc92f0563e": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Promo banner with sunset beach, multiple insets, and prominent text overlay."
+      },
+      "6c5b1daf3cfe6a9683b83552bc14c2d4452222bd19477803ed5fc2a445660f0a": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Underwater marketing composite with text overlay and inset image."
+      },
+      "90e3e98977de21cb3d56e22439229941dad4f7bc832b79c5ff3948eecdfdea88": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Technical dimension spec sheet with multiple inset graphics and text."
+      },
+      "9d42baf063737d903a08033befce1320fd2c6dbbb12a2acba201e4686bb4595c": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Marketing graphic with underwater background, product views, and feature callouts."
+      },
+      "1d6c1617e4abc3244594c00f6daaa26114449df08c29040470731d2357050ca7": {
+        "score": 1.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Internal motor 3D render graphic with heavy marketing text overlay."
+      },
+      "491788c38b72cc50eaca25d6a6f79e7cf0872e21d55f7c7c3d9a56cc48275b92": {
+        "score": 2.0,
+        "background_type": "collage_or_promo",
+        "has_text_overlay": true,
+        "is_cropped": false,
+        "same_variant": true,
+        "best_role": "reject",
+        "reason": "Marketing banner with underwater scene, product, and promotional text."
+      }
+    }
+  },
+  "reason": "insufficient_clean_gallery",
+  "terminal": {
+    "code": "insufficient_clean_gallery",
+    "source_version": "76d057adf409f2c7c0647af3882cfc1d54cfa6622582473c1f05ad0f3d607d46",
+    "details": {
+      "usable_count": 0,
+      "reasons": [
+        "Promo banner with sunset beach, multiple insets, and prominent text overlay.",
+        "Underwater marketing composite with text overlay and inset image.",
+        "Technical dimension spec sheet with multiple inset graphics and text.",
+        "Marketing graphic with underwater background, product views, and feature callouts.",
+        "Internal motor 3D render graphic with heavy marketing text overlay."
+      ]
+    },
+    "at": 1797165279.9133153
+  }
+}
