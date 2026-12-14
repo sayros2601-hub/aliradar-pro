@@ -1,8 +1,7 @@
-name: FLUXIXO daily SEO telemetry & Google/Bing sync
+# Disabled: site replaced by handyman_site/
+name: FLUXIXO daily SEO telemetry & Google/Bing sync (paused)
 
 on:
-  schedule:
-    - cron: '25 5 * * *'
   workflow_dispatch:
 
 permissions:

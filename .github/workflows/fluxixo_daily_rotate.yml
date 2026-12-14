@@ -1,21 +1,7 @@
-name: FLUXIXO daily update (15:30 Israel, 1 product/day, 7 days/week)
+# Disabled: site replaced by handyman_site/
+name: FLUXIXO daily update (paused)
 
 on:
-  schedule:
-    # Israel schedule (Asia/Jerusalem, UTC+2 winter / UTC+3 summer): prepare from 11:30, publish at 15:30.
-    # GitHub Actions runs primary daily schedule; Cloudflare Worker triggers provide redundant retries.
-    - cron: '30 8 * * *'
-    - cron: '0 9 * * *'
-    - cron: '30 9 * * *'
-    - cron: '0 10 * * *'
-    - cron: '30 10 * * *'
-    - cron: '0 11 * * *'
-    - cron: '30 11 * * *'
-    - cron: '0 12 * * *'
-    - cron: '30 12 * * *'
-    - cron: '0 13 * * *'
-    - cron: '35 13 * * *'
-    - cron: '5 14-19 * * *'
   workflow_dispatch:
     inputs:
       add_count:

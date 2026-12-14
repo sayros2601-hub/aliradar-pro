@@ -1,12 +1,7 @@
-name: FLUXIXO shared AI inbox
+# Disabled automatic push trigger: site replaced by handyman_site/
+name: FLUXIXO shared AI inbox (paused)
 
 on:
-  # Owner 2026-11-15: Bounded AliExpress inbox broker runs headless on GitHub Actions;
-  # Cloudflare Worker serves strictly as transport/dispatch/Pages publishing.
-  push:
-    branches: [main]
-    paths:
-      - '.fluxixo-ai/requests/*.json'
   workflow_dispatch:
 
 permissions:
