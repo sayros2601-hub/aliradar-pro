@@ -7,7 +7,7 @@
     phoneTel: "+972545856517",
     whatsappPhone: "972545856517",
     hours: "א׳–ה׳ 08:00–20:00  |  ו׳ 08:00–14:00",
-    defaultWhatsappIntro: "היי ארתור, אשמח להצעת מחיר לעבודת הנדימן בחיפה/קריות:"
+    defaultWhatsappIntro: "היי ארתור, אשמח להצעת מחיר לעבודת כלבויניק בצפון:"
   };
 
   document.addEventListener("DOMContentLoaded", () => {
