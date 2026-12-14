@@ -3,11 +3,11 @@
 
   const cfg = window.SITE_CONFIG || {
     brandName: "בול במקום",
-    phoneDisplay: "050-000-0000",
-    phoneTel: "+972500000000",
-    whatsappPhone: "972500000000",
+    phoneDisplay: "054-585-6517",
+    phoneTel: "+972545856517",
+    whatsappPhone: "972545856517",
     hours: "א׳–ה׳ 08:00–20:00  |  ו׳ 08:00–14:00",
-    defaultWhatsappIntro: "היי, אשמח להצעת מחיר לעבודת הנדימן בחיפה/קריות:"
+    defaultWhatsappIntro: "היי ארתור, אשמח להצעת מחיר לעבודת הנדימן בחיפה/קריות:"
   };
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -35,7 +35,7 @@
 
     document.querySelectorAll(".tile[data-task]").forEach((tile) => {
       const task = tile.getAttribute("data-task");
-      const msg = "היי, אשמח להצעת מחיר עבור: " + task;
+      const msg = "היי ארתור, אשמח להצעת מחיר עבור: " + task;
       tile.setAttribute(
         "href",
         "https://wa.me/" + cfg.whatsappPhone + "?text=" + encodeURIComponent(msg)
