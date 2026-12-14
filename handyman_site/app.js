@@ -2,12 +2,12 @@
   "use strict";
 
   const cfg = window.SITE_CONFIG || {
-    brandName: "הנדימן · חיפה והקריות",
+    brandName: "בול במקום",
     phoneDisplay: "050-000-0000",
     phoneTel: "+972500000000",
     whatsappPhone: "972500000000",
     hours: "א׳–ה׳ 08:00–20:00  |  ו׳ 08:00–14:00",
-    defaultWhatsappIntro: "היי, אשמח להצעת מחיר לעבודת הנדימן בחיפה/קריות"
+    defaultWhatsappIntro: "היי, אשמח להצעת מחיר לעבודת הנדימן בחיפה/קריות:"
   };
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -24,23 +24,46 @@
       el.textContent = cfg.hours;
     });
 
-    const baseWa =
+    const directWa =
       "https://wa.me/" +
       cfg.whatsappPhone +
       "?text=" +
       encodeURIComponent(cfg.defaultWhatsappIntro);
-
     document.querySelectorAll("[data-whatsapp-direct]").forEach((el) => {
-      el.setAttribute("href", baseWa);
+      el.setAttribute("href", directWa);
     });
 
-    document.querySelectorAll(".service-row[data-task]").forEach((row) => {
-      const task = row.getAttribute("data-task");
-      const msg = "היי, אשמח להצעת מחיר עבור " + task + " (אזור חיפה והקריות).";
-      row.setAttribute(
+    document.querySelectorAll(".tile[data-task]").forEach((tile) => {
+      const task = tile.getAttribute("data-task");
+      const msg = "היי, אשמח להצעת מחיר עבור: " + task;
+      tile.setAttribute(
         "href",
         "https://wa.me/" + cfg.whatsappPhone + "?text=" + encodeURIComponent(msg)
       );
     });
+
+    const header = document.getElementById("site-header");
+    if (header) {
+      const syncHeader = () => {
+        header.classList.toggle("is-solid", window.scrollY > 40);
+      };
+      syncHeader();
+      window.addEventListener("scroll", syncHeader, { passive: true });
+    }
+
+    const hero = document.getElementById("hero");
+    const stickyBar = document.getElementById("mobile-sticky-bar");
+    if (hero && stickyBar && "IntersectionObserver" in window) {
+      document.documentElement.classList.add("has-io");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            stickyBar.classList.toggle("show", !entry.isIntersecting);
+          });
+        },
+        { threshold: 0 }
+      );
+      observer.observe(hero);
+    }
   });
 })();
