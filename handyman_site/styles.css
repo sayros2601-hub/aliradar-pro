@@ -24,6 +24,7 @@
 html {
   direction: rtl;
   scroll-behavior: smooth;
+  scroll-padding-top: 76px;
 }
 
 body {
@@ -459,6 +460,7 @@ a {
   font-size: 1.06rem;
   color: var(--text);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .price-note {
@@ -587,7 +589,21 @@ a {
   display: none;
 }
 
+@media (max-width: 960px) {
+  .tiles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 18px;
+  }
+}
+
 @media (max-width: 768px) {
+  html {
+    scroll-padding-top: 70px;
+  }
   .header-nav {
     display: none;
   }
@@ -615,7 +631,7 @@ a {
   }
 
   .hero-scrim {
-    background: linear-gradient(to top, rgba(17, 19, 22, 0.92) 0%, rgba(17, 19, 22, 0.72) 55%, rgba(17, 19, 22, 0.48) 100%);
+    background: linear-gradient(to top, rgba(17, 19, 22, 0.94) 0%, rgba(17, 19, 22, 0.78) 55%, rgba(17, 19, 22, 0.54) 100%);
   }
 
   .hero-sub {
@@ -724,5 +740,29 @@ a {
     padding: 12px 10px;
     font-size: 0.96rem;
     box-shadow: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding-inline: 14px;
+  }
+
+  .wordmark {
+    font-size: 1.18rem;
+  }
+
+  .header-phone {
+    padding: 6px 10px;
+    font-size: 0.82rem;
+  }
+
+  .tiles-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .tile {
+    aspect-ratio: 16 / 10;
   }
 }

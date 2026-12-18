@@ -1,9 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.fluxixo.shop/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.fluxixo.shop/assets/hero-handyman.webp</image:loc>
+      <image:title>בול במקום — כלבויניק בצפון הארץ</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.fluxixo.shop/assets/furniture-assembly.webp</image:loc>
+      <image:title>הרכבת רהיטים ואיקאה</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.fluxixo.shop/assets/tv-mounting.webp</image:loc>
+      <image:title>תליית טלוויזיה בפלס</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.fluxixo.shop/assets/hero-living-room.webp</image:loc>
+      <image:title>תליית מדפים, וילונות ותמונות</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.fluxixo.shop/assets/small-repairs.webp</image:loc>
+      <image:title>החלפת ברזים ואיטום סיליקון</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.fluxixo.shop/assets/door-repair.webp</image:loc>
+      <image:title>תיקון דלתות ותריסים</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.fluxixo.shop/assets/wall-repair.webp</image:loc>
+      <image:title>תיקוני קירות ושפכטל</image:title>
+    </image:image>
   </url>
 </urlset>

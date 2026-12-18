@@ -1,0 +1,24 @@
+{
+  "name": "בול במקום — כלבויניק בצפון הארץ",
+  "short_name": "בול במקום",
+  "description": "שירותי כלבויניק ותיקונים קטנים לבית בצפון הארץ — הרכבת רהיטים, תליית טלוויזיה ומדפים, ברזים ותיקוני קירות.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1C1F24",
+  "theme_color": "#1C1F24",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

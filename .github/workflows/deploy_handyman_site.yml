@@ -6,6 +6,7 @@ on:
     paths:
       - 'handyman_site/**'
       - '.github/workflows/deploy_handyman_site.yml'
+      - '.github/scripts/handyman_seo_sync.py'
   workflow_dispatch:
 
 permissions:
@@ -37,3 +38,30 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: a4be28e05f73ad2b3939d364ea8b2817
         run: |
           npx --yes wrangler@4 pages deploy handyman_site --project-name=dealvault --branch=main --commit-dirty=true
+
+  sync-search-engines:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Google Auth
+        run: python -m pip install --retries 3 --timeout 30 google-auth requests
+
+      - name: Sync Google Search Console, Bing, IndexNow, and Yandex
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+          YANDEX_WEBMASTER_TOKEN: ${{ secrets.YANDEX_WEBMASTER_TOKEN }}
+        run: |
+          python -B .github/scripts/handyman_seo_sync.py --summary "$GITHUB_STEP_SUMMARY"
